@@ -154,6 +154,14 @@
     const jumpInput = document.getElementById("jumpInput");
     const jumpBtn = document.getElementById("jumpBtn");
 
+    const returnTo = new URLSearchParams(location.search).get("returnTo");
+    if (returnTo?.startsWith("index.html?")) {
+      const target = new URL(returnTo, location.href);
+      if (target.origin === location.origin && target.pathname === new URL("index.html", location.href).pathname) {
+        for (const link of document.querySelectorAll('a[href="index.html"]')) link.href = target.href;
+      }
+    }
+
     const base = API_BASE;
 
     let level = null;

@@ -57,7 +57,10 @@
           </label>
         </div>
       </div>
-      <button id="queryBtn">查询</button>
+      <div class="searchActions">
+        <button id="queryBtn" type="button">查询</button>
+        <button id="clearSearch" class="searchSecondary" type="button">清除全部条件</button>
+      </div>
       <p id="status"></p>
     </section>
 
@@ -174,6 +177,14 @@
     <section class="panel" id="result" hidden>
       <h2 class="panelTitle">搜索结果</h2>
       <p id="resultMeta"></p>
+      <div class="searchShare">
+        <button id="shareSearch" class="searchSecondary" type="button" disabled>复制结果链接</button>
+        <span id="shareSearchStatus" class="hint" role="status" aria-live="polite"></span>
+        <div id="manualSearchShare" hidden>
+          <label for="searchShareUrl">手动复制链接</label>
+          <input id="searchShareUrl" type="text" readonly>
+        </div>
+      </div>
       <div id="resultCards"></div>
       <div id="pager" hidden>
         <span id="pageNumbers"></span>
@@ -216,6 +227,11 @@
     const vfxerInput = document.getElementById("vfxerName");
     const matchModeInput = document.getElementById("matchMode");
     const queryBtn = document.getElementById("queryBtn");
+    const clearSearch = document.getElementById("clearSearch");
+    const shareSearch = document.getElementById("shareSearch");
+    const shareSearchStatus = document.getElementById("shareSearchStatus");
+    const manualSearchShare = document.getElementById("manualSearchShare");
+    const searchShareUrl = document.getElementById("searchShareUrl");
     const statusEl = document.getElementById("status");
     const resultEl = document.getElementById("result");
     const resultMeta = document.getElementById("resultMeta");
@@ -244,6 +260,7 @@
     const jumpInput = document.getElementById("jumpInput");
     const jumpBtn = document.getElementById("jumpBtn");
 
+    let editingFilter = null;
     let searchState = null;
     let filterTimer = null;
     let lastPages = 1;
@@ -279,11 +296,11 @@
           if (!filterPanel.hidden) refreshFiltered();
         });
         diffChecks.append(label);
-        specialDifficultyInputs.push({ ids, input });
+        specialDifficultyInputs.push({ key: group.key, ids, input });
       }
     }
 
-    buildSpecialDifficultyInputs();
+    const difficultiesReady = buildSpecialDifficultyInputs();
 
     function normalizeText(value) {
       return String(value ?? "")
@@ -433,24 +450,10 @@
       const card = document.createElement("section");
       card.className = "card";
       card.dataset.id = level.id ?? "";
-      card.dataset.diffId = level.diffId ?? "";
       card.dataset.tiles = level.tilecount ?? level.tileCount ?? "";
       card.dataset.duration = Number.isFinite(Number(level.levelLengthInMs))
         ? level.levelLengthInMs
         : "";
-
-      const searchParts = [level.song, level.suffix, level.artist, level.creator];
-      if (Array.isArray(level.levelCredits)) {
-        for (const credit of level.levelCredits) {
-          searchParts.push(credit?.creator?.name);
-        }
-      }
-      card.dataset.search = normalizeText(searchParts.filter(Boolean).join(" "));
-      card.dataset.songRaw = [level.song, level.suffix]
-        .filter(Boolean)
-        .join(" ")
-        .toLowerCase();
-      card.dataset.dlLink = level.dlLink || "";
 
       const dl = document.createElement("dl");
       for (const [label, value] of extractFields(level, difficulty)) {
@@ -472,7 +475,8 @@
           return;
         }
         if (level.id == null) return;
-        location.href = `level.html?id=${encodeURIComponent(level.id)}`;
+        const returnTo = `index.html${location.search}#result`;
+        location.href = `level.html?id=${encodeURIComponent(level.id)}&returnTo=${encodeURIComponent(returnTo)}`;
       });
 
       if (options.raw) {
@@ -577,6 +581,69 @@
       { key: "TILES", field: "tilecount", input: sortTilesInput }
     ];
 
+    const numericControls = [minHourInput, minMinInput, minSecInput, maxHourInput, maxMinInput, maxSecInput,
+      minTilesInput, maxTilesInput, minBpmInput, maxBpmInput, minIdInput, maxIdInput];
+    const urlControls = [idInput, songInput, artistInput, charterInput, vfxerInput, matchModeInput,
+      ...numericControls, minDiffInput, maxDiffInput, ...sortControls.map(({ input }) => input)];
+    const defaultSearchValues = new Map(urlControls.map((input) => [input,
+      input.tagName === "SELECT" ? (input.querySelector("option[selected]") || input.options[0]).value : input.defaultValue]));
+
+    function searchUrl(active, page = 1) {
+      const url = new URL(location.href);
+      for (const input of urlControls) {
+        url.searchParams.delete(input.id);
+        if (active && input.value !== defaultSearchValues.get(input)) url.searchParams.set(input.id, input.value);
+      }
+      for (const key of ["search", "special", "page"]) url.searchParams.delete(key);
+      if (active) {
+        url.searchParams.set("search", "1");
+        const special = specialDifficultyInputs.filter(({ input }) => input.checked).map(({ key }) => key);
+        if (special.length) url.searchParams.set("special", special.join(","));
+        if (page > 1 && !idInput.value.trim()) url.searchParams.set("page", page);
+      }
+      return url;
+    }
+
+    function syncSearchUrl(method, active = true, page = 1) {
+      const url = searchUrl(active, page);
+      if (url.href !== location.href) history[method](null, "", url);
+      manualSearchShare.hidden = true;
+      shareSearchStatus.textContent = "";
+    }
+
+    async function restoreSearchUrl() {
+      clearTimeout(filterTimer);
+      ++searchToken;
+      editingFilter = null;
+      await difficultiesReady;
+      const params = new URLSearchParams(location.search);
+      for (const input of urlControls) {
+        let value = params.get(input.id) ?? defaultSearchValues.get(input);
+        if (input.tagName === "SELECT" && ![...input.options].some((option) => option.value === value)) value = defaultSearchValues.get(input);
+        if (input.type === "number" && value !== "" && (!Number.isFinite(Number(value)) || Number(value) < 0)) value = "";
+        if ([minDiffInput, maxDiffInput].includes(input) && value.trim() && parseDiffRank(value) == null) value = "";
+        input.value = value;
+      }
+      const selected = new Set((params.get("special") || "").split(","));
+      for (const { key, input } of specialDifficultyInputs) input.checked = selected.has(key);
+      const hasSearch = params.get("search") === "1" || urlControls.some((input) => params.has(input.id)) || params.has("special") || params.has("page");
+      if (hasSearch) {
+        const page = Number(params.get("page"));
+        await query(Number.isSafeInteger(page) && page > 0 ? page : 1, "replaceState");
+        if (!resultEl.hidden && location.hash === "#result") resultEl.scrollIntoView({ block: "start" });
+      } else {
+        searchState = null;
+        resultCards.replaceChildren();
+        resultEl.hidden = true;
+        filterPanel.hidden = true;
+        queryBtn.disabled = false;
+        shareSearch.disabled = true;
+        statusEl.textContent = "";
+        statusEl.classList.remove("loading", "error");
+        syncSearchUrl("replaceState", false);
+      }
+    }
+
     function getActiveSorts() {
       return sortControls
         .filter((control) => control.input.value !== "")
@@ -622,20 +689,13 @@
         .forEach((card) => resultCards.append(card));
     }
 
-    async function fetchLevelsChunk(token) {
+    async function fetchLevelsChunk(token, scan) {
       const base = API_BASE;
-      const query = buildQuery();
-      if (lastScanQuery !== null && query !== lastScanQuery) {
-        scannedLevels = [];
-        eligibleLevels = [];
-        serverTotal = 0;
-        serverExhausted = false;
-      }
-      lastScanQuery = query;
+      const query = scan.query;
       const params = new URLSearchParams({
         limit: String(SEARCH_LIMIT),
         offset: String(scannedLevels.length),
-        sort: buildSortParam()
+        sort: scan.sort
       });
       if (query) params.set("query", query);
       const res = await fetch(`${base}/v2/database/levels?${params}`, {
@@ -648,9 +708,8 @@
       serverTotal = Number(data.total) || serverTotal;
       const results = Array.isArray(data.results) ? data.results : [];
       scannedLevels.push(...results);
-      const state = getFilterState();
       for (const level of results) {
-        if (matchesFilters(levelFilterMeta(level), state)) {
+        if (matchesFilters(levelFilterMeta(level), scan.filters)) {
           eligibleLevels.push(level);
         }
       }
@@ -660,35 +719,41 @@
       return results.length;
     }
 
-    async function ensureEligible(page, token) {
+    async function ensureEligible(page, token, scan) {
       while (!serverExhausted && eligibleLevels.length < page * SEARCH_LIMIT) {
-        const got = await fetchLevelsChunk(token);
+        const got = await fetchLevelsChunk(token, scan);
         if (got === null) return false;
       }
       return true;
     }
 
-    async function renderEligiblePage(page) {
+    async function renderEligiblePage(page, token) {
       const knownPages = Math.max(1, Math.ceil(eligibleLevels.length / SEARCH_LIMIT));
       const safePage = serverExhausted
         ? Math.min(Math.max(1, page), knownPages)
         : Math.max(1, page);
-      searchState = { page: safePage };
-
       const start = (safePage - 1) * SEARCH_LIMIT;
       const slice = eligibleLevels.slice(start, start + SEARCH_LIMIT);
-      resultCards.innerHTML = "";
+      const cards = document.createDocumentFragment();
       let index = 0;
       for (const level of slice) {
         const difficulty = await resolveDifficulty(API_BASE, level);
+        if (token !== searchToken) return;
         const card = createLevelCard(API_BASE, level, difficulty);
         card.classList.add("cardIn");
         card.style.animationDelay = `${index * 30}ms`;
         index += 1;
-        resultCards.append(card);
+        cards.append(card);
       }
+      if (token !== searchToken) return;
+      resultCards.replaceChildren(cards);
+      searchState = { page: safePage };
       sortRenderedCards();
       updatePager(safePage);
+      const url = new URL(location.href);
+      url.searchParams.delete("page");
+      if (safePage > 1) url.searchParams.set("page", safePage);
+      if (url.href !== location.href) history.replaceState(null, "", url);
     }
 
     function getFilterState() {
@@ -803,26 +868,9 @@
         : scannedLevels.filter((level) => matchesFilters(levelFilterMeta(level), state));
     }
 
-    let refreshInFlight = false;
-
-    async function refreshFiltered() {
-      if (refreshInFlight) return;
-      refreshInFlight = true;
-      const token = ++searchToken;
+    function refreshFiltered(historyMethod = "pushState") {
       recomputeEligible();
-      const page = searchState ? searchState.page : 1;
-      statusEl.classList.add("loading");
-      try {
-        const ok = await ensureEligible(page, token);
-        if (!ok) return;
-        await renderEligiblePage(page);
-      } catch (error) {
-        statusEl.textContent = `查询失败：${error.message}。线上部署请确认 functions/ 代理已生效，本地请通过 HTTP 服务器打开。`;
-        statusEl.classList.add("error");
-      } finally {
-        statusEl.classList.remove("loading");
-        refreshInFlight = false;
-      }
+      return doSearch(1, { fresh: false, historyMethod });
     }
 
     function updatePager(page) {
@@ -840,14 +888,18 @@
     }
 
     async function doSearch(page, options = {}) {
+      clearTimeout(filterTimer);
       const token = ++searchToken;
-      if (options.fresh !== false) {
+      const scan = { query: buildQuery(), sort: buildSortParam(), filters: getFilterState() };
+      syncSearchUrl(options.historyMethod || "pushState", true, page);
+      shareSearch.disabled = true;
+      if (options.fresh !== false || (lastScanQuery !== null && scan.query !== lastScanQuery)) {
         scannedLevels = [];
         eligibleLevels = [];
         serverTotal = 0;
         serverExhausted = false;
-        lastScanQuery = null;
       }
+      lastScanQuery = scan.query;
       queryBtn.disabled = true;
       statusEl.textContent = "查询中…";
       statusEl.classList.remove("error");
@@ -855,10 +907,12 @@
       resultEl.hidden = true;
 
       try {
-        const filled = await ensureEligible(page, token);
+        const filled = await ensureEligible(page, token, scan);
         if (!filled) return false;
-        await renderEligiblePage(page);
-        statusEl.textContent = `搜索成功：${buildQuery() || "全部谱面"}`;
+        await renderEligiblePage(page, token);
+        if (token !== searchToken) return false;
+        shareSearch.disabled = false;
+        statusEl.textContent = `搜索成功：${scan.query || "全部谱面"}`;
         statusEl.classList.remove("error");
         statusEl.classList.remove("loading");
         filterPanel.hidden = false;
@@ -870,7 +924,7 @@
         statusEl.textContent = `查询失败：${error.message}。线上部署请确认 functions/ 代理已生效，本地请通过 HTTP 服务器打开。`;
         statusEl.classList.add("error");
         statusEl.classList.remove("loading");
-        return true;
+        return false;
       } finally {
         if (token === searchToken) queryBtn.disabled = false;
       }
@@ -894,12 +948,16 @@
       return null;
     }
 
-    async function query() {
+    async function query(page = 1, historyMethod = "pushState") {
+      clearTimeout(filterTimer);
+      await difficultiesReady;
       const base = API_BASE;
       const id = idInput.value.trim();
-      const song = songInput.value.trim();
 
       if (id) {
+        const token = ++searchToken;
+        syncSearchUrl(historyMethod);
+        shareSearch.disabled = true;
         queryBtn.disabled = true;
         resultEl.hidden = true;
         resultCards.innerHTML = "";
@@ -921,6 +979,7 @@
           const data = await res.json();
           const level = data.level || data.data || data;
           const difficulty = await resolveDifficulty(base, level);
+          if (token !== searchToken) return;
           resultCards.append(createLevelCard(base, level, difficulty, { raw: data }));
           filterPanel.hidden = true;
           resultMeta.textContent = `谱面 ID ${id}`;
@@ -928,57 +987,43 @@
           statusEl.classList.remove("error");
           statusEl.classList.remove("loading");
           resultEl.hidden = false;
+          shareSearch.disabled = false;
         } catch (error) {
+          if (token !== searchToken) return;
           resultEl.hidden = true;
           statusEl.textContent = `查询失败：${error.message}。线上部署请确认 functions/ 代理已生效，本地请通过 HTTP 服务器打开。`;
           statusEl.classList.add("error");
           statusEl.classList.remove("loading");
         } finally {
-          queryBtn.disabled = false;
+          if (token === searchToken) queryBtn.disabled = false;
         }
         return;
       }
 
-      await doSearch(1);
+      await doSearch(page, { historyMethod });
     }
 
-    function scheduleFilterSearch() {
+    function scheduleFilterSearch(event) {
       if (filterPanel.hidden) return;
+      const control = event.currentTarget;
       clearTimeout(filterTimer);
-      filterTimer = setTimeout(() => doSearch(1), 400);
+      filterTimer = setTimeout(() => {
+        const historyMethod = editingFilter === control ? "replaceState" : "pushState";
+        editingFilter = document.activeElement === control ? control : null;
+        if ([minDiffInput, maxDiffInput].includes(control)) refreshFiltered(historyMethod);
+        else doSearch(1, { historyMethod });
+      }, 400);
     }
 
-    for (const control of [
-      minHourInput,
-      minMinInput,
-      minSecInput,
-      maxHourInput,
-      maxMinInput,
-      maxSecInput,
-      minTilesInput,
-      maxTilesInput,
-      minBpmInput,
-      maxBpmInput,
-      minIdInput,
-      maxIdInput
-    ]) {
+    for (const control of [...numericControls, minDiffInput, maxDiffInput]) {
       control.addEventListener("input", scheduleFilterSearch);
+      control.addEventListener("blur", () => { editingFilter = null; });
     }
-
-    for (const control of [sortIdInput, sortTimeInput, sortTilesInput]) {
+    for (const control of [...sortControls.map(({ input }) => input), matchModeInput]) {
       control.addEventListener("change", () => {
         if (!filterPanel.hidden) doSearch(1);
       });
     }
-
-    for (const control of [minDiffInput, maxDiffInput]) {
-      control.addEventListener("input", () => {
-        if (!filterPanel.hidden) refreshFiltered();
-      });
-    }
-    matchModeInput.addEventListener("change", () => {
-      if (!filterPanel.hidden) doSearch(1);
-    });
 
     async function goToPage(targetPage) {
       const rendered = await doSearch(targetPage, { fresh: false });
@@ -998,7 +1043,30 @@
       if (event.key === "Enter") submitJump();
     });
 
-    queryBtn.addEventListener("click", query);
+    queryBtn.addEventListener("click", () => query());
+    clearSearch.addEventListener("click", () => {
+      for (const input of urlControls) input.value = defaultSearchValues.get(input);
+      for (const { input } of specialDifficultyInputs) input.checked = false;
+      syncSearchUrl("pushState", false);
+      restoreSearchUrl();
+      idInput.focus();
+    });
+    shareSearch.addEventListener("click", async () => {
+      const url = new URL(location.href);
+      url.hash = "result";
+      manualSearchShare.hidden = true;
+      try {
+        await navigator.clipboard.writeText(url.href);
+        shareSearchStatus.textContent = "已复制结果链接";
+      } catch {
+        shareSearchStatus.textContent = "无法自动复制，请手动复制下方链接";
+        manualSearchShare.hidden = false;
+        searchShareUrl.value = url.href;
+        searchShareUrl.focus();
+        searchShareUrl.select();
+      }
+    });
+    window.addEventListener("popstate", restoreSearchUrl);
     for (const input of [idInput, songInput, artistInput, charterInput, vfxerInput]) {
       input.addEventListener("keydown", (event) => {
         if (event.key === "Enter") query();
@@ -1105,6 +1173,7 @@
       statusEl.classList.add("error");
     }
     if (location.protocol !== "file:") {
+      restoreSearchUrl();
       idInput.focus();
     }
   </script>

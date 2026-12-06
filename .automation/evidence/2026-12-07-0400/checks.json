@@ -1,0 +1,818 @@
+[
+  {
+    "name": "最终DOM的手动容器默认实际隐藏",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "组合条件第2页恢复20张真实卡片",
+    "passed": true,
+    "evidence": {
+      "url": "http://localhost:8057/index.html?ref=0400&artistName=Camellia&minId=3000&maxId=4000&search=1&page=2#result",
+      "meta": "符合筛选条件 ≥46 条（已扫描 100 / 105），第 2 页（每页 20 条）",
+      "ids": [
+        "3593",
+        "3597",
+        "3621",
+        "3659",
+        "3694",
+        "3749",
+        "3780",
+        "3810",
+        "3819",
+        "3823",
+        "3833",
+        "3841",
+        "3846",
+        "3863",
+        "3929",
+        "3933",
+        "3935",
+        "3936",
+        "3937",
+        "3938"
+      ],
+      "controls": {
+        "levelId": "",
+        "songName": "",
+        "artistName": "Camellia",
+        "charterName": "",
+        "vfxerName": "",
+        "matchMode": "fuzzy",
+        "minHour": "",
+        "minMin": "",
+        "minSec": "",
+        "maxHour": "",
+        "maxMin": "",
+        "maxSec": "",
+        "minTiles": "",
+        "maxTiles": "",
+        "minBpm": "",
+        "maxBpm": "",
+        "minId": "3000",
+        "maxId": "4000",
+        "minDiff": "",
+        "maxDiff": "",
+        "sortId": "asc",
+        "sortTime": "",
+        "sortTiles": ""
+      },
+      "special": [],
+      "page": 2,
+      "historyLength": 2,
+      "hidden": false
+    },
+    "type": "browser"
+  },
+  {
+    "name": "默认值省略且保留ref和锚点",
+    "passed": true,
+    "evidence": "http://localhost:8057/index.html?ref=0400&artistName=Camellia&minId=3000&maxId=4000&search=1&page=2#result",
+    "type": "browser"
+  },
+  {
+    "name": "禁缓存新文档刷新逐卡恢复第2页",
+    "passed": true,
+    "evidence": {
+      "url": "http://localhost:8057/index.html?ref=0400&artistName=Camellia&minId=3000&maxId=4000&search=1&page=2#result",
+      "meta": "符合筛选条件 ≥46 条（已扫描 100 / 105），第 2 页（每页 20 条）",
+      "ids": [
+        "3593",
+        "3597",
+        "3621",
+        "3659",
+        "3694",
+        "3749",
+        "3780",
+        "3810",
+        "3819",
+        "3823",
+        "3833",
+        "3841",
+        "3846",
+        "3863",
+        "3929",
+        "3933",
+        "3935",
+        "3936",
+        "3937",
+        "3938"
+      ],
+      "controls": {
+        "levelId": "",
+        "songName": "",
+        "artistName": "Camellia",
+        "charterName": "",
+        "vfxerName": "",
+        "matchMode": "fuzzy",
+        "minHour": "",
+        "minMin": "",
+        "minSec": "",
+        "maxHour": "",
+        "maxMin": "",
+        "maxSec": "",
+        "minTiles": "",
+        "maxTiles": "",
+        "minBpm": "",
+        "maxBpm": "",
+        "minId": "3000",
+        "maxId": "4000",
+        "minDiff": "",
+        "maxDiff": "",
+        "sortId": "asc",
+        "sortTime": "",
+        "sortTiles": ""
+      },
+      "special": [],
+      "page": 2,
+      "historyLength": 2,
+      "hidden": false
+    },
+    "type": "browser"
+  },
+  {
+    "name": "实际系统剪贴板复制已执行结果",
+    "passed": true,
+    "evidence": "http://localhost:8057/index.html?ref=0400&artistName=Camellia&minId=3000&maxId=4000&search=1&page=2#result",
+    "type": "browser"
+  },
+  {
+    "name": "新标签打开链接逐卡复现",
+    "passed": true,
+    "evidence": {
+      "url": "http://localhost:8057/index.html?ref=0400&artistName=Camellia&minId=3000&maxId=4000&search=1&page=2#result",
+      "meta": "符合筛选条件 ≥46 条（已扫描 100 / 105），第 2 页（每页 20 条）",
+      "ids": [
+        "3593",
+        "3597",
+        "3621",
+        "3659",
+        "3694",
+        "3749",
+        "3780",
+        "3810",
+        "3819",
+        "3823",
+        "3833",
+        "3841",
+        "3846",
+        "3863",
+        "3929",
+        "3933",
+        "3935",
+        "3936",
+        "3937",
+        "3938"
+      ],
+      "controls": {
+        "levelId": "",
+        "songName": "",
+        "artistName": "Camellia",
+        "charterName": "",
+        "vfxerName": "",
+        "matchMode": "fuzzy",
+        "minHour": "",
+        "minMin": "",
+        "minSec": "",
+        "maxHour": "",
+        "maxMin": "",
+        "maxSec": "",
+        "minTiles": "",
+        "maxTiles": "",
+        "minBpm": "",
+        "maxBpm": "",
+        "minId": "3000",
+        "maxId": "4000",
+        "minDiff": "",
+        "maxDiff": "",
+        "sortId": "asc",
+        "sortTime": "",
+        "sortTiles": ""
+      },
+      "special": [],
+      "page": 2,
+      "historyLength": 2,
+      "hidden": false
+    },
+    "type": "browser"
+  },
+  {
+    "name": "草稿不污染已执行分享链接",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "键盘页码跳转并移除默认页参数",
+    "passed": true,
+    "evidence": {
+      "url": "http://localhost:8057/index.html?ref=0400&artistName=Camellia&minId=3000&maxId=4000&search=1#result",
+      "meta": "符合筛选条件 ≥46 条（已扫描 100 / 105），第 1 页（每页 20 条）",
+      "ids": [
+        "3053",
+        "3057",
+        "3073",
+        "3084",
+        "3113",
+        "3118",
+        "3128",
+        "3169",
+        "3200",
+        "3272",
+        "3278",
+        "3324",
+        "3428",
+        "3429",
+        "3430",
+        "3432",
+        "3525",
+        "3538",
+        "3569",
+        "3580"
+      ],
+      "controls": {
+        "levelId": "",
+        "songName": "",
+        "artistName": "Camellia",
+        "charterName": "",
+        "vfxerName": "",
+        "matchMode": "fuzzy",
+        "minHour": "",
+        "minMin": "",
+        "minSec": "",
+        "maxHour": "",
+        "maxMin": "",
+        "maxSec": "",
+        "minTiles": "",
+        "maxTiles": "",
+        "minBpm": "",
+        "maxBpm": "",
+        "minId": "3000",
+        "maxId": "4000",
+        "minDiff": "",
+        "maxDiff": "",
+        "sortId": "asc",
+        "sortTime": "",
+        "sortTiles": ""
+      },
+      "special": [],
+      "page": 1,
+      "historyLength": 3,
+      "hidden": false
+    },
+    "type": "browser"
+  },
+  {
+    "name": "后退逐卡恢复第2页",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "前进逐卡恢复第1页",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "清除所有条件和结果保留ref",
+    "passed": true,
+    "evidence": {
+      "url": "http://localhost:8057/index.html?ref=0400#result",
+      "meta": "符合筛选条件 ≥22 条（已扫描 60 / 105），第 1 页（每页 20 条）",
+      "ids": [],
+      "controls": {
+        "levelId": "",
+        "songName": "",
+        "artistName": "",
+        "charterName": "",
+        "vfxerName": "",
+        "matchMode": "fuzzy",
+        "minHour": "",
+        "minMin": "",
+        "minSec": "",
+        "maxHour": "",
+        "maxMin": "",
+        "maxSec": "",
+        "minTiles": "",
+        "maxTiles": "",
+        "minBpm": "",
+        "maxBpm": "",
+        "minId": "",
+        "maxId": "",
+        "minDiff": "",
+        "maxDiff": "",
+        "sortId": "asc",
+        "sortTime": "",
+        "sortTiles": ""
+      },
+      "special": [],
+      "historyLength": 4,
+      "hidden": true
+    },
+    "type": "browser"
+  },
+  {
+    "name": "清除后后退恢复完整组合查询",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "原生键盘选择三排序且显式空值可分享",
+    "passed": true,
+    "evidence": "http://localhost:8057/index.html?ref=0400&artistName=Camellia&minId=3000&maxId=4000&sortId=&sortTime=desc&sortTiles=asc&search=1#result",
+    "type": "browser"
+  },
+  {
+    "name": "真实结果按时长降序",
+    "passed": true,
+    "evidence": [
+      417536.21518811636,
+      415902.43906831014,
+      401641.0426938373,
+      395779.4092325405,
+      328103.4465405083,
+      326470.5882352998,
+      321272.72871272994,
+      313799.9999999996,
+      310937.30089942686,
+      309913.79310343653,
+      303476.7058013035,
+      292617.1875,
+      283971.4252800005,
+      282966.6666666666,
+      282966.6666666665,
+      282933.3333333332,
+      281966.66666666657,
+      277351.55046174175,
+      276533.6506851041,
+      272605.2631578871
+    ],
+    "type": "browser"
+  },
+  {
+    "name": "三排序第二页新文档刷新一致",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "连续范围输入仅新增一个历史步骤",
+    "passed": true,
+    "evidence": {
+      "before": 8,
+      "after": 9
+    },
+    "type": "browser"
+  },
+  {
+    "name": "连续输入后退恢复原排序和分页",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "全部范围与Unicode四栏AND命中3118",
+    "passed": true,
+    "evidence": {
+      "url": "http://localhost:8057/index.html?songName=First+Town+Of+This+Journey&artistName=Camellia&charterName=Appeal&vfxerName=%EC%97%B0%EC%84%9D%EC%9D%B42&matchMode=exact&minHour=0&minMin=0&minSec=1&maxHour=0&maxMin=20&maxSec=0&minTiles=1&maxTiles=20000&minBpm=0.5&maxBpm=1000.5&minId=3000&maxId=4000&minDiff=P1&maxDiff=U20&sortId=&sortTime=desc&sortTiles=asc&search=1&special=Unranked%2CP0#result",
+      "meta": "符合筛选条件 1 条（已扫描 1 / 1），第 1 / 1 页（每页 20 条）",
+      "ids": [
+        "3118"
+      ],
+      "controls": {
+        "levelId": "",
+        "songName": "First Town Of This Journey",
+        "artistName": "Camellia",
+        "charterName": "Appeal",
+        "vfxerName": "연석이2",
+        "matchMode": "exact",
+        "minHour": "0",
+        "minMin": "0",
+        "minSec": "1",
+        "maxHour": "0",
+        "maxMin": "20",
+        "maxSec": "0",
+        "minTiles": "1",
+        "maxTiles": "20000",
+        "minBpm": "0.5",
+        "maxBpm": "1000.5",
+        "minId": "3000",
+        "maxId": "4000",
+        "minDiff": "P1",
+        "maxDiff": "U20",
+        "sortId": "",
+        "sortTime": "desc",
+        "sortTiles": "asc"
+      },
+      "special": [
+        "Unranked",
+        "P0"
+      ],
+      "page": 1,
+      "historyLength": 9,
+      "hidden": false
+    },
+    "type": "browser"
+  },
+  {
+    "name": "全字段提交后新文档刷新完整恢复",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "勾选特殊难度后3156出现并进入URL",
+    "passed": true,
+    "evidence": {
+      "url": "http://localhost:8057/index.html?artistName=Camellia&minId=3156&maxId=3182&search=1&special=Censored",
+      "meta": "符合筛选条件 5 条（已扫描 13 / 13），第 1 / 1 页（每页 20 条）",
+      "ids": [
+        "3156",
+        "3157",
+        "3169",
+        "3174",
+        "3176"
+      ],
+      "controls": {
+        "levelId": "",
+        "songName": "",
+        "artistName": "Camellia",
+        "charterName": "",
+        "vfxerName": "",
+        "matchMode": "fuzzy",
+        "minHour": "",
+        "minMin": "",
+        "minSec": "",
+        "maxHour": "",
+        "maxMin": "",
+        "maxSec": "",
+        "minTiles": "",
+        "maxTiles": "",
+        "minBpm": "",
+        "maxBpm": "",
+        "minId": "3156",
+        "maxId": "3182",
+        "minDiff": "",
+        "maxDiff": "",
+        "sortId": "asc",
+        "sortTime": "",
+        "sortTiles": ""
+      },
+      "special": [
+        "Censored"
+      ],
+      "page": 1,
+      "historyLength": 11,
+      "hidden": false
+    },
+    "type": "browser"
+  },
+  {
+    "name": "特殊难度新文档刷新逐卡恢复",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "无效数值枚举难度参数回默认",
+    "passed": true,
+    "evidence": {
+      "url": "http://localhost:8057/index.html?ref=keep&artistName=Camellia&minId=3000&maxId=4000&search=1&page=3",
+      "meta": "符合筛选条件 48 条（已扫描 105 / 105），第 3 / 3 页（每页 20 条）",
+      "ids": [
+        "3939",
+        "3940",
+        "3943",
+        "3944",
+        "3945",
+        "3946",
+        "3948",
+        "3985"
+      ],
+      "controls": {
+        "levelId": "",
+        "songName": "",
+        "artistName": "Camellia",
+        "charterName": "",
+        "vfxerName": "",
+        "matchMode": "fuzzy",
+        "minHour": "",
+        "minMin": "",
+        "minSec": "",
+        "maxHour": "",
+        "maxMin": "",
+        "maxSec": "",
+        "minTiles": "",
+        "maxTiles": "",
+        "minBpm": "",
+        "maxBpm": "",
+        "minId": "3000",
+        "maxId": "4000",
+        "minDiff": "",
+        "maxDiff": "",
+        "sortId": "asc",
+        "sortTime": "",
+        "sortTiles": ""
+      },
+      "special": [],
+      "page": 3,
+      "historyLength": 12,
+      "hidden": false
+    },
+    "type": "browser"
+  },
+  {
+    "name": "超页夹取实际末页并规范URL",
+    "passed": true,
+    "evidence": {
+      "url": "http://localhost:8057/index.html?ref=keep&artistName=Camellia&minId=3000&maxId=4000&search=1&page=3",
+      "meta": "符合筛选条件 48 条（已扫描 105 / 105），第 3 / 3 页（每页 20 条）",
+      "ids": [
+        "3939",
+        "3940",
+        "3943",
+        "3944",
+        "3945",
+        "3946",
+        "3948",
+        "3985"
+      ],
+      "controls": {
+        "levelId": "",
+        "songName": "",
+        "artistName": "Camellia",
+        "charterName": "",
+        "vfxerName": "",
+        "matchMode": "fuzzy",
+        "minHour": "",
+        "minMin": "",
+        "minSec": "",
+        "maxHour": "",
+        "maxMin": "",
+        "maxSec": "",
+        "minTiles": "",
+        "maxTiles": "",
+        "minBpm": "",
+        "maxBpm": "",
+        "minId": "3000",
+        "maxId": "4000",
+        "minDiff": "",
+        "maxDiff": "",
+        "sortId": "asc",
+        "sortTime": "",
+        "sortTiles": ""
+      },
+      "special": [],
+      "page": 3,
+      "historyLength": 12,
+      "hidden": false
+    },
+    "type": "browser"
+  },
+  {
+    "name": "实际末页刷新逐卡一致",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "非整数页码回第一页",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "无结果仍可分享且页码回1",
+    "passed": true,
+    "evidence": {
+      "url": "http://localhost:8057/index.html?artistName=NoSuchArtistTUF0400&minId=3000&maxId=4000&search=1",
+      "meta": "未找到匹配的谱面",
+      "ids": [],
+      "controls": {
+        "levelId": "",
+        "songName": "",
+        "artistName": "NoSuchArtistTUF0400",
+        "charterName": "",
+        "vfxerName": "",
+        "matchMode": "fuzzy",
+        "minHour": "",
+        "minMin": "",
+        "minSec": "",
+        "maxHour": "",
+        "maxMin": "",
+        "maxSec": "",
+        "minTiles": "",
+        "maxTiles": "",
+        "minBpm": "",
+        "maxBpm": "",
+        "minId": "3000",
+        "maxId": "4000",
+        "minDiff": "",
+        "maxDiff": "",
+        "sortId": "asc",
+        "sortTime": "",
+        "sortTiles": ""
+      },
+      "special": [],
+      "page": 1,
+      "historyLength": 14,
+      "hidden": false
+    },
+    "type": "browser"
+  },
+  {
+    "name": "精确ID优先并禁用范围分页",
+    "passed": true,
+    "evidence": {
+      "url": "http://localhost:8057/index.html?levelId=2059&artistName=NoSuchArtistTUF0400&search=1",
+      "meta": "谱面 ID 2059",
+      "ids": [
+        "2059"
+      ],
+      "controls": {
+        "levelId": "2059",
+        "songName": "",
+        "artistName": "NoSuchArtistTUF0400",
+        "charterName": "",
+        "vfxerName": "",
+        "matchMode": "fuzzy",
+        "minHour": "",
+        "minMin": "",
+        "minSec": "",
+        "maxHour": "",
+        "maxMin": "",
+        "maxSec": "",
+        "minTiles": "",
+        "maxTiles": "",
+        "minBpm": "",
+        "maxBpm": "",
+        "minId": "",
+        "maxId": "",
+        "minDiff": "",
+        "maxDiff": "",
+        "sortId": "asc",
+        "sortTime": "",
+        "sortTiles": ""
+      },
+      "special": [],
+      "historyLength": 15,
+      "hidden": false
+    },
+    "type": "browser"
+  },
+  {
+    "name": "全默认查询通过search标记恢复",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "未查询页面不自动展示结果",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "真实卡片进入详情携带完整查询",
+    "passed": true,
+    "evidence": {
+      "url": "http://localhost:8057/level.html?id=3593&returnTo=index.html%3Fref%3Ddetail%26artistName%3DCamellia%26minId%3D3000%26maxId%3D4000%26search%3D1%26page%3D2%23result",
+      "back": "http://localhost:8057/index.html?ref=detail&artistName=Camellia&minId=3000&maxId=4000&search=1&page=2#result",
+      "nav": "http://localhost:8057/index.html?ref=detail&artistName=Camellia&minId=3000&maxId=4000&search=1&page=2#result"
+    },
+    "type": "browser"
+  },
+  {
+    "name": "详情返回逐卡恢复原第二页",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "外部详情返回URL被忽略",
+    "passed": true,
+    "evidence": "http://localhost:8057/index.html",
+    "type": "browser"
+  },
+  {
+    "name": "既有详情玩家与速度排序分享回归",
+    "passed": true,
+    "evidence": {
+      "back": "http://localhost:8057/index.html",
+      "rows": [
+        "iri1a1c\t97.2691%\t1.5\t2942\t70\t33\t64\t16\t15\t2024-08-18",
+        "iri1a1c\t99.0726%\t1\t3042\t19\t45\t11\t8\t2\t2023-08-15"
+      ],
+      "player": "#54"
+    },
+    "type": "browser"
+  },
+  {
+    "name": "异步草稿不改变查询快照和链接",
+    "passed": true,
+    "evidence": {
+      "url": "http://localhost:8057/index.html?artistName=Camellia&minId=3000&maxId=4000&search=1",
+      "meta": "符合筛选条件 ≥22 条（已扫描 60 / 105），第 1 页（每页 20 条）",
+      "ids": [
+        "3053",
+        "3057",
+        "3073",
+        "3084",
+        "3113",
+        "3118",
+        "3128",
+        "3169",
+        "3200",
+        "3272",
+        "3278",
+        "3324",
+        "3428",
+        "3429",
+        "3430",
+        "3432",
+        "3525",
+        "3538",
+        "3569",
+        "3580"
+      ],
+      "controls": {
+        "levelId": "",
+        "songName": "异步未提交草稿",
+        "artistName": "Camellia",
+        "charterName": "",
+        "vfxerName": "",
+        "matchMode": "fuzzy",
+        "minHour": "",
+        "minMin": "",
+        "minSec": "",
+        "maxHour": "",
+        "maxMin": "",
+        "maxSec": "",
+        "minTiles": "",
+        "maxTiles": "",
+        "minBpm": "",
+        "maxBpm": "",
+        "minId": "3000",
+        "maxId": "4000",
+        "minDiff": "",
+        "maxDiff": "",
+        "sortId": "asc",
+        "sortTime": "",
+        "sortTiles": ""
+      },
+      "special": [],
+      "page": 1,
+      "historyLength": 22,
+      "hidden": false
+    },
+    "type": "browser"
+  },
+  {
+    "name": "真实拒绝剪贴板可见且选中完整手动链接",
+    "passed": true,
+    "evidence": {
+      "width": 390,
+      "scrollWidth": 390,
+      "permission": "denied",
+      "value": "http://localhost:8057/index.html?artistName=Camellia&minId=3000&maxId=4000&search=1#result",
+      "selected": 90,
+      "active": "searchShareUrl",
+      "display": "block"
+    },
+    "type": "browser"
+  },
+  {
+    "name": "390px长链接无横向溢出",
+    "passed": true,
+    "evidence": {
+      "width": 390,
+      "scrollWidth": 390,
+      "permission": "denied",
+      "value": "http://localhost:8057/index.html?artistName=Camellia&minId=3000&maxId=4000&search=1#result",
+      "selected": 90,
+      "active": "searchShareUrl",
+      "display": "block"
+    },
+    "type": "browser"
+  },
+  {
+    "name": "原生Enter分享成功后手动字段真实隐藏",
+    "passed": true,
+    "type": "browser"
+  },
+  {
+    "name": "完整最终交互无运行异常",
+    "passed": true,
+    "evidence": [],
+    "type": "browser"
+  },
+  {
+    "name": "index.html inline script syntax",
+    "passed": true,
+    "type": "syntax"
+  },
+  {
+    "name": "level.html inline script syntax",
+    "passed": true,
+    "type": "syntax"
+  },
+  {
+    "name": "ranking.html inline script syntax",
+    "passed": true,
+    "type": "syntax"
+  },
+  {
+    "name": "assets/common.js syntax",
+    "passed": true,
+    "type": "syntax"
+  }
+]

@@ -90,8 +90,34 @@ label {
   box-shadow: 0 3px 10px -6px rgba(59, 110, 246, .5);
 }
 
-#queryBtn {
+.searchActions,
+.searchShare {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
   margin-top: 16px;
+}
+
+.searchShare {
+  margin: 0 0 14px;
+}
+
+button.searchSecondary {
+  color: var(--accent-dark);
+  background: #fff;
+  border: 1px solid #c7d2fe;
+  box-shadow: none;
+}
+
+button.searchSecondary:hover:not(:disabled) {
+  background: var(--accent-soft);
+}
+
+#manualSearchShare,
+#searchShareUrl {
+  width: 100%;
+  min-width: 0;
 }
 
 #status {

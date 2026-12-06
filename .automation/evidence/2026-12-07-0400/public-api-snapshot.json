@@ -1,0 +1,2059 @@
+{
+  "url": "https://api.tuforums.com/v2/database/levels?limit=200&offset=0&query=artist%3ACamellia%2C%20id%3A%3E%3D3000%2C%20id%3A%3C%3D4000&sort=RECENT_ASC",
+  "status": 200,
+  "total": 105,
+  "results": [
+    {
+      "id": 3053,
+      "song": "GHOST (Easy)",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 14,
+      "bpm": 110,
+      "tiles": 1570,
+      "duration": 321272.72871272994,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Lemon1415"
+        },
+        {
+          "role": "charter",
+          "name": "바퀴"
+        },
+        {
+          "role": "charter",
+          "name": "HanB"
+        }
+      ]
+    },
+    {
+      "id": 3057,
+      "song": "First Town Of This Journey (remake)",
+      "artist": "Camellia",
+      "diffId": 17,
+      "bpm": 340,
+      "tiles": 1797,
+      "duration": 214720.58823529826,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "harim"
+        },
+        {
+          "role": "vfxer",
+          "name": "yldo"
+        }
+      ]
+    },
+    {
+      "id": 3073,
+      "song": "LORELEI [Featured ver.]",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 10,
+      "bpm": 107.5,
+      "tiles": 1044,
+      "duration": 201209.30232557975,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "조미래"
+        },
+        {
+          "role": "vfxer",
+          "name": "Irin"
+        },
+        {
+          "role": "vfxer",
+          "name": "Bingsu"
+        }
+      ]
+    },
+    {
+      "id": 3084,
+      "song": "Attack From Mandrake",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 15,
+      "bpm": 174,
+      "tiles": 2092,
+      "duration": 303476.7058013035,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Yaddy Hyrule"
+        },
+        {
+          "role": "vfxer",
+          "name": "MHL"
+        }
+      ]
+    },
+    {
+      "id": 3113,
+      "song": "Flamewall (Short Ver.)",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 11,
+      "bpm": 300,
+      "tiles": 896,
+      "duration": 155653.09448070623,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Orandi"
+        }
+      ]
+    },
+    {
+      "id": 3118,
+      "song": "First Town Of This Journey",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 17,
+      "bpm": 170,
+      "tiles": 1875,
+      "duration": 214897.05882353339,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Appeal"
+        },
+        {
+          "role": "vfxer",
+          "name": "연석이2"
+        }
+      ]
+    },
+    {
+      "id": 3128,
+      "song": "Mystery Circles Ultra / U.U.F.O.",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 41,
+      "bpm": 200,
+      "tiles": 3779,
+      "duration": 235906.60716991042,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "VL"
+        },
+        {
+          "role": "charter",
+          "name": "히히"
+        },
+        {
+          "role": "charter",
+          "name": "채우한"
+        },
+        {
+          "role": "charter",
+          "name": "Sakura"
+        },
+        {
+          "role": "vfxer",
+          "name": "TeaTime"
+        },
+        {
+          "role": "vfxer",
+          "name": "Mqsol"
+        },
+        {
+          "role": "vfxer",
+          "name": "MANGCHI"
+        }
+      ]
+    },
+    {
+      "id": 3156,
+      "song": "THE WORLD REVOLVING",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 1000,
+      "bpm": 210,
+      "tiles": 6910,
+      "duration": 401144.8717774421,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "s1gn1TaL"
+        }
+      ]
+    },
+    {
+      "id": 3157,
+      "song": "R U Still xxxx?",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 1000,
+      "bpm": 234,
+      "tiles": 2908,
+      "duration": 225448.7179487153,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "pvz95巧克力糖"
+        }
+      ]
+    },
+    {
+      "id": 3158,
+      "song": "POWA OF DA WILDANES",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 64,
+      "bpm": 150,
+      "tiles": 3121,
+      "duration": 313765.854913537,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "pvz95巧克力糖"
+        }
+      ]
+    },
+    {
+      "id": 3159,
+      "song": "[The] Immortal Scream",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 10010,
+      "bpm": 149.5,
+      "tiles": 2643,
+      "duration": 240105.96410328517,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "pvz95巧克力糖"
+        }
+      ]
+    },
+    {
+      "id": 3169,
+      "song": "BRACE FOR FRICKING IMPACT (Behind ver.)",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 21,
+      "bpm": 300,
+      "tiles": 1483,
+      "duration": 140799.99999999942,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "V0W4N"
+        }
+      ]
+    },
+    {
+      "id": 3170,
+      "song": "M1LLI0N PP",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 10002,
+      "bpm": 234,
+      "tiles": 6348,
+      "duration": 424912.73033298174,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "LIsTar"
+        }
+      ]
+    },
+    {
+      "id": 3172,
+      "song": "Flamewall",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 61,
+      "bpm": 150,
+      "tiles": 4411,
+      "duration": 399905.66564152157,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "pvz95巧克力糖"
+        }
+      ]
+    },
+    {
+      "id": 3173,
+      "song": "///Under Construxion///",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 10010,
+      "bpm": 315,
+      "tiles": 4251,
+      "duration": 277511.9036647667,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "pvz95巧克力糖"
+        }
+      ]
+    },
+    {
+      "id": 3174,
+      "song": "M1LLI0N PP",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 1000,
+      "bpm": 234,
+      "tiles": 5506,
+      "duration": 419528.0809297939,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "pvz95巧克力糖"
+        }
+      ]
+    },
+    {
+      "id": 3175,
+      "song": "+ERABY+E CONNEC+10N",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 64,
+      "bpm": 230,
+      "tiles": 3786,
+      "duration": 299350.0868884572,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "pvz95巧克力糖"
+        }
+      ]
+    },
+    {
+      "id": 3176,
+      "song": "[ns]",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 1000,
+      "bpm": 220,
+      "tiles": 4096,
+      "duration": 276497.5667240736,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "pvz95巧克力糖"
+        }
+      ]
+    },
+    {
+      "id": 3178,
+      "song": "NIGHTMARE † CITY",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 65,
+      "bpm": 230,
+      "tiles": 5081,
+      "duration": 412816.9601969185,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "pvz95巧克力糖"
+        }
+      ]
+    },
+    {
+      "id": 3182,
+      "song": "Blackmagik Blazing",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 65,
+      "bpm": 256,
+      "tiles": 3941,
+      "duration": 260859.375,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "blueswitch"
+        }
+      ]
+    },
+    {
+      "id": 3200,
+      "song": "BIG SHOT (Camellia Remix) 《NEO Extreme》",
+      "artist": "Toby Fox & Camellia (かめりあ)",
+      "diffId": 40,
+      "bpm": 142.5,
+      "tiles": 4613,
+      "duration": 272605.2631578871,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Golliat"
+        }
+      ]
+    },
+    {
+      "id": 3202,
+      "song": "NIGHTMARE † CITY (Remake)",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 10002,
+      "bpm": 230,
+      "tiles": 7016,
+      "duration": 413323.9946900472,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "ORTAL"
+        }
+      ]
+    },
+    {
+      "id": 3212,
+      "song": "Blackmagik Blazing",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 64,
+      "bpm": 256,
+      "tiles": 3977,
+      "duration": 260625,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "綾波"
+        }
+      ]
+    },
+    {
+      "id": 3272,
+      "song": "Quaoar",
+      "artist": "かめりあ(Camellia)",
+      "diffId": 20,
+      "bpm": 174,
+      "tiles": 2503,
+      "duration": 268448.2756308557,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "叁月mA7cH_"
+        }
+      ]
+    },
+    {
+      "id": 3278,
+      "song": "Exit This Earth's Atomosphere",
+      "artist": "Camellia",
+      "diffId": 20,
+      "bpm": 170,
+      "tiles": 3587,
+      "duration": 326470.5882352998,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "ZeroPark"
+        }
+      ]
+    },
+    {
+      "id": 3286,
+      "song": "Hello (BPM) 2021",
+      "artist": "Camellia",
+      "diffId": 10002,
+      "bpm": 200,
+      "tiles": 4800,
+      "duration": 130584.5696147771,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Rifter"
+        }
+      ]
+    },
+    {
+      "id": 3302,
+      "song": "Hello (BPM) 2021/2022/2023",
+      "artist": "Camellia",
+      "diffId": 10101,
+      "bpm": null,
+      "tiles": null,
+      "duration": null,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "漁魚ゆ [yuyuyu]"
+        }
+      ]
+    },
+    {
+      "id": 3324,
+      "song": "Flamewall",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 8,
+      "bpm": 150,
+      "tiles": 597,
+      "duration": 130800,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Astral Overseer"
+        }
+      ]
+    },
+    {
+      "id": 3325,
+      "song": "KillerBeast",
+      "artist": "Camellia",
+      "diffId": 65,
+      "bpm": 220,
+      "tiles": 3006,
+      "duration": 229606.73051348867,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "드론이 DRonYee"
+        }
+      ]
+    },
+    {
+      "id": 3394,
+      "song": "Toxic Violet Cubes",
+      "artist": "Camellia",
+      "diffId": 1000,
+      "bpm": null,
+      "tiles": null,
+      "duration": null,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "SOOMIN1101"
+        }
+      ]
+    },
+    {
+      "id": 3404,
+      "song": "Jay Eazy - Mega Man (Camellia Remix)",
+      "artist": "Camellia",
+      "diffId": 1000,
+      "bpm": 200,
+      "tiles": 1730,
+      "duration": 107187.50001159572,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "sen"
+        }
+      ]
+    },
+    {
+      "id": 3410,
+      "song": "FINAL BLENDERMAN APPEARED.",
+      "artist": "かめりあ(Camellia)",
+      "diffId": 1000,
+      "bpm": 230,
+      "tiles": 5419,
+      "duration": 273130.43499522744,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "묘설"
+        }
+      ]
+    },
+    {
+      "id": 3428,
+      "song": "Circles Of Death (Short ver.)",
+      "artist": "Camellia",
+      "diffId": 20,
+      "bpm": 400,
+      "tiles": 1045,
+      "duration": 75750,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "SirKiroDiesALot"
+        }
+      ]
+    },
+    {
+      "id": 3429,
+      "song": "Жужжалка76 (short ver.)",
+      "artist": "Camellia",
+      "diffId": 18,
+      "bpm": 176,
+      "tiles": 1301,
+      "duration": 109119.3181818185,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "SirKiroDiesALot"
+        }
+      ]
+    },
+    {
+      "id": 3430,
+      "song": "Exit This Earth's Atomosphere (short)",
+      "artist": "Camellia",
+      "diffId": 20,
+      "bpm": 170,
+      "tiles": 1928,
+      "duration": 169757.35297884507,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "SirKiroDiesALot"
+        }
+      ]
+    },
+    {
+      "id": 3432,
+      "song": "Electromagnetic Stealth Girl Born In Philadelphia (short)",
+      "artist": "Camellia",
+      "diffId": 18,
+      "bpm": 132,
+      "tiles": 1490,
+      "duration": 131306.81823436875,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "SirKiroDiesALot"
+        }
+      ]
+    },
+    {
+      "id": 3440,
+      "song": "Alone intelligence",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 62,
+      "bpm": 150,
+      "tiles": 1831,
+      "duration": 195766.66666047575,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Fallen_Fish"
+        }
+      ]
+    },
+    {
+      "id": 3498,
+      "song": "Hello (BPM) 2022",
+      "artist": "Camellia",
+      "diffId": 1000,
+      "bpm": 200,
+      "tiles": 652,
+      "duration": 134625.25680234155,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "ZeroPark"
+        }
+      ]
+    },
+    {
+      "id": 3525,
+      "song": "dreamless wanderer",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 14,
+      "bpm": 174,
+      "tiles": 2175,
+      "duration": 309913.79310343653,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Rifter"
+        }
+      ]
+    },
+    {
+      "id": 3526,
+      "song": "Kisaragi",
+      "artist": "Camellia",
+      "diffId": 64,
+      "bpm": 230,
+      "tiles": 5206,
+      "duration": 342521.7391304123,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Rifter"
+        }
+      ]
+    },
+    {
+      "id": 3527,
+      "song": "S.A.T.E.L.L.I.T.E.",
+      "artist": "Camellia",
+      "diffId": 61,
+      "bpm": 150,
+      "tiles": 2160,
+      "duration": 282952.23434716737,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "NanoCRoTor"
+        }
+      ]
+    },
+    {
+      "id": 3538,
+      "song": "S.A.T.E.L.L.I.T.E.",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 16,
+      "bpm": 150,
+      "tiles": 1722,
+      "duration": 282966.6666666666,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "ZeroPark"
+        }
+      ]
+    },
+    {
+      "id": 3539,
+      "song": "Hello (BPM) 2024",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 10101,
+      "bpm": 253,
+      "tiles": 3741,
+      "duration": 166654.3767756828,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Oralf"
+        }
+      ]
+    },
+    {
+      "id": 3540,
+      "song": "Hello (BPM) 2024",
+      "artist": "Camellia",
+      "diffId": 10002,
+      "bpm": 126.5,
+      "tiles": 3585,
+      "duration": 166916.90705729125,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "HyPea"
+        }
+      ]
+    },
+    {
+      "id": 3547,
+      "song": "S.A.T.E.L.L.I.T.E.",
+      "artist": "Camellia",
+      "diffId": 1000,
+      "bpm": 75,
+      "tiles": 2127,
+      "duration": 283350.0000571429,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Creation_Lin"
+        }
+      ]
+    },
+    {
+      "id": 3548,
+      "song": "Hello (BPM) 2024",
+      "artist": "Camellia",
+      "diffId": 10002,
+      "bpm": 253,
+      "tiles": 3680,
+      "duration": 166671.05071168023,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "도입부만"
+        },
+        {
+          "role": "charter",
+          "name": "BqBoo"
+        }
+      ]
+    },
+    {
+      "id": 3549,
+      "song": "Hello (BPM) 2024",
+      "artist": "Camellia",
+      "diffId": 10002,
+      "bpm": 253,
+      "tiles": 3457,
+      "duration": 166695.22377444664,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "OMCard"
+        }
+      ]
+    },
+    {
+      "id": 3550,
+      "song": "Hello (BPM) 2024 (Fixed)",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 10004,
+      "bpm": 253,
+      "tiles": 3625,
+      "duration": 166688.33293636478,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Clarify"
+        },
+        {
+          "role": "charter",
+          "name": "Oralf"
+        }
+      ]
+    },
+    {
+      "id": 3551,
+      "song": "Hello (BPM) 2024",
+      "artist": "Camellia",
+      "diffId": 10004,
+      "bpm": 253,
+      "tiles": 5263,
+      "duration": 169502.72154027203,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "MMAQQ"
+        }
+      ]
+    },
+    {
+      "id": 3569,
+      "song": "Hello (BPM) 2024",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 54,
+      "bpm": 126.5,
+      "tiles": 5722,
+      "duration": 166916.6589294747,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "알파"
+        },
+        {
+          "role": "vfxer",
+          "name": "응애"
+        },
+        {
+          "role": "vfxer",
+          "name": "Irin"
+        },
+        {
+          "role": "vfxer",
+          "name": "Bingsu"
+        },
+        {
+          "role": "vfxer",
+          "name": "Becl_"
+        }
+      ]
+    },
+    {
+      "id": 3572,
+      "song": "Hello (BPM) 2024",
+      "artist": "Camellia",
+      "diffId": 10011,
+      "bpm": 504,
+      "tiles": 3024,
+      "duration": 166693.98456903614,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "729"
+        }
+      ]
+    },
+    {
+      "id": 3574,
+      "song": "Hello (BPM) 2024",
+      "artist": "Camellia",
+      "diffId": 10002,
+      "bpm": 253,
+      "tiles": 4742,
+      "duration": 166699.38224259752,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Ragon"
+        }
+      ]
+    },
+    {
+      "id": 3580,
+      "song": "Hello (BPM) 2021",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 4,
+      "bpm": 200,
+      "tiles": 624,
+      "duration": 130139.2455178022,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "ZeroPark"
+        }
+      ]
+    },
+    {
+      "id": 3587,
+      "song": "POLYBIUS GB SPEEDRUN (Glitchless 100% WR in 0:03:57)",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 65,
+      "bpm": 198,
+      "tiles": 3819,
+      "duration": 236364.4262724988,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "쇼핑잉"
+        }
+      ]
+    },
+    {
+      "id": 3593,
+      "song": "Hello (BPM) 2024",
+      "artist": "Camellia",
+      "diffId": 52,
+      "bpm": 253,
+      "tiles": 4461,
+      "duration": 166692.2766394219,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Speaker"
+        }
+      ]
+    },
+    {
+      "id": 3597,
+      "song": "Hello (BPM) 2024 (Nerfed)",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 49,
+      "bpm": 253,
+      "tiles": 4461,
+      "duration": 166692.2766394219,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Speaker"
+        }
+      ]
+    },
+    {
+      "id": 3600,
+      "song": "GHOST",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 63,
+      "bpm": 110,
+      "tiles": 3984,
+      "duration": 314727.2726940173,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "드론이 DRonYee"
+        },
+        {
+          "role": "vfxer",
+          "name": "SomSom"
+        }
+      ]
+    },
+    {
+      "id": 3601,
+      "song": "Hello (BPM) 2024",
+      "artist": "Camellia",
+      "diffId": 10101,
+      "bpm": 506,
+      "tiles": 8446,
+      "duration": 170661.90840760982,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "LiasnetixE"
+        }
+      ]
+    },
+    {
+      "id": 3605,
+      "song": "Hello (BPM) 2024",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 10101,
+      "bpm": 253,
+      "tiles": 6879,
+      "duration": 166679.59856680987,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "NATI"
+        }
+      ]
+    },
+    {
+      "id": 3608,
+      "song": "Hello (BPM) 2024",
+      "artist": "Camellia",
+      "diffId": 10002,
+      "bpm": 253,
+      "tiles": 4932,
+      "duration": 166674.88899790618,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "kmb2770"
+        }
+      ]
+    },
+    {
+      "id": 3615,
+      "song": "M1LLI0N PP (nerfed)",
+      "artist": "Camellia",
+      "diffId": 10002,
+      "bpm": 234,
+      "tiles": 6348,
+      "duration": 424912.73033298174,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "LIsTar"
+        }
+      ]
+    },
+    {
+      "id": 3621,
+      "song": "S.A.T.E.L.L.I.T.E.",
+      "artist": "Camellia",
+      "diffId": 21,
+      "bpm": 150,
+      "tiles": 2106,
+      "duration": 281966.66666666657,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "_-123-_"
+        },
+        {
+          "role": "vfxer",
+          "name": "Cyclone"
+        },
+        {
+          "role": "vfxer",
+          "name": "千陌-红羽"
+        },
+        {
+          "role": "vfxer",
+          "name": "Starskycat"
+        },
+        {
+          "role": "vfxer",
+          "name": "_Achry_"
+        },
+        {
+          "role": "vfxer",
+          "name": "CICAD"
+        },
+        {
+          "role": "vfxer",
+          "name": "香飘飘"
+        }
+      ]
+    },
+    {
+      "id": 3638,
+      "song": "ANTINEUTRINO WITCHCRAFT",
+      "artist": "Camellia",
+      "diffId": 10002,
+      "bpm": 242,
+      "tiles": 8646,
+      "duration": 373641.528925601,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Wishtimes"
+        }
+      ]
+    },
+    {
+      "id": 3656,
+      "song": "Compute It With Some Devilish Alcoholic Steampunk Engines",
+      "artist": "かめりあ(Camellia)",
+      "diffId": 62,
+      "bpm": 660,
+      "tiles": 2958,
+      "duration": 258181.95922891732,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "叁月mA7cH_"
+        }
+      ]
+    },
+    {
+      "id": 3659,
+      "song": "We Could Get More Machinegun Psystyle! (And More Genre Switches)",
+      "artist": "かめりあ(Camellia)",
+      "diffId": 9,
+      "bpm": 160,
+      "tiles": 1228,
+      "duration": 310937.30089942686,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Eraser"
+        }
+      ]
+    },
+    {
+      "id": 3663,
+      "song": "Hello (BPM) 2024",
+      "artist": "かめりあ(Camellia)",
+      "diffId": 10002,
+      "bpm": 253,
+      "tiles": 3669,
+      "duration": 166679.35941006112,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "BqBoo"
+        },
+        {
+          "role": "charter",
+          "name": "라고Lago"
+        }
+      ]
+    },
+    {
+      "id": 3694,
+      "song": "Alone Intelligence",
+      "artist": "Camellia",
+      "diffId": 11,
+      "bpm": 150,
+      "tiles": 948,
+      "duration": 195200.00000000003,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "NanoCRoTor"
+        },
+        {
+          "role": "vfxer",
+          "name": "czbkagv"
+        },
+        {
+          "role": "vfxer",
+          "name": "CH2OH(CHOH)4CHO"
+        }
+      ]
+    },
+    {
+      "id": 3697,
+      "song": "GHOST VS GHOUL",
+      "artist": "Camellia",
+      "diffId": 10002,
+      "bpm": 230,
+      "tiles": 5202,
+      "duration": 281997.1334931575,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "아카브"
+        },
+        {
+          "role": "vfxer",
+          "name": "밍띙똥"
+        }
+      ]
+    },
+    {
+      "id": 3701,
+      "song": "First Town Of This Journey",
+      "artist": "Camellia",
+      "diffId": 1000,
+      "bpm": 170,
+      "tiles": 2595,
+      "duration": 214897.05879706083,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "BqBoo"
+        },
+        {
+          "role": "charter",
+          "name": "친양"
+        }
+      ]
+    },
+    {
+      "id": 3726,
+      "song": "Crystallized",
+      "artist": "Camellia",
+      "diffId": 65,
+      "bpm": 174,
+      "tiles": 3006,
+      "duration": 253799.5940704477,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "ASPO4889"
+        }
+      ]
+    },
+    {
+      "id": 3749,
+      "song": "First Town Of This Journey",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 5,
+      "bpm": 170,
+      "tiles": 666,
+      "duration": 214852.94117647316,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Milkyway"
+        }
+      ]
+    },
+    {
+      "id": 3780,
+      "song": "[ns]",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 44,
+      "bpm": 220,
+      "tiles": 4052,
+      "duration": 276533.6506851041,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Esc"
+        }
+      ]
+    },
+    {
+      "id": 3786,
+      "song": "Parallel Universe Shifter",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 10002,
+      "bpm": 300,
+      "tiles": 9442,
+      "duration": 417150.49845919834,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Esc"
+        }
+      ]
+    },
+    {
+      "id": 3788,
+      "song": "Hello (BPM) 2024",
+      "artist": "Camellia",
+      "diffId": 10101,
+      "bpm": null,
+      "tiles": null,
+      "duration": null,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "漁魚ゆ [yuyuyu]"
+        }
+      ]
+    },
+    {
+      "id": 3810,
+      "song": "Parallel Universe Shifter",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 13,
+      "bpm": 150,
+      "tiles": 1976,
+      "duration": 417536.21518811636,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Eraser"
+        }
+      ]
+    },
+    {
+      "id": 3816,
+      "song": "Toxic Violet Cubes",
+      "artist": "Camellia",
+      "diffId": 65,
+      "bpm": 265,
+      "tiles": 3955,
+      "duration": 280924.59817532287,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "청월케이"
+        },
+        {
+          "role": "vfxer",
+          "name": "Fevriz"
+        }
+      ]
+    },
+    {
+      "id": 3818,
+      "song": "Hello (BPM) 2024",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 1000,
+      "bpm": 126.5,
+      "tiles": 1944,
+      "duration": 166917.355733156,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Highmore"
+        }
+      ]
+    },
+    {
+      "id": 3819,
+      "song": "Blackmagik Blazing",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 7,
+      "bpm": 256,
+      "tiles": 1388,
+      "duration": 260625,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Milkyway"
+        }
+      ]
+    },
+    {
+      "id": 3823,
+      "song": "Crystallized",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 20,
+      "bpm": 174,
+      "tiles": 2101,
+      "duration": 252774.58103832975,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "DoRA"
+        },
+        {
+          "role": "vfxer",
+          "name": "iyaba"
+        }
+      ]
+    },
+    {
+      "id": 3824,
+      "song": "FINAL BLENDERMAN APPEARED. (feat. RichaadEB)",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 63,
+      "bpm": 230,
+      "tiles": 3334,
+      "duration": 273134.8631239911,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "DoRA"
+        }
+      ]
+    },
+    {
+      "id": 3833,
+      "song": "Upload Your Mind :: Download My Soul",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 35,
+      "bpm": 664,
+      "tiles": 3936,
+      "duration": 269909.6379010082,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "PELEX"
+        },
+        {
+          "role": "charter",
+          "name": "새제비"
+        },
+        {
+          "role": "vfxer",
+          "name": "ED24"
+        }
+      ]
+    },
+    {
+      "id": 3841,
+      "song": "ΩΩPARTS [Remake]",
+      "artist": "かめりあ(Camellia)",
+      "diffId": 50,
+      "bpm": 120,
+      "tiles": 7360,
+      "duration": 395779.4092325405,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Nephrolepis"
+        }
+      ]
+    },
+    {
+      "id": 3846,
+      "song": "THE WORLD REVOLVING (Camellia Remix)",
+      "artist": "Toby Fox & Camellia (かめりあ)",
+      "diffId": 39,
+      "bpm": 210,
+      "tiles": 4845,
+      "duration": 401641.0426938373,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "새제비"
+        },
+        {
+          "role": "charter",
+          "name": "Daccaplores"
+        },
+        {
+          "role": "charter",
+          "name": "PELEX"
+        },
+        {
+          "role": "vfxer",
+          "name": "韓狼"
+        },
+        {
+          "role": "vfxer",
+          "name": "서울사는 김민수"
+        },
+        {
+          "role": "vfxer",
+          "name": "Ocbim"
+        },
+        {
+          "role": "vfxer",
+          "name": "Star4th"
+        },
+        {
+          "role": "vfxer",
+          "name": "Bori"
+        },
+        {
+          "role": "vfxer",
+          "name": "Rodck"
+        },
+        {
+          "role": "vfxer",
+          "name": "R=DY"
+        },
+        {
+          "role": "vfxer",
+          "name": "SomSom"
+        },
+        {
+          "role": "vfxer",
+          "name": "niAE"
+        },
+        {
+          "role": "vfxer",
+          "name": "Editor AlriC"
+        },
+        {
+          "role": "vfxer",
+          "name": "Hyachen"
+        },
+        {
+          "role": "vfxer",
+          "name": "으악"
+        },
+        {
+          "role": "vfxer",
+          "name": "Cmico"
+        },
+        {
+          "role": "vfxer",
+          "name": "Logal0"
+        },
+        {
+          "role": "vfxer",
+          "name": "3TAR"
+        },
+        {
+          "role": "vfxer",
+          "name": "토끼로봇"
+        },
+        {
+          "role": "vfxer",
+          "name": "CLiF"
+        },
+        {
+          "role": "vfxer",
+          "name": "Olive"
+        },
+        {
+          "role": "vfxer",
+          "name": "SurberHD"
+        },
+        {
+          "role": "vfxer",
+          "name": "medibel_미디벨"
+        },
+        {
+          "role": "vfxer",
+          "name": "Femboy"
+        },
+        {
+          "role": "vfxer",
+          "name": "Daming"
+        },
+        {
+          "role": "vfxer",
+          "name": "조미래"
+        },
+        {
+          "role": "vfxer",
+          "name": "ED24"
+        },
+        {
+          "role": "vfxer",
+          "name": "응애"
+        },
+        {
+          "role": "vfxer",
+          "name": "Sprout"
+        },
+        {
+          "role": "vfxer",
+          "name": "_OrangeFJ"
+        },
+        {
+          "role": "vfxer",
+          "name": "Alex1044"
+        },
+        {
+          "role": "vfxer",
+          "name": "혜지"
+        },
+        {
+          "role": "vfxer",
+          "name": "Wishtimes"
+        },
+        {
+          "role": "vfxer",
+          "name": "Misoguy"
+        },
+        {
+          "role": "vfxer",
+          "name": "Oz"
+        },
+        {
+          "role": "vfxer",
+          "name": "더파"
+        },
+        {
+          "role": "vfxer",
+          "name": "PELEX"
+        },
+        {
+          "role": "vfxer",
+          "name": "PowerFactory"
+        },
+        {
+          "role": "vfxer",
+          "name": "송진우"
+        },
+        {
+          "role": "vfxer",
+          "name": "hotduck"
+        },
+        {
+          "role": "vfxer",
+          "name": "yldo"
+        },
+        {
+          "role": "vfxer",
+          "name": "천뭉"
+        },
+        {
+          "role": "vfxer",
+          "name": "한월"
+        },
+        {
+          "role": "vfxer",
+          "name": "시온"
+        },
+        {
+          "role": "vfxer",
+          "name": "GamingGooseTV"
+        },
+        {
+          "role": "vfxer",
+          "name": "NfK"
+        },
+        {
+          "role": "vfxer",
+          "name": "오이"
+        },
+        {
+          "role": "vfxer",
+          "name": "Bingsu"
+        },
+        {
+          "role": "vfxer",
+          "name": "COMMON"
+        },
+        {
+          "role": "vfxer",
+          "name": "나"
+        },
+        {
+          "role": "vfxer",
+          "name": "Ne xt"
+        },
+        {
+          "role": "vfxer",
+          "name": "ORTAL"
+        },
+        {
+          "role": "vfxer",
+          "name": "Umma 엄마"
+        },
+        {
+          "role": "vfxer",
+          "name": "Azure"
+        },
+        {
+          "role": "vfxer",
+          "name": "공구함"
+        },
+        {
+          "role": "vfxer",
+          "name": "고서양"
+        },
+        {
+          "role": "vfxer",
+          "name": "HanB"
+        },
+        {
+          "role": "vfxer",
+          "name": "ÒwÓLaDal"
+        },
+        {
+          "role": "vfxer",
+          "name": "ChyaRyam"
+        },
+        {
+          "role": "vfxer",
+          "name": "헤르니"
+        },
+        {
+          "role": "vfxer",
+          "name": "PillyXD"
+        },
+        {
+          "role": "vfxer",
+          "name": "Becl_"
+        },
+        {
+          "role": "vfxer",
+          "name": "yyy123454321"
+        },
+        {
+          "role": "vfxer",
+          "name": "YOON"
+        },
+        {
+          "role": "vfxer",
+          "name": "Irin"
+        },
+        {
+          "role": "vfxer",
+          "name": "이아연 Ayn"
+        }
+      ]
+    },
+    {
+      "id": 3854,
+      "song": "Kisaragi",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 62,
+      "bpm": 230,
+      "tiles": 3439,
+      "duration": 340165.7608631345,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "tBAN"
+        },
+        {
+          "role": "charter",
+          "name": "pinball"
+        }
+      ]
+    },
+    {
+      "id": 3857,
+      "song": "Newspapers for Magicians",
+      "artist": "かめりあ(Camellia)",
+      "diffId": 62,
+      "bpm": 150,
+      "tiles": 3186,
+      "duration": 281204.79167047504,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "tBAN"
+        }
+      ]
+    },
+    {
+      "id": 3863,
+      "song": "Hello (BPM) 2021",
+      "artist": "かめりあ(Camellia)",
+      "diffId": 28,
+      "bpm": 200,
+      "tiles": 2058,
+      "duration": 130614.25788027346,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "神经"
+        }
+      ]
+    },
+    {
+      "id": 3929,
+      "song": "S.A.T.E.L.L.I.T.E.",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 19,
+      "bpm": 150,
+      "tiles": 1930,
+      "duration": 282966.6666666665,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "김드럼 [ADOFAI]"
+        },
+        {
+          "role": "vfxer",
+          "name": "Cmico"
+        },
+        {
+          "role": "vfxer",
+          "name": "hayun"
+        },
+        {
+          "role": "vfxer",
+          "name": "kkj0728"
+        },
+        {
+          "role": "vfxer",
+          "name": "MANGCHI"
+        },
+        {
+          "role": "vfxer",
+          "name": "Whoami"
+        },
+        {
+          "role": "vfxer",
+          "name": "Hanrei320"
+        }
+      ]
+    },
+    {
+      "id": 3933,
+      "song": "Alone intelligence",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 22,
+      "bpm": 150,
+      "tiles": 1692,
+      "duration": 183200.0024000009,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "새제비"
+        },
+        {
+          "role": "vfxer",
+          "name": "Azure"
+        },
+        {
+          "role": "vfxer",
+          "name": "Becl_"
+        }
+      ]
+    },
+    {
+      "id": 3934,
+      "song": "Arcology On Permafrost",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 62,
+      "bpm": 136,
+      "tiles": 2824,
+      "duration": 268566.19062129094,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "hotduck"
+        },
+        {
+          "role": "vfxer",
+          "name": "SurberHD"
+        },
+        {
+          "role": "vfxer",
+          "name": "ShaPp[1329]"
+        }
+      ]
+    },
+    {
+      "id": 3935,
+      "song": "[ns]",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 13,
+      "bpm": 55,
+      "tiles": 1552,
+      "duration": 277351.55046174175,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "B.Sanmul"
+        },
+        {
+          "role": "charter",
+          "name": "yldo"
+        },
+        {
+          "role": "vfxer",
+          "name": "응애"
+        }
+      ]
+    },
+    {
+      "id": 3936,
+      "song": "Σtealth-Δash",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 28,
+      "bpm": 174,
+      "tiles": 2879,
+      "duration": 328103.4465405083,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "지네고"
+        },
+        {
+          "role": "vfxer",
+          "name": "rekam"
+        }
+      ]
+    },
+    {
+      "id": 3937,
+      "song": "FM Synthesis Experiment",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 40,
+      "bpm": 150,
+      "tiles": 3903,
+      "duration": 313799.9999999996,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "쇼핑잉"
+        },
+        {
+          "role": "vfxer",
+          "name": "Umma 엄마"
+        }
+      ]
+    },
+    {
+      "id": 3938,
+      "song": "Together forever, my lovely lovely video game cartridges",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 21,
+      "bpm": 256,
+      "tiles": 3200,
+      "duration": 292617.1875,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "비닐봉지"
+        },
+        {
+          "role": "vfxer",
+          "name": "고서양"
+        },
+        {
+          "role": "vfxer",
+          "name": "빵속에건포도"
+        }
+      ]
+    },
+    {
+      "id": 3939,
+      "song": "S.A.T.E.L.L.I.T.E.",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 12,
+      "bpm": 150,
+      "tiles": 1351,
+      "duration": 282933.3333333332,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "HYONSU"
+        },
+        {
+          "role": "vfxer",
+          "name": "SomSom"
+        },
+        {
+          "role": "vfxer",
+          "name": "새제비"
+        },
+        {
+          "role": "vfxer",
+          "name": "Olive"
+        },
+        {
+          "role": "vfxer",
+          "name": "시온"
+        }
+      ]
+    },
+    {
+      "id": 3940,
+      "song": "This Future (we didn't expect)",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 17,
+      "bpm": 90,
+      "tiles": 1490,
+      "duration": 246000.0000000029,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "hotduck"
+        },
+        {
+          "role": "charter",
+          "name": "쇼핑잉"
+        },
+        {
+          "role": "vfxer",
+          "name": "Editor AlriC"
+        }
+      ]
+    },
+    {
+      "id": 3942,
+      "song": "New Era",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 63,
+      "bpm": 128,
+      "tiles": 2805,
+      "duration": 280703.125,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "배추"
+        },
+        {
+          "role": "vfxer",
+          "name": "Olive"
+        },
+        {
+          "role": "vfxer",
+          "name": "OMCard"
+        },
+        {
+          "role": "vfxer",
+          "name": "시온"
+        }
+      ]
+    },
+    {
+      "id": 3943,
+      "song": "Tojita Sekai",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 26,
+      "bpm": 102.5,
+      "tiles": 2711,
+      "duration": 415902.43906831014,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "PLORALD"
+        },
+        {
+          "role": "vfxer",
+          "name": "COMMON"
+        },
+        {
+          "role": "vfxer",
+          "name": "RangHoon"
+        },
+        {
+          "role": "vfxer",
+          "name": "_OrangeFJ"
+        },
+        {
+          "role": "vfxer",
+          "name": "韓狼"
+        },
+        {
+          "role": "vfxer",
+          "name": "Daccaplores"
+        },
+        {
+          "role": "vfxer",
+          "name": "나"
+        },
+        {
+          "role": "vfxer",
+          "name": "yldo"
+        }
+      ]
+    },
+    {
+      "id": 3944,
+      "song": "Beyond the Geostationary Orbit Level",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 28,
+      "bpm": 175,
+      "tiles": 3106,
+      "duration": 283971.4252800005,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "Esc"
+        },
+        {
+          "role": "vfxer",
+          "name": "Yiru"
+        }
+      ]
+    },
+    {
+      "id": 3945,
+      "song": "Heart of Android : Even If It's Only By Mechanism",
+      "artist": "Camellia (かめりあ)",
+      "diffId": 8,
+      "bpm": 110,
+      "tiles": 996,
+      "duration": 257363.6363636348,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "새제비"
+        },
+        {
+          "role": "vfxer",
+          "name": "Bingsu"
+        }
+      ]
+    },
+    {
+      "id": 3946,
+      "song": "Quaoar",
+      "artist": "かめりあ (Camellia)",
+      "diffId": 24,
+      "bpm": 174,
+      "tiles": 2490,
+      "duration": 269137.93014408025,
+      "credits": [
+        {
+          "role": "charter",
+          "name": "지네고"
+        },
+        {
+          "role": "vfxer",
+          "name": "Ne xt"
+        },
+        {
+          "role": "vfxer",
+          "name": "SomSom"
+        },
+        {
+          "role": "vfxer",
+          "name": "RangHoon"
+        }
+      ]
+    }
+  ]
+}
