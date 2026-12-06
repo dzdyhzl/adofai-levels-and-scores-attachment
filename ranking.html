@@ -75,11 +75,20 @@
         </div>
         <p class="rangeHint">多个范围可同时生效，可只填一侧；平均 XAcc 按百分数填写（如 99.5）。</p>
       </div>
+      <form id="playerSearchForm" class="playerSearch">
+        <label for="playerSearch">查找玩家</label>
+        <div class="playerSearchControls">
+          <input id="playerSearch" type="search" placeholder="玩家名或 #玩家ID" autocomplete="off" aria-describedby="playerSearchHint">
+          <button id="clearPlayerSearch" type="button" disabled>清除姓名</button>
+        </div>
+        <p id="playerSearchHint" class="rangeHint">搜索覆盖完整榜单，并与分数范围同时生效。榜内位置按当前排序和分数范围计算，姓名搜索保留原位置；同分按玩家 ID 升序。本页数据范围与官网默认官方排位口径不同。</p>
+        <p id="playerSearchStatus" role="status" aria-live="polite"></p>
+      </form>
       <div class="tableWrap">
         <table>
           <thead>
             <tr>
-              <th>排名</th>
+              <th>榜内位置</th>
               <th>玩家</th>
               <th>国家</th>
               <th>排位分数</th>
@@ -107,7 +116,6 @@
   <script src="assets/common.js"></script>
   <script>
     const PAGE_SIZE = 50;
-    const base = API_BASE;
 
     const SORT_FIELDS = [
       { field: "rankedScore", label: "排位分数" },
@@ -129,6 +137,9 @@
     const boardMeta = document.getElementById("boardMeta");
     const sortField = document.getElementById("sortField");
     const sortOrder = document.getElementById("sortOrder");
+    const playerSearch = document.getElementById("playerSearch");
+    const clearPlayerSearch = document.getElementById("clearPlayerSearch");
+    const playerSearchStatus = document.getElementById("playerSearchStatus");
     const pager = document.getElementById("pager");
     const pageNumbers = document.getElementById("pageNumbers");
     const jumpInput = document.getElementById("jumpInput");
@@ -246,7 +257,16 @@
     function renderPage() {
       if (!allPlayers) return;
       const { ranges, invalid } = getActiveRanges();
-      const list = getFilteredPlayers();
+      const board = getFilteredPlayers();
+      const query = playerSearch.value.trim().toLowerCase();
+      const playerId = /^#\d+$/.test(query) ? Number(query.slice(1)) : null;
+      const list = board.map((player, index) => ({ player, position: index + 1 })).filter(({ player }) =>
+        playerId == null ? String(player.name ?? "").toLowerCase().includes(query) : Number(player.id) === playerId
+      );
+      clearPlayerSearch.disabled = playerSearch.value.length === 0;
+      playerSearchStatus.textContent = query
+        ? `姓名 / ID 匹配 ${list.length.toLocaleString("zh-CN")} 人（当前分数范围 ${board.length.toLocaleString("zh-CN")} 人）`
+        : "";
       const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
       page = Math.min(Math.max(1, page), pages);
       const start = (page - 1) * PAGE_SIZE;
@@ -257,8 +277,7 @@
         ranges.length === 0;
 
       boardBody.innerHTML = "";
-      slice.forEach((player, index) => {
-        const position = start + index + 1;
+      slice.forEach(({ player, position }, index) => {
         const row = document.createElement("tr");
         const rankCell = document.createElement("td");
         rankCell.classList.add("num");
@@ -286,8 +305,17 @@
         boardBody.append(row);
       });
 
+      if (!list.length) {
+        const row = document.createElement("tr");
+        const cell = makeCell(query ? "当前分数范围内没有匹配的玩家，请修改姓名 / ID 或分数范围。" : "当前分数范围内没有玩家。");
+        cell.colSpan = 8;
+        cell.className = "emptyPlayers";
+        row.append(cell);
+        boardBody.append(row);
+      }
+
       const filteredNote =
-        list.length === allPlayers.length ? "" : `，筛选后 ${list.length.toLocaleString("zh-CN")} 人`;
+        board.length === allPlayers.length ? "" : `，分数范围内 ${board.length.toLocaleString("zh-CN")} 人`;
       const invalidNote = invalid ? "，范围输入有无效数字" : "";
       boardMeta.textContent = `共 ${allPlayers.length.toLocaleString("zh-CN")} 名玩家${filteredNote}${invalidNote}（每页 ${PAGE_SIZE} 人）`;
       lastPages = pages;
@@ -310,7 +338,6 @@
         ppScore: player.ppScore,
         totalScoreV2: player.totalScoreV2,
         wfScore: player.wfScore,
-        wfPPScore: player.wfPPScore,
         score12K: player.score12K,
         averageXacc: player.averageXacc,
         totalPasses: player.totalPasses,
@@ -355,8 +382,8 @@
             limit: String(FETCH_LIMIT),
             offset: String(offset)
           });
-          const res = await fetch(`${base}/v3/players/leaderboard?${params}`, {
-            credentials: "include",
+          const res = await fetch(`${API_BASE}/v3/players/leaderboard?${params}`, {
+            credentials: "omit",
             headers: { Accept: "application/json" }
           });
           if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -413,26 +440,28 @@
       }
     }
 
-    function scheduleRender() {
-      if (!allPlayers) return;
+    function resetPage() {
       clearTimeout(filterTimer);
-      filterTimer = setTimeout(() => {
-        page = 1;
-        renderPage();
-      }, 400);
+      page = 1;
+      renderPage();
     }
 
-    sortField.addEventListener("change", () => {
-      if (allPlayers) {
-        page = 1;
-        renderPage();
-      }
+    function scheduleRender() {
+      clearTimeout(filterTimer);
+      filterTimer = setTimeout(resetPage, 400);
+    }
+
+    sortField.addEventListener("change", resetPage);
+    sortOrder.addEventListener("change", resetPage);
+    playerSearch.addEventListener("input", scheduleRender);
+    document.getElementById("playerSearchForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+      resetPage();
     });
-    sortOrder.addEventListener("change", () => {
-      if (allPlayers) {
-        page = 1;
-        renderPage();
-      }
+    clearPlayerSearch.addEventListener("click", () => {
+      playerSearch.value = "";
+      resetPage();
+      playerSearch.focus();
     });
     for (const filter of RANGE_FILTERS) {
       filter.minInput.addEventListener("input", scheduleRender);

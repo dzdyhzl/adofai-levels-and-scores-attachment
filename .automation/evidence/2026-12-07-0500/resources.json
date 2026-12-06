@@ -1,0 +1,48 @@
+{
+  "profile": "C:/Users/18595/AppData/Local/Temp/tuf-20261207-0500-profile",
+  "helper": "C:/Users/18595/AppData/Local/Temp/tuf-20261207-0500-cdp.mjs",
+  "ports": [
+    {
+      "port": 9367,
+      "closed": true,
+      "error": "ECONNREFUSED"
+    },
+    {
+      "port": 8067,
+      "closed": true,
+      "error": "ECONNREFUSED"
+    }
+  ],
+  "ownedChromePids": [
+    29864,
+    51868,
+    34052,
+    50160,
+    31940,
+    55956,
+    30840,
+    50520,
+    52708,
+    53064
+  ],
+  "pythonPid": 11976,
+  "remainingOwnedProcesses": 0,
+  "remainingListeners": 0,
+  "browserClose": "Browser.close WebSocket closed",
+  "jobs": [
+    {
+      "id": "pwsh-02310bd8a2c34a63",
+      "status": "completed",
+      "detail": "exit code: 0"
+    },
+    {
+      "id": "pwsh-7d7fa89b99ff41fc",
+      "status": "killed",
+      "detail": "killed before exit; 本轮浏览器验收完成，关闭自建8067静态服务"
+    }
+  ],
+  "terminals": [],
+  "delegations": [],
+  "tempArtifacts": "仅留在系统Temp，不属于仓库；未读取或清理任何用户既有profile。",
+  "cognition": "当前SDK未提供cognition_scan/update/verify工具，未修改受保护.mnemon。"
+}

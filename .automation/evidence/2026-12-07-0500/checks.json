@@ -1,0 +1,653 @@
+{
+  "checks": [
+    {
+      "name": "完整榜单3882人逐ID默认顺序与改前一致",
+      "passed": true,
+      "details": {
+        "count": 3882,
+        "unique": 3882
+      }
+    },
+    {
+      "name": "表头及本地/官网口径说明准确",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "原生键盘姓名trim且不区分大小写",
+      "passed": true,
+      "details": {
+        "rows": [
+          {
+            "id": 13,
+            "name": "Dehznik",
+            "position": 141
+          }
+        ]
+      }
+    },
+    {
+      "name": "保留改前141位而非姓名搜索序号1",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "显示1名匹配及当前3882人范围",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "原生Enter表单不导航",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "#玩家ID精确匹配",
+      "passed": true,
+      "details": {
+        "rows": [
+          {
+            "id": 54,
+            "name": "iri1a1c",
+            "position": 41
+          }
+        ]
+      }
+    },
+    {
+      "name": "ID前导零仍精确命中13",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "韩文姓名部分匹配",
+      "passed": true,
+      "details": {
+        "rows": [
+          {
+            "id": 497,
+            "name": "느슨냥",
+            "position": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "中文姓名匹配全量结果",
+      "passed": true,
+      "details": {
+        "expectedIds": [
+          4461,
+          2107
+        ],
+        "rows": [
+          {
+            "id": 4461,
+            "name": "枫之风花雪月",
+            "position": 1641
+          },
+          {
+            "id": 2107,
+            "name": "一阵无聊的风",
+            "position": 2425
+          }
+        ]
+      }
+    },
+    {
+      "name": "末页玩家直接找到并保留3882位置",
+      "passed": true,
+      "details": {
+        "rows": [
+          {
+            "id": 9185,
+            "name": "tnqj",
+            "position": 3882
+          }
+        ]
+      }
+    },
+    {
+      "name": "空结果行0计数并隐藏分页",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "空白搜索恢复全榜首50人",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "Tab可到达清除按钮",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "原生Enter清除并恢复焦点",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "姓名ID分页前交互不新增API请求",
+      "passed": true,
+      "details": {
+        "before": 0,
+        "after": 0
+      }
+    },
+    {
+      "name": "本批运行异常为0",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "广泛姓名搜索首页50条完整顺序",
+      "passed": true,
+      "details": {
+        "matched": 1565,
+        "first": {
+          "id": 69,
+          "position": 2
+        },
+        "last": {
+          "id": 7031,
+          "position": 143
+        }
+      }
+    },
+    {
+      "name": "搜索结果第2页仍保留原榜内位置",
+      "passed": true,
+      "details": {
+        "visible": 50,
+        "first": {
+          "id": 340,
+          "position": 145
+        },
+        "last": {
+          "id": 7,
+          "position": 250
+        }
+      }
+    },
+    {
+      "name": "搜索末页跳转和不足50条",
+      "passed": true,
+      "details": {
+        "page": 32,
+        "visible": 15
+      }
+    },
+    {
+      "name": "更换姓名从末页回第一页",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "键盘切换ScoreV2降序更新搜索位置",
+      "passed": true,
+      "details": {
+        "position": 25
+      }
+    },
+    {
+      "name": "键盘升序更新位置且保持姓名",
+      "passed": true,
+      "details": {
+        "position": 3858
+      }
+    },
+    {
+      "name": "姓名与排位PP平均准度多范围AND组合",
+      "passed": true,
+      "details": {
+        "rangeCount": 16,
+        "position": 16
+      }
+    },
+    {
+      "name": "范围内位置说明和原前三奖牌规则",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "清除姓名保留全部排序范围并回首页",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "不相容范围与姓名显示0匹配",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "组合测试无运行异常",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "无缓存实际补拉39批完整公开数据",
+      "passed": true,
+      "details": {
+        "responses": [
+          {
+            "status": 200,
+            "offset": 0,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 100,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 200,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 300,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 400,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 500,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 600,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 700,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 800,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 900,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 1000,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 1100,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 1200,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 1300,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 1400,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 1500,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 1600,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 1700,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 1800,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 1900,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 2000,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 2100,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 2200,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 2300,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 2400,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 2500,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 2600,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 2700,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 2800,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 2900,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 3000,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 3100,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 3200,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 3300,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 3400,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 3500,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 3600,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 3700,
+            "count": 3882,
+            "length": 100
+          },
+          {
+            "status": 200,
+            "offset": 3800,
+            "count": 3882,
+            "length": 82
+          }
+        ],
+        "count": 3882,
+        "unique": 3882
+      }
+    },
+    {
+      "name": "排行榜原生fetch省略凭据且无认证头",
+      "passed": true,
+      "details": {
+        "requests": 39
+      }
+    },
+    {
+      "name": "全量加载完成后隐藏状态面板并显示3882人",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "390px手机全页无横向溢出",
+      "passed": true,
+      "details": {
+        "beforeWidth": 554,
+        "width": 390,
+        "scrollWidth": 380,
+        "search": {
+          "x": 37,
+          "y": 394,
+          "width": 306,
+          "height": 38,
+          "top": 394,
+          "right": 343,
+          "bottom": 432,
+          "left": 37
+        },
+        "clear": {
+          "x": 37,
+          "y": 440,
+          "width": 100,
+          "height": 40,
+          "top": 440,
+          "right": 137,
+          "bottom": 480,
+          "left": 37
+        },
+        "tableWidth": 304
+      }
+    },
+    {
+      "name": "手机姓名和清除入口均在屏内",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "390px鼠标清除可用并聚焦",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "390px输入ID定位末位玩家",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "最终冷加载及手机交互无运行异常",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "真实网络阻断时明确失败且隐藏未完成榜单/搜索",
+      "passed": true,
+      "details": {
+        "status": "加载失败：Failed to fetch。线上部署请确认 functions/ 代理已生效，本地请通过 HTTP 服务器打开。",
+        "boardHidden": true,
+        "searchVisible": false,
+        "players": null,
+        "method": "Chrome Network.setBlockedURLs 阻断真实leaderboard请求，无替换响应或mock"
+      }
+    },
+    {
+      "name": "网络错误被处理且无未捕获异常",
+      "passed": true,
+      "details": {
+        "failedRequests": 2
+      }
+    },
+    {
+      "name": "历史详情#54筛选速度排序与URL恢复回归",
+      "passed": true,
+      "details": {
+        "rows": [
+          "iri1a1c\t97.2691%\t1.5\t2942\t70\t33\t64\t16\t15\t2024-08-18",
+          "iri1a1c\t99.0726%\t1\t3042\t19\t45\t11\t8\t2\t2023-08-15"
+        ],
+        "player": "#54",
+        "speed": "desc",
+        "url": "http://localhost:8067/level.html?id=2059&player=%2354&accuracy=&speed=desc#passesPanel",
+        "oracleCorrection": "初次断言误把说明中的1×当DOM字符串；速度列实际是数字1，以数值比较重新访问核验，产品未修改。"
+      }
+    },
+    {
+      "name": "历史详情刷新后逐行一致",
+      "passed": true,
+      "details": {
+        "rows": 2
+      }
+    },
+    {
+      "name": "历史搜索条件及第2页URL恢复",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8067/index.html?ref=0500&artistName=Camellia&minId=3000&maxId=4000&search=1&page=2#result",
+        "artist": "Camellia",
+        "min": "3000",
+        "max": "4000",
+        "page": 2,
+        "ids": [
+          "3593",
+          "3597",
+          "3621",
+          "3659",
+          "3694",
+          "3749",
+          "3780",
+          "3810",
+          "3819",
+          "3823",
+          "3833",
+          "3841",
+          "3846",
+          "3863",
+          "3929",
+          "3933",
+          "3935",
+          "3936",
+          "3937",
+          "3938"
+        ],
+        "meta": "符合筛选条件 ≥46 条（已扫描 100 / 105），第 2 页（每页 20 条）"
+      }
+    },
+    {
+      "name": "搜索刷新后逐卡ID一致",
+      "passed": true,
+      "details": {
+        "cards": 20
+      }
+    },
+    {
+      "name": "搜索详情回归无未捕获异常",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "脚本语法 index.html",
+      "passed": true,
+      "details": {
+        "scripts": 1
+      }
+    },
+    {
+      "name": "脚本语法 level.html",
+      "passed": true,
+      "details": {
+        "scripts": 1
+      }
+    },
+    {
+      "name": "脚本语法 ranking.html",
+      "passed": true,
+      "details": {
+        "scripts": 1
+      }
+    },
+    {
+      "name": "脚本语法 assets/common.js",
+      "passed": true,
+      "details": {
+        "scripts": 1
+      }
+    }
+  ],
+  "testHarnessNotes": [
+    "正式检查使用CDP带字符阶段的原生Enter、等待新document和本地化人数；早期不完整按键/中文提前读取/逗号等待问题经校准后重跑。",
+    "详情速度列按实际纯数字比较；搜索回归选择器按现有DOM id校对。产品没有为测试更改。",
+    "历史index/level冒烟为遵守无凭据访问，在该独立标签新文档中强制fetch credentials omit；没有替换或mock真实公开数据。新增ranking正式验收未注入该覆盖，使用产品原生omit。"
+  ]
+}
