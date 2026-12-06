@@ -1,0 +1,1731 @@
+{
+  "timestamp": "2026-12-06T19:09:11.479Z",
+  "publicRecords": 77,
+  "passed": 35,
+  "total": 35,
+  "checks": [
+    {
+      "name": "syntax index.html",
+      "passed": true,
+      "details": {
+        "scripts": 1
+      }
+    },
+    {
+      "name": "syntax level.html",
+      "passed": true,
+      "details": {
+        "scripts": 1
+      }
+    },
+    {
+      "name": "syntax ranking.html",
+      "passed": true,
+      "details": {
+        "scripts": 1
+      }
+    },
+    {
+      "name": "syntax assets/common.js",
+      "passed": true,
+      "details": {
+        "scripts": 1
+      }
+    },
+    {
+      "name": "default view keeps compact URL and 20 rows",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059",
+        "filter": "",
+        "sorts": [
+          "desc",
+          "asc",
+          "asc"
+        ],
+        "page": 1,
+        "meta": "共 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18",
+        "rowCount": 20,
+        "firstRows": [
+          [
+            "jate",
+            "100.0000%",
+            "1",
+            "3125",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2025-01-09"
+          ],
+          [
+            "tgh",
+            "100.0000%",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2026-08-22"
+          ]
+        ],
+        "lastRows": [
+          [
+            "我事阿硕",
+            "99.4887%",
+            "1",
+            "3085",
+            "27",
+            "5",
+            "8",
+            "0",
+            "4",
+            "2026-10-22"
+          ],
+          [
+            "Rascko",
+            "99.4754%",
+            "1",
+            "3078",
+            "24",
+            "12",
+            "7",
+            "4",
+            "1",
+            "2026-03-12"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "continuous typing creates one history step",
+      "passed": true,
+      "details": {
+        "historyBefore": 2,
+        "historyAfter": 3,
+        "view": {
+          "url": "http://localhost:8047/level.html?id=2059&player=abc",
+          "filter": "abc",
+          "sorts": [
+            "desc",
+            "asc",
+            "asc"
+          ],
+          "page": 1,
+          "meta": "匹配 0 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+          "rows": [],
+          "empty": true,
+          "pager": false,
+          "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+        }
+      }
+    },
+    {
+      "name": "back restores pre-edit default view",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059",
+        "filter": "",
+        "sorts": [
+          "desc",
+          "asc",
+          "asc"
+        ],
+        "page": 1,
+        "meta": "共 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18",
+        "rowCount": 20,
+        "firstRows": [
+          [
+            "jate",
+            "100.0000%",
+            "1",
+            "3125",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2025-01-09"
+          ],
+          [
+            "tgh",
+            "100.0000%",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2026-08-22"
+          ]
+        ],
+        "lastRows": [
+          [
+            "我事阿硕",
+            "99.4887%",
+            "1",
+            "3085",
+            "27",
+            "5",
+            "8",
+            "0",
+            "4",
+            "2026-10-22"
+          ],
+          [
+            "Rascko",
+            "99.4754%",
+            "1",
+            "3078",
+            "24",
+            "12",
+            "7",
+            "4",
+            "1",
+            "2026-03-12"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "forward restores completed filter",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=abc",
+        "filter": "abc",
+        "sorts": [
+          "desc",
+          "asc",
+          "asc"
+        ],
+        "page": 1,
+        "meta": "匹配 0 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "rows": [],
+        "empty": true,
+        "pager": false,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+      }
+    },
+    {
+      "name": "filter and second page persist in URL",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=a&page=2",
+        "filter": "a",
+        "sorts": [
+          "desc",
+          "asc",
+          "asc"
+        ],
+        "page": 2,
+        "meta": "匹配 37 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "rows": [
+          [
+            "Imdaps",
+            "99.0035%",
+            "1",
+            "3053",
+            "42",
+            "6",
+            "21",
+            "3",
+            "6",
+            "2025-12-14"
+          ],
+          [
+            "Kael_Veyra",
+            "98.9667%",
+            "1",
+            "3034",
+            "41",
+            "25",
+            "20",
+            "5",
+            "1",
+            "2025-07-06"
+          ],
+          [
+            "Monika",
+            "98.8752%",
+            "1",
+            "3018",
+            "32",
+            "51",
+            "15",
+            "9",
+            "0",
+            "2025-07-22"
+          ],
+          [
+            "Shyeah",
+            "98.8742%",
+            "1",
+            "3034",
+            "60",
+            "9",
+            "18",
+            "4",
+            "6",
+            "2026-04-03"
+          ],
+          [
+            "Gardener_park",
+            "98.8662%",
+            "1",
+            "3026",
+            "47",
+            "35",
+            "16",
+            "1",
+            "6",
+            "2026-07-06"
+          ],
+          [
+            "DGames",
+            "98.6209%",
+            "1",
+            "3032",
+            "40",
+            "21",
+            "26",
+            "6",
+            "11",
+            "2025-11-08"
+          ],
+          [
+            "Monika",
+            "98.5758%",
+            "1",
+            "3019",
+            "48",
+            "29",
+            "24",
+            "5",
+            "10",
+            "2025-07-21"
+          ],
+          [
+            "极光Aurxy",
+            "98.4538%",
+            "1",
+            "2994",
+            "58",
+            "33",
+            "30",
+            "10",
+            "2",
+            "2026-03-26"
+          ],
+          [
+            "Aimmm_",
+            "98.0925%",
+            "1",
+            "2992",
+            "46",
+            "34",
+            "31",
+            "22",
+            "10",
+            "2025-03-30"
+          ],
+          [
+            "xiaoyuY",
+            "98.0399%",
+            "1",
+            "2974",
+            "49",
+            "46",
+            "28",
+            "28",
+            "5",
+            "2026-07-02"
+          ],
+          [
+            "crabbynike",
+            "97.9352%",
+            "1",
+            "2964",
+            "61",
+            "44",
+            "38",
+            "18",
+            "6",
+            "2024-01-01"
+          ],
+          [
+            "Roland_00",
+            "97.9051%",
+            "1",
+            "2990",
+            "69",
+            "11",
+            "51",
+            "4",
+            "16",
+            "2026-11-01"
+          ],
+          [
+            "Kekman301",
+            "97.5375%",
+            "1.1",
+            "2944",
+            "94",
+            "23",
+            "54",
+            "10",
+            "12",
+            "2023-09-24"
+          ],
+          [
+            "Magsulmer",
+            "97.4164%",
+            "1",
+            "2935",
+            "91",
+            "35",
+            "55",
+            "9",
+            "14",
+            "2026-02-12"
+          ],
+          [
+            "DawnWind_",
+            "97.3999%",
+            "1",
+            "2956",
+            "63",
+            "41",
+            "49",
+            "16",
+            "21",
+            "2026-03-28"
+          ],
+          [
+            "iri1a1c",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ],
+          [
+            "TrietFake",
+            "96.6450%",
+            "1.5",
+            "2915",
+            "93",
+            "20",
+            "84",
+            "13",
+            "24",
+            "2025-08-01"
+          ]
+        ],
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+      }
+    },
+    {
+      "name": "reload restores filter page and identical rows",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=a&page=2",
+        "filter": "a",
+        "sorts": [
+          "desc",
+          "asc",
+          "asc"
+        ],
+        "page": 2,
+        "meta": "匹配 37 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18",
+        "rowCount": 17,
+        "firstRows": [
+          [
+            "Imdaps",
+            "99.0035%",
+            "1",
+            "3053",
+            "42",
+            "6",
+            "21",
+            "3",
+            "6",
+            "2025-12-14"
+          ],
+          [
+            "Kael_Veyra",
+            "98.9667%",
+            "1",
+            "3034",
+            "41",
+            "25",
+            "20",
+            "5",
+            "1",
+            "2025-07-06"
+          ]
+        ],
+        "lastRows": [
+          [
+            "iri1a1c",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ],
+          [
+            "TrietFake",
+            "96.6450%",
+            "1.5",
+            "2915",
+            "93",
+            "20",
+            "84",
+            "13",
+            "24",
+            "2025-08-01"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "sorting resets page and writes URL",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=a&time=desc",
+        "filter": "a",
+        "sorts": [
+          "desc",
+          "asc",
+          "desc"
+        ],
+        "page": 1,
+        "meta": "匹配 37 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18",
+        "rowCount": 20,
+        "firstRows": [
+          [
+            "jate",
+            "100.0000%",
+            "1",
+            "3125",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2025-01-09"
+          ],
+          [
+            "Kael_Veyra",
+            "99.8448%",
+            "1",
+            "3107",
+            "5",
+            "12",
+            "0",
+            "1",
+            "0",
+            "2025-12-13"
+          ]
+        ],
+        "lastRows": [
+          [
+            "zhiyuano",
+            "99.0870%",
+            "1",
+            "3041",
+            "48",
+            "19",
+            "13",
+            "4",
+            "2",
+            "2026-04-11"
+          ],
+          [
+            "iri1a1c",
+            "99.0726%",
+            "1",
+            "3042",
+            "19",
+            "45",
+            "11",
+            "8",
+            "2",
+            "2023-08-15"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "back restores previous sort and second page",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=a&page=2",
+        "filter": "a",
+        "sorts": [
+          "desc",
+          "asc",
+          "asc"
+        ],
+        "page": 2,
+        "meta": "匹配 37 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18",
+        "rowCount": 17,
+        "firstRows": [
+          [
+            "Imdaps",
+            "99.0035%",
+            "1",
+            "3053",
+            "42",
+            "6",
+            "21",
+            "3",
+            "6",
+            "2025-12-14"
+          ],
+          [
+            "Kael_Veyra",
+            "98.9667%",
+            "1",
+            "3034",
+            "41",
+            "25",
+            "20",
+            "5",
+            "1",
+            "2025-07-06"
+          ]
+        ],
+        "lastRows": [
+          [
+            "iri1a1c",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ],
+          [
+            "TrietFake",
+            "96.6450%",
+            "1.5",
+            "2915",
+            "93",
+            "20",
+            "84",
+            "13",
+            "24",
+            "2025-08-01"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "forward restores sort navigation",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=a&time=desc",
+        "filter": "a",
+        "sorts": [
+          "desc",
+          "asc",
+          "desc"
+        ],
+        "page": 1,
+        "meta": "匹配 37 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18",
+        "rowCount": 20,
+        "firstRows": [
+          [
+            "jate",
+            "100.0000%",
+            "1",
+            "3125",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2025-01-09"
+          ],
+          [
+            "Kael_Veyra",
+            "99.8448%",
+            "1",
+            "3107",
+            "5",
+            "12",
+            "0",
+            "1",
+            "0",
+            "2025-12-13"
+          ]
+        ],
+        "lastRows": [
+          [
+            "zhiyuano",
+            "99.0870%",
+            "1",
+            "3041",
+            "48",
+            "19",
+            "13",
+            "4",
+            "2",
+            "2026-04-11"
+          ],
+          [
+            "iri1a1c",
+            "99.0726%",
+            "1",
+            "3042",
+            "19",
+            "45",
+            "11",
+            "8",
+            "2",
+            "2023-08-15"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "ID filter and empty primary sort share exact meaning",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=%2354&time=desc&accuracy=&speed=desc",
+        "filter": "#54",
+        "sorts": [
+          "",
+          "desc",
+          "desc"
+        ],
+        "page": 1,
+        "meta": "匹配 2 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "rows": [
+          [
+            "iri1a1c",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ],
+          [
+            "iri1a1c",
+            "99.0726%",
+            "1",
+            "3042",
+            "19",
+            "45",
+            "11",
+            "8",
+            "2",
+            "2023-08-15"
+          ]
+        ],
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+      }
+    },
+    {
+      "name": "copy button writes actual clipboard with table anchor",
+      "passed": true,
+      "details": {
+        "copied": "http://localhost:8047/level.html?id=2059&player=%2354&time=desc&accuracy=&speed=desc#passesPanel",
+        "status": "已复制，打开链接即可恢复当前筛选、排序和页码。"
+      }
+    },
+    {
+      "name": "copied link opens identical filter sort and rows in new page",
+      "passed": true,
+      "details": {
+        "filter": "#54",
+        "sorts": [
+          "",
+          "desc",
+          "desc"
+        ],
+        "page": 1,
+        "rows": [
+          [
+            "iri1a1c",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ],
+          [
+            "iri1a1c",
+            "99.0726%",
+            "1",
+            "3042",
+            "19",
+            "45",
+            "11",
+            "8",
+            "2",
+            "2023-08-15"
+          ]
+        ],
+        "top": 498,
+        "bottom": 964,
+        "viewportHeight": 1000,
+        "scrollY": 208
+      }
+    },
+    {
+      "name": "copied link positions visible records panel",
+      "passed": true,
+      "details": {
+        "filter": "#54",
+        "sorts": [
+          "",
+          "desc",
+          "desc"
+        ],
+        "page": 1,
+        "rows": [
+          [
+            "iri1a1c",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ],
+          [
+            "iri1a1c",
+            "99.0726%",
+            "1",
+            "3042",
+            "19",
+            "45",
+            "11",
+            "8",
+            "2",
+            "2023-08-15"
+          ]
+        ],
+        "top": 498,
+        "bottom": 964,
+        "viewportHeight": 1000,
+        "scrollY": 208
+      }
+    },
+    {
+      "name": "clear removes player and preserves sort",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&time=desc&accuracy=&speed=desc",
+        "filter": "",
+        "sorts": [
+          "",
+          "desc",
+          "desc"
+        ],
+        "page": 1,
+        "meta": "共 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18",
+        "rowCount": 20,
+        "firstRows": [
+          [
+            "TrietFake",
+            "96.6450%",
+            "1.5",
+            "2915",
+            "93",
+            "20",
+            "84",
+            "13",
+            "24",
+            "2025-08-01"
+          ],
+          [
+            "iri1a1c",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ]
+        ],
+        "lastRows": [
+          [
+            "Gardener_park",
+            "98.8662%",
+            "1",
+            "3026",
+            "47",
+            "35",
+            "16",
+            "1",
+            "6",
+            "2026-07-06"
+          ],
+          [
+            "xiaoyuY",
+            "98.0399%",
+            "1",
+            "2974",
+            "49",
+            "46",
+            "28",
+            "28",
+            "5",
+            "2026-07-02"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "back after clear restores exact player",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=%2354&time=desc&accuracy=&speed=desc",
+        "filter": "#54",
+        "sorts": [
+          "",
+          "desc",
+          "desc"
+        ],
+        "page": 1,
+        "meta": "匹配 2 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "rows": [
+          [
+            "iri1a1c",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ],
+          [
+            "iri1a1c",
+            "99.0726%",
+            "1",
+            "3042",
+            "19",
+            "45",
+            "11",
+            "8",
+            "2",
+            "2023-08-15"
+          ]
+        ],
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+      }
+    },
+    {
+      "name": "deep link restores all fields and preserves unrelated URL data",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=a&accuracy=asc&speed=desc&time=desc&page=2&ref=friend#custom",
+        "filter": "a",
+        "sorts": [
+          "asc",
+          "desc",
+          "desc"
+        ],
+        "page": 2,
+        "meta": "匹配 37 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18",
+        "rowCount": 17,
+        "firstRows": [
+          [
+            "Sate熙",
+            "99.1206%",
+            "1",
+            "3055",
+            "30",
+            "16",
+            "21",
+            "3",
+            "2",
+            "2025-07-22"
+          ],
+          [
+            "XiaoMiJie",
+            "99.1312%",
+            "1",
+            "3050",
+            "19",
+            "32",
+            "9",
+            "15",
+            "0",
+            "2025-07-26"
+          ]
+        ],
+        "lastRows": [
+          [
+            "Kael_Veyra",
+            "99.8448%",
+            "1",
+            "3107",
+            "5",
+            "12",
+            "0",
+            "1",
+            "0",
+            "2025-12-13"
+          ],
+          [
+            "jate",
+            "100.0000%",
+            "1",
+            "3125",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2025-01-09"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "shared second page matches exact sorted rows",
+      "passed": true,
+      "details": {
+        "page": 2,
+        "rows": [
+          [
+            "Sate熙",
+            "99.1206%",
+            "1",
+            "3055",
+            "30",
+            "16",
+            "21",
+            "3",
+            "2",
+            "2025-07-22"
+          ],
+          [
+            "XiaoMiJie",
+            "99.1312%",
+            "1",
+            "3050",
+            "19",
+            "32",
+            "9",
+            "15",
+            "0",
+            "2025-07-26"
+          ],
+          [
+            "AzureSoulQwQ",
+            "99.2736%",
+            "1",
+            "3051",
+            "27",
+            "35",
+            "7",
+            "5",
+            "0",
+            "2025-07-10"
+          ],
+          [
+            "VIPmakura",
+            "99.2784%",
+            "1",
+            "3060",
+            "22",
+            "25",
+            "15",
+            "3",
+            "0",
+            "2025-11-10"
+          ],
+          [
+            "Nathanle1",
+            "99.3332%",
+            "1",
+            "3062",
+            "25",
+            "28",
+            "8",
+            "2",
+            "2",
+            "2025-05-05"
+          ],
+          [
+            "isazhangge",
+            "99.4130%",
+            "1",
+            "3073",
+            "21",
+            "18",
+            "9",
+            "4",
+            "1",
+            "2026-11-17"
+          ],
+          [
+            "Cinomiya",
+            "99.4134%",
+            "1",
+            "3071",
+            "23",
+            "24",
+            "6",
+            "1",
+            "3",
+            "2026-02-18"
+          ],
+          [
+            "Rascko",
+            "99.4754%",
+            "1",
+            "3078",
+            "24",
+            "12",
+            "7",
+            "4",
+            "1",
+            "2026-03-12"
+          ],
+          [
+            "tairud",
+            "99.5088%",
+            "1",
+            "3072",
+            "24",
+            "23",
+            "1",
+            "5",
+            "0",
+            "2024-08-12"
+          ],
+          [
+            "雨姐Kate120",
+            "99.5090%",
+            "1",
+            "3078",
+            "23",
+            "16",
+            "4",
+            "4",
+            "1",
+            "2026-05-02"
+          ],
+          [
+            "Magsulmer",
+            "99.5312%",
+            "1",
+            "3079",
+            "29",
+            "8",
+            "6",
+            "3",
+            "0",
+            "2026-06-14"
+          ],
+          [
+            "terminal_lingbai",
+            "99.5447%",
+            "1",
+            "3091",
+            "26",
+            "3",
+            "5",
+            "0",
+            "5",
+            "2026-09-30"
+          ],
+          [
+            "Imdaps",
+            "99.5617%",
+            "1",
+            "3086",
+            "13",
+            "17",
+            "4",
+            "5",
+            "1",
+            "2026-03-13"
+          ],
+          [
+            "Monika",
+            "99.5936%",
+            "1",
+            "3084",
+            "29",
+            "5",
+            "4",
+            "3",
+            "0",
+            "2026-11-15"
+          ],
+          [
+            "DawnWind_",
+            "99.7761%",
+            "1",
+            "3103",
+            "13",
+            "7",
+            "1",
+            "1",
+            "1",
+            "2026-08-21"
+          ],
+          [
+            "Kael_Veyra",
+            "99.8448%",
+            "1",
+            "3107",
+            "5",
+            "12",
+            "0",
+            "1",
+            "0",
+            "2025-12-13"
+          ],
+          [
+            "jate",
+            "100.0000%",
+            "1",
+            "3125",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2025-01-09"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "whitespace and case filter round trip with empty sorts",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=++dEhZ++&accuracy=&speed=&time=desc",
+        "filter": "  dEhZ  ",
+        "sorts": [
+          "",
+          "",
+          "desc"
+        ],
+        "page": 1,
+        "meta": "匹配 1 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "rows": [
+          [
+            "Dehznik",
+            "97.3842%",
+            "1",
+            "2960",
+            "88",
+            "21",
+            "53",
+            "3",
+            "27",
+            "2023-07-27"
+          ]
+        ],
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+      }
+    },
+    {
+      "name": "reload preserves exact input text and explicit no-sort",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=++dEhZ++&accuracy=&speed=&time=desc",
+        "filter": "  dEhZ  ",
+        "sorts": [
+          "",
+          "",
+          "desc"
+        ],
+        "page": 1,
+        "meta": "匹配 1 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "rows": [
+          [
+            "Dehznik",
+            "97.3842%",
+            "1",
+            "2960",
+            "88",
+            "21",
+            "53",
+            "3",
+            "27",
+            "2023-07-27"
+          ]
+        ],
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+      }
+    },
+    {
+      "name": "Unicode URL filter restores real player",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=%E3%81%BF%E3%81%91",
+        "filter": "みけ",
+        "sorts": [
+          "desc",
+          "asc",
+          "asc"
+        ],
+        "page": 1,
+        "meta": "匹配 2 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "rows": [
+          [
+            "みけ",
+            "99.8528%",
+            "1",
+            "3108",
+            "11",
+            "5",
+            "1",
+            "0",
+            "0",
+            "2025-12-14"
+          ],
+          [
+            "みけ",
+            "98.2839%",
+            "1",
+            "2995",
+            "59",
+            "33",
+            "33",
+            "5",
+            "10",
+            "2025-04-06"
+          ]
+        ],
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+      }
+    },
+    {
+      "name": "invalid sort and negative page normalize to defaults",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&ref=keep",
+        "filter": "",
+        "sorts": [
+          "desc",
+          "asc",
+          "asc"
+        ],
+        "page": 1,
+        "meta": "共 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18",
+        "rowCount": 20,
+        "firstRows": [
+          [
+            "jate",
+            "100.0000%",
+            "1",
+            "3125",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2025-01-09"
+          ],
+          [
+            "tgh",
+            "100.0000%",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2026-08-22"
+          ]
+        ],
+        "lastRows": [
+          [
+            "我事阿硕",
+            "99.4887%",
+            "1",
+            "3085",
+            "27",
+            "5",
+            "8",
+            "0",
+            "4",
+            "2026-10-22"
+          ],
+          [
+            "Rascko",
+            "99.4754%",
+            "1",
+            "3078",
+            "24",
+            "12",
+            "7",
+            "4",
+            "1",
+            "2026-03-12"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "fractional page defaults to first",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059",
+        "filter": "",
+        "sorts": [
+          "desc",
+          "asc",
+          "asc"
+        ],
+        "page": 1,
+        "meta": "共 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18",
+        "rowCount": 20,
+        "firstRows": [
+          [
+            "jate",
+            "100.0000%",
+            "1",
+            "3125",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2025-01-09"
+          ],
+          [
+            "tgh",
+            "100.0000%",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2026-08-22"
+          ]
+        ],
+        "lastRows": [
+          [
+            "我事阿硕",
+            "99.4887%",
+            "1",
+            "3085",
+            "27",
+            "5",
+            "8",
+            "0",
+            "4",
+            "2026-10-22"
+          ],
+          [
+            "Rascko",
+            "99.4754%",
+            "1",
+            "3078",
+            "24",
+            "12",
+            "7",
+            "4",
+            "1",
+            "2026-03-12"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "nonfinite page defaults to first",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059",
+        "filter": "",
+        "sorts": [
+          "desc",
+          "asc",
+          "asc"
+        ],
+        "page": 1,
+        "meta": "共 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18",
+        "rowCount": 20,
+        "firstRows": [
+          [
+            "jate",
+            "100.0000%",
+            "1",
+            "3125",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2025-01-09"
+          ],
+          [
+            "tgh",
+            "100.0000%",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2026-08-22"
+          ]
+        ],
+        "lastRows": [
+          [
+            "我事阿硕",
+            "99.4887%",
+            "1",
+            "3085",
+            "27",
+            "5",
+            "8",
+            "0",
+            "4",
+            "2026-10-22"
+          ],
+          [
+            "Rascko",
+            "99.4754%",
+            "1",
+            "3078",
+            "24",
+            "12",
+            "7",
+            "4",
+            "1",
+            "2026-03-12"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "out of range page clamps after full-data filter",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=a&page=2",
+        "filter": "a",
+        "sorts": [
+          "desc",
+          "asc",
+          "asc"
+        ],
+        "page": 2,
+        "meta": "匹配 37 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "empty": false,
+        "pager": true,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18",
+        "rowCount": 17,
+        "firstRows": [
+          [
+            "Imdaps",
+            "99.0035%",
+            "1",
+            "3053",
+            "42",
+            "6",
+            "21",
+            "3",
+            "6",
+            "2025-12-14"
+          ],
+          [
+            "Kael_Veyra",
+            "98.9667%",
+            "1",
+            "3034",
+            "41",
+            "25",
+            "20",
+            "5",
+            "1",
+            "2025-07-06"
+          ]
+        ],
+        "lastRows": [
+          [
+            "iri1a1c",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ],
+          [
+            "TrietFake",
+            "96.6450%",
+            "1.5",
+            "2915",
+            "93",
+            "20",
+            "84",
+            "13",
+            "24",
+            "2025-08-01"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "no match link stays safe and normalizes page",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=%3Cimg+src%3Dx+onerror%3Dalert%281%29%3E",
+        "filter": "<img src=x onerror=alert(1)>",
+        "sorts": [
+          "desc",
+          "asc",
+          "asc"
+        ],
+        "page": 1,
+        "meta": "匹配 0 / 77 条有效记录（已过滤 0 条隐藏/重复）",
+        "rows": [],
+        "empty": true,
+        "pager": false,
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+      }
+    },
+    {
+      "name": "denied clipboard offers selected manual link",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8047/level.html?id=2059&player=%2354&accuracy=&speed=desc#passesPanel",
+        "selected": 86,
+        "length": 86,
+        "focused": "passShareUrl",
+        "status": "无法自动复制，请手动复制已选中的链接。"
+      }
+    },
+    {
+      "name": "390px copy and fallback fit viewport",
+      "passed": true,
+      "details": {
+        "width": 390,
+        "scrollWidth": 390,
+        "button": {
+          "left": 37,
+          "right": 195
+        },
+        "manual": {
+          "left": 37,
+          "right": 353
+        }
+      }
+    },
+    {
+      "name": "keyboard Enter activates sharing",
+      "passed": true,
+      "details": {
+        "status": "已复制，打开链接即可恢复当前筛选、排序和页码。"
+      }
+    },
+    {
+      "name": "view changes and history add no API requests",
+      "passed": true,
+      "details": {
+        "requestsBefore": 39,
+        "requestsAfter": 39,
+        "extra": 0
+      }
+    },
+    {
+      "name": "filter never changes global record cards",
+      "passed": true,
+      "details": {
+        "stats": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+      }
+    },
+    {
+      "name": "no runtime exceptions",
+      "passed": true,
+      "details": []
+    }
+  ]
+}

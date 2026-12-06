@@ -1,0 +1,16 @@
+{
+  "baselineCommit": "9b10fdab8b94d67e26fa386c8d7a69e56dfd0e0c",
+  "beforeReload": {
+    "url": "http://localhost:8047/level.html?id=2059",
+    "filter": "a",
+    "page": 2,
+    "rows": 17
+  },
+  "afterReload": {
+    "url": "http://localhost:8047/level.html?id=2059",
+    "filter": "",
+    "page": 1,
+    "rows": 20,
+    "shareButton": false
+  }
+}

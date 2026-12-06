@@ -1,0 +1,41 @@
+{
+  "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+  "credentials": "omit",
+  "status": 200,
+  "count": 77,
+  "valid": 77,
+  "dehz": [
+    {
+      "id": 3683,
+      "levelId": 2059,
+      "playerId": 13,
+      "player": "Dehznik",
+      "accuracy": 0.9738420050761422,
+      "speed": 1,
+      "scoreV2": 356.859,
+      "vidUploadTime": "2023-07-26T23:54:20.000Z"
+    }
+  ],
+  "id54": [
+    {
+      "id": 3930,
+      "levelId": 2059,
+      "playerId": 54,
+      "player": "iri1a1c",
+      "accuracy": 0.9907259354013431,
+      "speed": 1,
+      "scoreV2": 823.538,
+      "vidUploadTime": "2023-08-15T10:00:45.000Z"
+    },
+    {
+      "id": 10995,
+      "levelId": 2059,
+      "playerId": 54,
+      "player": "iri1a1c",
+      "accuracy": 0.9726910828025478,
+      "speed": 1.5,
+      "scoreV2": 253.981,
+      "vidUploadTime": "2024-08-18T09:50:01.000Z"
+    }
+  ]
+}

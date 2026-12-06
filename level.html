@@ -81,6 +81,13 @@
         <span id="passMeta" role="status" aria-live="polite"></span>
       </div>
       <p id="playerFilterHint" class="filterHint">玩家名支持部分匹配，不区分大小写；输入 #54 可按玩家 ID 精确查找。</p>
+      <div class="passShare">
+        <button id="sharePassView" class="secondary" type="button">复制当前记录链接</button>
+        <span id="sharePassStatus" class="filterHint" role="status" aria-live="polite"></span>
+        <label id="manualPassShare" hidden>手动复制链接
+          <input id="passShareUrl" type="text" readonly>
+        </label>
+      </div>
       <p id="passEmpty" class="filterHint" hidden></p>
       <div class="tableWrap">
         <table>
@@ -134,9 +141,14 @@
     const playerFilter = document.getElementById("playerFilter");
     const clearPlayerFilter = document.getElementById("clearPlayerFilter");
     const passEmpty = document.getElementById("passEmpty");
+    const sharePassView = document.getElementById("sharePassView");
+    const sharePassStatus = document.getElementById("sharePassStatus");
+    const manualPassShare = document.getElementById("manualPassShare");
+    const passShareUrl = document.getElementById("passShareUrl");
     const sortTimeInput = document.getElementById("sortTime");
     const sortAccuracyInput = document.getElementById("sortAccuracy");
     const sortSpeedInput = document.getElementById("sortSpeed");
+    const passSortInputs = { accuracy: sortAccuracyInput, speed: sortSpeedInput, time: sortTimeInput };
     const pager = document.getElementById("pager");
     const pageNumbers = document.getElementById("pageNumbers");
     const jumpInput = document.getElementById("jumpInput");
@@ -149,6 +161,7 @@
     let excludedPassCount = 0;
     let page = 1;
     let lastPages = 1;
+    let editingPlayerFilter = false;
 
     function formatSpeed(value) {
       const number = Number(value);
@@ -174,15 +187,6 @@
         (Number(judgements.perfectPlus) || 0) +
         (Number(judgements.lateDouble) || 0)
       );
-    }
-
-    async function fetchJson(url) {
-      const res = await fetch(url, {
-        credentials: "include",
-        headers: { Accept: "application/json" }
-      });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return res.json();
     }
 
     function renderInfo(difficulty) {
@@ -374,11 +378,9 @@
     }
 
     function activeSorts() {
-      return [
-        { field: "accuracy", direction: sortAccuracyInput.value },
-        { field: "speed", direction: sortSpeedInput.value },
-        { field: "time", direction: sortTimeInput.value }
-      ].filter((item) => item.direction);
+      return Object.entries(passSortInputs)
+        .map(([field, input]) => ({ field, direction: input.value }))
+        .filter((item) => item.direction);
     }
 
     function sortedPasses(pool) {
@@ -397,7 +399,37 @@
       });
     }
 
-    function renderTable() {
+    function syncPassUrl(method) {
+      const url = new URL(location.href);
+      const setParam = (key, value, defaultValue) => {
+        if (value === defaultValue) url.searchParams.delete(key);
+        else url.searchParams.set(key, value);
+      };
+      setParam("player", playerFilter.value, "");
+      for (const [key, input] of Object.entries(passSortInputs)) {
+        setParam(key, input.value, input.querySelector("[selected]").value);
+      }
+      setParam("page", String(page), "1");
+      if (url.href !== location.href) history[method](null, "", url);
+      sharePassStatus.textContent = "";
+      manualPassShare.hidden = true;
+    }
+
+    function restorePassView() {
+      const params = new URLSearchParams(location.search);
+      playerFilter.value = params.get("player") || "";
+      for (const [key, input] of Object.entries(passSortInputs)) {
+        const value = params.get(key);
+        input.value = [...input.options].some((option) => option.value === value)
+          ? value : input.querySelector("[selected]").value;
+      }
+      const requestedPage = Number(params.get("page"));
+      page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
+      editingPlayerFilter = false;
+      renderTable("replaceState");
+    }
+
+    function renderTable(historyMethod = "pushState") {
       const query = playerFilter.value.trim().toLowerCase();
       const idMatch = query.match(/^#(\d+)$/);
       const matches = query ? passes.filter((pass) => idMatch
@@ -455,6 +487,7 @@
       lastPages = pages;
       renderPageNumbers(pageNumbers, page, pages, goToPage);
       pager.hidden = list.length === 0;
+      syncPassUrl(historyMethod);
     }
 
     async function load() {
@@ -489,14 +522,14 @@
         excludedPassCount = (Array.isArray(passList) ? passList.length : 0) - passes.length;
 
         renderStats(passes);
-        page = 1;
-        renderTable();
+        restorePassView();
 
         statusEl.classList.remove("loading");
         statusPanel.hidden = true;
         infoPanel.hidden = false;
         statsPanel.hidden = false;
         passesPanel.hidden = false;
+        if (location.hash === "#passesPanel") passesPanel.scrollIntoView({ block: "start" });
       } catch (error) {
         statusEl.textContent = `加载失败：${error.message}。线上部署请确认 functions/ 代理已生效，本地请通过 HTTP 服务器打开。`;
         statusEl.classList.add("error");
@@ -504,21 +537,45 @@
       }
     }
 
-    function resetPassPage() {
+    function resetPassPage(historyMethod = "pushState") {
       page = 1;
-      renderTable();
+      renderTable(historyMethod);
     }
 
-    playerFilter.addEventListener("input", resetPassPage);
+    // 同一次输入合并为一个历史步骤，后退可直接恢复编辑前的视图。
+    playerFilter.addEventListener("input", () => {
+      resetPassPage(editingPlayerFilter ? "replaceState" : "pushState");
+      editingPlayerFilter = true;
+    });
+    playerFilter.addEventListener("blur", () => { editingPlayerFilter = false; });
     clearPlayerFilter.addEventListener("click", () => {
       playerFilter.value = "";
       resetPassPage();
       playerFilter.focus();
     });
 
-    for (const control of [sortTimeInput, sortAccuracyInput, sortSpeedInput]) {
-      control.addEventListener("change", resetPassPage);
+    for (const control of Object.values(passSortInputs)) {
+      control.addEventListener("change", () => resetPassPage());
     }
+
+    addEventListener("popstate", () => {
+      if (!passesPanel.hidden) restorePassView();
+    });
+
+    sharePassView.addEventListener("click", async () => {
+      const url = new URL(location.href);
+      url.hash = "passesPanel";
+      try {
+        await navigator.clipboard.writeText(url.href);
+        sharePassStatus.textContent = "已复制，打开链接即可恢复当前筛选、排序和页码。";
+      } catch {
+        manualPassShare.hidden = false;
+        passShareUrl.value = url.href;
+        passShareUrl.focus();
+        passShareUrl.select();
+        sharePassStatus.textContent = "无法自动复制，请手动复制已选中的链接。";
+      }
+    });
 
     function goToPage(targetPage) {
       page = Math.min(Math.max(1, Math.round(targetPage)), lastPages);
