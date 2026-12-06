@@ -1,0 +1,305 @@
+{
+  "at": "2026-12-06T22:30:56.903Z",
+  "publicSource": "live https://api.tuforums.com/v2/database/passes/level/2059, credentials omit via fresh browser",
+  "passed": 58,
+  "total": 58,
+  "checks": [
+    {
+      "name": "live public valid records 77",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "default all 20 rows and four pages",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "all #54 has both speeds",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#recordMode keyboard best",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "default best #54 chooses 1x",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#sortAccuracy keyboard ",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#sortSpeed keyboard desc",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "speed best #54 chooses 1.5x",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#recordMode keyboard all",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "switch back restores both #54 records",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#recordMode keyboard best",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "case insensitive name best matches same player",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "best empty result no rows no pager",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "clear restores best full collection 61",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#sortAccuracy keyboard desc",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#sortSpeed keyboard asc",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "best page 1",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "best page 2",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "best page 3",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "best page 4",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "all four rendered best pages contain 61 distinct public players",
+      "pass": true,
+      "actual": {
+        "count": 61,
+        "unique": 61
+      }
+    },
+    {
+      "name": "#recordMode keyboard all",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "mode change resets page one",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "all last page contains 17 records",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#recordMode keyboard best",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "best change resets page one",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#sortAccuracy keyboard ",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#sortSpeed keyboard desc",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "real copy includes mode/filter/sort/anchor",
+      "pass": true,
+      "actual": "http://127.0.0.1:8077/level.html?id=2059&records=best&player=%2354&accuracy=&speed=desc#passesPanel"
+    },
+    {
+      "name": "reload restores mode filter sort and selected speed",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#recordMode keyboard all",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "browser back restores best",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "browser forward restores all",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#recordMode keyboard best",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#sortAccuracy keyboard ",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#sortSpeed keyboard ",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#sortTime keyboard ",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "no sorts chooses smallest pass ID #3930",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#sortTime keyboard desc",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "time desc chooses newer 1.5x",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#sortTime keyboard asc",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "time asc chooses older 1x",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#sortAccuracy keyboard asc",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "accuracy asc selects lower accuracy 1.5x",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#sortAccuracy keyboard desc",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "accuracy desc outranks speed/time",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "global summary cards unaffected",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "missing numeric/date values normalize to missing",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "missing values last descending; same keys use pass ID",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "same name distinct IDs retained, unknown IDs kept separately",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "invalid mode and page normalized, return context preserved",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "390px document has no horizontal overflow",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "390px mode select fits viewport",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#recordMode keyboard all",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "#recordMode keyboard best",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "no uncaught runtime errors",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "fresh URL restores best mode page 2 with 20 rows",
+      "pass": true,
+      "actual": {
+        "mode": "best",
+        "page": 2,
+        "rows": "Cinomiya\t99.4134%\t1\t3071\t23\t24\t6\t1\t3\t2026-02-18\nisazhangge\t99.4130%\t1\t3073\t21\t18\t9\t4\t1\t2026-11-17\nFlowey\t99.3970%\t1\t3064\t45\t8\t8\t0\t1\t2026-03-08\n유림\t99.3568%\t1\t3067\t32\t10\t11\t5\t0\t2026-02-11\nSnowcove\t99.3376%\t1\t3059\t31\t23\t3\t9\t0\t2025-06-02\nNathanle1\t99.3332%\t1\t3062\t25\t28\t8\t2\t2\t2025-05-05\nVIPmakura\t99.2784%\t1\t3060\t22\t25\t15\t3\t0\t2025-11-10\nAzureSoulQwQ\t99.2736%\t1\t3051\t27\t35\t7\t5\t0\t2025-07-10\nPlonee\t99.2362%\t1\t3066\t30\t12\t14\t3\t4\t2025-04-04\nzsry\t99.2035%\t1.3\t3051\t37\t21\t12\t4\t1\t2023-11-09\n김김김만식\t99.1672%\t1\t3069\t20\t22\t11\t3\t9\t2023-12-23\nXiaoMiJie\t99.1312%\t1\t3050\t19\t32\t9\t15\t0\t2025-07-26\nseven_mc\t99.1230%\t1\t3055\t28\t25\t11\t6\t5\t2025-12-04\nSate熙\t99.1206%\t1\t3055\t30\t16\t21\t3\t2\t2025-07-22\npoggerdell\t99.1115%\t1\t3049\t45\t15\t11\t5\t4\t2026-01-17\nKekman301\t99.0879%\t1\t3045\t52\t15\t11\t2\t5\t2023-09-17\nzhiyuano\t99.0870%\t1\t3041\t48\t19\t13\t4\t2\t2026-04-11\niri1a1c\t99.0726%\t1\t3042\t19\t45\t11\t8\t2\t2023-08-15\n리온\t99.0518%\t1\t3038\t49\t20\t10\t8\t2\t2023-10-11\n도페\t99.0214%\t1\t3057\t27\t18\t19\t4\t7\t2024-08-15",
+        "count": 20
+      }
+    },
+    {
+      "name": "changed detail inline script syntax compiles",
+      "pass": true
+    }
+  ]
+}

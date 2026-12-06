@@ -1,0 +1,105 @@
+{
+  "at": "2026-12-06T22:35:40.004Z",
+  "owned": {
+    "chromeRootPid": 55752,
+    "chromeChildPids": [
+      35480,
+      41100,
+      28912,
+      49564,
+      14216,
+      42292,
+      42208,
+      21160,
+      12896,
+      45540,
+      23332,
+      11744,
+      31984,
+      39020,
+      13436,
+      17664,
+      32288
+    ],
+    "pythonPid": 35864,
+    "profile": "C:/Users/18595/AppData/Local/Temp/tuf-20261207-0600/profile"
+  },
+  "browserCloseResponse": {},
+  "launcher": {
+    "text": "",
+    "job": {
+      "id": "pwsh-57526b2c1ac64951",
+      "kind": "pwsh",
+      "label": "& 'C:/Program Files/Google/Chrome/Application/chrome.exe' --headless=new --remote-debugging-port=9377 --user-data-dir='C:/Users/18595/AppData/Local/Temp/tuf-20261207-0600/profile' --no-first-run --no-default-browser-check --disable-sync --disable-extensions --disable-background-networking --incognito about:blank",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796595568367,
+      "finishedAt": 1796595571681
+    }
+  },
+  "server": {
+    "text": "[stderr]\n127.0.0.1 - - [07/Dec/2026 06:24:56] \"GET /level.html?id=2059 HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 06:24:56] \"GET /assets/common.css HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 06:24:56] \"GET /assets/level.css HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 06:24:56] \"GET /assets/common.js HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 06:24:56] code 404, message File not found\r\n127.0.0.1 - - [07/Dec/2026 06:24:56] \"GET /favicon.ico HTTP/1.1\" 404 -\r\n127.0.0.1 - - [07/Dec/2026 06:26:01] \"GET /level.html?id=2059 HTTP/1.1\" 304 -\r\n127.0.0.1 - - [07/Dec/2026 06:29:00] \"GET /level.html?id=2059 HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 06:29:30] \"GET /level.html?id=2059 HTTP/1.1\" 304 -\r\n127.0.0.1 - - [07/Dec/2026 06:30:11] \"GET /level.html?id=2059 HTTP/1.1\" 304 -\r\n127.0.0.1 - - [07/Dec/2026 06:30:13] \"GET /level.html?id=2059&records=best&player=%2354&accuracy=&speed=desc HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 06:30:15] \"GET /level.html?id=2059&records=invalid&page=999&returnTo=index.html%3Fquery%3DBIKE%26page%3D2 HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 06:30:17] \"GET /level.html?id=2059&records=best HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 06:30:48] \"GET /level.html?id=2059 HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 06:30:51] \"GET /level.html?id=2059&records=best&player=%2354&accuracy=&speed=desc HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 06:30:52] \"GET /level.html?id=2059&records=invalid&page=999&returnTo=index.html%3Fquery%3DBIKE%26page%3D2 HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 06:30:54] \"GET /level.html?id=2059&records=best HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 06:31:29] \"GET /level.html?id=2059&records=best&page=2 HTTP/1.1\" 200 -\r\n",
+    "job": {
+      "id": "pwsh-ba7d1226e9ad48cb",
+      "kind": "pwsh",
+      "label": "python -m http.server 8077 --bind 127.0.0.1",
+      "status": "killed",
+      "detail": "killed before exit; 本轮真实验收结束，回收独立8077静态服务",
+      "startedAt": 1796595568381,
+      "finishedAt": 1796596507724
+    }
+  },
+  "terminals": [],
+  "processAndListenerCheck": {
+    "cwd": "G:\\adofai\\code\\level and score attachment",
+    "kind": "foreground",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "aborted": false,
+    "timeoutMs": 30000,
+    "stdout": {
+      "text": "{\"remaining\":[],\"matching\":[],\"listeners\":[]}\r\n",
+      "truncated": false
+    },
+    "stderr": {
+      "text": "",
+      "truncated": false
+    },
+    "sandbox": {
+      "mode": "danger-full-access",
+      "denied": false
+    }
+  },
+  "ports": [
+    {
+      "port": 9377,
+      "state": "ECONNREFUSED"
+    },
+    {
+      "port": 8077,
+      "state": "ECONNREFUSED"
+    }
+  ],
+  "remainingJobs": [
+    {
+      "id": "pwsh-57526b2c1ac64951",
+      "kind": "pwsh",
+      "label": "& 'C:/Program Files/Google/Chrome/Application/chrome.exe' --headless=new --remote-debugging-port=9377 --user-data-dir='C:/Users/18595/AppData/Local/Temp/tuf-20261207-0600/profile' --no-first-run --no-default-browser-check --disable-sync --disable-extensions --disable-background-networking --incognito about:blank",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796595568367,
+      "finishedAt": 1796595571681
+    },
+    {
+      "id": "pwsh-ba7d1226e9ad48cb",
+      "kind": "pwsh",
+      "label": "python -m http.server 8077 --bind 127.0.0.1",
+      "status": "killed",
+      "detail": "killed before exit; 本轮真实验收结束，回收独立8077静态服务",
+      "startedAt": 1796595568381,
+      "finishedAt": 1796596507724
+    }
+  ],
+  "notes": "Only this round’s browser and server were closed; temporary scripts/profile remain in system Temp. No downstream delegation."
+}
