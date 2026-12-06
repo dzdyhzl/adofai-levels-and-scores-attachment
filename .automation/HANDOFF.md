@@ -25,6 +25,23 @@
 
 - 每轮主动评估新功能、现有功能扩展及有实际使用价值的 UI 优化，至少交付一项可验收的新功能或新增交互能力。开始前明确场景、历史差异和验收条件；结束后记录用户可见结果与验收证据，维护已交付能力和去重排序的功能/UI 待办，避免原地转圈。仅探索、文档、代码整理、旧问题修复或纯装饰调整不能单独计为新增功能成果；确有阻碍则如实标记受阻。
 
+## 2026-12-07 07:00 轮次（success）
+
+- 工作者 tuf-20261207-0700，实际启动 provider=xingchi、model=gpt-6.1-sol、reasoning_effort=max；独立完成公开研究、实现与功能验收，无后续委派。起始 main **1c89bd429217ac8ab3140d0439b0d85a2310498c**，origin/main=0/0；未新建调度或无限目标，STATE始终由lead独占维护。
+- 新能力及改前/改后：详情通关表新增**原精度ScoreV2列及不排序/升序/降序操作**，可比较同一玩家不同速度的实际得分，并组合全部/最佳、姓名/#ID、分页和分享/刷新/历史。改前表内无分数，仅全局最高分卡显示一个两位小数值；改后可直接比较823.538与253.981并按分数选当前视图代表。02–06历史能力复用，不重复计为新成果。[改前](evidence/2026-12-07-0700/local-before.png)、[分数升序](evidence/2026-12-07-0700/local-score-ascending.png)、[最佳降序](evidence/2026-12-07-0700/local-score-best.png)、[390px](evidence/2026-12-07-0700/local-mobile-score.png)。
+- 编码前[场景契约](evidence/2026-12-07-0700/scenario.md)：默认Score关闭，启用优先级ScoreV2→准度→速度→时间；完整有效集合排序→原bestPasses按playerId取首条→姓名筛选→20条分页。每级缺失始终后置，同序ID升序。原精度分数、不重算；缺失/空/非有限显示—，数值0显示0。scoreV2=asc|desc，缺省/空/非法回不排序且省略，旧参数/默认行为保留；其余URL路径复用。
+- 真实公开动态研究：全新系统Temp独立未登录Chrome到 https://tuforums.com/levels/2059 ，实际鼠标键盘输入iri1a1c、切Hide Reclears及分数/速度；官网默认SCR降序/隐藏重过，全部升序会反转两条，速度代表1.5×、分数代表1×，显示两位小数。[官网状态](evidence/2026-12-07-0700/official-interactions.json)、[全部](evidence/2026-12-07-0700/official-score-all.png)、[升序](evidence/2026-12-07-0700/official-score-ascending.png)。未点击登录/Sign in/Connect/OAuth/SSO，不读复用profile/Cookie/token，阻断认证路径；主动公开fetch均credentials:omit。
+- [公开API必要字段](evidence/2026-12-07-0700/research.json)：GET https://api.tuforums.com/v2/database/passes/level/2059 HTTP200，77条有效、61玩家。玩家54的#3930=1×/99.07259354013431%/**823.538**，#10995=1.5×/97.26910828025478%/**253.981**。scoreV2均number，0/2/3位小数；另[旧记录抽样](evidence/2026-12-07-0700/public-score-semantics.json)level1/2/5共361条均公开200，含2021年记录。两组样本均无缺失/0，不能推断全站无缺失，零/空边界另用计算样例。
+- 官方与本地规则差异已核实：[公开模块](evidence/2026-12-07-0700/official-sort-source.json)显示官网SCR普通同分依输入稳定、缺失并0；隐藏重过总选较大分数，同分优先较新日期/较大ID。[真实官网升序且隐藏重过](evidence/2026-12-07-0700/official-ascending-best.json)仍为823.54。本地保留06明确约定“按当前排序取首条”，升序选253.981、降序823.538，不称官方最佳/官方排名，不移植缺失并零口径。
+- 精简后最终 **47/47**：[验收与复核步骤](evidence/2026-12-07-0700/verification.md)、[逐项结果](evidence/2026-12-07-0700/checks.json)。完整45项（40真实浏览器/公开数据+4独立计算边界+1改动脚本语法）exit0，补2项真实搜索往返exit0，共42浏览器/公开数据、4计算、1语法；不累计重复烟雾检查。实际运行异常0，最终git diff --check及staged --check均通过。
+- 验收实效：分数升降各遍历77条4页并逐行逐单元格比较，最佳61玩家4页；#00054升序1.5×/253.981、降序1×/823.538，关闭Score恢复旧速度规则、切all恢复两条。姓名大小写/空白/Unicode两个不同玩家、ID/空结果/清除、Enter分页、模式/排序回首页、非法参数/越界页/ref及returnTo、旧77个ID默认顺序和全局4卡均通过。真实复制Ctrl+V读回→新标签同20行/四排序、禁缓存刷新、前后退逐行恢复；实际拒绝权限后手动链接显示并全选。真实搜索卡片→详情设置Score/best/#54→返回搜索保留原查询/结果，不串入Score。390×844页面宽度390、原生键盘可切分数、表格内部横滚。交互额外API0、观察请求无Cookie/Authorization/认证接口；4项空/0/Infinity/NaN/近似分数/同分ID边界为独立计算，未mock上游或改真实集合。
+- 冗余检查与精简：Score仅接入passSortInputs，复用原比较器、best、URL编解码/共享事件/分页/样式；复用toText与passSortValue识别空/0，最高分卡共用该有效数值口径，无独立formatter、平行代表选取逻辑、状态副本、兼容字段/缓存/接口/依赖。数字列样式删除失效硬编码，合并相邻classList.add；研究证据去掉无关探索源码。产品**+16/-7**，README **+4/-4**，level.html保留UTF-8 BOM/CRLF、README保留无BOM/CRLF。精简及BOM恢复后完整验收，逐段diff无确认多余逻辑。
+- 明确变更：[详情页](../level.html)、[README](../README.md)，以及本轮18个证据文件：场景/研究/改前/官网状态/官网升序最佳/公开比较器/旧记录抽样/检查/验收/资源共10项，官网4张及本地4张截图共8项。仅定向stage这20个文件；本节另行定向提交。STATE/ITERATION/MODEL_PROBE/SCHEDULE_PROMPT/.mnemon保持初始未跟踪，未编辑/暂存；脚本/profile仅系统Temp。
+- 功能提交 **62e1d7b2c46cbc5d2d1bf03b5a36f34199ab319e**，题目feat: compare level passes by ScoreV2；实际git push origin main **exit0**，回执 **1c89bd4..62e1d7b main -> main**，git ls-remote完整SHA一致、HEAD...origin/main=0/0。本节在功能push回执发生后写入，最终文档完整SHA/第二次push回执/远端SHA与0/0见本轮closing，以免自引用。
+- [资源实证](evidence/2026-12-07-0700/resources.json)：Browser.close返回{}，Chrome主PID57600及已登记8个子PID、Python40464均不存在，profile匹配进程空；9387/8087均无监听且ECONNREFUSED。server job pwsh-d19fb0175c654f0a killed；最终完整验收pwsh-83697a32cd7b4c5d及回归pwsh-f070ebcb1bb1462d completed/exit0，全部7个相关job_output已收集，无运行job/terminal/后续委派。仅关闭自有资源，无用户资料清理。
+- 过程与局限：缓存导致早期新控件等待超时、Unicode预期漏了第二名、原生无痕context不接受权限覆盖及Temp脚本转义问题均已纠正；权限拒绝最终在同一独立profile内CDP新建无痕context实际生效且已dispose，没有未解决产品异常。URL为实时视图，人数/代表/页数随公开数据及既有缓存变化。Cloudflare Pages部署**未实际核验**，不把push当部署；SDK无cognition_scan/update/verify，未调用虚构工具或编辑.mnemon。
+- 下一步：本轮ScoreV2显示/排序已交付，移出待办；优先排名全条件URL恢复/分享，其次评估有实际筛选价值的ScoreV2范围条件。不要重复实现既有筛选、详情/搜索URL、排名姓名定位或all/best模式。
+
 ## 2026-12-07 06:00 轮次（success）
 
 - 工作者 tuf-20261207-0600，实际启动 provider=xingchi、model=gpt-6.1-sol、reasoning_effort=max；独立完成全部网站研究、实现与验收，无后续委派。起始 main bbcc4531b923d7bbf19987df9d26e3d9695af58a，跟踪 origin/main、0/0。中途运行时异常根因不可见，06:18恢复原工作者；恢复前只有读取，无产品写入/自建资源，未引入并行写者。
@@ -113,9 +130,11 @@
 
 - 2026-12-07 06:00：详情通关表每位玩家最佳/全部切换，完整有效集合按当前排序与玩家ID选代表，模式随URL分享/刷新/历史恢复；58项检查通过。已交付，不再列为候选。
 
+- 2026-12-07 07:00：详情通关表ScoreV2原精度显示和不排序/升序/降序，与原all/best、姓名/#ID、分页和URL分享/恢复组合；47项最终检查通过。分数能力已交付，不再列为候选。
+
 ## 后续功能/UI 待办（按用户价值排序，均尚未实现）
 
-1. 通关表显示并按 Score V2 排序，便于与全局最高分和官方榜单比较；先实测公开API缺失值/旧记录口径，再决定移动端展示与稳定同分规则。当前最佳模式按已启用排序选代表，加入ScoreV2时复用同一比较器和模式契约，不另造官方排名。
-2. 排名页当前姓名/分数范围/排序/页码的URL恢复与分享，便于发送自己的当前视图；排名定位已完成，尚无排名状态URL。实施前核对实时位置口径和缓存变化，不把已有搜索/详情URL分享重复计功。
+1. 排名页当前姓名/分数范围/排序/页码的URL恢复与分享，便于发送自己的当前视图；排名定位已完成，尚无排名状态URL。实施前核对实时位置口径和缓存变化，不把已有搜索/详情URL分享重复计功。
+2. 详情通关表ScoreV2最小/最大区间筛选，便于寻找达成分数目标的记录；基于本轮已核实的公开字段，先写清与姓名条件的AND关系、best代表与范围过滤先后、缺失/0/非法范围及URL契约。需实际公开交互研究和真实组合验收，不重复把分数显示/排序计为新增。
 
-下一轮优先评估第1项ScoreV2显示/排序。开始前核对STATE.enabled、分支/远端与近期提交，实际操作公开站，写明与历史能力的差异及可验收场景。通关最佳/全部、排名姓名定位、搜索与详情筛选/URL分享均已完成；候选不可行时按以上顺序继续探索。
+下一轮优先评估第1项排名全条件URL分享/恢复。开始前核对STATE.enabled、分支/远端与近期提交，实际操作公开站，写明与历史能力的差异及可验收场景。ScoreV2显示/排序、通关最佳/全部、排名姓名定位、搜索与详情筛选/URL分享均已完成；候选不可行时继续选择可交付的新能力。
