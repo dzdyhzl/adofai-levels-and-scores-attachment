@@ -53,6 +53,10 @@
     <section class="panel" id="passesPanel" hidden>
       <h2 class="panelTitle">通关记录</h2>
       <div class="passToolbar">
+        <label class="playerFilter">筛选玩家
+          <input id="playerFilter" type="search" placeholder="玩家名或 #玩家ID" aria-describedby="playerFilterHint" autocomplete="off">
+        </label>
+        <button id="clearPlayerFilter" class="secondary" type="button" disabled>清除筛选</button>
         <label>按精确度
           <select id="sortAccuracy">
             <option value="">不排序</option>
@@ -74,8 +78,10 @@
             <option value="desc">降序</option>
           </select>
         </label>
-        <span id="passMeta"></span>
+        <span id="passMeta" role="status" aria-live="polite"></span>
       </div>
+      <p id="playerFilterHint" class="filterHint">玩家名支持部分匹配，不区分大小写；输入 #54 可按玩家 ID 精确查找。</p>
+      <p id="passEmpty" class="filterHint" hidden></p>
       <div class="tableWrap">
         <table>
           <thead>
@@ -125,6 +131,9 @@
     const passesPanel = document.getElementById("passesPanel");
     const passBody = document.getElementById("passBody");
     const passMeta = document.getElementById("passMeta");
+    const playerFilter = document.getElementById("playerFilter");
+    const clearPlayerFilter = document.getElementById("clearPlayerFilter");
+    const passEmpty = document.getElementById("passEmpty");
     const sortTimeInput = document.getElementById("sortTime");
     const sortAccuracyInput = document.getElementById("sortAccuracy");
     const sortSpeedInput = document.getElementById("sortSpeed");
@@ -137,6 +146,7 @@
 
     let level = null;
     let passes = [];
+    let excludedPassCount = 0;
     let page = 1;
     let lastPages = 1;
 
@@ -371,10 +381,10 @@
       ].filter((item) => item.direction);
     }
 
-    function sortedPasses() {
+    function sortedPasses(pool) {
       const sorts = activeSorts();
-      if (!sorts.length) return passes;
-      return [...passes].sort((a, b) => {
+      if (!sorts.length) return pool;
+      return [...pool].sort((a, b) => {
         for (const { field, direction } of sorts) {
           const av = passSortValue(a, field);
           const bv = passSortValue(b, field);
@@ -388,7 +398,18 @@
     }
 
     function renderTable() {
-      const list = sortedPasses();
+      const query = playerFilter.value.trim().toLowerCase();
+      const idMatch = query.match(/^#(\d+)$/);
+      const matches = query ? passes.filter((pass) => idMatch
+        ? Number(pass.playerId) === Number(idMatch[1])
+        : playerName(pass).toLowerCase().includes(query)) : passes;
+      const list = sortedPasses(matches);
+      clearPlayerFilter.disabled = playerFilter.value.length === 0;
+      passMeta.textContent = (query
+        ? `匹配 ${list.length} / ${passes.length} 条有效记录`
+        : `共 ${passes.length} 条有效记录`) + `（已过滤 ${excludedPassCount} 条隐藏/重复）`;
+      passEmpty.hidden = list.length !== 0;
+      passEmpty.textContent = query ? "没有匹配的通关记录，请更换玩家名或清除筛选。" : "暂无公开有效通关记录。";
       const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
       page = Math.min(page, pages);
       const start = (page - 1) * PAGE_SIZE;
@@ -465,8 +486,7 @@
           (pass) => !pass.isHidden && !pass.isDeleted && !pass.isDuplicate
         );
 
-        const total = Array.isArray(passList) ? passList.length : 0;
-        passMeta.textContent = `共 ${passes.length} 条有效记录（已过滤 ${total - passes.length} 条隐藏/重复）`;
+        excludedPassCount = (Array.isArray(passList) ? passList.length : 0) - passes.length;
 
         renderStats(passes);
         page = 1;
@@ -484,11 +504,20 @@
       }
     }
 
+    function resetPassPage() {
+      page = 1;
+      renderTable();
+    }
+
+    playerFilter.addEventListener("input", resetPassPage);
+    clearPlayerFilter.addEventListener("click", () => {
+      playerFilter.value = "";
+      resetPassPage();
+      playerFilter.focus();
+    });
+
     for (const control of [sortTimeInput, sortAccuracyInput, sortSpeedInput]) {
-      control.addEventListener("change", () => {
-        page = 1;
-        renderTable();
-      });
+      control.addEventListener("change", resetPassPage);
     }
 
     function goToPage(targetPage) {

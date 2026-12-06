@@ -163,6 +163,16 @@ button.secondary:hover:not(:disabled) {
   color: #5b6472;
 }
 
+.passToolbar .playerFilter {
+  flex: 1 1 220px;
+}
+
+.filterHint {
+  margin: 0 0 12px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
 #passMeta {
   margin: 0 0 4px auto;
   font-size: 12.5px;
