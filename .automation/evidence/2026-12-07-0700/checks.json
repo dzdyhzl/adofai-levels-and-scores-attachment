@@ -1,0 +1,856 @@
+{
+  "observedAt": "2026-12-06T23:15:01.457Z",
+  "checks": [
+    {
+      "name": "旧链接默认77条、20行、无Score排序",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "total": 77,
+        "controls": {
+          "scoreV2": "",
+          "accuracy": "desc",
+          "speed": "asc",
+          "time": "asc"
+        }
+      }
+    },
+    {
+      "name": "旧链接完整排序与改前77个ID逐项一致",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": [
+        14570,
+        59090,
+        41394,
+        59076,
+        33095,
+        34807,
+        9178,
+        25390,
+        58988,
+        66013,
+        66859,
+        71637,
+        40258,
+        64384,
+        71887,
+        48405,
+        44265,
+        10878,
+        67947,
+        40153,
+        52859,
+        71889,
+        39907,
+        38445,
+        21323,
+        19587,
+        30869,
+        23585,
+        18225,
+        4981,
+        5570,
+        24672,
+        32437,
+        24694,
+        35473,
+        8860,
+        42694,
+        3930,
+        4922,
+        10951,
+        21373,
+        35193,
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        10546,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        4426,
+        37707,
+        41345,
+        3683,
+        10995,
+        18353,
+        25047
+      ]
+    },
+    {
+      "name": "全局四卡与改前一致",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+    },
+    {
+      "name": "ScoreV2列保留真实数值精度",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": [
+        [
+          "jate",
+          "4070",
+          "100.0000%",
+          "1",
+          "3125",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2025-01-09"
+        ],
+        [
+          "tgh",
+          "4070",
+          "100.0000%",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2026-08-22"
+        ],
+        [
+          "Corner",
+          "1784.06",
+          "99.8848%",
+          "1",
+          "3112",
+          "9",
+          "3",
+          "1",
+          "0",
+          "0",
+          "2026-03-28"
+        ]
+      ]
+    },
+    {
+      "name": "分数降序覆盖全部77条跨4页而非当前页",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "pages": 4,
+        "total": 77,
+        "top": [
+          "jate",
+          "4070",
+          "100.0000%",
+          "1"
+        ],
+        "last": [
+          "TrietFake",
+          "209.822",
+          "96.6450%",
+          "1.5"
+        ]
+      }
+    },
+    {
+      "name": "真实同分4070按其余默认排序稳定jate在tgh前",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": [
+        [
+          "jate",
+          "4070",
+          "100.0000%",
+          "1",
+          "3125",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2025-01-09"
+        ],
+        [
+          "tgh",
+          "4070",
+          "100.0000%",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2026-08-22"
+        ]
+      ]
+    },
+    {
+      "name": "翻页写入URL第4页",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": "http://localhost:8087/level.html?id=2059&scoreV2=desc&page=4#passesPanel"
+    },
+    {
+      "name": "分数方向改变自动回首页",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": "http://localhost:8087/level.html?id=2059&scoreV2=asc#passesPanel"
+    },
+    {
+      "name": "分数升序覆盖全部77条跨4页",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "pages": 4,
+        "total": 77,
+        "first": [
+          "TrietFake",
+          "209.822",
+          "96.6450%",
+          "1.5"
+        ],
+        "last": [
+          "tgh",
+          "4070",
+          "100.0000%",
+          "1"
+        ]
+      }
+    },
+    {
+      "name": "最佳模式分数升序完整61玩家跨4页",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "count": 61,
+        "page4Rows": 1
+      }
+    },
+    {
+      "name": "最佳升序#00054取253.981和1.5×且回首页",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "rows": [
+          [
+            "iri1a1c",
+            "253.981",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ]
+        ],
+        "url": "http://localhost:8087/level.html?id=2059&scoreV2=asc&records=best&player=%2300054#passesPanel"
+      }
+    },
+    {
+      "name": "最佳降序#54取823.538和1×",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": [
+        [
+          "iri1a1c",
+          "823.538",
+          "99.0726%",
+          "1",
+          "3042",
+          "19",
+          "45",
+          "11",
+          "8",
+          "2",
+          "2023-08-15"
+        ]
+      ]
+    },
+    {
+      "name": "切回全部恢复同玩家两条分数",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": [
+        [
+          "iri1a1c",
+          "823.538",
+          "99.0726%",
+          "1",
+          "3042",
+          "19",
+          "45",
+          "11",
+          "8",
+          "2",
+          "2023-08-15"
+        ],
+        [
+          "iri1a1c",
+          "253.981",
+          "97.2691%",
+          "1.5",
+          "2942",
+          "70",
+          "33",
+          "64",
+          "16",
+          "15",
+          "2024-08-18"
+        ]
+      ]
+    },
+    {
+      "name": "关闭分数保留旧速度最佳1.5×规则",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "rows": [
+          [
+            "iri1a1c",
+            "253.981",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ]
+        ],
+        "url": "http://localhost:8087/level.html?id=2059&player=%2300054&accuracy=&speed=desc&records=best#passesPanel"
+      }
+    },
+    {
+      "name": "分数优先于速度且复用最佳代表",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "rows": [
+          [
+            "iri1a1c",
+            "823.538",
+            "99.0726%",
+            "1",
+            "3042",
+            "19",
+            "45",
+            "11",
+            "8",
+            "2",
+            "2023-08-15"
+          ]
+        ],
+        "controls": {
+          "scoreV2": "desc",
+          "accuracy": "",
+          "speed": "desc",
+          "time": "asc"
+        }
+      }
+    },
+    {
+      "name": "姓名大小写空白与Score/最佳组合",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": [
+        [
+          "iri1a1c",
+          "823.538",
+          "99.0726%",
+          "1",
+          "3042",
+          "19",
+          "45",
+          "11",
+          "8",
+          "2",
+          "2023-08-15"
+        ]
+      ]
+    },
+    {
+      "name": "空结果明确计数并隐藏分页",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": "没有匹配的通关记录，请更换玩家名或清除筛选。"
+    },
+    {
+      "name": "清除只重置姓名和页码并保留分数/模式",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "controls": {
+          "scoreV2": "desc",
+          "accuracy": "",
+          "speed": "desc",
+          "time": "asc"
+        },
+        "url": "http://localhost:8087/level.html?id=2059&accuracy=&speed=desc&records=best&scoreV2=desc#passesPanel"
+      }
+    },
+    {
+      "name": "Unicode姓名分数筛选",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": [
+        [
+          "민타 v2",
+          "1724.41",
+          "99.8592%",
+          "1",
+          "3113",
+          "4",
+          "4",
+          "3",
+          "1",
+          "0",
+          "2026-08-21"
+        ],
+        [
+          "민타 ",
+          "580.076",
+          "98.1809%",
+          "1",
+          "2963",
+          "60",
+          "62",
+          "20",
+          "20",
+          "3",
+          "2026-03-07"
+        ]
+      ]
+    },
+    {
+      "name": "筛选排序模式纯本地交互无额外API",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "before": 3,
+        "after": 3
+      }
+    },
+    {
+      "name": "真实复制当前记录链接成功",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": "已复制，打开链接即可恢复当前模式、筛选、排序和页码。"
+    },
+    {
+      "name": "实际Ctrl+V读回刚复制Score降序第2页链接",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": "http://localhost:8087/level.html?id=2059&scoreV2=desc&page=2#passesPanel"
+    },
+    {
+      "name": "真实复制链接新标签恢复同20行与四排序",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "targetId": "C12F93A326A59B8FDA95D557CCF23578",
+        "rows": 20
+      }
+    },
+    {
+      "name": "禁缓存真实刷新恢复Score与第2页逐行相同",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "url": "http://localhost:8087/level.html?id=2059&scoreV2=desc&page=2#passesPanel",
+        "rows": 20
+      }
+    },
+    {
+      "name": "浏览器后退恢复分数降序第2页",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": "http://localhost:8087/level.html?id=2059&scoreV2=desc&page=2#passesPanel"
+    },
+    {
+      "name": "浏览器前进恢复分数升序首页",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": "http://localhost:8087/level.html?id=2059&scoreV2=asc#passesPanel"
+    },
+    {
+      "name": "姓名a与分数升序第2页原生Enter分页",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "rows": 17,
+        "url": "http://localhost:8087/level.html?id=2059&scoreV2=asc&player=a&page=2#passesPanel"
+      }
+    },
+    {
+      "name": "模式变更回首页并保存分数条件",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": "http://localhost:8087/level.html?id=2059&scoreV2=asc&player=a&records=best#passesPanel"
+    },
+    {
+      "name": "非法新旧排序模式页码回默认且保留ref/returnTo",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": "http://localhost:8087/level.html?id=2059&ref=0700&returnTo=index.html%3Fsearch%3D1%26song%3DBIKE#passesPanel"
+    },
+    {
+      "name": "原详情返回搜索条件保留",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": "http://localhost:8087/index.html?search=1&song=BIKE"
+    },
+    {
+      "name": "显式空Score省略但旧空排序保留及越界夹第4页",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": "http://localhost:8087/level.html?id=2059&accuracy=&speed=&time=&page=4#passesPanel"
+    },
+    {
+      "name": "关闭全部排序时全量ID稳定升序",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": [
+        3683,
+        3930,
+        4426,
+        4615
+      ]
+    },
+    {
+      "name": "新增Score最佳URL越界页夹取第4页且末页1人",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "url": "http://localhost:8087/level.html?id=2059&records=best&scoreV2=asc&page=4#passesPanel",
+        "row": [
+          [
+            "tgh",
+            "4070",
+            "100.0000%",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2026-08-22"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "390px页面无横向溢出且分数控件在屏内",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "width": 390,
+        "scroll": 390,
+        "control": {
+          "x": 150,
+          "y": 265.8154296875,
+          "width": 87.33333587646484,
+          "height": 38,
+          "top": 265.8154296875,
+          "right": 237.33333587646484,
+          "bottom": 303.8154296875,
+          "left": 150
+        }
+      }
+    },
+    {
+      "name": "390px原生键盘切分数升序改变最佳记录",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": [
+        [
+          "iri1a1c",
+          "253.981",
+          "97.2691%",
+          "1.5",
+          "2942",
+          "70",
+          "33",
+          "64",
+          "16",
+          "15",
+          "2024-08-18"
+        ]
+      ]
+    },
+    {
+      "name": "390px表格自身可横滚而页面宽度不扩张",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "table": 760,
+        "wrap": 315,
+        "page": 390
+      }
+    },
+    {
+      "name": "真实拒绝剪贴板后显示选中手动Score链接",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "status": "无法自动复制，请手动复制已选中的链接。",
+        "url": "http://localhost:8087/level.html?id=2059&records=best&player=%2354&scoreV2=asc#passesPanel"
+      }
+    },
+    {
+      "name": "计算样例：缺失始终置后且数值0保留（升降序）",
+      "pass": true,
+      "scope": "synthetic calculation only; upstream unchanged",
+      "detail": {
+        "asc": [
+          3,
+          2,
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "desc": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "display": [
+          {
+            "id": 9,
+            "value": null,
+            "text": "—"
+          },
+          {
+            "id": 8,
+            "value": null,
+            "text": "—"
+          },
+          {
+            "id": 7,
+            "value": null,
+            "text": "—"
+          },
+          {
+            "id": 6,
+            "value": null,
+            "text": "—"
+          },
+          {
+            "id": 5,
+            "value": null,
+            "text": "—"
+          },
+          {
+            "id": 4,
+            "value": null,
+            "text": "—"
+          },
+          {
+            "id": 3,
+            "value": 0,
+            "text": "0"
+          },
+          {
+            "id": 2,
+            "value": 1.001,
+            "text": "1.001"
+          },
+          {
+            "id": 1,
+            "value": 1.002,
+            "text": "1.002"
+          }
+        ],
+        "idOnly": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "multi": [
+          8,
+          9,
+          7,
+          6
+        ],
+        "best": [
+          4,
+          2
+        ],
+        "missingCard": null
+      }
+    },
+    {
+      "name": "计算样例：缺失显示破折号、0显示0、相近分数不按两位舍入",
+      "pass": true,
+      "scope": "synthetic calculation only; upstream unchanged",
+      "detail": [
+        {
+          "id": 9,
+          "value": null,
+          "text": "—"
+        },
+        {
+          "id": 8,
+          "value": null,
+          "text": "—"
+        },
+        {
+          "id": 7,
+          "value": null,
+          "text": "—"
+        },
+        {
+          "id": 6,
+          "value": null,
+          "text": "—"
+        },
+        {
+          "id": 5,
+          "value": null,
+          "text": "—"
+        },
+        {
+          "id": 4,
+          "value": null,
+          "text": "—"
+        },
+        {
+          "id": 3,
+          "value": 0,
+          "text": "0"
+        },
+        {
+          "id": 2,
+          "value": 1.001,
+          "text": "1.001"
+        },
+        {
+          "id": 1,
+          "value": 1.002,
+          "text": "1.002"
+        }
+      ]
+    },
+    {
+      "name": "计算样例：同分按其余启用字段再稳定通关ID",
+      "pass": true,
+      "scope": "synthetic calculation only; upstream unchanged",
+      "detail": {
+        "idOnly": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "multi": [
+          8,
+          9,
+          7,
+          6
+        ]
+      }
+    },
+    {
+      "name": "计算样例：best复用比较器让0优于缺失且最高分卡不虚构零",
+      "pass": true,
+      "scope": "synthetic calculation only; upstream unchanged",
+      "detail": {
+        "best": [
+          4,
+          2
+        ],
+        "missingCard": null
+      }
+    },
+    {
+      "name": "所有筛选与边界计算未改变全局四卡",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+    },
+    {
+      "name": "真实公开请求未携带Cookie/Authorization且无认证接口",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": {
+        "publicRequests": 27,
+        "credentialRequests": 0
+      }
+    },
+    {
+      "name": "实际浏览器运行异常为0",
+      "pass": true,
+      "scope": "browser/public-data",
+      "detail": []
+    },
+    {
+      "name": "改动详情脚本最终语法通过",
+      "pass": true,
+      "scope": "syntax",
+      "detail": {
+        "inline": 1
+      }
+    },
+    {
+      "name": "既有真实搜索卡片进入详情并组合新增Score最佳筛选",
+      "pass": true,
+      "scope": "browser/public-data regression",
+      "detail": {
+        "url": "http://localhost:8087/level.html?id=2059&returnTo=index.html%3Fref%3D0700%26levelId%3D2059%26search%3D1%23result&scoreV2=desc&records=best&player=%2354",
+        "row": "iri1a1c\t823.538\t99.0726%\t1\t3042\t19\t45\t11\t8\t2\t2023-08-15"
+      }
+    },
+    {
+      "name": "启用分数后真实返回搜索保持原条件与结果且无参数串入",
+      "pass": true,
+      "scope": "browser/public-data regression",
+      "detail": {
+        "url": "http://localhost:8087/index.html?ref=0700&levelId=2059&search=1#result",
+        "runtimeErrors": []
+      }
+    }
+  ],
+  "passed": 47,
+  "total": 47,
+  "exceptions": [],
+  "requestCount": 27,
+  "credentialRequestCount": 0,
+  "regressionRuntimeErrors": []
+}

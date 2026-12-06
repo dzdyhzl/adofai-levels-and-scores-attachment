@@ -1,0 +1,8 @@
+{
+  "url": "https://tuforums.com/assets/LevelDetailPage.DdSlTj4r.js",
+  "status": 200,
+  "valueAndRepresentative": "Ba=(s,a)=>{var d;switch(a){case\"TIME\":return Ue(s);case\"ACC\":return((d=s.judgements)==null?void 0:d.accuracy)??s.accuracy??0;case\"SPEED\":return s.speed??0;case\"SCR\":default:return s.scoreV2??0}},$r=(s,a,d,c)=>{if(d===\"TIME\"){const u=c===\"desc\",h=Ue(s),k=Ue(a);if(k!==h)return u?k>h?a:s:k<h?a:s}else{const u=Ba(s,d),h=Ba(a,d);if(h!==u)return h>u?a:s}const r=Ue(s),t=Ue(a);return t!==r?t>r?a:s:(a.id??0)>(s.id??0)?a:s},Mr=(s,a,d)=>{const c=new Map;for(const r of s){const t=r.playerId??r.id,u=c.get(t);u?c.set(t,$r(u,r,a,d)):c.set(t,r)}return Array.from(c.values())}",
+  "scoreSort": ")return[];const l=[...n],i=m===\"on\"?Mr(l,h,f):l,g=f===\"desc\";let p=[];switch(h){case\"TIME\":p=i.sort((N,M)=>{const P=N.vidUploadTime?new Date(N.vidUploadTime):new Date(0),A=M.vidUploadTime?new Date(M.vidUploadTime):new Date(0),U=P-A;return g?U:-U});break;case\"ACC\":p=i.sort((N,M)=>{var A,U;const P=(((A=M.judgements)==null?void 0:A.accuracy)||0)-(((U=N.judgements)==null?void 0:U.accuracy)||0);return g?P:-P});break;case\"SPEED\":p=i.sort((N,M)=>{const P=(M.speed||0)-(N.speed||0);return g?P:-P});break;case\"SCR\":default:p=i.sort((N,M)=>{const P=(M.scoreV2||0)-(N.scoreV2||0);return g?P:-P});break}return p},[(On=t==null?void 0:t.level)==null?void 0:On.passes,je,de,x,h,f,m]);o.useEffect(()=>{var i;if(!(de&&x===\"on\"&&je!=null?je:(i=t==null?void 0:t.level)==null?void 0:i.passes)){F([]);return}const l=jn();F(l.map((g,p)=>(",
+  "display": "s.scoreV2.toFixed(2)",
+  "note": "Official missing values coalesce to zero; local contract explicitly separates missing from zero and preserves existing best-by-current-direction rule."
+}

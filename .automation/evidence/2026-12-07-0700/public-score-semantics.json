@@ -1,0 +1,110 @@
+{
+  "samples": [
+    {
+      "levelId": 1,
+      "url": "https://api.tuforums.com/v2/database/passes/level/1",
+      "status": 200,
+      "total": 36,
+      "missing": 0,
+      "zero": 0,
+      "oldest": [
+        {
+          "id": 2701,
+          "playerId": 4,
+          "scoreV2": 2444.13,
+          "accuracy": 0.9914185277088503,
+          "speed": 1,
+          "vidUploadTime": "2021-09-28T15:00:14.000Z"
+        },
+        {
+          "id": 2702,
+          "playerId": 3,
+          "scoreV2": 2427.89,
+          "accuracy": 0.9913000199084213,
+          "speed": 1,
+          "vidUploadTime": "2021-10-03T06:49:43.000Z"
+        },
+        {
+          "id": 2703,
+          "playerId": 5,
+          "scoreV2": 2624.15,
+          "accuracy": 0.9926105828854899,
+          "speed": 1,
+          "vidUploadTime": "2021-10-24T09:45:11.000Z"
+        }
+      ],
+      "missingOrZero": []
+    },
+    {
+      "levelId": 2,
+      "url": "https://api.tuforums.com/v2/database/passes/level/2",
+      "status": 200,
+      "total": 14,
+      "missing": 0,
+      "zero": 0,
+      "oldest": [
+        {
+          "id": 2704,
+          "playerId": 3,
+          "scoreV2": 1241.31,
+          "accuracy": 0.9769065190651905,
+          "speed": 1,
+          "vidUploadTime": "2021-10-31T10:07:35.000Z"
+        },
+        {
+          "id": 2705,
+          "playerId": 5,
+          "scoreV2": 1243.13,
+          "accuracy": 0.9811233885819521,
+          "speed": 1,
+          "vidUploadTime": "2021-11-09T08:54:20.000Z"
+        },
+        {
+          "id": 3072,
+          "playerId": 44,
+          "scoreV2": 1675.32,
+          "accuracy": 0.9842883548983364,
+          "speed": 1,
+          "vidUploadTime": "2023-04-03T13:53:57.000Z"
+        }
+      ],
+      "missingOrZero": []
+    },
+    {
+      "levelId": 5,
+      "url": "https://api.tuforums.com/v2/database/passes/level/5",
+      "status": 200,
+      "total": 311,
+      "missing": 0,
+      "zero": 0,
+      "oldest": [
+        {
+          "id": 2708,
+          "playerId": 5,
+          "scoreV2": 1712.14,
+          "accuracy": 0.9874163879598662,
+          "speed": 1,
+          "vidUploadTime": "2022-01-19T12:00:21.000Z"
+        },
+        {
+          "id": 2729,
+          "playerId": 3,
+          "scoreV2": 711.553,
+          "accuracy": 0.9625414823008849,
+          "speed": 1,
+          "vidUploadTime": "2022-04-21T10:00:34.000Z"
+        },
+        {
+          "id": 2818,
+          "playerId": 41,
+          "scoreV2": 565.524,
+          "accuracy": 0.9549146475770925,
+          "speed": 1,
+          "vidUploadTime": "2022-10-05T11:59:04.000Z"
+        }
+      ],
+      "missingOrZero": []
+    }
+  ],
+  "scope": "Public small sample; no claim that missing scores cannot exist globally"
+}

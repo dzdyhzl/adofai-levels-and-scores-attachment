@@ -1,0 +1,114 @@
+{
+  "closedAt": "2026-12-06T23:17:01.536Z",
+  "browserPid": 57600,
+  "profile": "C:/Users/18595/AppData/Local/Temp/tuf-20261207-0700-profile",
+  "debugPort": 9387,
+  "browserClose": {},
+  "remainingManagedContextsBeforeClose": [],
+  "targetIdsBeforeClose": [
+    {
+      "targetId": "8855315B06133FE8104AFFC5792A9AE5",
+      "url": "http://localhost:8087/index.html?ref=0700&levelId=2059&search=1#result"
+    }
+  ],
+  "ownedChromePids": [
+    57600,
+    42972,
+    31564,
+    5160,
+    52956,
+    9544,
+    53668,
+    52872,
+    21032
+  ],
+  "server": {
+    "jobId": "pwsh-d19fb0175c654f0a",
+    "pid": 40464,
+    "port": 8087,
+    "collectedStatus": "killed"
+  },
+  "notes": "Browser.close targets only this new Temp profile. Native context and any remaining owned tabs close with the owned browser process.",
+  "finalProcessCheck": {
+    "remainingOwnedPids": [],
+    "remainingProfileProcesses": [],
+    "listeners": []
+  },
+  "connectionChecks": [
+    {
+      "port": 9387,
+      "result": "ECONNREFUSED"
+    },
+    {
+      "port": 8087,
+      "result": "ECONNREFUSED"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "pwsh-d19fb0175c654f0a",
+      "kind": "pwsh",
+      "label": "python -m http.server 8087 --bind 127.0.0.1",
+      "status": "killed",
+      "detail": "killed before exit; ScoreV2最终验收及相关回归已通过，关闭本轮自建静态服务。",
+      "startedAt": 1796598158312,
+      "finishedAt": 1796599021587
+    },
+    {
+      "id": "pwsh-4161aebce43a485c",
+      "kind": "pwsh",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0700-verify.mjs",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796598562017,
+      "finishedAt": 1796598569505
+    },
+    {
+      "id": "pwsh-2a5fbdab15784f5e",
+      "kind": "pwsh",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0700-verify.mjs",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796598780117,
+      "finishedAt": 1796598802170
+    },
+    {
+      "id": "pwsh-737793348ff8436c",
+      "kind": "pwsh",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0700-verify.mjs",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796598836014,
+      "finishedAt": 1796598836379
+    },
+    {
+      "id": "pwsh-83697a32cd7b4c5d",
+      "kind": "pwsh",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0700-verify.mjs",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796598879159,
+      "finishedAt": 1796598901544
+    },
+    {
+      "id": "pwsh-b10acd17fcfd41b5",
+      "kind": "pwsh",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0700-regression.mjs",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796598960463,
+      "finishedAt": 1796598960782
+    },
+    {
+      "id": "pwsh-f070ebcb1bb1462d",
+      "kind": "pwsh",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0700-regression.mjs",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796598985376,
+      "finishedAt": 1796598990234
+    }
+  ],
+  "terminals": [],
+  "verifiedAt": "2026-12-06T23:17:23.167Z"
+}
