@@ -1,0 +1,146 @@
+{
+  "at": "2026-12-07T05:39:55.573Z",
+  "jobs": [
+    {
+      "id": "pwsh-d4a1f1575d37495e",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    },
+    {
+      "id": "pwsh-19d76879c5a74c49",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "collected": true,
+      "outputLength": 3094,
+      "output": "Score=100&sortField=ppScore&sortOrder=asc&page=2&ref=clipboard HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:29:34] \"GET /assets/common.css HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:29:34] \"GET /assets/ranking.css HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:29:34] \"GET /assets/common.js HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:29:58] \"GET /ranking.html?country=CN HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:29:58] \"GET /assets/common.css HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:29:58] \"GET /assets/ranking.css HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:29:58] \"GET /assets/common.js HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:30:06] \"GET /ranking.html?country=CN HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:30:06] \"GET /assets/common.css HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:30:06] \"GET /assets/common.js HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:30:06] \"GET /assets/ranking.css HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:32:29] \"GET /level.html?id=2059&minScoreV2=250&maxScoreV2=300&player=%2354&records=best&scoreV2=desc HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:32:29] \"GET /assets/level.css HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:33:27] \"GET /ranking.html?country=CN&page=2 HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:33:27] \"GET /assets/common.css HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:33:27] \"GET /assets/ranking.css HTTP/1.1\" 200 -\r\n127.0.0.1 - - [07/Dec/2026 13:33:27] \"GET /assets/common.js HTTP/1.1\" 200 -\r\n"
+    },
+    {
+      "id": "pwsh-985f40c1525849c8",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    },
+    {
+      "id": "pwsh-e17cc920540e4d77",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    },
+    {
+      "id": "pwsh-9480eb738a484ed9",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    },
+    {
+      "id": "pwsh-a9a0087dc11d4321",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    },
+    {
+      "id": "pwsh-73c13ada92fb4709",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    },
+    {
+      "id": "pwsh-8405f91db3964604",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    },
+    {
+      "id": "pwsh-9ba7070cd1e84ae2",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    },
+    {
+      "id": "pwsh-214ada92a69641cc",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    },
+    {
+      "id": "pwsh-5ea0de8f42b045be",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    },
+    {
+      "id": "pwsh-2cac7ba1f41248a7",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    },
+    {
+      "id": "pwsh-edbfaae1f8fa499e",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    },
+    {
+      "id": "pwsh-f62db79436ea4363",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    },
+    {
+      "id": "pwsh-59a5f76a21b94237",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    },
+    {
+      "id": "pwsh-dbd9e081fdab40b4",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "collected": true,
+      "outputLength": 0,
+      "output": ""
+    }
+  ],
+  "unknown": [
+    {
+      "id": "pwsh-aaaf971d0344475c",
+      "error": "unknown job pwsh-aaaf971d0344475c",
+      "attemptsAfterResume": 1
+    },
+    {
+      "id": "pwsh-7b702a1ef53c480c",
+      "error": "unknown job pwsh-7b702a1ef53c480c",
+      "attemptsAfterResume": 1
+    }
+  ],
+  "historical1000": "unknown job pwsh-a1ee8c516a3c4e7b (historical, not retried this run); limited process matching does not prove all unidentified tasks exited"
+}

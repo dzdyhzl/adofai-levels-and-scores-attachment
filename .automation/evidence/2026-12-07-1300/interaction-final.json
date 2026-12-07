@@ -1,0 +1,95 @@
+{
+  "at": "2026-12-07T05:29:42.347Z",
+  "passed": 9,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "真实denied点击手动全选CtrlC和新页CtrlV",
+      "passed": true,
+      "details": {
+        "browserContextId": "9756E2D384FBC3D48126F10D888B66CB",
+        "origin": "http://localhost:8137",
+        "permission": "denied",
+        "url": "http://localhost:8137/ranking.html?country=CN&player=a&minPpScore=100&sortField=ppScore&sortOrder=asc&page=2&ref=clipboard#boardPanel",
+        "active": "boardShareUrl",
+        "start": 0,
+        "end": 133,
+        "status": "无法自动复制，请手动复制已选中的链接。",
+        "pasted": "http://localhost:8137/ranking.html?country=CN&player=a&minPpScore=100&sortField=ppScore&sortOrder=asc&page=2&ref=clipboard#boardPanel"
+      }
+    },
+    {
+      "name": "手动复制URL新文档恢复",
+      "passed": true,
+      "details": {
+        "url": "http://localhost:8137/ranking.html?country=CN&player=a&minPpScore=100&sortField=ppScore&sortOrder=asc&page=2&ref=clipboard#boardPanel"
+      }
+    },
+    {
+      "name": "真实granted异步剪贴板成功及新页粘贴",
+      "passed": true,
+      "details": {
+        "permission": "granted",
+        "pasted": "http://localhost:8137/ranking.html?country=CN&player=a&minPpScore=100&sortField=ppScore&sortOrder=asc&page=2&ref=clipboard#boardPanel"
+      }
+    },
+    {
+      "name": "禁缓存新timeOrigin刷新恢复",
+      "passed": true,
+      "details": {
+        "before": 1796621364907.5,
+        "after": 1796621374039,
+        "country": "CN"
+      }
+    },
+    {
+      "name": "390px原生地区键盘改变并回首页",
+      "passed": true,
+      "details": {
+        "country": "AF",
+        "page": 1,
+        "url": "http://localhost:8137/ranking.html?country=AF"
+      }
+    },
+    {
+      "name": "姓名清除保留地区",
+      "passed": true,
+      "details": {
+        "country": "AF"
+      }
+    },
+    {
+      "name": "地区姓名历史后退前进",
+      "passed": true,
+      "details": {
+        "country": "AF"
+      }
+    },
+    {
+      "name": "390px无整页横溢出及真实表内横滚",
+      "passed": true,
+      "details": {
+        "viewport": 390,
+        "doc": 380,
+        "table": [
+          {
+            "cls": "tableWrap",
+            "w": 294,
+            "sw": 821
+          }
+        ]
+      }
+    },
+    {
+      "name": "地区范围保留时连续姓名输入合并一步历史",
+      "passed": true,
+      "details": {
+        "before": 7,
+        "after": 8,
+        "text": "ab",
+        "country": "CN",
+        "minPpScore": 10
+      }
+    }
+  ]
+}

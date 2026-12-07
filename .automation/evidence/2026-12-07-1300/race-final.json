@@ -1,0 +1,263 @@
+{
+  "at": "2026-12-07T05:30:44.968Z",
+  "passed": 4,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "加载期间真实历史后退到KR后完整加载恢复最新地区",
+      "passed": true,
+      "before": {
+        "allNull": true,
+        "hidden": true,
+        "cache": null,
+        "status": "加载中…"
+      },
+      "after": {
+        "count": 3882,
+        "country": "KR",
+        "url": "http://localhost:8137/ranking.html?country=KR",
+        "options": 81,
+        "cacheCount": 3882
+      }
+    },
+    {
+      "name": "真实首批已成功后中途请求失败不发布或缓存部分榜",
+      "passed": true,
+      "before": {
+        "allNull": true,
+        "hidden": true,
+        "cache": null,
+        "status": "加载中…"
+      },
+      "after": {
+        "allNull": true,
+        "hidden": true,
+        "cache": null,
+        "status": "加载失败：Failed to fetch。线上部署请确认 functions/ 代理已生效，本地请通过 HTTP 服务器打开。",
+        "url": "http://localhost:8137/ranking.html?country=KR"
+      }
+    },
+    {
+      "name": "真实granted旧剪贴板回调不覆盖新地区视图",
+      "passed": true,
+      "permission": "granted",
+      "breakpointLine": 560,
+      "result": {
+        "country": "KR",
+        "url": "http://localhost:8137/ranking.html?country=KR",
+        "status": "",
+        "manualHidden": true
+      }
+    },
+    {
+      "name": "真实denied旧剪贴板回调不覆盖新地区视图",
+      "passed": true,
+      "permission": "denied",
+      "breakpointLine": 564,
+      "result": {
+        "country": "KR",
+        "url": "http://localhost:8137/ranking.html?country=KR",
+        "status": "",
+        "manualHidden": true
+      }
+    }
+  ],
+  "requests": [
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=0"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=100"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=200"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=300"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=400"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=500"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=600"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=700"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=800"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=900"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1000"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1100"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1200"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1300"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1400"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1500"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1600"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1700"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1800"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1900"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2000"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2100"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2200"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2300"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2400"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2500"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2600"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2700"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2800"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2900"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3000"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3100"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3200"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3300"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3400"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3500"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3600"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3700"
+    },
+    {
+      "phase": "success",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3800"
+    },
+    {
+      "phase": "failure",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=0"
+    },
+    {
+      "phase": "failure",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=100"
+    },
+    {
+      "phase": "failure",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=200"
+    },
+    {
+      "phase": "failure",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=300"
+    },
+    {
+      "phase": "failure",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=400"
+    },
+    {
+      "phase": "failure",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=500"
+    },
+    {
+      "phase": "failure",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=600"
+    },
+    {
+      "phase": "failure",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=700"
+    },
+    {
+      "phase": "failure",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=800"
+    },
+    {
+      "phase": "failure",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=100"
+    }
+  ]
+}

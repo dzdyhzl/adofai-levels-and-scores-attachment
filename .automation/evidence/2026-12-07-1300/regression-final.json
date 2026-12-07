@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-07T05:32:26.981Z",
+  "checks": [
+    {
+      "name": "相邻详情真实ScoreV2区间best/all与#ID规则",
+      "passed": true,
+      "best": {
+        "count": 77,
+        "rows": 0,
+        "empty": false,
+        "mode": "best"
+      },
+      "all": {
+        "cells": [
+          [
+            "iri1a1c",
+            "253.981",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ]
+        ],
+        "mode": "all",
+        "url": "http://localhost:8137/level.html?id=2059&minScoreV2=250&maxScoreV2=300&player=%2354&scoreV2=desc#passesPanel"
+      }
+    },
+    {
+      "name": "旧详情分享真实许可回执及范围URL",
+      "passed": true,
+      "url": "http://localhost:8137/level.html?id=2059&minScoreV2=250&maxScoreV2=300&player=%2354&scoreV2=desc#passesPanel"
+    }
+  ],
+  "passed": 2,
+  "failed": 0
+}

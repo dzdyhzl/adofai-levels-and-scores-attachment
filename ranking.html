@@ -35,6 +35,11 @@
     <section class="panel" id="boardPanel" hidden>
       <h2 class="panelTitle">排行榜</h2>
       <div class="toolbar">
+        <label>国家 / 地区
+          <select id="countryFilter" aria-describedby="countryHint">
+            <option value="">全部国家 / 地区</option>
+          </select>
+        </label>
         <label>排序字段
           <select id="sortField"></select>
         </label>
@@ -47,6 +52,7 @@
         </label>
         <span id="boardMeta"></span>
       </div>
+      <p id="countryHint" class="rangeHint">地区来自完整榜单的公开资料；XX、空值及非双字母值归入“未设置 / 未知”，不代表实际所在地。</p>
       <div class="rangeBlock">
         <div class="rangeGrid">
           <div class="rangeRow">
@@ -82,7 +88,7 @@
           <input id="playerSearch" type="search" placeholder="玩家名或 #玩家ID" autocomplete="off" aria-describedby="playerSearchHint">
           <button id="clearPlayerSearch" type="button" disabled>清除姓名</button>
         </div>
-        <p id="playerSearchHint" class="rangeHint">搜索覆盖完整榜单，并与分数范围同时生效。榜内位置按当前排序和分数范围计算，姓名搜索保留原位置；启用排序时同分按玩家 ID 升序。本页数据范围与官网默认官方排位口径不同。</p>
+        <p id="playerSearchHint" class="rangeHint">搜索覆盖完整榜单，并与地区、分数范围同时生效。榜内位置按当前排序和分数范围计算，地区与姓名搜索保留原位置；启用排序时同分按玩家 ID 升序。本页数据范围与官网默认官方排位口径不同。</p>
         <p id="playerSearchStatus" role="status" aria-live="polite"></p>
       </form>
       <div class="boardShare">
@@ -93,14 +99,14 @@
           <input id="boardShareUrl" type="text" readonly>
         </div>
       </div>
-      <p class="rangeHint">链接保存当前姓名、范围、排序和页码；榜单为实时视图，数据及榜内位置可能变化。</p>
+      <p class="rangeHint">链接保存当前地区、姓名、范围、排序和页码；榜单为实时视图，数据及榜内位置可能变化。</p>
       <div class="tableWrap">
         <table>
           <thead>
             <tr>
               <th>榜内位置</th>
               <th>玩家</th>
-              <th>国家</th>
+              <th>国家 / 地区</th>
               <th>排位分数</th>
               <th>PP 分</th>
               <th>平均 XAcc</th>
@@ -147,6 +153,8 @@
     const boardMeta = document.getElementById("boardMeta");
     const sortField = document.getElementById("sortField");
     const sortOrder = document.getElementById("sortOrder");
+    const countryFilter = document.getElementById("countryFilter");
+    const regionNames = new Intl.DisplayNames(["zh-CN"], { type: "region" });
     const playerSearch = document.getElementById("playerSearch");
     const clearPlayerSearch = document.getElementById("clearPlayerSearch");
     const playerSearchStatus = document.getElementById("playerSearchStatus");
@@ -186,7 +194,7 @@
     }
     sortField.value = "rankedScore";
 
-    const boardInputs = { player: playerSearch, sortField, sortOrder };
+    const boardInputs = { player: playerSearch, country: countryFilter, sortField, sortOrder };
     for (const filter of RANGE_FILTERS) {
       for (const input of [filter.minInput, filter.maxInput]) boardInputs[input.id] = input;
     }
@@ -212,6 +220,7 @@
       const params = new URLSearchParams(location.search);
       for (const [key, input] of Object.entries(boardInputs)) {
         let value = params.get(key) ?? boardDefaults.get(input);
+        if (input === countryFilter) value = value.trim().toLowerCase() === "unknown" ? "unknown" : value.trim().toUpperCase();
         if (input.tagName === "SELECT" && ![...input.options].some((option) => option.value === value)) value = boardDefaults.get(input);
         if (input.type === "number") value = value.trim() && Number.isFinite(Number(value)) ? String(Number(value)) : "";
         input.value = value;
@@ -220,6 +229,15 @@
       page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
       renderPage("replaceState");
       if (!boardPanel.hidden && location.hash === "#boardPanel") boardPanel.scrollIntoView({ block: "start" });
+    }
+
+    function playerCountry(player) {
+      const code = String(player.country ?? "").trim().toUpperCase();
+      return /^[A-Z]{2}$/.test(code) && code !== "XX" ? code : "unknown";
+    }
+
+    function countryLabel(code) {
+      return code === "unknown" ? "未设置 / 未知" : `${regionNames.of(code)}（${code}）`;
     }
 
     function createPlayerBox(player) {
@@ -313,11 +331,12 @@
       const query = playerSearch.value.trim().toLowerCase();
       const playerId = /^#\d+$/.test(query) ? Number(query.slice(1)) : null;
       const list = board.map((player, index) => ({ player, position: index + 1 })).filter(({ player }) =>
-        playerId == null ? String(player.name ?? "").toLowerCase().includes(query) : Number(player.id) === playerId
+        (!countryFilter.value || playerCountry(player) === countryFilter.value) &&
+        (playerId == null ? String(player.name ?? "").toLowerCase().includes(query) : Number(player.id) === playerId)
       );
       clearPlayerSearch.disabled = playerSearch.value.length === 0;
-      playerSearchStatus.textContent = query
-        ? `姓名 / ID 匹配 ${list.length.toLocaleString("zh-CN")} 人（当前分数范围 ${board.length.toLocaleString("zh-CN")} 人）`
+      playerSearchStatus.textContent = query || countryFilter.value
+        ? `地区 / 姓名 / ID 匹配 ${list.length.toLocaleString("zh-CN")} 人（当前分数范围 ${board.length.toLocaleString("zh-CN")} 人）`
         : "";
       const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
       page = Math.min(Math.max(1, page), pages);
@@ -344,10 +363,13 @@
         playerCell.append(createPlayerBox(player));
         row.classList.add("rowIn");
         row.style.animationDelay = `${index * 12}ms`;
+        const country = playerCountry(player);
         row.append(
           rankCell,
           playerCell,
-          makeCell(toText(player.country) || "—", true),
+          makeCell(country === "unknown"
+            ? `未设置 / 未知（${toText(player.country) || "空值"}）`
+            : countryLabel(country), true),
           makeCell(formatScore(player.rankedScore), true),
           makeCell(formatScore(player.ppScore), true),
           makeCell(formatPercent(player.averageXacc), true),
@@ -359,7 +381,7 @@
 
       if (!list.length) {
         const row = document.createElement("tr");
-        const cell = makeCell(query ? "当前分数范围内没有匹配的玩家，请修改姓名 / ID 或分数范围。" : "当前分数范围内没有玩家。");
+        const cell = makeCell("当前条件下没有玩家，请修改地区、姓名 / ID 或分数范围。");
         cell.colSpan = 8;
         cell.className = "emptyPlayers";
         row.append(cell);
@@ -480,6 +502,12 @@
           }
           allPlayers = list;
           writeLeaderboardCache(list);
+        }
+        for (const code of [...new Set(allPlayers.map(playerCountry))].sort()) {
+          const option = document.createElement("option");
+          option.value = code;
+          option.textContent = countryLabel(code);
+          countryFilter.append(option);
         }
         restoreBoardView();
         statusPanel.hidden = true;

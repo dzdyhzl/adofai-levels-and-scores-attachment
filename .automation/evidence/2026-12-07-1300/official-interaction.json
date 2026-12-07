@@ -1,0 +1,127 @@
+{
+  "at": "2026-12-07T05:30:58.224Z",
+  "browserContextId": "9756E2D384FBC3D48126F10D888B66CB",
+  "steps": [
+    "mouse Filter Settings",
+    "mouse Country or Region",
+    "keyboard China",
+    "mouse China"
+  ],
+  "hasUnknown": true,
+  "page": {
+    "url": "https://tuforums.com/leaderboard",
+    "text": "Levels\nRankings\nCreators\nTools\nHelp\nSubmit\nSign in\nSee the past\nWhere am I?\nFilter Settings\n\nCountry or Region\n\nChina\n▼\n×\n\nAdd Stat Filters\n\nSelect stat to filter...\nAdd Filter\n1054 Total Results\n#5\n\nPLAYER | ID: 325\n\njate\n\n@jate_valery\n#1\n\nRANKED SCORE\n\n279,118.85\n\nTOTAL SCORE\n\n1,257,701.47\n\nAVERAGE X-ACC\n\n99.80%\n#10\n\nPLAYER | ID: 42\n\nC-jun\n\n@ckun\n#2\n\nRANKED SCORE\n\n202,925.86\n\nTOTAL SCORE\n\n530,486.98\n\nAVERAGE X-ACC\n\n99.73%",
+    "selected": "China\n▼"
+  },
+  "requests": [
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide&filters=%7B%22country%22%3A%22CN%22%7D",
+      "method": "GET",
+      "headerNames": [
+        "sec-ch-ua-platform",
+        "Cache-Control",
+        "Referer",
+        "Pragma",
+        "sec-ch-ua",
+        "sec-ch-ua-mobile",
+        "baggage",
+        "sentry-trace",
+        "Expires",
+        "User-Agent",
+        "Accept"
+      ]
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide&filters=%7B%22country%22%3A%22CN%22%7D",
+      "method": "OPTIONS",
+      "headerNames": [
+        "Accept",
+        "Access-Control-Request-Headers",
+        "Access-Control-Request-Method",
+        "Origin",
+        "Sec-Fetch-Mode",
+        "User-Agent"
+      ]
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=0&country=CN&flagField=isBanned&flagMode=hide",
+      "method": "GET",
+      "headerNames": [
+        "sentry-trace",
+        "sec-ch-ua-platform",
+        "Referer",
+        "User-Agent",
+        "sec-ch-ua",
+        "sec-ch-ua-mobile",
+        "baggage"
+      ]
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=0&country=CN&flagField=isBanned&flagMode=hide",
+      "method": "OPTIONS",
+      "headerNames": [
+        "Accept",
+        "Access-Control-Request-Headers",
+        "Access-Control-Request-Method",
+        "Origin",
+        "Sec-Fetch-Mode",
+        "User-Agent"
+      ]
+    }
+  ],
+  "api": {
+    "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=0&flagField=isBanned&flagMode=hide&filters=%7B%22country%22%3A%22CN%22%7D",
+    "status": 200,
+    "count": 1054,
+    "credentials": "omit",
+    "first": [
+      {
+        "id": 325,
+        "country": "CN",
+        "rank": 5
+      },
+      {
+        "id": 42,
+        "country": "CN",
+        "rank": 10
+      },
+      {
+        "id": 3136,
+        "country": "CN",
+        "rank": 13
+      }
+    ]
+  },
+  "security": "No login/Where am I?/Connect/OAuth/SSO; no credentials or session response read. Official automatic session and avatars distinct from explicit omit fetch.",
+  "ignoredQueryExperiment": {
+    "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=0&country=CN&flagField=isBanned&flagMode=hide",
+    "status": 200,
+    "credentials": "omit",
+    "count": 3843,
+    "first": [
+      {
+        "id": 25,
+        "name": "Jipper",
+        "country": "KR",
+        "rank": 1,
+        "rankedScore": 475719.3138346354
+      },
+      {
+        "id": 69,
+        "name": "Kekman301",
+        "country": "DE",
+        "rank": 2,
+        "rankedScore": 325156.41600076744
+      },
+      {
+        "id": 497,
+        "name": "느슨냥",
+        "country": "KR",
+        "rank": 3,
+        "rankedScore": 322091.874239351
+      }
+    ],
+    "note": "country=CN top-level ignored: returned3843 incl KR; correct official country parameter is filters JSON. This is research, not product code."
+  },
+  "optionsCountNote": "412 leaf texts observed, not unique countries; hasUnknown is observed text only."
+}

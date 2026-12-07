@@ -1,0 +1,58 @@
+{
+  "capturedAt": "2026-12-07T02:53:14.954Z",
+  "checks": [
+    {
+      "name": "region and pagination back forward restore rows",
+      "passed": true
+    },
+    {
+      "name": "continuous native player input merges into one history step",
+      "passed": true
+    },
+    {
+      "name": "real granted clipboard copy paste new tab restores every cell",
+      "passed": true,
+      "detail": {
+        "permission": "granted",
+        "pasted": "http://127.0.0.1:8117/ranking.html?country=CN&player=a&minRankedScore=1000&sortField=ppScore&sortOrder=asc&page=2&ref=clipboard#boardPanel",
+        "rowCount": 50,
+        "targetId": "7E2C97FEB36AB0ED9FE84D291333714D"
+      }
+    },
+    {
+      "name": "real denied clipboard presents focused fully selected region link",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'granted'\n- 'denied'\n"
+    },
+    {
+      "name": "390px native country keyboard and internal table horizontal scroll",
+      "passed": true,
+      "detail": {
+        "width": 390,
+        "pageWidth": 380,
+        "tableClient": 305,
+        "tableWidth": 820,
+        "before": 0,
+        "after": 200,
+        "country": "AF"
+      }
+    }
+  ],
+  "evidence": {
+    "granted": {
+      "permission": "granted",
+      "pasted": "http://127.0.0.1:8117/ranking.html?country=CN&player=a&minRankedScore=1000&sortField=ppScore&sortOrder=asc&page=2&ref=clipboard#boardPanel",
+      "rowCount": 50,
+      "targetId": "7E2C97FEB36AB0ED9FE84D291333714D"
+    },
+    "mobile": {
+      "width": 390,
+      "pageWidth": 380,
+      "tableClient": 305,
+      "tableWidth": 820,
+      "before": 0,
+      "after": 200,
+      "country": "AF"
+    }
+  }
+}
