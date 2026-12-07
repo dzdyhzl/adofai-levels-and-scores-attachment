@@ -25,6 +25,27 @@
 
 - 每轮主动评估新功能、现有功能扩展及有实际使用价值的 UI 优化，至少交付一项可验收的新功能或新增交互能力。开始前明确场景、历史差异和验收条件；结束后记录用户可见结果与验收证据，维护已交付能力和去重排序的功能/UI 待办，避免原地转圈。仅探索、文档、代码整理、旧问题修复或纯装饰调整不能单独计为新增功能成果；确有阻碍则如实标记受阻。
 
+## 2026-12-08 02:00 轮次（success，排名 Universal 通过数区间集成交付）
+
+- worker tuf-20261208-0200，02:05启动，固定 provider=xingchi/model=gpt-6.1-sol/reasoning_effort=max/cwd=G:/adofai/code/level and score attachment；独立完成，无委派/goal/调度。每写/资源/stage/commit/push核enabled/self/current/stop/main/真实origin/live；STATE始终由lead维护，本人未写。起点main/HEAD/live为40df6ba3d1eff3568efa369c16268a9fe1f43951，tracking0/0，staged空；17接续hash全匹配后才集成01未交付实现，没有旧worker恢复。
+- NEW：练习者可筛Universal累计通过数10–50，再与scope、国家/地区、姓名/#ID和其他六组范围AND，保持原排序/榜内位置/分页及URL/历史/分享/清除。main此前只有Universal排序和totalPasses区间；01未提交，这项能力由02首次集成交付。真实公开字段为universalPassCount；原候选totalPassesUniversal及“全谱系完成度”表述已纠正。它与totalPasses分别筛选，不推独立谱面数、近期活跃或全谱系完成度，文档纠正本身不算NEW。
+- 契约：[02场景](evidence/2026-12-08-0200/scenario.md)先于任何02补改，引用[01编码前契约](evidence/2026-12-08-0100/scenario.md)。闭区间、单边可空、双空旧默认、0/有限小数/负阈值、缺失/空/非有限排除、矛盾为空、非法URL回空，scope→范围→唯一排序→position→地区/姓名→50人分页均复用原管线。完整审阅确认实现充分，无须再改产品字节，不为凑代码添加防御。
+- 继承验收逐布尔复核：[core](evidence/2026-12-08-0100/core.json)23场景24行为、[UI](evidence/2026-12-08-0100/ui.json)9场景11行为、[构造](evidence/2026-12-08-0100/boundary.json)4场景4行为，共36去重场景/39行为全true，另2运行诊断true、3公开比较true。skipped均空。本轮新浏览器行为/运行诊断/公开GET/构造浏览器场景均0；继承和静态审核不重算本轮39。详见[验收边界](evidence/2026-12-08-0200/verification.md)。
+- 继承UI包括两界原生输入、5页全部209独立ID及位置、旧URL50行全部cells、清姓名、分享新文档/真实刷新、400ms历史合并、14边界一次清除、390×844桌面Chrome Tab/Enter/focus、清除700ms后无晚回写。core是受控Page.navigate URL，历史是Page.navigateToHistoryEntry；窄屏不称手机OS。fixture为内存11 literalvalues/缺失边界，finally恢复真实3881行，不冒充上游样本。
+- [公开比较](evidence/2026-12-08-0100/public-comparison.json)10–50完整3页209 ID与独立Python Decimal全量快照一致；0–0仅count3193及首100 raw零，不是3193全ID；160–160完整端点集合。快照3881唯一玩家/3193零/0–160整数无缺失/3829人与totalPasses不同；Jipper为160/253，Kekman301为95/144。01新空Chrome profile/独立context的[官网原生记录](evidence/2026-12-08-0100/official-universal.json)确认filters.universalPassCount=[10,50]和min0/max160/step1；主动GET credentials:omit，自动官网默认请求另列，不称全无Cookie。本轮无新网站交互，未读旧profile/Cookie/token/credentials/认证响应，未进入登录/Connect/OAuth/SSO。
+- 实际最终检查：[final-review](evidence/2026-12-08-0200/final-review.json)33项通过；1段19081字符非空内联和assets/common.js实际vm.Script编译、43静态ID唯一、七组14控件说明引用、完整产品diff与git diff/staged --check通过。移除8新增行后原bytes SHA ad2903623a4a8cd5c686f2ef1bcbcf900ae9d44e854ae97c476e52219e9bdbae，与01 before.bin全等且规范LF后与main一致；UTF8 BOM与原混合分区保留，158CRLF/477LF→165CRLF/478LF；README无BOM/136CRLF，其余bytes保留。产品ranking +8/-0、README +2/-2，未新增函数/filter/sort/pager/cache/state/listener/依赖/无据兼容分支；无确认死代码可额外删，不删单清姓名等有用能力凑数。
+- 实际精简：[core/UI回执](evidence/2026-12-08-0200/compaction.json)254208→65754和60115→52720 bytes，减少195849 bytes；33组rows为原序完整[id,position]，原对象/cells摘要和完整独立预期/计数来源保留。原文件留本轮Temp original-core.json/original-ui.json，hash与接续manifest全等。[持久化/保护审核](evidence/2026-12-08-0200/precommit-audit.json)28项实际通过，读回全部非rows数据/断言/诊断/元数据相等，45保护成员均在且哈希不变，17.mnemon只元数据/hash，未读正文/写/stage。
+- 临时驱动失败有限修正：新review首次node --check括号SyntaxError、一次外层Octal escape、证据checker首次坏转义/控制字节均在执行前拦截，修正后node --check和实际审核exit0；另stage调用外层反引号parse失败无nested命令、Temp回执长行read前缀JSON.parse失败未执行commit，改从已核基线构造白名单后成功。失败/重跑不计行为；不向产品加防御。01运行时failed无栈根因unknown，不能冒认review语法错误是运行时根因。
+- 本人资源：marker=tuf-20261208-0200-review-6c31，无browser/server/background job/terminal/端口/委派/调度。所有实际pwsh均前台结果已收，部分短驱动登记PID/parent/creation：42988/51608/2026-12-07T18:15:35.7972938Z，50808/40748/2026-12-07T18:18:45.9056627Z；Node51684、10656仅uptime近似，短驱动早期精确creation和完整children不全，明确unknown，不据PID重杀。feature stage3792 parent51680、commit38756 parent37580、push53476 parent6212身份和真实输出见回执。Temp/profile保留；八旧unknown完全未访问/retry，不把本scope空说成全历史退出，Harness52216/未知SearchFilterHost不动。
+- 功能提交完整SHA cbca0559f787ed46817fea36ddd13f3eff630a7a，23明确paths定向add，commit exit0、push exit0；真实stderr为40df6ba..cbca055 main -> main，live完整SHA一致、tracking0/0、staged/trackedDirty空。见[完整真实回执](evidence/2026-12-08-0200/feature-push-receipt.json)。本交接/首次回执另作docs提交，最后docs SHA/最终回执放Temp及closing避免自引用循环。push不等于Pages部署。
+- 未测：本轮新native/公开GET、系统clipboard readText/粘贴/真实拒绝guard、手机OS picker和Pages部署。SDK无cognition_scan/update_entries/remove_entries/verify，不造接口、不为对齐触碰受保护.mnemon。最终docs后再核保护集合，外部新增/STATE lead变化按真实来源保留，不固定总数或归给本人。
+
+## 2026-12-08 01:00 轮次（stopped；lead结算blocked，未提交能力由02接续）
+
+- worker tuf-20261208-0100已有真实stopped安全closing；不是仅凭inactive判断完成。运行时failed无栈，根因unknown。Universal真实字段研究、8行产品实现和必要39行为/2诊断/3公开比较已存在，但最后Temp review.mjs在执行前SyntaxError且提取regex有空风险，HANDOFF未更新、commit/push未做，故01不能倒记success；02作为fresh worker核17hash后完成交付。
+- 原Chrome2820/9557在关闭guard前已不在，causeunknown、子进程全集缺；原server52004/8257经专属shutdown HTTP200/exit0正常退出。02未重启/关闭这些旧资源，未动Harness52216。Temp/profile留存。
+- 八unknown handles完全不访问、不retry、不绕scope：pwsh-aaaf971d0344475c、pwsh-7b702a1ef53c480c、pwsh-a1ee8c516a3c4e7b、pwsh-4e9f5d78076b41ad、pwsh-fe100beb727f4fc6、pwsh-f469eb14346a4f44、pwsh-fc6de5fbecbb4285、pwsh-0c16882202e340d2。后两先前exit0输出已收的历史事实保留，当前handle unknown不抹旧回执，也不再查询。
+
 ## 2026-12-08 00:00 轮次（success，公开谱面多标签 AND/OR）
 
 - worker tuf-20261208-0000，实际 00:28 启动；provider=xingchi/model=gpt-6.1-sol/reasoning_effort=max/cwd 固定，独立完成，无委派/新goal/调度。00点此前只预检，并无重复运行 worker。起点 main/HEAD/live origin=e8b63fc548f8a3bbea7b24dacdccacf1f73eeb45；写/资源/stage/commit/push 前核 enabled/self/currentRun/stop/main/真实 remote/live，无外部提交。STATE 完全由 lead 维护，本人未写。
@@ -295,10 +316,11 @@
 
 - 2026-12-08 00:00：公开谱面多标签 AND/OR，与原查询/数值难度/排序分页及重复tagId URL组合，默认AND/旧URL/非法值/目录失败明确停止。功能96249b113e069db0bffbc7e79301c99055beba92已交付；本轮15场景22实际断言，2独立公开集合及1官网真实ANY/ALL前后另列；23点未提交实现由本轮完成集成交付，多标签组合移出候选。
 
+- 2026-12-08 02:00：排名Universal通过数闭区间 minUniversalPassCount/maxUniversalPassCount，与六组旧范围、scope/country/name/#ID及原排序位置/分页/URL/历史/分享/清除组合；继承36场景39行为+2诊断+3公开逐项核实，本轮33最终静态/格式检查及28证据持久化/保护检查通过。功能cbca0559f787ed46817fea36ddd13f3eff630a7a已在origin/main；01未提交NEW由02完成集成交付，移出候选。只按公开universalPassCount累计统计解释，不推独立谱面数/活跃/完成度。
+
 ## 后续功能/UI 待办（按用户价值排序，待核实候选）
 
-1. 排名 Universal 通过数区间：面向分段寻找全谱系完成度玩家；先公开核实 totalPassesUniversal 的字段/缺失/0值/范围，与已交付 totalPasses 明确区分，再定义可验收场景。
-2. 多标签可见摘要与单项移除：多选长目录时让练习者看清当前选择并一次移除指定项，保留AND/OR和剩余条件；须有真实操作减少与键盘/窄屏验收，不能只做装饰或重交付组合。
-3. 标签排除（NOT）：若公开数据与原生交互都可稳定核实，可用于“Rolling但排除Tech”等选择；尚未交付，需独立验证与include组合、旧URL/非法值/空集及分享语义，不把继承API排除断言当已实现功能。
+1. 多标签可见摘要与单项移除：多选长目录时让练习者看清当前选择并一次移除指定项，保留AND/OR和剩余条件；须有真实操作减少与键盘/窄屏验收，不能只做装饰或重交付组合。
+2. 标签排除（NOT）：若公开数据与原生交互都可稳定核实，可用于“Rolling但排除Tech”等选择；尚未交付，需独立验证与include组合、旧URL/非法值/空集及分享语义，不把继承API排除断言当已实现功能。
 
-排名ScoreV2总分区间、多标签AND/OR、一次清除、单标签、通过数区间、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、姓名定位及三页URL恢复均已交付，不重复列为NEW。下一轮先由lead收齐完整closing并维护STATE，再核enabled/占用/分支/真实远端/用户文件；从未交付候选公开研究后选择一项可验收能力，避免旧scope无界调查。
+排名Universal累计通过数区间、排名ScoreV2总分区间、多标签AND/OR、一次清除、单标签、totalPasses通过数区间、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、姓名定位及三页URL恢复均已交付，不重复列为NEW。下一轮先由lead收齐完整closing并维护STATE，再核enabled/占用/分支/真实远端/用户文件；从未交付候选公开研究后选择一项可验收能力，避免旧scope无界调查。

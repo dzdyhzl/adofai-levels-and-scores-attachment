@@ -1,0 +1,153 @@
+{
+  "at": "2026-12-07T18:22:42.410Z",
+  "worker": "tuf-20261208-0200",
+  "featureSha": "cbca0559f787ed46817fea36ddd13f3eff630a7a",
+  "baseline": "40df6ba3d1eff3568efa369c16268a9fe1f43951",
+  "stage": {
+    "at": "2026-12-07T18:21:00.538Z",
+    "paths": [
+      "ranking.html",
+      "README.md",
+      ".automation/evidence/2026-12-08-0100/scenario.md",
+      ".automation/evidence/2026-12-08-0100/before.json",
+      ".automation/evidence/2026-12-08-0100/boundary.json",
+      ".automation/evidence/2026-12-08-0100/core.json",
+      ".automation/evidence/2026-12-08-0100/independent-expected.json",
+      ".automation/evidence/2026-12-08-0100/local-390-universal.png",
+      ".automation/evidence/2026-12-08-0100/local-before.png",
+      ".automation/evidence/2026-12-08-0100/local-universal-range.png",
+      ".automation/evidence/2026-12-08-0100/official-actions.png",
+      ".automation/evidence/2026-12-08-0100/official-inspect.png",
+      ".automation/evidence/2026-12-08-0100/official-universal-range.png",
+      ".automation/evidence/2026-12-08-0100/official-universal.json",
+      ".automation/evidence/2026-12-08-0100/public-comparison.json",
+      ".automation/evidence/2026-12-08-0100/public-snapshot.json",
+      ".automation/evidence/2026-12-08-0100/ui.json",
+      ".automation/evidence/2026-12-08-0200/baseline.json",
+      ".automation/evidence/2026-12-08-0200/scenario.md",
+      ".automation/evidence/2026-12-08-0200/final-review.json",
+      ".automation/evidence/2026-12-08-0200/compaction.json",
+      ".automation/evidence/2026-12-08-0200/precommit-audit.json",
+      ".automation/evidence/2026-12-08-0200/verification.md"
+    ],
+    "command": "$driver=Get-Process -Id $PID\n[pscustomobject]@{pid=$PID; parent=(Get-CimInstance Win32_Process -Filter \"ProcessId = $PID\").ParentProcessId; createdAt=$driver.StartTime.ToUniversalTime().ToString('o'); marker='tuf-20261208-0200-feature-stage'} | ConvertTo-Json -Compress\nif ((git branch --show-current) -ne 'main') { throw 'branch changed' }\nif ((git remote get-url origin) -ne 'https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git') { throw 'origin changed' }\nif ((git rev-parse HEAD) -ne '40df6ba3d1eff3568efa369c16268a9fe1f43951') { throw 'HEAD changed' }\n$live=git ls-remote origin refs/heads/main\nif ($LASTEXITCODE -ne 0 -or -not $live.StartsWith('40df6ba3d1eff3568efa369c16268a9fe1f43951')) { throw 'live changed or lookup failed' }\nif ((git rev-list --left-right --count HEAD...origin/main) -ne ('0'+[char]9+'0')) { throw 'tracking changed' }\nif (git diff --cached --name-only) { throw 'unexpected staged paths' }\nif ((Get-FileHash -Algorithm SHA256 -LiteralPath 'ranking.html').Hash.ToLower() -ne 'ed80015e9c8459eb583544150e614732a857e18ad1446bad74a16cc052e0b244') { throw 'ranking bytes changed' }\nif ((Get-FileHash -Algorithm SHA256 -LiteralPath 'README.md').Hash.ToLower() -ne '48a525d882214f65d76beca4744ad5785060de2f95b0ee2fd120c12a06eb8a99') { throw 'README bytes changed' }\ngit diff --check\nif ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }\ngit add -- 'ranking.html' 'README.md' '.automation/evidence/2026-12-08-0100/scenario.md' '.automation/evidence/2026-12-08-0100/before.json' '.automation/evidence/2026-12-08-0100/boundary.json' '.automation/evidence/2026-12-08-0100/core.json' '.automation/evidence/2026-12-08-0100/independent-expected.json' '.automation/evidence/2026-12-08-0100/local-390-universal.png' '.automation/evidence/2026-12-08-0100/local-before.png' '.automation/evidence/2026-12-08-0100/local-universal-range.png' '.automation/evidence/2026-12-08-0100/official-actions.png' '.automation/evidence/2026-12-08-0100/official-inspect.png' '.automation/evidence/2026-12-08-0100/official-universal-range.png' '.automation/evidence/2026-12-08-0100/official-universal.json' '.automation/evidence/2026-12-08-0100/public-comparison.json' '.automation/evidence/2026-12-08-0100/public-snapshot.json' '.automation/evidence/2026-12-08-0100/ui.json' '.automation/evidence/2026-12-08-0200/baseline.json' '.automation/evidence/2026-12-08-0200/scenario.md' '.automation/evidence/2026-12-08-0200/final-review.json' '.automation/evidence/2026-12-08-0200/compaction.json' '.automation/evidence/2026-12-08-0200/precommit-audit.json' '.automation/evidence/2026-12-08-0200/verification.md'\n$addExit=$LASTEXITCODE\n[pscustomobject]@{action='git add explicit paths';exitCode=$addExit} | ConvertTo-Json -Compress\nif ($addExit -ne 0) { exit $addExit }\ngit diff --cached --check\n$checkExit=$LASTEXITCODE\n[pscustomobject]@{action='git diff --cached --check';exitCode=$checkExit} | ConvertTo-Json -Compress\ngit diff --cached --name-only\ngit diff --cached --stat\nexit $checkExit",
+    "result": {
+      "cwd": "G:\\adofai\\code\\level and score attachment",
+      "kind": "foreground",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "aborted": false,
+      "timeoutMs": 30000,
+      "stdout": {
+        "text": "{\"pid\":3792,\"parent\":51680,\"createdAt\":\"2026-12-07T18:20:57.3186339Z\",\"marker\":\"tuf-20261208-0200-feature-stage\"}\r\n{\"action\":\"git add explicit paths\",\"exitCode\":0}\r\n{\"action\":\"git diff --cached --check\",\"exitCode\":0}\r\n.automation/evidence/2026-12-08-0100/before.json\n.automation/evidence/2026-12-08-0100/boundary.json\n.automation/evidence/2026-12-08-0100/core.json\n.automation/evidence/2026-12-08-0100/independent-expected.json\n.automation/evidence/2026-12-08-0100/local-390-universal.png\n.automation/evidence/2026-12-08-0100/local-before.png\n.automation/evidence/2026-12-08-0100/local-universal-range.png\n.automation/evidence/2026-12-08-0100/official-actions.png\n.automation/evidence/2026-12-08-0100/official-inspect.png\n.automation/evidence/2026-12-08-0100/official-universal-range.png\n.automation/evidence/2026-12-08-0100/official-universal.json\n.automation/evidence/2026-12-08-0100/public-comparison.json\n.automation/evidence/2026-12-08-0100/public-snapshot.json\n.automation/evidence/2026-12-08-0100/scenario.md\n.automation/evidence/2026-12-08-0100/ui.json\n.automation/evidence/2026-12-08-0200/baseline.json\n.automation/evidence/2026-12-08-0200/compaction.json\n.automation/evidence/2026-12-08-0200/final-review.json\n.automation/evidence/2026-12-08-0200/precommit-audit.json\n.automation/evidence/2026-12-08-0200/scenario.md\n.automation/evidence/2026-12-08-0200/verification.md\nREADME.md\nranking.html\n .automation/evidence/2026-12-08-0100/before.json   |   660 +\n .automation/evidence/2026-12-08-0100/boundary.json |   109 +\n .automation/evidence/2026-12-08-0100/core.json     |  3725 ++\n .../2026-12-08-0100/independent-expected.json      |  4797 ++\n .../2026-12-08-0100/local-390-universal.png        |   Bin 0 -> 79381 bytes\n .../evidence/2026-12-08-0100/local-before.png      |   Bin 0 -> 150789 bytes\n .../2026-12-08-0100/local-universal-range.png      |   Bin 0 -> 154907 bytes\n .../evidence/2026-12-08-0100/official-actions.png  |   Bin 0 -> 499713 bytes\n .../evidence/2026-12-08-0100/official-inspect.png  |   Bin 0 -> 574063 bytes\n .../2026-12-08-0100/official-universal-range.png   |   Bin 0 -> 562466 bytes\n .../2026-12-08-0100/official-universal.json        |    32 +\n .../2026-12-08-0100/public-comparison.json         |   678 +\n .../evidence/2026-12-08-0100/public-snapshot.json  | 50863 +++++++++++++++++++\n .automation/evidence/2026-12-08-0100/scenario.md   |    30 +\n .automation/evidence/2026-12-08-0100/ui.json       |  2993 ++\n .automation/evidence/2026-12-08-0200/baseline.json |   326 +\n .../evidence/2026-12-08-0200/compaction.json       |    26 +\n .../evidence/2026-12-08-0200/final-review.json     |   598 +\n .../evidence/2026-12-08-0200/precommit-audit.json  |   735 +\n .automation/evidence/2026-12-08-0200/scenario.md   |    29 +\n .../evidence/2026-12-08-0200/verification.md       |    44 +\n README.md                                          |     4 +-\n ranking.html                                       |     8 +\n 23 files changed, 65655 insertions(+), 2 deletions(-)\n",
+        "truncated": false
+      },
+      "stderr": {
+        "text": "warning: in the working copy of 'ranking.html', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'ranking.html', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-08-0100/before.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-08-0100/boundary.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-08-0100/core.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-08-0100/official-universal.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-08-0100/public-comparison.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-08-0100/public-snapshot.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-08-0100/scenario.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-08-0100/ui.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-08-0200/baseline.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-08-0200/compaction.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-08-0200/final-review.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-08-0200/precommit-audit.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-08-0200/scenario.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-08-0200/verification.md', LF will be replaced by CRLF the next time Git touches it\n",
+        "truncated": false
+      },
+      "sandbox": {
+        "mode": "danger-full-access",
+        "denied": false
+      }
+    }
+  },
+  "commit": {
+    "at": "2026-12-07T18:21:59.135Z",
+    "commandLines": [
+      "$driver=Get-Process -Id $PID",
+      "[pscustomobject]@{pid=$PID; parent=(Get-CimInstance Win32_Process -Filter \"ProcessId = $PID\").ParentProcessId; createdAt=$driver.StartTime.ToUniversalTime().ToString('o'); marker='tuf-20261208-0200-feature-commit'} | ConvertTo-Json -Compress",
+      "if ((git branch --show-current) -ne 'main') { throw 'branch changed' }",
+      "if ((git remote get-url origin) -ne 'https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git') { throw 'origin changed' }",
+      "if ((git rev-parse HEAD) -ne '40df6ba3d1eff3568efa369c16268a9fe1f43951') { throw 'HEAD changed' }",
+      "$live=git ls-remote origin refs/heads/main",
+      "if ($LASTEXITCODE -ne 0 -or -not $live.StartsWith('40df6ba3d1eff3568efa369c16268a9fe1f43951')) { throw 'live changed or lookup failed' }",
+      "if ((git rev-list --left-right --count HEAD...origin/main) -ne ('0'+[char]9+'0')) { throw 'tracking changed' }",
+      "$expectedPaths=@('ranking.html','README.md','.automation/evidence/2026-12-08-0100/scenario.md','.automation/evidence/2026-12-08-0100/before.json','.automation/evidence/2026-12-08-0100/boundary.json','.automation/evidence/2026-12-08-0100/core.json','.automation/evidence/2026-12-08-0100/independent-expected.json','.automation/evidence/2026-12-08-0100/local-390-universal.png','.automation/evidence/2026-12-08-0100/local-before.png','.automation/evidence/2026-12-08-0100/local-universal-range.png','.automation/evidence/2026-12-08-0100/official-actions.png','.automation/evidence/2026-12-08-0100/official-inspect.png','.automation/evidence/2026-12-08-0100/official-universal-range.png','.automation/evidence/2026-12-08-0100/official-universal.json','.automation/evidence/2026-12-08-0100/public-comparison.json','.automation/evidence/2026-12-08-0100/public-snapshot.json','.automation/evidence/2026-12-08-0100/ui.json','.automation/evidence/2026-12-08-0200/baseline.json','.automation/evidence/2026-12-08-0200/scenario.md','.automation/evidence/2026-12-08-0200/final-review.json','.automation/evidence/2026-12-08-0200/compaction.json','.automation/evidence/2026-12-08-0200/precommit-audit.json','.automation/evidence/2026-12-08-0200/verification.md')",
+      "$stagedPaths=@(git diff --cached --name-only)",
+      "if ($stagedPaths.Count -ne 23 -or (Compare-Object ($expectedPaths|Sort-Object) ($stagedPaths|Sort-Object))) { throw 'staged whitelist mismatch' }",
+      "if ((Get-FileHash -Algorithm SHA256 -LiteralPath 'ranking.html').Hash.ToLower() -ne 'ed80015e9c8459eb583544150e614732a857e18ad1446bad74a16cc052e0b244') { throw 'ranking bytes changed' }",
+      "if ((Get-FileHash -Algorithm SHA256 -LiteralPath 'README.md').Hash.ToLower() -ne '48a525d882214f65d76beca4744ad5785060de2f95b0ee2fd120c12a06eb8a99') { throw 'README bytes changed' }",
+      "git diff --cached --check",
+      "if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }",
+      "git diff --exit-code",
+      "if ($LASTEXITCODE -ne 0) { throw 'unstaged tracked changes' }",
+      "git commit -m 'feat: filter player ranking by Universal pass count'",
+      "$commitExit=$LASTEXITCODE",
+      "[pscustomobject]@{action='git commit';exitCode=$commitExit} | ConvertTo-Json -Compress",
+      "git rev-parse HEAD",
+      "git rev-list --left-right --count HEAD...origin/main",
+      "exit $commitExit"
+    ],
+    "result": {
+      "cwd": "G:\\adofai\\code\\level and score attachment",
+      "kind": "foreground",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "aborted": false,
+      "timeoutMs": 30000,
+      "stdout": {
+        "text": "{\"pid\":38756,\"parent\":37580,\"createdAt\":\"2026-12-07T18:21:56.1768896Z\",\"marker\":\"tuf-20261208-0200-feature-commit\"}\r\n[main cbca055] feat: filter player ranking by Universal pass count\n 23 files changed, 65655 insertions(+), 2 deletions(-)\n create mode 100644 .automation/evidence/2026-12-08-0100/before.json\n create mode 100644 .automation/evidence/2026-12-08-0100/boundary.json\n create mode 100644 .automation/evidence/2026-12-08-0100/core.json\n create mode 100644 .automation/evidence/2026-12-08-0100/independent-expected.json\n create mode 100644 .automation/evidence/2026-12-08-0100/local-390-universal.png\n create mode 100644 .automation/evidence/2026-12-08-0100/local-before.png\n create mode 100644 .automation/evidence/2026-12-08-0100/local-universal-range.png\n create mode 100644 .automation/evidence/2026-12-08-0100/official-actions.png\n create mode 100644 .automation/evidence/2026-12-08-0100/official-inspect.png\n create mode 100644 .automation/evidence/2026-12-08-0100/official-universal-range.png\n create mode 100644 .automation/evidence/2026-12-08-0100/official-universal.json\n create mode 100644 .automation/evidence/2026-12-08-0100/public-comparison.json\n create mode 100644 .automation/evidence/2026-12-08-0100/public-snapshot.json\n create mode 100644 .automation/evidence/2026-12-08-0100/scenario.md\n create mode 100644 .automation/evidence/2026-12-08-0100/ui.json\n create mode 100644 .automation/evidence/2026-12-08-0200/baseline.json\n create mode 100644 .automation/evidence/2026-12-08-0200/compaction.json\n create mode 100644 .automation/evidence/2026-12-08-0200/final-review.json\n create mode 100644 .automation/evidence/2026-12-08-0200/precommit-audit.json\n create mode 100644 .automation/evidence/2026-12-08-0200/scenario.md\n create mode 100644 .automation/evidence/2026-12-08-0200/verification.md\n{\"action\":\"git commit\",\"exitCode\":0}\r\ncbca0559f787ed46817fea36ddd13f3eff630a7a\n1\t0\n",
+        "truncated": false
+      },
+      "stderr": {
+        "text": "",
+        "truncated": false
+      },
+      "sandbox": {
+        "mode": "danger-full-access",
+        "denied": false
+      }
+    }
+  },
+  "push": {
+    "commandLines": [
+      "$driver=Get-Process -Id $PID",
+      "[pscustomobject]@{pid=$PID; parent=(Get-CimInstance Win32_Process -Filter \"ProcessId = $PID\").ParentProcessId; createdAt=$driver.StartTime.ToUniversalTime().ToString('o'); marker='tuf-20261208-0200-feature-push'} | ConvertTo-Json -Compress",
+      "if ((git branch --show-current) -ne 'main') { throw 'branch changed' }",
+      "if ((git remote get-url origin) -ne 'https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git') { throw 'origin changed' }",
+      "if ((git rev-parse HEAD) -ne 'cbca0559f787ed46817fea36ddd13f3eff630a7a') { throw 'HEAD changed' }",
+      "$live=git ls-remote origin refs/heads/main",
+      "if ($LASTEXITCODE -ne 0 -or -not $live.StartsWith('40df6ba3d1eff3568efa369c16268a9fe1f43951')) { throw 'live changed or lookup failed' }",
+      "if ((git rev-list --left-right --count HEAD...origin/main) -ne ('1'+[char]9+'0')) { throw 'tracking changed' }",
+      "if (git diff --cached --name-only) { throw 'unexpected staged paths' }",
+      "git diff --check",
+      "if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }",
+      "git push origin main",
+      "$pushExit=$LASTEXITCODE",
+      "[pscustomobject]@{action='git push origin main';exitCode=$pushExit} | ConvertTo-Json -Compress",
+      "git ls-remote origin refs/heads/main",
+      "$remoteExit=$LASTEXITCODE",
+      "[pscustomobject]@{action='git ls-remote';exitCode=$remoteExit} | ConvertTo-Json -Compress",
+      "git rev-list --left-right --count HEAD...origin/main",
+      "git diff --cached --name-only",
+      "git diff --name-only",
+      "exit $pushExit"
+    ],
+    "result": {
+      "cwd": "G:\\adofai\\code\\level and score attachment",
+      "kind": "foreground",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "aborted": false,
+      "timeoutMs": 30000,
+      "stdout": {
+        "text": "{\"pid\":53476,\"parent\":6212,\"createdAt\":\"2026-12-07T18:22:24.9060785Z\",\"marker\":\"tuf-20261208-0200-feature-push\"}\r\n{\"action\":\"git push origin main\",\"exitCode\":0}\r\ncbca0559f787ed46817fea36ddd13f3eff630a7a\trefs/heads/main\n{\"action\":\"git ls-remote\",\"exitCode\":0}\r\n0\t0\n",
+        "truncated": false
+      },
+      "stderr": {
+        "text": "To https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git\n   40df6ba..cbca055  main -> main\n",
+        "truncated": false
+      },
+      "sandbox": {
+        "mode": "danger-full-access",
+        "denied": false
+      }
+    }
+  },
+  "deployment": "Git push verified; Pages deployment not tested",
+  "note": "Full underlying JSON receipts parsed from complete Temp files, not truncated read-tool prefixes."
+}
