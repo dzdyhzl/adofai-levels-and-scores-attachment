@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-07T17:08:35.655Z",
+  "steps": [
+    "native mouse Filter icon",
+    "native combobox Universal + Enter",
+    "native mouse Add Filter",
+    "native mouse lower input Ctrl+A 10 Tab",
+    "native keyboard upper Ctrl+A 50 Tab"
+  ],
+  "state": {
+    "text": "Levels\nRankings\nCreators\nTools\nHelp\nSubmit\nSign in\nSee the past\nWhere am I?\nFilter Settings\n\nCountry or Region\n\nSelect Country or Region\n▼\n\nAdd Stat Filters\n\nSelect stat to filter...\nAdd Filter\nUniversal Passes\n10 - 50\n×\n\nUniversal Passes\n\nMin\nMax",
+    "ranges": [
+      {
+        "value": "10",
+        "min": "0",
+        "max": "160",
+        "step": "1"
+      },
+      {
+        "value": "50",
+        "min": "0",
+        "max": "160",
+        "step": "1"
+      }
+    ]
+  },
+  "requests": [
+    "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide&filters=%7B%22universalPassCount%22%3A%5B10%2C160%5D%2C%22country%22%3A%22%22%7D",
+    "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide&filters=%7B%22universalPassCount%22%3A%5B10%2C50%5D%2C%22country%22%3A%22%22%7D"
+  ],
+  "automaticRequestCredentials": "browser defaults; no auth response or Cookie/token read"
+}

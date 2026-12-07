@@ -1,0 +1,109 @@
+{
+  "method": "controlled in-memory fixture in actual browser; no mocked API; manually specified expected IDs; original real dataset and URL restored in finally",
+  "fixtureValues": [
+    "0",
+    "null",
+    "undefined",
+    "empty string",
+    "whitespace",
+    "bad",
+    "NaN",
+    "Infinity",
+    "-Infinity",
+    "0.25",
+    "-0.25"
+  ],
+  "scenarioCount": 4,
+  "behaviorAssertionCount": 4,
+  "pass": true,
+  "results": [
+    {
+      "name": "constructed-zero-and-missing",
+      "assertions": [
+        {
+          "name": "构造边界实际DOM成员与手写literal ID预期一致",
+          "pass": true
+        }
+      ],
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ]
+    },
+    {
+      "name": "constructed-upper-only-negative",
+      "assertions": [
+        {
+          "name": "构造边界实际DOM成员与手写literal ID预期一致",
+          "pass": true
+        }
+      ],
+      "actual": [
+        1,
+        11
+      ],
+      "expected": [
+        1,
+        11
+      ]
+    },
+    {
+      "name": "constructed-fractional",
+      "assertions": [
+        {
+          "name": "构造边界实际DOM成员与手写literal ID预期一致",
+          "pass": true
+        }
+      ],
+      "actual": [
+        10
+      ],
+      "expected": [
+        10
+      ]
+    },
+    {
+      "name": "constructed-empty-preserves-missing",
+      "assertions": [
+        {
+          "name": "构造边界实际DOM成员与手写literal ID预期一致",
+          "pass": true
+        }
+      ],
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  ],
+  "restored": {
+    "count": 3881,
+    "url": "http://localhost:8257/ranking.html?ref=native0100#boardPanel",
+    "min": "",
+    "max": ""
+  }
+}

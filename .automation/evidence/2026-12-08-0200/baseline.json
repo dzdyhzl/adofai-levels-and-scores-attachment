@@ -1,0 +1,326 @@
+{
+  "worker": "tuf-20261208-0200",
+  "recordedAt": "2026-12-07T18:07:10.911Z",
+  "head": "40df6ba3d1eff3568efa369c16268a9fe1f43951",
+  "identity": {
+    "enabled": true,
+    "activeWorker": "tuf-20261208-0200",
+    "currentRun": "tuf-20261208-0200"
+  },
+  "sourceRun": "tuf-20261208-0100",
+  "inheritedFiles": [
+    {
+      "path": "ranking.html",
+      "sha256": "ed80015e9c8459eb583544150e614732a857e18ad1446bad74a16cc052e0b244",
+      "length": 28017
+    },
+    {
+      "path": "README.md",
+      "sha256": "48a525d882214f65d76beca4744ad5785060de2f95b0ee2fd120c12a06eb8a99",
+      "length": 13259
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/scenario.md",
+      "sha256": "e1744dcf4a58ea4c5cd247aa480394d5ad3cac04c8c32169d5b2eef404e997f1",
+      "length": 4518
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/before.json",
+      "sha256": "04cd7bd88a5c66c893fea80d1393f9c4811f7bc59402bd0176e51f6230a74005",
+      "length": 10229
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/boundary.json",
+      "sha256": "555cc0b23f61c6ae574afea1df8656d41143a5c9cd603bb27881b71d99b56519",
+      "length": 1983
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/core.json",
+      "sha256": "45224336e534bb328be17be2e2a5d64b1f486bbc1ff290881472c932411b6b55",
+      "length": 254208
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/independent-expected.json",
+      "sha256": "eadbde65797d8c04824c01c74b8ccc5848ebeabbfbc4f79852ed06400203d3a6",
+      "length": 82423
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/local-390-universal.png",
+      "sha256": "681426839baff75b30f93e8ebb6a850c8aa941f5898acde08e7935616264e1be",
+      "length": 79381
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/local-before.png",
+      "sha256": "709de0533088d7e7e925bea500d4b0948a6037f4d6aadf724304abe589165f7d",
+      "length": 150789
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/local-universal-range.png",
+      "sha256": "82496a0f1fc8b21fd972c3c1f86a4b926b8e986753327cd89f90ade8f8b6d8ce",
+      "length": 154907
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/official-actions.png",
+      "sha256": "c9204e5ceb3466179938f94f9a94a0ebcf4de9722db62d1b79174d8df258136f",
+      "length": 499713
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/official-inspect.png",
+      "sha256": "58d5af40544a4fcfd016e5b40ed6299c47c9348aa7e32f1c79ebaef5dfd4cca5",
+      "length": 574063
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/official-universal-range.png",
+      "sha256": "298308b79d8c77d89e59378dfc4dffe5f6563aee44d668c230860b199195114e",
+      "length": 562466
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/official-universal.json",
+      "sha256": "998fde298d6708b4e7f1539380fc322fafb60806e7f218a7c51631f1bd2f53d8",
+      "length": 1344
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/public-comparison.json",
+      "sha256": "a3d81287b6c064ad676bf40e74c4b6d7b987a4c01c20432bfd4b2be8b80a3420",
+      "length": 11216
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/public-snapshot.json",
+      "sha256": "ecf6a401eae4f83af34be4b6681ee55ee4564f57a8afc1a0782477d8116c956c",
+      "length": 800267
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/ui.json",
+      "sha256": "f2a1969084f92816e067ab1cad0613290b8fbe11a3bea5242deac35aa75f46ff",
+      "length": 60115
+    }
+  ],
+  "protectedFiles": [
+    {
+      "path": ".automation/ITERATION.md",
+      "sha256": "2b6ae3c9c620275b50b3628b9a779641df69be2f19c63012c8ac222defd601f6",
+      "length": 7794
+    },
+    {
+      "path": ".automation/MODEL_PROBE.json",
+      "sha256": "f6ee0e81f7a443d1fa7d2f1adf9faf7bf2639eaad5e8591db10f93204a302d62",
+      "length": 1622
+    },
+    {
+      "path": ".automation/SCHEDULE_PROMPT.md",
+      "sha256": "83c2b1dc9b797474d7a8180ab584763320669f8bef561c84d7d071a8b868eb7a",
+      "length": 5258
+    },
+    {
+      "path": ".automation/STATE.json",
+      "sha256": "35ac6f624be469cdb4e4e0056e776fb4e752c25ac8d04d31fe949d3a254cf1e6",
+      "length": 53402
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/local-initial.json",
+      "sha256": "724092e1b430e088ef280e8aefc58b5d9fd787ede9ef240b663333aef4e6afa8",
+      "length": 2183525
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/local-region-desktop.png",
+      "sha256": "bd93ad75d52c16e58be119e93dcb004e8945337ca21d0b58d51c5a118d2875fb",
+      "length": 287633
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/local-region-mobile.png",
+      "sha256": "81b074de20d713f4e83cf4a1b85a9b358e6c02a5b01c59da6ba29a83f7f933de",
+      "length": 70360
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/network-and-retry.json",
+      "sha256": "8010fcd028b78b470712955e3a96bd6602736cf50baac7f77a5f4a34756be866",
+      "length": 8368
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-after-retry.png",
+      "sha256": "013106a6460367afb5ab1514fb20000b5fbb53dfc46ae02fd041d7daf42ce2e5",
+      "length": 567516
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-before.json",
+      "sha256": "93edacbc75a99d8df48ed209552e5f7d252b0335f5b7597b3407184a4fb326f0",
+      "length": 180
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-before.png",
+      "sha256": "897a8e396b919ba8b7c8b8c43c7a55bd2b07b16cbe54b7c626dd2a68ef82fc04",
+      "length": 54143
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-board-before-filter.png",
+      "sha256": "286ffe31d4e697c5c0fc9c372fdc48a42f57624bf4b9153424621fcd74190d72",
+      "length": 609762
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-china-result.json",
+      "sha256": "e436aca1ee97638a955389940f752e54236df76256c2001729747314c6cb3e2d",
+      "length": 3677
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-china-result.png",
+      "sha256": "55f5e73beeba822ffcad0897899d01d70f77941d3495c98e9b54e60a0a32f047",
+      "length": 576647
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-china-selected.png",
+      "sha256": "ce53c0f8e7d48ce0b6eaf1d2ae5cd217ba565117054e1c17032e79a437f834d0",
+      "length": 541282
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-controls.json",
+      "sha256": "6ff9efc8acf03088e0f29fd28d9005f45828db613ef147a6217c5962ef717b4d",
+      "length": 8797
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-country-options.json",
+      "sha256": "272d1e9f7240612e3ec6736ca83105ec6777251518cf70619e69d1bc6f250233",
+      "length": 44288
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-country-options.png",
+      "sha256": "113494465a55a53e398b064ae20fbb4d28a99361249ff669c33c3f2c1ec5eab2",
+      "length": 533371
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-filter-open.json",
+      "sha256": "c412c597db41731397602e85a1cc3dcde3597d69dd306aeeb9592c36214fca7b",
+      "length": 8431
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-filter-open.png",
+      "sha256": "9f6b425b71f97125a58f2c0dd7f0ddbb5ebd008761e76f93da6d7c61bc96d75b",
+      "length": 615225
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-hit-test.json",
+      "sha256": "8e1399243daa930ff3bbd230fc9211a4bf18cd67a480ee2dd3bcfed755d0b03f",
+      "length": 11709
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-region-interaction.json",
+      "sha256": "7eae9de20bd9ee4a131024c3499d68dbd4223cb8f27a77fafdf4589b4977a2fe",
+      "length": 5909
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/public-api.json",
+      "sha256": "9f3d5fa78db077b160a0c92fb216a9c6e2df3ff890564e23268d18840b2b0e59",
+      "length": 1791589
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/core-attempt.json",
+      "sha256": "b521384676192b1c9577366a90869d045ff74d08b3bf49bb60fe27e439a8e89b",
+      "length": 748
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/official-before.png",
+      "sha256": "6ee009d8fb3320b7473424b56c2e25c223e14ddb7e843a4452e4e6172a28b427",
+      "length": 566860
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/official-current.png",
+      "sha256": "3ffca4a1a35b185537b9af0e3c60dea667fe7bc6548ef2ad2987990eaf90f0ad",
+      "length": 178842
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/official-filter.png",
+      "sha256": "adf77c0d7ab9c68a574a2f7eaab8be1a244f4e63d183f73c1a499c26f8692dfc",
+      "length": 639260
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/race-attempt.json",
+      "sha256": "d3420aaa83b2f0f486773440348f783984fe8318cb9cac1880edb6aad3cac119",
+      "length": 8809
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-6bccf18f.md",
+      "sha256": "7e636da3a3709e1841e22b532c1afda37d4b68a13bd2a0273d7a691cd9faf153",
+      "length": 3585
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-8abbb1e9.md",
+      "sha256": "b5f66309686053e064a9dd68488cc1f8b18535e5d269c976df9985aa65dd3e6b",
+      "length": 5698
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-93240030.md",
+      "sha256": "44b3a835a78ca6ad98e75d0eb94f345746d5b1ecb7b9271cfb80caa587103dec",
+      "length": 3945
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-c8c86642.md",
+      "sha256": "d8b3f3f95c71c95c4064588edcec9618f90cd55869b84a9b3ca13fc891f1d2d0",
+      "length": 7570
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-e560d714.md",
+      "sha256": "e210a14c4659edf705a54c9a14ecfaf844e26d0678b5178b48d87297d0b318c2",
+      "length": 7728
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-f24b97fb.md",
+      "sha256": "968a5399295205204faf450c37dbf2f8c872873e12d6128224da7ddaa2ccab3c",
+      "length": 8339
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-f6e3177f.md",
+      "sha256": "35f7963ebd5f1f31041a6f045556fdc0dab5950f2ef376049dc518ced3a8878c",
+      "length": 5480
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-ff39919d.md",
+      "sha256": "5afd43041d274d1804cf6d2202b422e4c04e82c9df41d6a6b1e8beac23f90f2e",
+      "length": 8666
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-scorev2-4e052251.md",
+      "sha256": "550327241435c4613b0a27c901be3c58fadec12b1ab30b7455375564aeddd4e6",
+      "length": 4548
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-scorev2-5738c2f9.md",
+      "sha256": "8410ae08ac4ba6667bd57e8cb34bf8c73a632e08b2550de026688dfabdf5c272",
+      "length": 5489
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-url-79e12025.md",
+      "sha256": "52bd266d5a734adfec9ef25115d4edd029c9743acf9b34ee47462e320901cffe",
+      "length": 8014
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-url-7ffe96ec.md",
+      "sha256": "eecbb93c0c7c8652d71d3da3815818b115a98928dc85de16f7965bf19e6c06d2",
+      "length": 5371
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-url-9eb9f8fc.md",
+      "sha256": "3b998ed172fb93b15b0d414e6fd035d3f01bffd35b08d01512652b21639c7ba9",
+      "length": 8351
+    },
+    {
+      "path": ".mnemon/documents/index.json",
+      "sha256": "91e1bd44af70d4abc02e0e5753dca0047fbb3d362a45780484cff58a6bb04fed",
+      "length": 15534
+    },
+    {
+      "path": ".mnemon/runtime/MEMORY.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "length": 0
+    },
+    {
+      "path": ".mnemon/runtime/USER.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "length": 0
+    },
+    {
+      "path": ".mnemon/runtime/memories.json",
+      "sha256": "7c1051f6e2bc3943b7c1dbe4da229694455681b8875a346c99279e555edb733f",
+      "length": 36
+    }
+  ],
+  "scope": "Only hash/metadata for .mnemon; no content read. STATE is lead-owned and may change. No browser/server/jobs/terminals started."
+}

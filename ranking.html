@@ -93,6 +93,12 @@
             <input id="maxTotalPasses" type="number" step="any" placeholder="上限" aria-label="通过数上限" aria-describedby="rangeHint">
           </div>
           <div class="rangeRow">
+            <span class="rangeLabel">Universal 通过数</span>
+            <input id="minUniversalPassCount" type="number" step="any" placeholder="下限" aria-label="Universal 通过数下限" aria-describedby="universalRangeHint rangeHint">
+            <span class="rangeDash">~</span>
+            <input id="maxUniversalPassCount" type="number" step="any" placeholder="上限" aria-label="Universal 通过数上限" aria-describedby="universalRangeHint rangeHint">
+          </div>
+          <div class="rangeRow">
             <span class="rangeLabel">平均 XAcc（%）</span>
             <input id="minAverageXacc" type="number" min="0" max="100" step="any" placeholder="下限">
             <span class="rangeDash">~</span>
@@ -100,6 +106,7 @@
           </div>
         </div>
         <p id="scoreV2RangeHint" class="rangeHint">ScoreV2 总分对应官网 Total Score（totalScoreV2），与旧总分数（generalScore）分别筛选；按接口原始分值比较，不按展示位数取整。</p>
+        <p id="universalRangeHint" class="rangeHint">Universal 通过数对应官网 Universal Passes（universalPassCount），是公开累计统计，与通过数独立筛选；不代表独立谱面数、近期活跃度或全谱系完成度。</p>
         <p id="rangeHint" class="rangeHint">多个范围同时生效，包含端点，可只填一侧；下限大于上限时无匹配。通过数是公开累计统计，不代表近期活跃度；0 有效，可用小数作阈值。平均 XAcc 按百分数填写（如 99.5）。</p>
       </div>
       <form id="playerSearchForm" class="playerSearch">
@@ -197,6 +204,7 @@
       { key: "totalScoreV2", min: "minTotalScoreV2", max: "maxTotalScoreV2" },
       { key: "ppScore", min: "minPpScore", max: "maxPpScore" },
       { key: "totalPasses", min: "minTotalPasses", max: "maxTotalPasses" },
+      { key: "universalPassCount", min: "minUniversalPassCount", max: "maxUniversalPassCount" },
       { key: "averageXacc", min: "minAverageXacc", max: "maxAverageXacc", percent: true }
     ];
 

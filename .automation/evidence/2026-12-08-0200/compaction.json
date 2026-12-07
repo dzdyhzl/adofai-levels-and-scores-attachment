@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-07T18:15:47.568Z",
+  "worker": "tuf-20261208-0200",
+  "items": [
+    {
+      "path": ".automation/evidence/2026-12-08-0100/core.json",
+      "originalBytes": 254208,
+      "finalBytes": 65754,
+      "originalSha256": "45224336e534bb328be17be2e2a5d64b1f486bbc1ff290881472c932411b6b55",
+      "finalSha256": "8810ff8806cab91a82b9404e717f046c66ee7e0706adda2fdc36930e340abbfa",
+      "backup": "C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261208-0200-review-6c31\\original-core.json",
+      "rowSets": 21
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/ui.json",
+      "originalBytes": 60115,
+      "finalBytes": 52720,
+      "originalSha256": "f2a1969084f92816e067ab1cad0613290b8fbe11a3bea5242deac35aa75f46ff",
+      "finalSha256": "9ed073e593c0a77ad1f5290827f828dcd7fae905055283695deba4b51fad49d4",
+      "backup": "C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261208-0200-review-6c31\\original-ui.json",
+      "rowSets": 12
+    }
+  ],
+  "productBytesChanged": false,
+  "assertionBooleansChanged": false
+}

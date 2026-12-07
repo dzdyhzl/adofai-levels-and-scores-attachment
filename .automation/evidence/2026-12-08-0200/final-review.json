@@ -1,0 +1,598 @@
+{
+  "at": "2026-12-07T18:15:47.568Z",
+  "worker": "tuf-20261208-0200",
+  "route": {
+    "provider": "xingchi",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "max",
+    "cwd": "G:/adofai/code/level and score attachment"
+  },
+  "pass": true,
+  "category": "static/format/evidence audit; no newly executed browser behavior",
+  "checks": [
+    {
+      "name": "inherited product hash ranking.html",
+      "pass": true,
+      "sha256": "ed80015e9c8459eb583544150e614732a857e18ad1446bad74a16cc052e0b244",
+      "bytes": 28017
+    },
+    {
+      "name": "inherited product hash README.md",
+      "pass": true,
+      "sha256": "48a525d882214f65d76beca4744ad5785060de2f95b0ee2fd120c12a06eb8a99",
+      "bytes": 13259
+    },
+    {
+      "name": "lossless UTF-8 decoding",
+      "pass": true
+    },
+    {
+      "name": "script tags extracted",
+      "pass": true,
+      "scriptTagCount": 2
+    },
+    {
+      "name": "non-empty inline scripts extracted",
+      "pass": true,
+      "inlineCount": 1,
+      "lengths": [
+        19081
+      ]
+    },
+    {
+      "name": "actual vm.Script inline compilation",
+      "pass": true,
+      "compiled": 1
+    },
+    {
+      "name": "actual vm.Script shared compilation",
+      "pass": true,
+      "compiled": 1
+    },
+    {
+      "name": "static IDs unique",
+      "pass": true,
+      "total": 43,
+      "unique": 43
+    },
+    {
+      "name": "seven unique range fields",
+      "pass": true,
+      "keys": [
+        "rankedScore",
+        "generalScore",
+        "totalScoreV2",
+        "ppScore",
+        "totalPasses",
+        "universalPassCount",
+        "averageXacc"
+      ]
+    },
+    {
+      "name": "fourteen distinct existing range controls",
+      "pass": true
+    },
+    {
+      "name": "Universal accessibility references resolve",
+      "pass": true
+    },
+    {
+      "name": "exact Universal HTML block located",
+      "pass": true
+    },
+    {
+      "name": "only eight ranking lines added",
+      "pass": true
+    },
+    {
+      "name": "all pre-existing ranking bytes preserved",
+      "pass": true,
+      "originalSha256": "ad2903623a4a8cd5c686f2ef1bcbcf900ae9d44e854ae97c476e52219e9bdbae",
+      "recoveredSha256": "ad2903623a4a8cd5c686f2ef1bcbcf900ae9d44e854ae97c476e52219e9bdbae"
+    },
+    {
+      "name": "original backup matches main canonical bytes",
+      "pass": true
+    },
+    {
+      "name": "BOM and real mixed newlines preserved",
+      "pass": true,
+      "before": {
+        "bytes": 27144,
+        "bom": true,
+        "CRLF": 158,
+        "LF": 477,
+        "literalEscapedCRLF": 0
+      },
+      "after": {
+        "bytes": 28017,
+        "bom": true,
+        "CRLF": 165,
+        "LF": 478,
+        "literalEscapedCRLF": 0
+      }
+    },
+    {
+      "name": "README line count preserved",
+      "pass": true
+    },
+    {
+      "name": "only two README contract lines changed",
+      "pass": true,
+      "changedLines": [
+        41,
+        48
+      ]
+    },
+    {
+      "name": "all other README bytes preserved",
+      "pass": true,
+      "before": {
+        "bytes": 13042,
+        "bom": false,
+        "CRLF": 136,
+        "LF": 0,
+        "literalEscapedCRLF": 0
+      },
+      "after": {
+        "bytes": 13259,
+        "bom": false,
+        "CRLF": 136,
+        "LF": 0,
+        "literalEscapedCRLF": 0
+      }
+    },
+    {
+      "name": "all inherited core behavior booleans",
+      "pass": true,
+      "scenarios": 23,
+      "behavior": 24
+    },
+    {
+      "name": "inherited core diagnostics separated",
+      "pass": true,
+      "diagnostics": 1
+    },
+    {
+      "name": "all inherited ui behavior booleans",
+      "pass": true,
+      "scenarios": 9,
+      "behavior": 11
+    },
+    {
+      "name": "inherited ui diagnostics separated",
+      "pass": true,
+      "diagnostics": 1
+    },
+    {
+      "name": "all inherited boundary behavior booleans",
+      "pass": true,
+      "scenarios": 4,
+      "behavior": 4
+    },
+    {
+      "name": "inherited boundary diagnostics separated",
+      "pass": true,
+      "diagnostics": 0
+    },
+    {
+      "name": "inherited old URL all fifty cell rows match",
+      "pass": true,
+      "rows": 50,
+      "cellsSha256": "ce25dbcdaa97293675c405795cf6fb877770030c223fd061d573d8a6310bcdeb"
+    },
+    {
+      "name": "three inherited public comparison booleans",
+      "pass": true
+    },
+    {
+      "name": "full independent expectations retained",
+      "pass": true,
+      "sourceRows": 3881,
+      "nativeRows": 209,
+      "cases": 25
+    },
+    {
+      "name": "no production functions or event pipeline added",
+      "pass": true,
+      "review": "Only six HTML block lines, one hint and one RANGE_FILTERS entry. Existing parser, ranges.every, slimPlayer/cache, URL/defaults/history, 400ms debounce, clear, sort, position, pager and CSS reused. No new function/state/cache/listener/dependency/compatibility branch; no confirmed dead code to remove."
+    },
+    {
+      "name": "git diff --check product",
+      "pass": true
+    },
+    {
+      "name": "reviewed product numstat unchanged",
+      "pass": true,
+      "numstat": "2\t2\tREADME.md\n8\t0\tranking.html"
+    },
+    {
+      "name": "unchanged core assertion booleans after compact",
+      "pass": true
+    },
+    {
+      "name": "unchanged ui assertion booleans after compact",
+      "pass": true
+    }
+  ],
+  "inherited": {
+    "core": {
+      "scenarios": 23,
+      "behavior": 24,
+      "diagnostics": 1,
+      "skipped": [],
+      "assertions": [
+        {
+          "name": "old-url",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            },
+            {
+              "name": "旧URL全部50行单元格与改前一致",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "universal-range",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "range-page2",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "range-last-page",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "only-lower",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "only-upper",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "exact-zero",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "exact-highest",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "fractional-threshold",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "negative-upper",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "contradictory",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "no-sort",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "scope-public",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "country-name-position",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "unknown-country",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "player-id",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "and-old-total-passes",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "and-score-xacc",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "zero-lower-public",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "clear-preserve-scope-sort",
+          "assertions": [
+            {
+              "name": "独立公开数据ID/位置/页码逐项相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "invalid-url",
+          "assertions": [
+            {
+              "name": "数值规范化/空值省略/无关参数和锚点保留且行序相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "empty-url",
+          "assertions": [
+            {
+              "name": "数值规范化/空值省略/无关参数和锚点保留且行序相符",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "canonical-url",
+          "assertions": [
+            {
+              "name": "数值规范化/空值省略/无关参数和锚点保留且行序相符",
+              "pass": true
+            }
+          ]
+        }
+      ]
+    },
+    "ui": {
+      "scenarios": 9,
+      "behavior": 11,
+      "diagnostics": 1,
+      "skipped": [],
+      "assertions": [
+        {
+          "name": "native-range-input",
+          "assertions": [
+            {
+              "name": "鼠标和Tab键盘设置两界并筛出独立预期，URL含10和50",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "native-full-pagination",
+          "assertions": [
+            {
+              "name": "原生页码按钮遍历5页全部209人及位置，无重复遗漏且端点行正确",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "name-and-single-clear",
+          "assertions": [
+            {
+              "name": "姓名AND后清姓名回首页仍保留Universal区间和原位置",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "controlled-browser-history",
+          "assertions": [
+            {
+              "name": "Page历史回退/前进恢复姓名及Universal两界和独立行序",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "share-new-document-refresh",
+          "assertions": [
+            {
+              "name": "实际复制状态/回退选择准确，分享新文档与刷新恢复第2页两界及独立50行",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "continuous-range-edit-history",
+          "assertions": [
+            {
+              "name": "同一控件连续编辑第二次替换首编辑历史而非新增",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "native-one-action-clear",
+          "assertions": [
+            {
+              "name": "一次清14边界/地区姓名/jump，保留scope/排序/焦点与独立首页行",
+              "pass": true
+            },
+            {
+              "name": "重复清除不新增历史且不恢复旧条件",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "390px-keyboard",
+          "assertions": [
+            {
+              "name": "390桌面Chrome原生Tab相邻两界，12–14独立30行且文档不横溢",
+              "pass": true
+            },
+            {
+              "name": "Tab到清除筛选并Enter后两界清空/焦点回姓名/实际首页正确",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "clear-before-debounce",
+          "assertions": [
+            {
+              "name": "原生清除取消尚未执行的新增范围防抖，700ms无晚回写",
+              "pass": true
+            }
+          ]
+        }
+      ]
+    },
+    "boundary": {
+      "scenarios": 4,
+      "behavior": 4,
+      "diagnostics": 0,
+      "skipped": [],
+      "assertions": [
+        {
+          "name": "constructed-zero-and-missing",
+          "assertions": [
+            {
+              "name": "构造边界实际DOM成员与手写literal ID预期一致",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "constructed-upper-only-negative",
+          "assertions": [
+            {
+              "name": "构造边界实际DOM成员与手写literal ID预期一致",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "constructed-fractional",
+          "assertions": [
+            {
+              "name": "构造边界实际DOM成员与手写literal ID预期一致",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "name": "constructed-empty-preserves-missing",
+          "assertions": [
+            {
+              "name": "构造边界实际DOM成员与手写literal ID预期一致",
+              "pass": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "newExecution": {
+    "browserBehavior": 0,
+    "browserDiagnostics": 0,
+    "publicRequests": 0,
+    "constructedBrowserCases": 0
+  },
+  "resources": {
+    "nodePid": 51684,
+    "parentPid": 42988,
+    "marker": "tuf-20261208-0200-review-6c31",
+    "startedAtApprox": "2026-12-07T18:15:36.440Z",
+    "creationTimeSource": "process.uptime approximation; exact short-driver creation/complete child set unknown",
+    "backgroundJobs": [],
+    "terminals": [],
+    "browsers": [],
+    "servers": [],
+    "ports": []
+  }
+}

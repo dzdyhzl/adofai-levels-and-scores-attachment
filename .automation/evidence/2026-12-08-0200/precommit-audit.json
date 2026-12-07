@@ -1,0 +1,735 @@
+{
+  "at": "2026-12-07T18:18:48.231Z",
+  "worker": "tuf-20261208-0200",
+  "pass": true,
+  "category": "new static/evidence persistence audit; not browser behavior",
+  "checks": [
+    {
+      "name": "unchanged inherited source ranking.html",
+      "pass": true
+    },
+    {
+      "name": "unchanged inherited source README.md",
+      "pass": true
+    },
+    {
+      "name": "unchanged inherited source .automation/evidence/2026-12-08-0100/scenario.md",
+      "pass": true
+    },
+    {
+      "name": "unchanged inherited source .automation/evidence/2026-12-08-0100/before.json",
+      "pass": true
+    },
+    {
+      "name": "unchanged inherited source .automation/evidence/2026-12-08-0100/boundary.json",
+      "pass": true
+    },
+    {
+      "name": "original compacted source hash .automation/evidence/2026-12-08-0100/core.json",
+      "pass": true
+    },
+    {
+      "name": "persisted compacted hash .automation/evidence/2026-12-08-0100/core.json",
+      "pass": true
+    },
+    {
+      "name": "all rows metadata and assertions identical after compact .automation/evidence/2026-12-08-0100/core.json",
+      "pass": true
+    },
+    {
+      "name": "all row digests retained .automation/evidence/2026-12-08-0100/core.json",
+      "pass": true
+    },
+    {
+      "name": "unchanged inherited source .automation/evidence/2026-12-08-0100/independent-expected.json",
+      "pass": true
+    },
+    {
+      "name": "unchanged inherited source .automation/evidence/2026-12-08-0100/local-390-universal.png",
+      "pass": true
+    },
+    {
+      "name": "unchanged inherited source .automation/evidence/2026-12-08-0100/local-before.png",
+      "pass": true
+    },
+    {
+      "name": "unchanged inherited source .automation/evidence/2026-12-08-0100/local-universal-range.png",
+      "pass": true
+    },
+    {
+      "name": "unchanged inherited source .automation/evidence/2026-12-08-0100/official-actions.png",
+      "pass": true
+    },
+    {
+      "name": "unchanged inherited source .automation/evidence/2026-12-08-0100/official-inspect.png",
+      "pass": true
+    },
+    {
+      "name": "unchanged inherited source .automation/evidence/2026-12-08-0100/official-universal-range.png",
+      "pass": true
+    },
+    {
+      "name": "unchanged inherited source .automation/evidence/2026-12-08-0100/official-universal.json",
+      "pass": true
+    },
+    {
+      "name": "unchanged inherited source .automation/evidence/2026-12-08-0100/public-comparison.json",
+      "pass": true
+    },
+    {
+      "name": "unchanged inherited source .automation/evidence/2026-12-08-0100/public-snapshot.json",
+      "pass": true
+    },
+    {
+      "name": "original compacted source hash .automation/evidence/2026-12-08-0100/ui.json",
+      "pass": true
+    },
+    {
+      "name": "persisted compacted hash .automation/evidence/2026-12-08-0100/ui.json",
+      "pass": true
+    },
+    {
+      "name": "all rows metadata and assertions identical after compact .automation/evidence/2026-12-08-0100/ui.json",
+      "pass": true
+    },
+    {
+      "name": "all row digests retained .automation/evidence/2026-12-08-0100/ui.json",
+      "pass": true
+    },
+    {
+      "name": "all forty-five baseline protection members retained",
+      "pass": true
+    },
+    {
+      "name": "no unexpected protected file changes",
+      "pass": true,
+      "changes": []
+    },
+    {
+      "name": "staged empty before directed add",
+      "pass": true
+    },
+    {
+      "name": "all executed review checks still true",
+      "pass": true,
+      "count": 33
+    },
+    {
+      "name": "diff format clean",
+      "pass": true
+    }
+  ],
+  "inherited": [
+    {
+      "path": "ranking.html",
+      "status": "unchanged",
+      "sha256": "ed80015e9c8459eb583544150e614732a857e18ad1446bad74a16cc052e0b244",
+      "bytes": 28017
+    },
+    {
+      "path": "README.md",
+      "status": "unchanged",
+      "sha256": "48a525d882214f65d76beca4744ad5785060de2f95b0ee2fd120c12a06eb8a99",
+      "bytes": 13259
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/scenario.md",
+      "status": "unchanged",
+      "sha256": "e1744dcf4a58ea4c5cd247aa480394d5ad3cac04c8c32169d5b2eef404e997f1",
+      "bytes": 4518
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/before.json",
+      "status": "unchanged",
+      "sha256": "04cd7bd88a5c66c893fea80d1393f9c4811f7bc59402bd0176e51f6230a74005",
+      "bytes": 10229
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/boundary.json",
+      "status": "unchanged",
+      "sha256": "555cc0b23f61c6ae574afea1df8656d41143a5c9cd603bb27881b71d99b56519",
+      "bytes": 1983
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/core.json",
+      "status": "compacted",
+      "originalSha256": "45224336e534bb328be17be2e2a5d64b1f486bbc1ff290881472c932411b6b55",
+      "sha256": "8810ff8806cab91a82b9404e717f046c66ee7e0706adda2fdc36930e340abbfa",
+      "bytes": 65754
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/independent-expected.json",
+      "status": "unchanged",
+      "sha256": "eadbde65797d8c04824c01c74b8ccc5848ebeabbfbc4f79852ed06400203d3a6",
+      "bytes": 82423
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/local-390-universal.png",
+      "status": "unchanged",
+      "sha256": "681426839baff75b30f93e8ebb6a850c8aa941f5898acde08e7935616264e1be",
+      "bytes": 79381
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/local-before.png",
+      "status": "unchanged",
+      "sha256": "709de0533088d7e7e925bea500d4b0948a6037f4d6aadf724304abe589165f7d",
+      "bytes": 150789
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/local-universal-range.png",
+      "status": "unchanged",
+      "sha256": "82496a0f1fc8b21fd972c3c1f86a4b926b8e986753327cd89f90ade8f8b6d8ce",
+      "bytes": 154907
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/official-actions.png",
+      "status": "unchanged",
+      "sha256": "c9204e5ceb3466179938f94f9a94a0ebcf4de9722db62d1b79174d8df258136f",
+      "bytes": 499713
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/official-inspect.png",
+      "status": "unchanged",
+      "sha256": "58d5af40544a4fcfd016e5b40ed6299c47c9348aa7e32f1c79ebaef5dfd4cca5",
+      "bytes": 574063
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/official-universal-range.png",
+      "status": "unchanged",
+      "sha256": "298308b79d8c77d89e59378dfc4dffe5f6563aee44d668c230860b199195114e",
+      "bytes": 562466
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/official-universal.json",
+      "status": "unchanged",
+      "sha256": "998fde298d6708b4e7f1539380fc322fafb60806e7f218a7c51631f1bd2f53d8",
+      "bytes": 1344
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/public-comparison.json",
+      "status": "unchanged",
+      "sha256": "a3d81287b6c064ad676bf40e74c4b6d7b987a4c01c20432bfd4b2be8b80a3420",
+      "bytes": 11216
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/public-snapshot.json",
+      "status": "unchanged",
+      "sha256": "ecf6a401eae4f83af34be4b6681ee55ee4564f57a8afc1a0782477d8116c956c",
+      "bytes": 800267
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0100/ui.json",
+      "status": "compacted",
+      "originalSha256": "f2a1969084f92816e067ab1cad0613290b8fbe11a3bea5242deac35aa75f46ff",
+      "sha256": "9ed073e593c0a77ad1f5290827f828dcd7fae905055283695deba4b51fad49d4",
+      "bytes": 52720
+    }
+  ],
+  "protectedFiles": [
+    {
+      "path": ".automation/ITERATION.md",
+      "exists": true,
+      "sha256": "2b6ae3c9c620275b50b3628b9a779641df69be2f19c63012c8ac222defd601f6",
+      "baselineSha256": "2b6ae3c9c620275b50b3628b9a779641df69be2f19c63012c8ac222defd601f6",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/MODEL_PROBE.json",
+      "exists": true,
+      "sha256": "f6ee0e81f7a443d1fa7d2f1adf9faf7bf2639eaad5e8591db10f93204a302d62",
+      "baselineSha256": "f6ee0e81f7a443d1fa7d2f1adf9faf7bf2639eaad5e8591db10f93204a302d62",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/SCHEDULE_PROMPT.md",
+      "exists": true,
+      "sha256": "83c2b1dc9b797474d7a8180ab584763320669f8bef561c84d7d071a8b868eb7a",
+      "baselineSha256": "83c2b1dc9b797474d7a8180ab584763320669f8bef561c84d7d071a8b868eb7a",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/STATE.json",
+      "exists": true,
+      "sha256": "35ac6f624be469cdb4e4e0056e776fb4e752c25ac8d04d31fe949d3a254cf1e6",
+      "baselineSha256": "35ac6f624be469cdb4e4e0056e776fb4e752c25ac8d04d31fe949d3a254cf1e6",
+      "changed": false,
+      "ownership": "lead-owned control state"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/local-initial.json",
+      "exists": true,
+      "sha256": "724092e1b430e088ef280e8aefc58b5d9fd787ede9ef240b663333aef4e6afa8",
+      "baselineSha256": "724092e1b430e088ef280e8aefc58b5d9fd787ede9ef240b663333aef4e6afa8",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/local-region-desktop.png",
+      "exists": true,
+      "sha256": "bd93ad75d52c16e58be119e93dcb004e8945337ca21d0b58d51c5a118d2875fb",
+      "baselineSha256": "bd93ad75d52c16e58be119e93dcb004e8945337ca21d0b58d51c5a118d2875fb",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/local-region-mobile.png",
+      "exists": true,
+      "sha256": "81b074de20d713f4e83cf4a1b85a9b358e6c02a5b01c59da6ba29a83f7f933de",
+      "baselineSha256": "81b074de20d713f4e83cf4a1b85a9b358e6c02a5b01c59da6ba29a83f7f933de",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/network-and-retry.json",
+      "exists": true,
+      "sha256": "8010fcd028b78b470712955e3a96bd6602736cf50baac7f77a5f4a34756be866",
+      "baselineSha256": "8010fcd028b78b470712955e3a96bd6602736cf50baac7f77a5f4a34756be866",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-after-retry.png",
+      "exists": true,
+      "sha256": "013106a6460367afb5ab1514fb20000b5fbb53dfc46ae02fd041d7daf42ce2e5",
+      "baselineSha256": "013106a6460367afb5ab1514fb20000b5fbb53dfc46ae02fd041d7daf42ce2e5",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-before.json",
+      "exists": true,
+      "sha256": "93edacbc75a99d8df48ed209552e5f7d252b0335f5b7597b3407184a4fb326f0",
+      "baselineSha256": "93edacbc75a99d8df48ed209552e5f7d252b0335f5b7597b3407184a4fb326f0",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-before.png",
+      "exists": true,
+      "sha256": "897a8e396b919ba8b7c8b8c43c7a55bd2b07b16cbe54b7c626dd2a68ef82fc04",
+      "baselineSha256": "897a8e396b919ba8b7c8b8c43c7a55bd2b07b16cbe54b7c626dd2a68ef82fc04",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-board-before-filter.png",
+      "exists": true,
+      "sha256": "286ffe31d4e697c5c0fc9c372fdc48a42f57624bf4b9153424621fcd74190d72",
+      "baselineSha256": "286ffe31d4e697c5c0fc9c372fdc48a42f57624bf4b9153424621fcd74190d72",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-china-result.json",
+      "exists": true,
+      "sha256": "e436aca1ee97638a955389940f752e54236df76256c2001729747314c6cb3e2d",
+      "baselineSha256": "e436aca1ee97638a955389940f752e54236df76256c2001729747314c6cb3e2d",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-china-result.png",
+      "exists": true,
+      "sha256": "55f5e73beeba822ffcad0897899d01d70f77941d3495c98e9b54e60a0a32f047",
+      "baselineSha256": "55f5e73beeba822ffcad0897899d01d70f77941d3495c98e9b54e60a0a32f047",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-china-selected.png",
+      "exists": true,
+      "sha256": "ce53c0f8e7d48ce0b6eaf1d2ae5cd217ba565117054e1c17032e79a437f834d0",
+      "baselineSha256": "ce53c0f8e7d48ce0b6eaf1d2ae5cd217ba565117054e1c17032e79a437f834d0",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-controls.json",
+      "exists": true,
+      "sha256": "6ff9efc8acf03088e0f29fd28d9005f45828db613ef147a6217c5962ef717b4d",
+      "baselineSha256": "6ff9efc8acf03088e0f29fd28d9005f45828db613ef147a6217c5962ef717b4d",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-country-options.json",
+      "exists": true,
+      "sha256": "272d1e9f7240612e3ec6736ca83105ec6777251518cf70619e69d1bc6f250233",
+      "baselineSha256": "272d1e9f7240612e3ec6736ca83105ec6777251518cf70619e69d1bc6f250233",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-country-options.png",
+      "exists": true,
+      "sha256": "113494465a55a53e398b064ae20fbb4d28a99361249ff669c33c3f2c1ec5eab2",
+      "baselineSha256": "113494465a55a53e398b064ae20fbb4d28a99361249ff669c33c3f2c1ec5eab2",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-filter-open.json",
+      "exists": true,
+      "sha256": "c412c597db41731397602e85a1cc3dcde3597d69dd306aeeb9592c36214fca7b",
+      "baselineSha256": "c412c597db41731397602e85a1cc3dcde3597d69dd306aeeb9592c36214fca7b",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-filter-open.png",
+      "exists": true,
+      "sha256": "9f6b425b71f97125a58f2c0dd7f0ddbb5ebd008761e76f93da6d7c61bc96d75b",
+      "baselineSha256": "9f6b425b71f97125a58f2c0dd7f0ddbb5ebd008761e76f93da6d7c61bc96d75b",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-hit-test.json",
+      "exists": true,
+      "sha256": "8e1399243daa930ff3bbd230fc9211a4bf18cd67a480ee2dd3bcfed755d0b03f",
+      "baselineSha256": "8e1399243daa930ff3bbd230fc9211a4bf18cd67a480ee2dd3bcfed755d0b03f",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-region-interaction.json",
+      "exists": true,
+      "sha256": "7eae9de20bd9ee4a131024c3499d68dbd4223cb8f27a77fafdf4589b4977a2fe",
+      "baselineSha256": "7eae9de20bd9ee4a131024c3499d68dbd4223cb8f27a77fafdf4589b4977a2fe",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/public-api.json",
+      "exists": true,
+      "sha256": "9f3d5fa78db077b160a0c92fb216a9c6e2df3ff890564e23268d18840b2b0e59",
+      "baselineSha256": "9f3d5fa78db077b160a0c92fb216a9c6e2df3ff890564e23268d18840b2b0e59",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/core-attempt.json",
+      "exists": true,
+      "sha256": "b521384676192b1c9577366a90869d045ff74d08b3bf49bb60fe27e439a8e89b",
+      "baselineSha256": "b521384676192b1c9577366a90869d045ff74d08b3bf49bb60fe27e439a8e89b",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/official-before.png",
+      "exists": true,
+      "sha256": "6ee009d8fb3320b7473424b56c2e25c223e14ddb7e843a4452e4e6172a28b427",
+      "baselineSha256": "6ee009d8fb3320b7473424b56c2e25c223e14ddb7e843a4452e4e6172a28b427",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/official-current.png",
+      "exists": true,
+      "sha256": "3ffca4a1a35b185537b9af0e3c60dea667fe7bc6548ef2ad2987990eaf90f0ad",
+      "baselineSha256": "3ffca4a1a35b185537b9af0e3c60dea667fe7bc6548ef2ad2987990eaf90f0ad",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/official-filter.png",
+      "exists": true,
+      "sha256": "adf77c0d7ab9c68a574a2f7eaab8be1a244f4e63d183f73c1a499c26f8692dfc",
+      "baselineSha256": "adf77c0d7ab9c68a574a2f7eaab8be1a244f4e63d183f73c1a499c26f8692dfc",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/race-attempt.json",
+      "exists": true,
+      "sha256": "d3420aaa83b2f0f486773440348f783984fe8318cb9cac1880edb6aad3cac119",
+      "baselineSha256": "d3420aaa83b2f0f486773440348f783984fe8318cb9cac1880edb6aad3cac119",
+      "changed": false,
+      "ownership": "protected"
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-6bccf18f.md",
+      "exists": true,
+      "sha256": "7e636da3a3709e1841e22b532c1afda37d4b68a13bd2a0273d7a691cd9faf153",
+      "baselineSha256": "7e636da3a3709e1841e22b532c1afda37d4b68a13bd2a0273d7a691cd9faf153",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-8abbb1e9.md",
+      "exists": true,
+      "sha256": "b5f66309686053e064a9dd68488cc1f8b18535e5d269c976df9985aa65dd3e6b",
+      "baselineSha256": "b5f66309686053e064a9dd68488cc1f8b18535e5d269c976df9985aa65dd3e6b",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-93240030.md",
+      "exists": true,
+      "sha256": "44b3a835a78ca6ad98e75d0eb94f345746d5b1ecb7b9271cfb80caa587103dec",
+      "baselineSha256": "44b3a835a78ca6ad98e75d0eb94f345746d5b1ecb7b9271cfb80caa587103dec",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-c8c86642.md",
+      "exists": true,
+      "sha256": "d8b3f3f95c71c95c4064588edcec9618f90cd55869b84a9b3ca13fc891f1d2d0",
+      "baselineSha256": "d8b3f3f95c71c95c4064588edcec9618f90cd55869b84a9b3ca13fc891f1d2d0",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-e560d714.md",
+      "exists": true,
+      "sha256": "e210a14c4659edf705a54c9a14ecfaf844e26d0678b5178b48d87297d0b318c2",
+      "baselineSha256": "e210a14c4659edf705a54c9a14ecfaf844e26d0678b5178b48d87297d0b318c2",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-f24b97fb.md",
+      "exists": true,
+      "sha256": "968a5399295205204faf450c37dbf2f8c872873e12d6128224da7ddaa2ccab3c",
+      "baselineSha256": "968a5399295205204faf450c37dbf2f8c872873e12d6128224da7ddaa2ccab3c",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-f6e3177f.md",
+      "exists": true,
+      "sha256": "35f7963ebd5f1f31041a6f045556fdc0dab5950f2ef376049dc518ced3a8878c",
+      "baselineSha256": "35f7963ebd5f1f31041a6f045556fdc0dab5950f2ef376049dc518ced3a8878c",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-ff39919d.md",
+      "exists": true,
+      "sha256": "5afd43041d274d1804cf6d2202b422e4c04e82c9df41d6a6b1e8beac23f90f2e",
+      "baselineSha256": "5afd43041d274d1804cf6d2202b422e4c04e82c9df41d6a6b1e8beac23f90f2e",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-scorev2-4e052251.md",
+      "exists": true,
+      "sha256": "550327241435c4613b0a27c901be3c58fadec12b1ab30b7455375564aeddd4e6",
+      "baselineSha256": "550327241435c4613b0a27c901be3c58fadec12b1ab30b7455375564aeddd4e6",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-scorev2-5738c2f9.md",
+      "exists": true,
+      "sha256": "8410ae08ac4ba6667bd57e8cb34bf8c73a632e08b2550de026688dfabdf5c272",
+      "baselineSha256": "8410ae08ac4ba6667bd57e8cb34bf8c73a632e08b2550de026688dfabdf5c272",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-url-79e12025.md",
+      "exists": true,
+      "sha256": "52bd266d5a734adfec9ef25115d4edd029c9743acf9b34ee47462e320901cffe",
+      "baselineSha256": "52bd266d5a734adfec9ef25115d4edd029c9743acf9b34ee47462e320901cffe",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-url-7ffe96ec.md",
+      "exists": true,
+      "sha256": "eecbb93c0c7c8652d71d3da3815818b115a98928dc85de16f7965bf19e6c06d2",
+      "baselineSha256": "eecbb93c0c7c8652d71d3da3815818b115a98928dc85de16f7965bf19e6c06d2",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-url-9eb9f8fc.md",
+      "exists": true,
+      "sha256": "3b998ed172fb93b15b0d414e6fd035d3f01bffd35b08d01512652b21639c7ba9",
+      "baselineSha256": "3b998ed172fb93b15b0d414e6fd035d3f01bffd35b08d01512652b21639c7ba9",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/documents/index.json",
+      "exists": true,
+      "sha256": "91e1bd44af70d4abc02e0e5753dca0047fbb3d362a45780484cff58a6bb04fed",
+      "baselineSha256": "91e1bd44af70d4abc02e0e5753dca0047fbb3d362a45780484cff58a6bb04fed",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/runtime/MEMORY.md",
+      "exists": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "baselineSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/runtime/USER.md",
+      "exists": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "baselineSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": false,
+      "ownership": "protected metadata only"
+    },
+    {
+      "path": ".mnemon/runtime/memories.json",
+      "exists": true,
+      "sha256": "7c1051f6e2bc3943b7c1dbe4da229694455681b8875a346c99279e555edb733f",
+      "baselineSha256": "7c1051f6e2bc3943b7c1dbe4da229694455681b8875a346c99279e555edb733f",
+      "changed": false,
+      "ownership": "protected metadata only"
+    }
+  ],
+  "protectionChanges": [],
+  "mnemon": {
+    "mode": "metadata/hash only; no contents inspected",
+    "baselineCount": 17,
+    "currentCount": 17,
+    "newFiles": [],
+    "files": [
+      {
+        "path": ".mnemon/documents/active/tuf-6bccf18f.md",
+        "bytes": 3585,
+        "sha256": "7e636da3a3709e1841e22b532c1afda37d4b68a13bd2a0273d7a691cd9faf153"
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-8abbb1e9.md",
+        "bytes": 5698,
+        "sha256": "b5f66309686053e064a9dd68488cc1f8b18535e5d269c976df9985aa65dd3e6b"
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-93240030.md",
+        "bytes": 3945,
+        "sha256": "44b3a835a78ca6ad98e75d0eb94f345746d5b1ecb7b9271cfb80caa587103dec"
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-c8c86642.md",
+        "bytes": 7570,
+        "sha256": "d8b3f3f95c71c95c4064588edcec9618f90cd55869b84a9b3ca13fc891f1d2d0"
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-e560d714.md",
+        "bytes": 7728,
+        "sha256": "e210a14c4659edf705a54c9a14ecfaf844e26d0678b5178b48d87297d0b318c2"
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-f24b97fb.md",
+        "bytes": 8339,
+        "sha256": "968a5399295205204faf450c37dbf2f8c872873e12d6128224da7ddaa2ccab3c"
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-f6e3177f.md",
+        "bytes": 5480,
+        "sha256": "35f7963ebd5f1f31041a6f045556fdc0dab5950f2ef376049dc518ced3a8878c"
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-ff39919d.md",
+        "bytes": 8666,
+        "sha256": "5afd43041d274d1804cf6d2202b422e4c04e82c9df41d6a6b1e8beac23f90f2e"
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-scorev2-4e052251.md",
+        "bytes": 4548,
+        "sha256": "550327241435c4613b0a27c901be3c58fadec12b1ab30b7455375564aeddd4e6"
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-scorev2-5738c2f9.md",
+        "bytes": 5489,
+        "sha256": "8410ae08ac4ba6667bd57e8cb34bf8c73a632e08b2550de026688dfabdf5c272"
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-url-79e12025.md",
+        "bytes": 8014,
+        "sha256": "52bd266d5a734adfec9ef25115d4edd029c9743acf9b34ee47462e320901cffe"
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-url-7ffe96ec.md",
+        "bytes": 5371,
+        "sha256": "eecbb93c0c7c8652d71d3da3815818b115a98928dc85de16f7965bf19e6c06d2"
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-url-9eb9f8fc.md",
+        "bytes": 8351,
+        "sha256": "3b998ed172fb93b15b0d414e6fd035d3f01bffd35b08d01512652b21639c7ba9"
+      },
+      {
+        "path": ".mnemon/documents/index.json",
+        "bytes": 15534,
+        "sha256": "91e1bd44af70d4abc02e0e5753dca0047fbb3d362a45780484cff58a6bb04fed"
+      },
+      {
+        "path": ".mnemon/runtime/memories.json",
+        "bytes": 36,
+        "sha256": "7c1051f6e2bc3943b7c1dbe4da229694455681b8875a346c99279e555edb733f"
+      },
+      {
+        "path": ".mnemon/runtime/MEMORY.md",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": ".mnemon/runtime/USER.md",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "source": {
+    "path": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-0200-review-6c31/final-review.mjs",
+    "sha256": "6510b7389f67ead42ccb51414b8a88fdc7b99ea2daa0c9756443356dc26c47d8",
+    "nodeCheckExit": 0,
+    "actualReviewExit": 0
+  },
+  "attempts": [
+    {
+      "stage": "outer invocation parse",
+      "effect": "no nested command executed",
+      "error": "SyntaxError: Octal escape sequences are not allowed in strict mode."
+    },
+    {
+      "stage": "initial checker node --check",
+      "exit": 1,
+      "effect": "execution prevented; no compaction or product writes",
+      "error": "SyntaxError: Unexpected token closing parenthesis at final-review.mjs:74"
+    },
+    {
+      "stage": "checker correction",
+      "nodeCheckExit": 0,
+      "executionExit": 0,
+      "productBytesChanged": false
+    },
+    {
+      "stage": "first evidence audit node --check",
+      "exit": 1,
+      "effect": "execution prevented; no audit output or product writes; accidental control bytes made read report binary file",
+      "error": "SyntaxError: Invalid regular expression: missing / at evidence-audit.mjs:13"
+    }
+  ],
+  "resources": {
+    "nodePid": 10656,
+    "parentPid": 50808,
+    "marker": "tuf-20261208-0200-review-6c31",
+    "startedAtApprox": "2026-12-07T18:18:46.604Z",
+    "exactShortDriverCreation": "unknown",
+    "backgroundJobs": [],
+    "terminals": [],
+    "browsers": [],
+    "servers": [],
+    "ports": []
+  },
+  "git": {
+    "branch": "main",
+    "head": "40df6ba3d1eff3568efa369c16268a9fe1f43951",
+    "origin": "https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git",
+    "live": "40df6ba3d1eff3568efa369c16268a9fe1f43951\trefs/heads/main",
+    "tracking": "0\t0",
+    "staged": []
+  }
+}
