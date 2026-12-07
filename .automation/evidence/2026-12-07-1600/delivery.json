@@ -1,0 +1,75 @@
+{
+  "baseline": "b2e9ff0eab866648d3d5fffe13000021e51fc459",
+  "branch": "main",
+  "origin": "https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git",
+  "authorizedPolicy": "commit_and_push origin/main; relevant checks passed",
+  "checks": {
+    "scenarios": 27,
+    "assertions": 35,
+    "syntax": true,
+    "diffCheck": true,
+    "stagedCheck": true,
+    "reviewedExplicitPaths": [
+      "index.html",
+      "README.md",
+      ".automation/evidence/2026-12-07-1600/scenario.md",
+      ".automation/evidence/2026-12-07-1600/official-rolling.png",
+      ".automation/evidence/2026-12-07-1600/before.json",
+      ".automation/evidence/2026-12-07-1600/public-api-snapshot.json",
+      ".automation/evidence/2026-12-07-1600/independent-expected.json",
+      ".automation/evidence/2026-12-07-1600/local-rolling-page2.png",
+      ".automation/evidence/2026-12-07-1600/core-final.json",
+      ".automation/evidence/2026-12-07-1600/ui-final.json",
+      ".automation/evidence/2026-12-07-1600/local-mobile.png",
+      ".automation/evidence/2026-12-07-1600/edge-final.json",
+      ".automation/evidence/2026-12-07-1600/race-response.json",
+      ".automation/evidence/2026-12-07-1600/official-interaction.json",
+      ".automation/evidence/2026-12-07-1600/final-review.json",
+      ".automation/evidence/2026-12-07-1600/verification.md",
+      ".automation/evidence/2026-12-07-1600/resources.json",
+      ".automation/evidence/2026-12-07-1600/browser-close.json",
+      ".automation/evidence/2026-12-07-1600/server-stop.json",
+      ".automation/evidence/2026-12-07-1600/jobs-final.json"
+    ]
+  },
+  "commit": {
+    "command": [
+      "git",
+      "commit",
+      "-m",
+      "feat: filter level searches by public tag"
+    ],
+    "exitCode": 0,
+    "stdout": "[main 9de161d] feat: filter level searches by public tag\n 20 files changed, 2138 insertions(+), 8 deletions(-)\n create mode 100644 .automation/evidence/2026-12-07-1600/before.json\n create mode 100644 .automation/evidence/2026-12-07-1600/browser-close.json\n create mode 100644 .automation/evidence/2026-12-07-1600/core-final.json\n create mode 100644 .automation/evidence/2026-12-07-1600/edge-final.json\n create mode 100644 .automation/evidence/2026-12-07-1600/final-review.json\n create mode 100644 .automation/evidence/2026-12-07-1600/independent-expected.json\n create mode 100644 .automation/evidence/2026-12-07-1600/jobs-final.json\n create mode 100644 .automation/evidence/2026-12-07-1600/local-mobile.png\n create mode 100644 .automation/evidence/2026-12-07-1600/local-rolling-page2.png\n create mode 100644 .automation/evidence/2026-12-07-1600/official-interaction.json\n create mode 100644 .automation/evidence/2026-12-07-1600/official-rolling.png\n create mode 100644 .automation/evidence/2026-12-07-1600/public-api-snapshot.json\n create mode 100644 .automation/evidence/2026-12-07-1600/race-response.json\n create mode 100644 .automation/evidence/2026-12-07-1600/resources.json\n create mode 100644 .automation/evidence/2026-12-07-1600/scenario.md\n create mode 100644 .automation/evidence/2026-12-07-1600/server-stop.json\n create mode 100644 .automation/evidence/2026-12-07-1600/ui-final.json\n create mode 100644 .automation/evidence/2026-12-07-1600/verification.md\n",
+    "stderr": "",
+    "at": "2026-12-07T08:41:09.071412+00:00"
+  },
+  "featureSHA": "9de161de629e54f22b28e094663007f5b25064ad",
+  "push": {
+    "command": [
+      "git",
+      "push",
+      "origin",
+      "main"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": "To https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git\n   b2e9ff0..9de161d  main -> main\n",
+    "at": "2026-12-07T08:41:14.503237+00:00"
+  },
+  "remoteVerification": {
+    "command": [
+      "git",
+      "ls-remote",
+      "origin",
+      "refs/heads/main"
+    ],
+    "exitCode": 0,
+    "stdout": "9de161de629e54f22b28e094663007f5b25064ad\trefs/heads/main\n",
+    "stderr": "",
+    "at": "2026-12-07T08:41:15.944408+00:00"
+  },
+  "tracking": "0\t0",
+  "trackedDirty": [],
+  "staged": []
+}

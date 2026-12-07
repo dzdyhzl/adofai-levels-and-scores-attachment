@@ -25,6 +25,22 @@
 
 - 每轮主动评估新功能、现有功能扩展及有实际使用价值的 UI 优化，至少交付一项可验收的新功能或新增交互能力。开始前明确场景、历史差异和验收条件；结束后记录用户可见结果与验收证据，维护已交付能力和去重排序的功能/UI 待办，避免原地转圈。仅探索、文档、代码整理、旧问题修复或纯装饰调整不能单独计为新增功能成果；确有阻碍则如实标记受阻。
 
+## 2026-12-07 16:00 轮次（success，公开标签选谱）
+
+- 工作者 tuf-20261207-1600，实际启动 provider=xingchi、model=gpt-6.1-sol、reasoning_effort=max，独立完成，无后续委派/goal/schedule；起点 main b2e9ff0eab866648d3d5fffe13000021e51fc459。STATE由lead独占，worker始终未写；无用户stop或policy变更。
+- **NEW能力**：谱面搜索新增公开目录分组单标签选择器，67项原名/分组可选。玩家可按Rolling、Tech、Good For Improvement、VFX等玩法/练习特点选谱，与原文字/人员、时长/轨道/BPM/ID/PGU条件AND，并组合原排序、20分页及URL恢复。历史04只分享原条件，本轮新增可筛选的数据维度；不是重做URL或装饰。[改前](evidence/2026-12-07-1600/before.json)无标签入口，[桌面](evidence/2026-12-07-1600/local-rolling-page2.png)/[390px](evidence/2026-12-07-1600/local-mobile.png)可实际选择。
+- 编码前[场景契约](evidence/2026-12-07-1600/scenario.md)：默认不选保持原集合/排序及旧链接；tagId只接受目录精确ID串，空/非法/未知回全部并省略；切换回首页保留其它条件，合法标签随分享/刷新/前后退/详情返回；精确ID优先忽略全部条件。目录失败时带tagId明确停止，不能静默扩大结果；清除全部可退出并继续原无标签搜索。只有单标签，未声称完整官网布尔构造器或标签质量保证。
+- [官网实际鼠标键盘](evidence/2026-12-07-1600/official-interaction.json)：本轮新系统Temp未登录Edge profile及独立Target context，鼠标Tags→Rolling（8387→874）；补录键盘Filter list输入Rolling/左右键、鼠标取消/重选（874→8387→874）。实际公开请求facetQuery={v:1,combine:and,tags:{mode:simple,op:or,ids:[50]}}，官网保留deletedFilter/PGU等默认，本地默认范围/排序与其不同，不混称874。 [官网截图](evidence/2026-12-07-1600/official-rolling.png)、[公开目录/请求小样本](evidence/2026-12-07-1600/public-api-snapshot.json)。禁止登录/Connect/OAuth/SSO/WhereamI操作全程遵守；无已有profile/Cookie/token/认证响应读取；主动GET credentials:omit，官网自动资源不据此宣称无Cookie。
+- [独立预期](evidence/2026-12-07-1600/independent-expected.json)：公开id3000–4000完整899张谱面按embedded tagIds取成员，与另行公开facet50/52/83全部80/84/94个ID逐项相等；默认PGU1–60后75/81/93。组合另以公开artist/BPM/tiles/time列计算，不调用生产过滤函数。保留899成员必要列、三个facet ID集合和Rolling组合80行，其余原始大快照留系统Temp，精简仓库证据。
+- 最终 **27/27场景、35/35行为断言**：[核心13场景/17断言](evidence/2026-12-07-1600/core-final.json)、[真实交互10/12](evidence/2026-12-07-1600/ui-final.json)、[故障/时序4/6](evidence/2026-12-07-1600/edge-final.json)。旧URL第2页20个ID逐项不变；三个标签分页、数值/曲师/PGU组合、空结果、反序/页码夹取、四种非法标签、ID优先通过。原生选择/清除、真实浏览器前后退、新文档分享/刷新/详情返回、390px无横溢通过。真实clipboard-write=denied，点击后手动链接获焦点且全选；未冒称本轮另验granted或系统剪贴板粘贴。
+- 故障明确：Network阻断真实目录时不发送宽泛levels查询；清除后原无标签查询及失败时精确ID仍可用。Fetch暂停真实旧Rolling HTTP200响应，受控value+change切Tech让新结果完成，再释放旧响应，ID集合不被覆盖/追加。[时序回执](evidence/2026-12-07-1600/race-response.json)。没有Debugger或伪造payload，不把受控切换称为鼠标时序。[方法/试错/边界](evidence/2026-12-07-1600/verification.md)列出研究GET瞬态失败、官方选择器/转义修正、后台rAF截图超时和精简脚本字段修正，均不累计最终场景；截图/syntax/重跑也不计入27。
+- [实现后及precommit精简](evidence/2026-12-07-1600/final-review.json)：移除旧lastScanQuery身份及旧分支，改唯一query/sort/tag扫描键；复用urlControls/default/合法选项恢复/清除、原scan/token/补拉/分页、复制/手动选中/详情返回、原fetchJson和公开代理前缀。无新依赖、硬编码目录、第二客户端标签过滤、并行sort/cache/状态副本或无据兼容层。index +50/-8、README +1；最终inline syntax、48唯一静态ID、diff及staged check通过，产品SHA与审阅一致；index UTF8 BOM及1224CRLF/0裸LF、README135CRLF/0裸LF保持。
+- 功能提交 **9de161de629e54f22b28e094663007f5b25064ad**，feat: filter level searches by public tag，2产品+18本轮必要证据共20明确路径。真实git push origin main退出0，回执b2e9ff0..9de161d main -> main；git ls-remote退出0返回同一完整SHA，main跟踪0/0，受跟踪/staged干净。[真实交付回执](evidence/2026-12-07-1600/delivery.json)。本交接及该回执再定向docs commit/push；最终docs完整SHA、第二push真实回执/最终远端在完整closing给出，避免自引用循环。
+- [资源台账](evidence/2026-12-07-1600/resources.json)/[Browser.close回执](evidence/2026-12-07-1600/browser-close.json)：marker=tuf-20261207-1600-c6e2，CDP9467/静态8167此前空闲。主Edge53456、Python34592、driver57812/33292与初始/后续/早期观察子进程共20PID均退出，marker无进程匹配，两端口无监听。Browser.close退出0；服务器核对精确CommandLine后Stop-Process，[stop回执](evidence/2026-12-07-1600/server-stop.json)，Windows刻意终止exit1不算产品fail。Temp脚本/profile保留，无终端，未操作未知DSH或旧资源。
+- [后台账本](evidence/2026-12-07-1600/jobs-final.json)：本轮7个均完成且job_output收齐（3功能驱动exit0、2官网驱动试错exit1、1后台截图试错exit1、1服务刻意停止exit1）；最终官方/截图修正为前台exit0。未产生本轮unknown；五个旧unknown job完全未查询。本轮有限marker/PID核验不声称未识别历史资源或旧scope jobs全部退出。
+- 原41项保护文件全部仍未跟踪、未stage，本worker未写：39项hash与本轮基线相同；STATE变化经lead确认是08:32阶段更新，enabled/self未变；.mnemon/documents/index.json观察到外部变化，具体来源未确认，不调查/回滚。没有add-A/force/reset/clean。SDK无cognition_scan/update/verify，未造工具或写.mnemon。
+- 未解决产品阻塞：无。单标签边界保留，多标签AND/OR尚未做；目录故障需刷新重试或清除退出。公开标签及集合未来可变，实时URL不冻结数据；Cloudflare Pages部署未核验，push不等于部署。下一轮按文末去重候选选新能力，收到本完整closing前lead保持占用。
+
 ## 2026-12-07 15:00 轮次（success，公开范围切换）
 
 - 工作者 tuf-20261207-1500，实际启动 provider=xingchi、model=gpt-6.1-sol、reasoning_effort=max，独立完成，无后续委派/目标/调度。起点 main da5934b312fde7538db08d1107c7664d0543ef62；STATE全部字段由lead维护，本工作者未写。15:14发生lead报告failed before it finished，根因unknown，15:17由同一工作者有限接续；不是新轮或替代写者。
@@ -214,10 +230,12 @@
 
 - 2026-12-07 15:00：排名完整公开/官网默认玩家集合切换，scope=public及旧链接完整默认，与地区/姓名/数值范围/排序/位置/分页/URL组合；36/36最终独立场景通过，功能提交872be522dbbbd4a2f6f3c4823be1fcc0a49942bd已在origin/main。公开范围切换移出待办，不重复实现。
 
+- 2026-12-07 16:00：公开谱面标签分组单选及与原搜索全条件/排序/分页/URL组合，27/27去重场景、35/35行为断言通过，功能提交9de161de629e54f22b28e094663007f5b25064ad已在origin/main。单标签选谱入口已交付，不重复实现。
+
 ## 后续功能/UI 待办（按用户价值排序，待核实候选）
 
-1. 搜索或详情的公开谱面信息浏览扩展：核对官网公开页面和现有筛选项，优先寻找玩家能据此选谱的新字段、分类入口或有效组合；必须先确认数据与已有功能差异，不能只补装饰或把旧搜索再做一遍。该项只是价值方向，本轮未核实具体字段，不冒称上游已支持。
-2. 排名数值条件扩展：现有只有排位/总分/PP/XAcc八上下界，核实总ScoreV2或通过数区间是否能带来“找目标分段/活跃度”新场景，并评估与十排序、两玩家范围和URL的组合。先做公开证据与具体场景，不把单纯加排序（已支持）当新功能。
-3. 排名多条件清除入口：用户叠加范围/地区/姓名后可一次回到明确定义的初始视图，需先决定是否保留玩家集合、验证历史返回/URL和键盘。现有只清姓名；该候选尚未实现，不以重做分享或恢复当新增。
+1. 排名数值条件扩展：现有只有排位/总分/PP/XAcc八上下界，核实总ScoreV2或通过数区间是否能带来“找目标分段/活跃度”新场景，并评估与十排序、两玩家范围和URL的组合。先做公开证据与具体场景，不把单纯加排序（已支持）当新功能。
+2. 排名多条件清除入口：用户叠加范围/地区/姓名后可一次回到明确定义的初始视图，需先决定是否保留玩家集合、验证历史返回/URL和键盘。现有只清姓名；该候选尚未实现，不以重做分享或恢复当新增。
+3. 多标签选谱组合：本轮已交付单标签，官网实际有Simple/Advanced入口；下一轮须独立操作核实多标签AND/OR的请求与排除语义，再决定是否有“兼具玩法/练习特点”新价值，不假设单ID请求已证明全部布尔语义，不重做单选或硬编码目录。
 
-公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、排名姓名定位、搜索/详情/排名URL恢复均已交付，不重复列为新成果。下一轮须先由lead收集本次完整closing并维护STATE，再核对enabled/占用/分支/真实远端/用户文件；从以上尚未核实的候选公开研究后选一个可验收的新能力，不回旧scope无界调查。
+公开标签单选、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、排名姓名定位、搜索/详情/排名URL恢复均已交付，不重复列为新成果。下一轮须先由lead收集本次完整closing并维护STATE，再核对enabled/占用/分支/真实远端/用户文件；从以上尚未核实的候选公开研究后选一个可验收的新能力，不回旧scope无界调查。
