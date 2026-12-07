@@ -69,6 +69,10 @@
             </select>
           </label>
         </div>
+        <div>
+          <p id="selectedTagCount" class="hint" role="status" aria-live="polite">未选择标签</p>
+          <div id="selectedTags" class="selectedTags" role="group" aria-label="已选标签，可逐项移除"></div>
+        </div>
         <p class="hint" id="tagSelectionHint">标签可多选：按住 Ctrl / Command 点击切换单项，Shift 连选；手机使用系统多选。单击“不限标签”清空选择。组合方式只作用于标签；与其他条件同时满足。标签沿用官方名称，精确谱面 ID 查询优先于全部筛选条件。</p>
       </div>
       <div class="searchActions">
@@ -242,6 +246,8 @@
     const matchModeInput = document.getElementById("matchMode");
     const tagInput = document.getElementById("tagId");
     const tagOpInput = document.getElementById("tagOp");
+    const selectedTags = document.getElementById("selectedTags");
+    const selectedTagCount = document.getElementById("selectedTagCount");
     const queryBtn = document.getElementById("queryBtn");
     const clearSearch = document.getElementById("clearSearch");
     const shareSearch = document.getElementById("shareSearch");
@@ -336,6 +342,28 @@
       } catch {
         tagInput.options[0].textContent = "标签目录加载失败，请刷新重试";
       }
+    }
+
+    function renderSelectedTags() {
+      selectedTags.replaceChildren();
+      for (const option of tagInput.selectedOptions) {
+        if (!option.value) continue;
+        const button = document.createElement("button");
+        const group = option.parentElement.label;
+        button.type = "button";
+        button.className = "searchSecondary";
+        button.textContent = `${group} · ${option.textContent} (#${option.value}) ×`;
+        button.setAttribute("aria-label", `移除标签 ${option.textContent}（${group}，ID ${option.value}）`);
+        button.addEventListener("click", () => {
+          const index = [...selectedTags.children].indexOf(button);
+          option.selected = false;
+          tagInput.dispatchEvent(new Event("change", { bubbles: true }));
+          (selectedTags.children[Math.min(index, selectedTags.children.length - 1)] || tagInput).focus();
+        });
+        selectedTags.append(button);
+      }
+      selectedTagCount.textContent = selectedTags.children.length
+        ? `已选 ${selectedTags.children.length} 个标签（点击移除单项）` : "未选择标签";
     }
 
     function normalizeText(value) {
@@ -670,6 +698,7 @@
         if ([minDiffInput, maxDiffInput].includes(input) && value.trim() && parseDiffRank(value) == null) value = "";
         input.value = value;
       }
+      renderSelectedTags();
       const selected = new Set((params.get("special") || "").split(","));
       for (const { key, input } of specialDifficultyInputs) input.checked = selected.has(key);
       const hasSearch = params.get("search") === "1" || urlControls.some((input) => params.has(input.id)) || params.has("special") || params.has("page");
@@ -1085,7 +1114,10 @@
     }
     for (const control of [...sortControls.map(({ input }) => input), matchModeInput, tagInput, tagOpInput]) {
       control.addEventListener("change", () => {
-        if (control === tagInput) tagInput.options[0].selected = ![...tagInput.selectedOptions].some((option) => option.value);
+        if (control === tagInput) {
+          tagInput.options[0].selected = ![...tagInput.selectedOptions].some((option) => option.value);
+          renderSelectedTags();
+        }
         if (!filterPanel.hidden) doSearch(1);
       });
     }

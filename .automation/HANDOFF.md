@@ -70,7 +70,7 @@
 - 失败尝试：初始工具参数拒绝无写；PowerShell默认UTF8解析问题改显式-Encoding UTF8；临时驱动语法错误、静态服务Windows路径比较403、关闭脚本singleton JSON .some错误，均有限纠正，最后一项先核已完成Browser.close状态再只停服务，无盲重跑。完整失败/局限见summary.md。
 - 资源：marker tuf-20261207-2000-a8e3，Chrome35636 parent40872 creation1796646098126/port9507正常Browser.close；旧服务47644核身份后停，替代14552 parent44040 creation1796646476614/port8207核marker+creation+portowner后停。最后两端口无监听；相关job pwsh-55340d742e32482c exit0已收集。未创建terminal。短驱动缺失PID/creation如实标未知；Temp/profile保留；五历史unknown未访问重试，不用自身空scope断言历史全退。
 - feature完整SHA 6ee97c21d3669ff51dd48456aa39ae46ab88ce5f，20个定向paths，commit exit0/push exit0，原回执 ab4e5c9..6ee97c2  main -> main，feature-push-receipt.json保留完整原stdout/stderr按行避免长行读取截断；feature后live同SHA且0/0、staged空，余HANDOFF待docs。初次docs SHA 5e39c8244e46246b7cf7c10e885322ac01151d9b、第二push exit0原回执6ee97c2..5e39c82  main -> main；最终审计发现clipboard-denied条件guard未执行，另做仅证据计数更正第三次定向commitpush，最终docs完整SHA及第三push回执放Temp与closing，避免自引用。root原44成员均保留；本人首个资源前现场45成员含额外.mnemon/documents/active/tuf-6bccf18f.md（来源未知不臆断），45成员哈希均未变，17个.mnemon文件仅哈希未读内容/写/stage。HANDOFF本轮授权维护、STATE仅root可变。无cognition工具，不造接口或为对齐写.mnemon。
-- 已交付能力新增本项，保留历史条目。下一候选按价值去重：①多标签AND/OR（先真实操作官网Simple/Advanced并核布尔请求，不推断单ID语义）；②排名按Universal通过数区间（需明确与totalPasses不同）；③谱面多标签可见摘要与单项移除。不要再交付已有ScoreV2排序/区间、通过数、清除、scope、单标签或URL恢复。
+- 已交付能力新增本项，保留历史条目。下一候选按价值去重：①多标签AND/OR（先真实操作官网Simple/Advanced并核布尔请求，不推断单ID语义）；②排名按Universal通过数区间（需明确与totalPasses不同）。谱面多标签可见摘要与单项移除由06点首次集成交付，不再列候选。不要再交付已有ScoreV2排序/区间、通过数、清除、scope、单标签或URL恢复。
 
 ## 2026-12-07 19:00 轮次（success，排名多条件一次清除）
 
@@ -318,9 +318,10 @@
 
 - 2026-12-08 02:00：排名Universal通过数闭区间 minUniversalPassCount/maxUniversalPassCount，与六组旧范围、scope/country/name/#ID及原排序位置/分页/URL/历史/分享/清除组合；继承36场景39行为+2诊断+3公开逐项核实，本轮33最终静态/格式检查及28证据持久化/保护检查通过。功能cbca0559f787ed46817fea36ddd13f3eff630a7a已在origin/main；01未提交NEW由02完成集成交付，移出候选。只按公开universalPassCount累计统计解释，不推独立谱面数/活跃/完成度。
 
+- 2026-12-08 06:00：NEW为谱面多标签目录外完整已选摘要与单项移除，复用 `selectedOptions`、原tag change/query/AND/OR、URL/history/share/clear/pager。06先建立 [scenario](evidence/2026-12-08-0600/scenario.md)，再审查04保留实现并完成集成；04的20主+5补充=25条行为断言、独立完整Rolling 75 IDs/4页及官网一次匿名鼠标移除作为继承证据，06新跑仅6项静态/VM/身份审计，new browser/public GET/fixture browser均为0。继承实测从目录滚轮+Ctrl点击2步降为摘要原生点击1步，少1步且不需修饰键；不把继承行为冒称06新跑。证据：[review](evidence/2026-12-08-0600/review.json)、[inherited checks](evidence/2026-12-08-0600/inherited-checks.json)、[benefit](evidence/2026-12-08-0600/inherited-public-benefit.json)、[ID audit](evidence/2026-12-08-0600/id-audit.json)。clipboard/manual fallback、手机OS picker、06官网keyboard/final count、Pages及guard均未验证，保护文件和STATE未改；04已stopped/blocked，05skip。待本轮提交推送。
+
 ## 后续功能/UI 待办（按用户价值排序，待核实候选）
 
-1. 多标签可见摘要与单项移除：多选长目录时让练习者看清当前选择并一次移除指定项，保留AND/OR和剩余条件；须有真实操作减少与键盘/窄屏验收，不能只做装饰或重交付组合。
-2. 标签排除（NOT）：若公开数据与原生交互都可稳定核实，可用于“Rolling但排除Tech”等选择；尚未交付，需独立验证与include组合、旧URL/非法值/空集及分享语义，不把继承API排除断言当已实现功能。
+1. 标签排除（NOT）：若公开数据与原生交互都可稳定核实，可用于“Rolling但排除Tech”等选择；尚未交付，需独立验证与include组合、旧URL/非法值/空集及分享语义，不把继承API排除断言当已实现功能。
 
 排名Universal累计通过数区间、排名ScoreV2总分区间、多标签AND/OR、一次清除、单标签、totalPasses通过数区间、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、姓名定位及三页URL恢复均已交付，不重复列为NEW。下一轮先由lead收齐完整closing并维护STATE，再核enabled/占用/分支/真实远端/用户文件；从未交付候选公开研究后选择一项可验收能力，避免旧scope无界调查。

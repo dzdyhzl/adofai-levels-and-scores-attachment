@@ -1,0 +1,12 @@
+{
+  "classification": "04继承实测收益；06未重跑官网或浏览器行为。",
+  "scenario": "OR/page2/ID3000–4000，目录scrollTop=0",
+  "before": "滚轮deltaY245一次+Ctrl点击一次=2操作",
+  "after": "摘要目录外native click一次=1操作",
+  "benefit": "少1步且不需要修饰键；所有已选项可直接阅读",
+  "official": "04匿名官网一次鼠标移除GFI后仅剩Rolling",
+  "limitations": [
+    "官网keyboard/最终筛后数量未验证",
+    "clipboard/manual fallback/Pages未验证"
+  ]
+}

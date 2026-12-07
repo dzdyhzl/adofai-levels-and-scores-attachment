@@ -91,7 +91,8 @@ label {
 }
 
 .searchActions,
-.searchShare {
+.searchShare,
+.selectedTags {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -101,6 +102,23 @@ label {
 
 .searchShare {
   margin: 0 0 14px;
+}
+
+#selectedTagCount {
+  margin: 0 0 8px;
+}
+
+.selectedTags {
+  margin-top: 0;
+}
+
+.selectedTags button {
+  max-width: 100%;
+  height: auto;
+  min-height: 38px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: left;
 }
 
 button.searchSecondary {

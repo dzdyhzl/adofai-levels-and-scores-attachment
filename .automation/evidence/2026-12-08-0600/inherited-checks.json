@@ -1,0 +1,226 @@
+{
+  "classification": "04原始20主+5补充行为断言；06仅复核actual/expected，不重复执行或冒称新跑。",
+  "sourceTemp": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-0400-f2a9",
+  "mainCount": 20,
+  "extraCount": 5,
+  "assertions": [
+    {
+      "name": "old URL page2 IDs unchanged",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "complete visible summary directory order",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "accessible names distinguish IDs",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "one native click removes only target and resets page",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "focus remaining and preserve unrelated URL/hash",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "all rendered pages rolling full IDs",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "controlled browser history restores page2 selection summary",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "native Tab enters first summary button",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "native Enter removes first retains second and next focus",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "last removal restores unlimited and select focus",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "legacy single URL default AND summary",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "real refresh restores summary",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "native clear resets tags and AND and fields",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "initial pre-query removal no search URL write",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "AND and BPM retained while refiltering",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "390px CSS viewport no page or chip horizontal overflow",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "390px native keyboard removal and next focus",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "fixture special names safe literal and duplicate ID distinction",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "fixture duplicate removes exact ID only",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "old no-tag URL summary empty and original IDs",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "name numeric and sort retained after native target removal",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "shared URL opened in new real document restores chips and inputs",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "controlled forward restores removed view while preserving query",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "exact ID mode removal changes selection without widening ID result",
+      "pass": true,
+      "actualExpectedEqual": true
+    },
+    {
+      "name": "three far apart selections all visible outside directory",
+      "pass": true,
+      "actualExpectedEqual": true
+    }
+  ],
+  "counts": {
+    "pass": 25,
+    "total": 25
+  },
+  "fixtureAssertions": 2,
+  "controlledHistory": true,
+  "fullRollingIds": {
+    "count": 75,
+    "pages": 4,
+    "ids": [
+      3006,
+      3022,
+      3042,
+      3048,
+      3053,
+      3057,
+      3058,
+      3072,
+      3077,
+      3078,
+      3080,
+      3082,
+      3083,
+      3088,
+      3090,
+      3093,
+      3117,
+      3118,
+      3119,
+      3120,
+      3121,
+      3122,
+      3141,
+      3142,
+      3147,
+      3154,
+      3163,
+      3164,
+      3199,
+      3214,
+      3298,
+      3305,
+      3347,
+      3401,
+      3408,
+      3418,
+      3420,
+      3447,
+      3458,
+      3493,
+      3494,
+      3514,
+      3523,
+      3569,
+      3596,
+      3610,
+      3619,
+      3632,
+      3640,
+      3665,
+      3678,
+      3681,
+      3684,
+      3716,
+      3717,
+      3720,
+      3724,
+      3725,
+      3734,
+      3740,
+      3741,
+      3744,
+      3759,
+      3764,
+      3765,
+      3776,
+      3783,
+      3826,
+      3838,
+      3840,
+      3847,
+      3861,
+      3927,
+      3939,
+      3999
+    ]
+  },
+  "sourceHashes": {
+    "checks": "8288e5c93a9864dc20edf890737d238c9059bf524c4b595cf3ead72fcc111f13",
+    "extra": "8111655c1a27e3614e1712117e271aa6fd7790f3336066174cc0ceb05eac3654",
+    "expected": "c7bcab11c569710c9781af092a89a9a8b7670f49a594a63c5e94a8438d5d0b37",
+    "raw": "6c3b64f3edfaeb6f7b404a44998f32560e09df7847ad091125ac58e0b9c8c1a4"
+  }
+}

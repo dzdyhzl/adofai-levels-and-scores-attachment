@@ -1,0 +1,222 @@
+{
+  "worker": "tuf-20261208-0600",
+  "checkedAt": "2026-12-07T23:23:16.536Z",
+  "classification": "本轮新跑为只读静态/数据审计；04浏览器行为与官网公开请求均为继承，不冒称06新跑。",
+  "baseline": {
+    "head": "45374c5e4ebc2e22df9cb0def6766bc25b92547c",
+    "origin": "https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git",
+    "tracking": "0 0",
+    "staged": []
+  },
+  "newRun": {
+    "browserBehavior": 0,
+    "publicGets": 0,
+    "fixtureBrowser": 0,
+    "staticChecks": [
+      {
+        "name": "inline script and common.js vm.Script compile",
+        "pass": true,
+        "scriptLengths": [
+          41933
+        ]
+      },
+      {
+        "name": "HTML has no NUL and static IDs/DOM references are unique/valid",
+        "pass": true,
+        "ids": 52,
+        "refs": 50
+      },
+      {
+        "name": "summary uses safe textContent, aria labels, native buttons",
+        "pass": true
+      },
+      {
+        "name": "summary is sourced from selectedOptions and dispatches existing change",
+        "pass": true
+      },
+      {
+        "name": "restore and change paths synchronize summary",
+        "pass": true
+      },
+      {
+        "name": "CSS reuses existing searchSecondary and wraps long labels",
+        "pass": true
+      }
+    ]
+  },
+  "inherited": {
+    "mainCount": 20,
+    "extraCount": 5,
+    "total": 25,
+    "allActualExpectedEqual": true,
+    "officialMouseRemoval": 1,
+    "officialKeyboard": 0,
+    "officialFinalFilteredCount": 0,
+    "completeRollingIds": 75,
+    "pages": 4,
+    "rawRows": 899,
+    "rawTags": 67,
+    "rawRequests": 9
+  },
+  "identities": [
+    {
+      "path": "G:/adofai/code/level and score attachment/index.html",
+      "expectedLength": 52437,
+      "actualLength": 52437,
+      "expectedSha256": "0edaada947f1b320642ffce749511be867be571b5646d454f7fe1fac93c23db8",
+      "actualSha256": {},
+      "pass": true
+    },
+    {
+      "path": "G:/adofai/code/level and score attachment/assets/index.css",
+      "expectedLength": 7000,
+      "actualLength": 7000,
+      "expectedSha256": "1d753a3ab7d74f6c48363066ebdfe410978d3743ba469fbcb572b96726f83697",
+      "actualSha256": {},
+      "pass": true
+    },
+    {
+      "path": "G:/adofai/code/level and score attachment/.automation/evidence/2026-12-08-0400/scenario.md",
+      "expectedLength": 3883,
+      "actualLength": 3883,
+      "expectedSha256": "8db4f140d0c46a294449cd326f89a4732c874ccbe900ed04b3ddb147667896c6",
+      "actualSha256": {},
+      "pass": true
+    },
+    {
+      "path": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-0400-f2a9/checks.json",
+      "expectedLength": 12749,
+      "actualLength": 12749,
+      "expectedSha256": "8288e5c93a9864dc20edf890737d238c9059bf524c4b595cf3ead72fcc111f13",
+      "actualSha256": {},
+      "pass": true
+    },
+    {
+      "path": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-0400-f2a9/extra.json",
+      "expectedLength": 2748,
+      "actualLength": 2748,
+      "expectedSha256": "8111655c1a27e3614e1712117e271aa6fd7790f3336066174cc0ceb05eac3654",
+      "actualSha256": {},
+      "pass": true
+    },
+    {
+      "path": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-0400-f2a9/independent-expected.json",
+      "expectedLength": 99172,
+      "actualLength": 99172,
+      "expectedSha256": "c7bcab11c569710c9781af092a89a9a8b7670f49a594a63c5e94a8438d5d0b37",
+      "actualSha256": {},
+      "pass": true
+    },
+    {
+      "path": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-0400-f2a9/public-raw.json",
+      "expectedLength": 4279344,
+      "actualLength": 4279344,
+      "expectedSha256": "6c3b64f3edfaeb6f7b404a44998f32560e09df7847ad091125ac58e0b9c8c1a4",
+      "actualSha256": {},
+      "pass": true
+    },
+    {
+      "path": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-0400-f2a9/before-remove.json",
+      "expectedLength": 708,
+      "actualLength": 708,
+      "expectedSha256": "8c1c5229b8589f8199d19b37a20b70772fc8c94fe30ffd8a0bc0b1b66fd32069",
+      "actualSha256": {},
+      "pass": true
+    },
+    {
+      "path": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-0400-f2a9/benefit.json",
+      "expectedLength": 1005,
+      "actualLength": 1005,
+      "expectedSha256": "00f1094834f9c9cfe9a127b733714af3cc0f1067947e59b7ad9db2db5ea305c8",
+      "actualSha256": {},
+      "pass": true
+    },
+    {
+      "path": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-0400-f2a9/official-chip.json",
+      "expectedLength": 3630,
+      "actualLength": 3630,
+      "expectedSha256": "72604ec9df1346821370d3f067430e1b23f8abc66463698354a59f3603f0f3d8",
+      "actualSha256": {},
+      "pass": true
+    },
+    {
+      "path": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-0400-f2a9/edit-encoding-repair.json",
+      "expectedLength": 113,
+      "actualLength": 113,
+      "expectedSha256": "34801063da42b18c65bf0d8b4d035d9913a17bb35835e8cedee6997114b33bf9",
+      "actualSha256": {},
+      "pass": true
+    },
+    {
+      "path": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-0400-f2a9/baseline.json",
+      "expectedLength": 11269,
+      "actualLength": 11269,
+      "expectedSha256": "49792a2eeaf1bc32f3f021b6af4f11dae04a57ec4a2fd9b99d3b2cbedcc5131a",
+      "actualSha256": {},
+      "pass": true
+    },
+    {
+      "path": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-0400-f2a9/browser.json",
+      "expectedLength": 520,
+      "actualLength": 520,
+      "expectedSha256": "b77f8743c1849e4b97df9a39c1cbea6aaeffabaa96422d1c1b15d782e5b94a2c",
+      "actualSha256": {},
+      "pass": true
+    },
+    {
+      "path": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-0400-f2a9/resources-start.json",
+      "expectedLength": 11728,
+      "actualLength": 11728,
+      "expectedSha256": "182bee0f0ed1bd76c85b1ccd505bf8a7c1565a429560fd3230857fa9b4133fdc",
+      "actualSha256": {},
+      "pass": true
+    }
+  ],
+  "hashes": {
+    "index.html": {
+      "bytes": 52437,
+      "sha256": "0edaada947f1b320642ffce749511be867be571b5646d454f7fe1fac93c23db8"
+    },
+    "assets/index.css": {
+      "bytes": 7000,
+      "sha256": "1d753a3ab7d74f6c48363066ebdfe410978d3743ba469fbcb572b96726f83697"
+    },
+    "assets/common.js": {
+      "bytes": 5665,
+      "sha256": "b3d24b42182cd37c1eda85ab935404437487926278aa932033b40606d391df31"
+    },
+    "README.md": {
+      "bytes": 13259,
+      "sha256": "48a525d882214f65d76beca4744ad5785060de2f95b0ee2fd120c12a06eb8a99"
+    },
+    ".automation/HANDOFF.md": {
+      "bytes": 111809,
+      "sha256": "cceb984d2a6edaba8bb3a824ba5e8aa659c444e150789863abf8ba10ea8d26fe"
+    },
+    ".automation/evidence/2026-12-08-0600/scenario.md": {
+      "bytes": 2783,
+      "sha256": "3ddb5f03192159346e3c7ea445341aa91cee1cdc90a2be276218b11079761150"
+    }
+  },
+  "limits": [
+    "系统clipboard与manual fallback未测",
+    "390×844为桌面Chrome CSS viewport，不是手机OS picker",
+    "未进行本轮官网keyboard/final filtered count",
+    "Cloudflare Pages部署未核验",
+    "未触发guard记skip；截图/语法/重试不算行为",
+    "运行时未知根因不扩展推断"
+  ],
+  "resources": {
+    "marker": "tuf-20261208-0600-review-4e92",
+    "shortRunPid": 14020,
+    "parentPid": 36048,
+    "creationMs": "unknown",
+    "browser": 0,
+    "server": 0,
+    "backgroundJobs": 0,
+    "terminals": 0,
+    "ports": [],
+    "historicalUnknownResources": "未访问、未杀"
+  },
+  "protection": "STATE由lead独占；45原成员与04 scenario身份只读保护，未覆盖；pendingIdentities来自currentRun.baseline，全部匹配。"
+}
