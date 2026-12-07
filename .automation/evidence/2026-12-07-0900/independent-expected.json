@@ -1,0 +1,2815 @@
+{
+  "method": "Python Decimal on fresh public snapshot; explicit pipeline representative before AND range/name",
+  "valid": 77,
+  "players": 61,
+  "cases": {
+    "default": [
+      {
+        "id": 14570,
+        "player": "jate",
+        "score": 4070,
+        "accuracy": 1,
+        "speed": 1,
+        "date": "2025-01-09"
+      },
+      {
+        "id": 59090,
+        "player": "tgh",
+        "score": 4070,
+        "accuracy": 1,
+        "speed": 1,
+        "date": "2026-08-22"
+      },
+      {
+        "id": 41394,
+        "player": "Corner",
+        "score": 1784.06,
+        "accuracy": 0.9988480000000001,
+        "speed": 1,
+        "date": "2026-03-28"
+      },
+      {
+        "id": 59076,
+        "player": "민타 v2",
+        "score": 1724.41,
+        "accuracy": 0.9985919999999999,
+        "speed": 1,
+        "date": "2026-08-21"
+      },
+      {
+        "id": 33095,
+        "player": "みけ",
+        "score": 1710.19,
+        "accuracy": 0.9985280000000001,
+        "speed": 1,
+        "date": "2025-12-14"
+      },
+      {
+        "id": 34807,
+        "player": "Kael_Veyra",
+        "score": 1692.79,
+        "accuracy": 0.998448,
+        "speed": 1,
+        "date": "2025-12-13"
+      },
+      {
+        "id": 9178,
+        "player": "거울 <- 이새끼 초상권 침해로 신고해야 하는거 아님?",
+        "score": 1682.53,
+        "accuracy": 0.9984,
+        "speed": 1,
+        "date": "2024-05-16"
+      },
+      {
+        "id": 25390,
+        "player": "晓七绪丶",
+        "score": 1435.12,
+        "accuracy": 0.9978733610489287,
+        "speed": 1,
+        "date": "2025-08-05"
+      },
+      {
+        "id": 58988,
+        "player": "DawnWind_",
+        "score": 1416.61,
+        "accuracy": 0.9977607165706974,
+        "speed": 1,
+        "date": "2026-08-21"
+      },
+      {
+        "id": 66013,
+        "player": "neibi",
+        "score": 1401.26,
+        "accuracy": 0.9976647472808701,
+        "speed": 1,
+        "date": "2026-10-09"
+      },
+      {
+        "id": 66859,
+        "player": "hodu",
+        "score": 1309.07,
+        "accuracy": 0.996048,
+        "speed": 1,
+        "date": "2026-10-16"
+      },
+      {
+        "id": 71637,
+        "player": "Monika",
+        "score": 1295.91,
+        "accuracy": 0.995936,
+        "speed": 1,
+        "date": "2026-11-15"
+      },
+      {
+        "id": 40258,
+        "player": "Imdaps",
+        "score": 1145.58,
+        "accuracy": 0.9956174024312221,
+        "speed": 1,
+        "date": "2026-03-13"
+      },
+      {
+        "id": 64384,
+        "player": "terminal_lingbai",
+        "score": 1129.07,
+        "accuracy": 0.9954472843450479,
+        "speed": 1,
+        "date": "2026-09-30"
+      },
+      {
+        "id": 71887,
+        "player": "nichimo.",
+        "score": 1116.62,
+        "accuracy": 0.9953149984010233,
+        "speed": 1,
+        "date": "2026-11-16"
+      },
+      {
+        "id": 48405,
+        "player": "Magsulmer",
+        "score": 1227.97,
+        "accuracy": 0.995312,
+        "speed": 1,
+        "date": "2026-06-14"
+      },
+      {
+        "id": 44265,
+        "player": "雨姐Kate120",
+        "score": 1096.13,
+        "accuracy": 0.9950895713371721,
+        "speed": 1,
+        "date": "2026-05-02"
+      },
+      {
+        "id": 10878,
+        "player": "tairud",
+        "score": 1205.59,
+        "accuracy": 0.9950880000000001,
+        "speed": 1,
+        "date": "2024-08-12"
+      },
+      {
+        "id": 67947,
+        "player": "我事阿硕",
+        "score": 1078.43,
+        "accuracy": 0.9948865452221157,
+        "speed": 1,
+        "date": "2026-10-22"
+      },
+      {
+        "id": 40153,
+        "player": "Rascko",
+        "score": 1067.21,
+        "accuracy": 0.9947536788227767,
+        "speed": 1,
+        "date": "2026-03-12"
+      },
+      {
+        "id": 52859,
+        "player": "Cinomiya",
+        "score": 1018.35,
+        "accuracy": 0.9941336317135551,
+        "speed": 1,
+        "date": "2026-02-18"
+      },
+      {
+        "id": 71889,
+        "player": "isazhangge",
+        "score": 1018.07,
+        "accuracy": 0.9941298784388996,
+        "speed": 1,
+        "date": "2026-11-17"
+      },
+      {
+        "id": 39907,
+        "player": "Flowey",
+        "score": 1006.34,
+        "accuracy": 0.9939699296225208,
+        "speed": 1,
+        "date": "2026-03-08"
+      },
+      {
+        "id": 38445,
+        "player": "유림",
+        "score": 1076.07,
+        "accuracy": 0.993568,
+        "speed": 1,
+        "date": "2026-02-11"
+      },
+      {
+        "id": 21323,
+        "player": "Snowcove",
+        "score": 1062.04,
+        "accuracy": 0.993376,
+        "speed": 1,
+        "date": "2025-06-02"
+      },
+      {
+        "id": 19587,
+        "player": "Nathanle1",
+        "score": 962.646,
+        "accuracy": 0.9933322673488967,
+        "speed": 1,
+        "date": "2025-05-05"
+      },
+      {
+        "id": 30869,
+        "player": "VIPmakura",
+        "score": 1021.47,
+        "accuracy": 0.9927839999999999,
+        "speed": 1,
+        "date": "2025-11-10"
+      },
+      {
+        "id": 23585,
+        "player": "AzureSoulQwQ",
+        "score": 1018.35,
+        "accuracy": 0.9927360000000001,
+        "speed": 1,
+        "date": "2025-07-10"
+      },
+      {
+        "id": 18225,
+        "player": "Plonee",
+        "score": 904.35,
+        "accuracy": 0.9923617769255353,
+        "speed": 1,
+        "date": "2025-04-04"
+      },
+      {
+        "id": 4981,
+        "player": "zsry",
+        "score": 576.291,
+        "accuracy": 0.9920345489443377,
+        "speed": 1.3,
+        "date": "2023-11-09"
+      },
+      {
+        "id": 5570,
+        "player": "김김김만식",
+        "score": 867.926,
+        "accuracy": 0.9916719846841098,
+        "speed": 1,
+        "date": "2023-12-23"
+      },
+      {
+        "id": 24672,
+        "player": "XiaoMiJie",
+        "score": 935.366,
+        "accuracy": 0.991312,
+        "speed": 1,
+        "date": "2025-07-26"
+      },
+      {
+        "id": 32437,
+        "player": "seven_mc",
+        "score": 846.452,
+        "accuracy": 0.9912300319488818,
+        "speed": 1,
+        "date": "2025-12-04"
+      },
+      {
+        "id": 24694,
+        "player": "Sate熙",
+        "score": 845.305,
+        "accuracy": 0.9912056283978254,
+        "speed": 1,
+        "date": "2025-07-22"
+      },
+      {
+        "id": 35473,
+        "player": "poggerdell",
+        "score": 841.098,
+        "accuracy": 0.991115372323426,
+        "speed": 1,
+        "date": "2026-01-17"
+      },
+      {
+        "id": 8860,
+        "player": "Kekman301",
+        "score": 830.31,
+        "accuracy": 0.9908785942492012,
+        "speed": 1,
+        "date": "2023-09-17"
+      },
+      {
+        "id": 42694,
+        "player": "zhiyuano",
+        "score": 829.918,
+        "accuracy": 0.9908698433002877,
+        "speed": 1,
+        "date": "2026-04-11"
+      },
+      {
+        "id": 3930,
+        "player": "iri1a1c",
+        "score": 823.538,
+        "accuracy": 0.9907259354013431,
+        "speed": 1,
+        "date": "2023-08-15"
+      },
+      {
+        "id": 4922,
+        "player": "리온",
+        "score": 814.542,
+        "accuracy": 0.9905180684362008,
+        "speed": 1,
+        "date": "2023-10-11"
+      },
+      {
+        "id": 10951,
+        "player": "도페",
+        "score": 801.822,
+        "accuracy": 0.990213920817369,
+        "speed": 1,
+        "date": "2024-08-15"
+      },
+      {
+        "id": 21373,
+        "player": "-De4Lence-",
+        "score": 799.353,
+        "accuracy": 0.990153452685422,
+        "speed": 1,
+        "date": "2025-06-03"
+      },
+      {
+        "id": 35193,
+        "player": "Imdaps",
+        "score": 794.579,
+        "accuracy": 0.9900351325455127,
+        "speed": 1,
+        "date": "2025-12-14"
+      },
+      {
+        "id": 61231,
+        "player": "이 모드는 아이스 유자 차인데 변사체야",
+        "score": 791.018,
+        "accuracy": 0.9899456521739131,
+        "speed": 1,
+        "date": "2026-09-05"
+      },
+      {
+        "id": 23484,
+        "player": "Kael_Veyra",
+        "score": 780.197,
+        "accuracy": 0.9896673064619321,
+        "speed": 1,
+        "date": "2025-07-06"
+      },
+      {
+        "id": 24382,
+        "player": "Monika",
+        "score": 821.883,
+        "accuracy": 0.988752,
+        "speed": 1,
+        "date": "2025-07-22"
+      },
+      {
+        "id": 41891,
+        "player": "Shyeah",
+        "score": 746.813,
+        "accuracy": 0.9887416160970935,
+        "speed": 1,
+        "date": "2026-04-03"
+      },
+      {
+        "id": 54206,
+        "player": "Gardener_park",
+        "score": 744.106,
+        "accuracy": 0.9886617694027467,
+        "speed": 1,
+        "date": "2026-07-06"
+      },
+      {
+        "id": 7839,
+        "player": "blueswitch",
+        "score": 734.609,
+        "accuracy": 0.9883754397185801,
+        "speed": 1,
+        "date": "2024-04-09"
+      },
+      {
+        "id": 37471,
+        "player": "kid",
+        "score": 726.87,
+        "accuracy": 0.9881347812200575,
+        "speed": 1,
+        "date": "2026-01-01"
+      },
+      {
+        "id": 10741,
+        "player": "CloverYe_QF",
+        "score": 718.409,
+        "accuracy": 0.9878637671889992,
+        "speed": 1,
+        "date": "2024-07-24"
+      },
+      {
+        "id": 52900,
+        "player": "Trusler",
+        "score": 700.484,
+        "accuracy": 0.9872605363984674,
+        "speed": 1,
+        "date": "2026-07-19"
+      },
+      {
+        "id": 4615,
+        "player": "얼음구이",
+        "score": 691.895,
+        "accuracy": 0.9869565217391304,
+        "speed": 1,
+        "date": "2023-09-21"
+      },
+      {
+        "id": 10546,
+        "player": "yue",
+        "score": 449.293,
+        "accuracy": 0.9869321817018555,
+        "speed": 1.2,
+        "date": "2024-05-25"
+      },
+      {
+        "id": 32359,
+        "player": "seven_mc",
+        "score": 673.07,
+        "accuracy": 0.9862531969309463,
+        "speed": 1,
+        "date": "2025-12-03"
+      },
+      {
+        "id": 30671,
+        "player": "DGames",
+        "score": 590.409,
+        "accuracy": 0.9862085459183674,
+        "speed": 1,
+        "date": "2025-11-08"
+      },
+      {
+        "id": 19538,
+        "player": "Flowey",
+        "score": 662.464,
+        "accuracy": 0.985832801531589,
+        "speed": 1,
+        "date": "2025-05-04"
+      },
+      {
+        "id": 24298,
+        "player": "Monika",
+        "score": 594.552,
+        "accuracy": 0.9857575757575757,
+        "speed": 1,
+        "date": "2025-07-21"
+      },
+      {
+        "id": 7311,
+        "player": "LT38",
+        "score": 578.958,
+        "accuracy": 0.9850239234449761,
+        "speed": 1,
+        "date": "2024-03-09"
+      },
+      {
+        "id": 41744,
+        "player": "极光Aurxy",
+        "score": 632.48,
+        "accuracy": 0.9845378957467221,
+        "speed": 1,
+        "date": "2026-03-26"
+      },
+      {
+        "id": 10950,
+        "player": "스클",
+        "score": 624.19,
+        "accuracy": 0.984149072296865,
+        "speed": 1,
+        "date": "2024-08-16"
+      },
+      {
+        "id": 18343,
+        "player": "みけ",
+        "score": 538.524,
+        "accuracy": 0.9828389154704944,
+        "speed": 1,
+        "date": "2025-04-06"
+      },
+      {
+        "id": 32226,
+        "player": "seven_mc",
+        "score": 592.605,
+        "accuracy": 0.9825247366741142,
+        "speed": 1,
+        "date": "2025-11-30"
+      },
+      {
+        "id": 32409,
+        "player": "Corner",
+        "score": 500.947,
+        "accuracy": 0.9821861057998725,
+        "speed": 1,
+        "date": "2025-11-24"
+      },
+      {
+        "id": 39841,
+        "player": "민타 ",
+        "score": 580.076,
+        "accuracy": 0.981809462915601,
+        "speed": 1,
+        "date": "2026-03-07"
+      },
+      {
+        "id": 4706,
+        "player": "김김김만식",
+        "score": 493.702,
+        "accuracy": 0.9816921606118547,
+        "speed": 1,
+        "date": "2023-10-19"
+      },
+      {
+        "id": 23335,
+        "player": "Aimmm_",
+        "score": 509.037,
+        "accuracy": 0.9809250398724082,
+        "speed": 1,
+        "date": "2025-03-30"
+      },
+      {
+        "id": 50542,
+        "player": "xiaoyuY",
+        "score": 557.476,
+        "accuracy": 0.9803993610223642,
+        "speed": 1,
+        "date": "2026-07-02"
+      },
+      {
+        "id": 5859,
+        "player": "crabbynike",
+        "score": 542.269,
+        "accuracy": 0.9793516448419035,
+        "speed": 1,
+        "date": "2024-01-01"
+      },
+      {
+        "id": 69599,
+        "player": "Roland_00",
+        "score": 444.12,
+        "accuracy": 0.9790512575612862,
+        "speed": 1,
+        "date": "2026-11-01"
+      },
+      {
+        "id": 15318,
+        "player": "Snowcove",
+        "score": 413.047,
+        "accuracy": 0.9764322087842138,
+        "speed": 1,
+        "date": "2024-10-12"
+      },
+      {
+        "id": 4426,
+        "player": "Kekman301",
+        "score": 277.987,
+        "accuracy": 0.9753745616831367,
+        "speed": 1.1,
+        "date": "2023-09-24"
+      },
+      {
+        "id": 37707,
+        "player": "Magsulmer",
+        "score": 406.69,
+        "accuracy": 0.9741637464160561,
+        "speed": 1,
+        "date": "2026-02-12"
+      },
+      {
+        "id": 41345,
+        "player": "DawnWind_",
+        "score": 377.514,
+        "accuracy": 0.973998728544183,
+        "speed": 1,
+        "date": "2026-03-28"
+      },
+      {
+        "id": 3683,
+        "player": "Dehznik",
+        "score": 356.859,
+        "accuracy": 0.9738420050761422,
+        "speed": 1,
+        "date": "2023-07-27"
+      },
+      {
+        "id": 10995,
+        "player": "iri1a1c",
+        "score": 253.981,
+        "accuracy": 0.9726910828025478,
+        "speed": 1.5,
+        "date": "2024-08-18"
+      },
+      {
+        "id": 18353,
+        "player": "이 모드는 아이스 유자 차인데 변사체야",
+        "score": 379.677,
+        "accuracy": 0.9704683020070086,
+        "speed": 1,
+        "date": "2025-04-06"
+      },
+      {
+        "id": 25047,
+        "player": "TrietFake",
+        "score": 209.822,
+        "accuracy": 0.9664496665608129,
+        "speed": 1.5,
+        "date": "2025-08-01"
+      }
+    ],
+    "min800": [
+      {
+        "id": 14570,
+        "player": "jate",
+        "score": 4070,
+        "accuracy": 1,
+        "speed": 1,
+        "date": "2025-01-09"
+      },
+      {
+        "id": 59090,
+        "player": "tgh",
+        "score": 4070,
+        "accuracy": 1,
+        "speed": 1,
+        "date": "2026-08-22"
+      },
+      {
+        "id": 41394,
+        "player": "Corner",
+        "score": 1784.06,
+        "accuracy": 0.9988480000000001,
+        "speed": 1,
+        "date": "2026-03-28"
+      },
+      {
+        "id": 59076,
+        "player": "민타 v2",
+        "score": 1724.41,
+        "accuracy": 0.9985919999999999,
+        "speed": 1,
+        "date": "2026-08-21"
+      },
+      {
+        "id": 33095,
+        "player": "みけ",
+        "score": 1710.19,
+        "accuracy": 0.9985280000000001,
+        "speed": 1,
+        "date": "2025-12-14"
+      },
+      {
+        "id": 34807,
+        "player": "Kael_Veyra",
+        "score": 1692.79,
+        "accuracy": 0.998448,
+        "speed": 1,
+        "date": "2025-12-13"
+      },
+      {
+        "id": 9178,
+        "player": "거울 <- 이새끼 초상권 침해로 신고해야 하는거 아님?",
+        "score": 1682.53,
+        "accuracy": 0.9984,
+        "speed": 1,
+        "date": "2024-05-16"
+      },
+      {
+        "id": 25390,
+        "player": "晓七绪丶",
+        "score": 1435.12,
+        "accuracy": 0.9978733610489287,
+        "speed": 1,
+        "date": "2025-08-05"
+      },
+      {
+        "id": 58988,
+        "player": "DawnWind_",
+        "score": 1416.61,
+        "accuracy": 0.9977607165706974,
+        "speed": 1,
+        "date": "2026-08-21"
+      },
+      {
+        "id": 66013,
+        "player": "neibi",
+        "score": 1401.26,
+        "accuracy": 0.9976647472808701,
+        "speed": 1,
+        "date": "2026-10-09"
+      },
+      {
+        "id": 66859,
+        "player": "hodu",
+        "score": 1309.07,
+        "accuracy": 0.996048,
+        "speed": 1,
+        "date": "2026-10-16"
+      },
+      {
+        "id": 71637,
+        "player": "Monika",
+        "score": 1295.91,
+        "accuracy": 0.995936,
+        "speed": 1,
+        "date": "2026-11-15"
+      },
+      {
+        "id": 40258,
+        "player": "Imdaps",
+        "score": 1145.58,
+        "accuracy": 0.9956174024312221,
+        "speed": 1,
+        "date": "2026-03-13"
+      },
+      {
+        "id": 64384,
+        "player": "terminal_lingbai",
+        "score": 1129.07,
+        "accuracy": 0.9954472843450479,
+        "speed": 1,
+        "date": "2026-09-30"
+      },
+      {
+        "id": 71887,
+        "player": "nichimo.",
+        "score": 1116.62,
+        "accuracy": 0.9953149984010233,
+        "speed": 1,
+        "date": "2026-11-16"
+      },
+      {
+        "id": 48405,
+        "player": "Magsulmer",
+        "score": 1227.97,
+        "accuracy": 0.995312,
+        "speed": 1,
+        "date": "2026-06-14"
+      },
+      {
+        "id": 44265,
+        "player": "雨姐Kate120",
+        "score": 1096.13,
+        "accuracy": 0.9950895713371721,
+        "speed": 1,
+        "date": "2026-05-02"
+      },
+      {
+        "id": 10878,
+        "player": "tairud",
+        "score": 1205.59,
+        "accuracy": 0.9950880000000001,
+        "speed": 1,
+        "date": "2024-08-12"
+      },
+      {
+        "id": 67947,
+        "player": "我事阿硕",
+        "score": 1078.43,
+        "accuracy": 0.9948865452221157,
+        "speed": 1,
+        "date": "2026-10-22"
+      },
+      {
+        "id": 40153,
+        "player": "Rascko",
+        "score": 1067.21,
+        "accuracy": 0.9947536788227767,
+        "speed": 1,
+        "date": "2026-03-12"
+      },
+      {
+        "id": 52859,
+        "player": "Cinomiya",
+        "score": 1018.35,
+        "accuracy": 0.9941336317135551,
+        "speed": 1,
+        "date": "2026-02-18"
+      },
+      {
+        "id": 71889,
+        "player": "isazhangge",
+        "score": 1018.07,
+        "accuracy": 0.9941298784388996,
+        "speed": 1,
+        "date": "2026-11-17"
+      },
+      {
+        "id": 39907,
+        "player": "Flowey",
+        "score": 1006.34,
+        "accuracy": 0.9939699296225208,
+        "speed": 1,
+        "date": "2026-03-08"
+      },
+      {
+        "id": 38445,
+        "player": "유림",
+        "score": 1076.07,
+        "accuracy": 0.993568,
+        "speed": 1,
+        "date": "2026-02-11"
+      },
+      {
+        "id": 21323,
+        "player": "Snowcove",
+        "score": 1062.04,
+        "accuracy": 0.993376,
+        "speed": 1,
+        "date": "2025-06-02"
+      },
+      {
+        "id": 19587,
+        "player": "Nathanle1",
+        "score": 962.646,
+        "accuracy": 0.9933322673488967,
+        "speed": 1,
+        "date": "2025-05-05"
+      },
+      {
+        "id": 30869,
+        "player": "VIPmakura",
+        "score": 1021.47,
+        "accuracy": 0.9927839999999999,
+        "speed": 1,
+        "date": "2025-11-10"
+      },
+      {
+        "id": 23585,
+        "player": "AzureSoulQwQ",
+        "score": 1018.35,
+        "accuracy": 0.9927360000000001,
+        "speed": 1,
+        "date": "2025-07-10"
+      },
+      {
+        "id": 18225,
+        "player": "Plonee",
+        "score": 904.35,
+        "accuracy": 0.9923617769255353,
+        "speed": 1,
+        "date": "2025-04-04"
+      },
+      {
+        "id": 5570,
+        "player": "김김김만식",
+        "score": 867.926,
+        "accuracy": 0.9916719846841098,
+        "speed": 1,
+        "date": "2023-12-23"
+      },
+      {
+        "id": 24672,
+        "player": "XiaoMiJie",
+        "score": 935.366,
+        "accuracy": 0.991312,
+        "speed": 1,
+        "date": "2025-07-26"
+      },
+      {
+        "id": 32437,
+        "player": "seven_mc",
+        "score": 846.452,
+        "accuracy": 0.9912300319488818,
+        "speed": 1,
+        "date": "2025-12-04"
+      },
+      {
+        "id": 24694,
+        "player": "Sate熙",
+        "score": 845.305,
+        "accuracy": 0.9912056283978254,
+        "speed": 1,
+        "date": "2025-07-22"
+      },
+      {
+        "id": 35473,
+        "player": "poggerdell",
+        "score": 841.098,
+        "accuracy": 0.991115372323426,
+        "speed": 1,
+        "date": "2026-01-17"
+      },
+      {
+        "id": 8860,
+        "player": "Kekman301",
+        "score": 830.31,
+        "accuracy": 0.9908785942492012,
+        "speed": 1,
+        "date": "2023-09-17"
+      },
+      {
+        "id": 42694,
+        "player": "zhiyuano",
+        "score": 829.918,
+        "accuracy": 0.9908698433002877,
+        "speed": 1,
+        "date": "2026-04-11"
+      },
+      {
+        "id": 3930,
+        "player": "iri1a1c",
+        "score": 823.538,
+        "accuracy": 0.9907259354013431,
+        "speed": 1,
+        "date": "2023-08-15"
+      },
+      {
+        "id": 4922,
+        "player": "리온",
+        "score": 814.542,
+        "accuracy": 0.9905180684362008,
+        "speed": 1,
+        "date": "2023-10-11"
+      },
+      {
+        "id": 10951,
+        "player": "도페",
+        "score": 801.822,
+        "accuracy": 0.990213920817369,
+        "speed": 1,
+        "date": "2024-08-15"
+      },
+      {
+        "id": 24382,
+        "player": "Monika",
+        "score": 821.883,
+        "accuracy": 0.988752,
+        "speed": 1,
+        "date": "2025-07-22"
+      }
+    ],
+    "max300": [
+      {
+        "id": 4426,
+        "player": "Kekman301",
+        "score": 277.987,
+        "accuracy": 0.9753745616831367,
+        "speed": 1.1,
+        "date": "2023-09-24"
+      },
+      {
+        "id": 10995,
+        "player": "iri1a1c",
+        "score": 253.981,
+        "accuracy": 0.9726910828025478,
+        "speed": 1.5,
+        "date": "2024-08-18"
+      },
+      {
+        "id": 25047,
+        "player": "TrietFake",
+        "score": 209.822,
+        "accuracy": 0.9664496665608129,
+        "speed": 1.5,
+        "date": "2025-08-01"
+      }
+    ],
+    "band": [
+      {
+        "id": 25390,
+        "player": "晓七绪丶",
+        "score": 1435.12,
+        "accuracy": 0.9978733610489287,
+        "speed": 1,
+        "date": "2025-08-05"
+      },
+      {
+        "id": 58988,
+        "player": "DawnWind_",
+        "score": 1416.61,
+        "accuracy": 0.9977607165706974,
+        "speed": 1,
+        "date": "2026-08-21"
+      },
+      {
+        "id": 66013,
+        "player": "neibi",
+        "score": 1401.26,
+        "accuracy": 0.9976647472808701,
+        "speed": 1,
+        "date": "2026-10-09"
+      },
+      {
+        "id": 66859,
+        "player": "hodu",
+        "score": 1309.07,
+        "accuracy": 0.996048,
+        "speed": 1,
+        "date": "2026-10-16"
+      },
+      {
+        "id": 71637,
+        "player": "Monika",
+        "score": 1295.91,
+        "accuracy": 0.995936,
+        "speed": 1,
+        "date": "2026-11-15"
+      },
+      {
+        "id": 40258,
+        "player": "Imdaps",
+        "score": 1145.58,
+        "accuracy": 0.9956174024312221,
+        "speed": 1,
+        "date": "2026-03-13"
+      },
+      {
+        "id": 64384,
+        "player": "terminal_lingbai",
+        "score": 1129.07,
+        "accuracy": 0.9954472843450479,
+        "speed": 1,
+        "date": "2026-09-30"
+      },
+      {
+        "id": 71887,
+        "player": "nichimo.",
+        "score": 1116.62,
+        "accuracy": 0.9953149984010233,
+        "speed": 1,
+        "date": "2026-11-16"
+      },
+      {
+        "id": 48405,
+        "player": "Magsulmer",
+        "score": 1227.97,
+        "accuracy": 0.995312,
+        "speed": 1,
+        "date": "2026-06-14"
+      },
+      {
+        "id": 44265,
+        "player": "雨姐Kate120",
+        "score": 1096.13,
+        "accuracy": 0.9950895713371721,
+        "speed": 1,
+        "date": "2026-05-02"
+      },
+      {
+        "id": 10878,
+        "player": "tairud",
+        "score": 1205.59,
+        "accuracy": 0.9950880000000001,
+        "speed": 1,
+        "date": "2024-08-12"
+      },
+      {
+        "id": 67947,
+        "player": "我事阿硕",
+        "score": 1078.43,
+        "accuracy": 0.9948865452221157,
+        "speed": 1,
+        "date": "2026-10-22"
+      },
+      {
+        "id": 40153,
+        "player": "Rascko",
+        "score": 1067.21,
+        "accuracy": 0.9947536788227767,
+        "speed": 1,
+        "date": "2026-03-12"
+      },
+      {
+        "id": 52859,
+        "player": "Cinomiya",
+        "score": 1018.35,
+        "accuracy": 0.9941336317135551,
+        "speed": 1,
+        "date": "2026-02-18"
+      },
+      {
+        "id": 71889,
+        "player": "isazhangge",
+        "score": 1018.07,
+        "accuracy": 0.9941298784388996,
+        "speed": 1,
+        "date": "2026-11-17"
+      },
+      {
+        "id": 39907,
+        "player": "Flowey",
+        "score": 1006.34,
+        "accuracy": 0.9939699296225208,
+        "speed": 1,
+        "date": "2026-03-08"
+      },
+      {
+        "id": 38445,
+        "player": "유림",
+        "score": 1076.07,
+        "accuracy": 0.993568,
+        "speed": 1,
+        "date": "2026-02-11"
+      },
+      {
+        "id": 21323,
+        "player": "Snowcove",
+        "score": 1062.04,
+        "accuracy": 0.993376,
+        "speed": 1,
+        "date": "2025-06-02"
+      },
+      {
+        "id": 19587,
+        "player": "Nathanle1",
+        "score": 962.646,
+        "accuracy": 0.9933322673488967,
+        "speed": 1,
+        "date": "2025-05-05"
+      },
+      {
+        "id": 30869,
+        "player": "VIPmakura",
+        "score": 1021.47,
+        "accuracy": 0.9927839999999999,
+        "speed": 1,
+        "date": "2025-11-10"
+      },
+      {
+        "id": 23585,
+        "player": "AzureSoulQwQ",
+        "score": 1018.35,
+        "accuracy": 0.9927360000000001,
+        "speed": 1,
+        "date": "2025-07-10"
+      },
+      {
+        "id": 18225,
+        "player": "Plonee",
+        "score": 904.35,
+        "accuracy": 0.9923617769255353,
+        "speed": 1,
+        "date": "2025-04-04"
+      },
+      {
+        "id": 4981,
+        "player": "zsry",
+        "score": 576.291,
+        "accuracy": 0.9920345489443377,
+        "speed": 1.3,
+        "date": "2023-11-09"
+      },
+      {
+        "id": 5570,
+        "player": "김김김만식",
+        "score": 867.926,
+        "accuracy": 0.9916719846841098,
+        "speed": 1,
+        "date": "2023-12-23"
+      },
+      {
+        "id": 24672,
+        "player": "XiaoMiJie",
+        "score": 935.366,
+        "accuracy": 0.991312,
+        "speed": 1,
+        "date": "2025-07-26"
+      },
+      {
+        "id": 32437,
+        "player": "seven_mc",
+        "score": 846.452,
+        "accuracy": 0.9912300319488818,
+        "speed": 1,
+        "date": "2025-12-04"
+      },
+      {
+        "id": 24694,
+        "player": "Sate熙",
+        "score": 845.305,
+        "accuracy": 0.9912056283978254,
+        "speed": 1,
+        "date": "2025-07-22"
+      },
+      {
+        "id": 35473,
+        "player": "poggerdell",
+        "score": 841.098,
+        "accuracy": 0.991115372323426,
+        "speed": 1,
+        "date": "2026-01-17"
+      },
+      {
+        "id": 8860,
+        "player": "Kekman301",
+        "score": 830.31,
+        "accuracy": 0.9908785942492012,
+        "speed": 1,
+        "date": "2023-09-17"
+      },
+      {
+        "id": 42694,
+        "player": "zhiyuano",
+        "score": 829.918,
+        "accuracy": 0.9908698433002877,
+        "speed": 1,
+        "date": "2026-04-11"
+      },
+      {
+        "id": 3930,
+        "player": "iri1a1c",
+        "score": 823.538,
+        "accuracy": 0.9907259354013431,
+        "speed": 1,
+        "date": "2023-08-15"
+      },
+      {
+        "id": 4922,
+        "player": "리온",
+        "score": 814.542,
+        "accuracy": 0.9905180684362008,
+        "speed": 1,
+        "date": "2023-10-11"
+      },
+      {
+        "id": 10951,
+        "player": "도페",
+        "score": 801.822,
+        "accuracy": 0.990213920817369,
+        "speed": 1,
+        "date": "2024-08-15"
+      },
+      {
+        "id": 21373,
+        "player": "-De4Lence-",
+        "score": 799.353,
+        "accuracy": 0.990153452685422,
+        "speed": 1,
+        "date": "2025-06-03"
+      },
+      {
+        "id": 35193,
+        "player": "Imdaps",
+        "score": 794.579,
+        "accuracy": 0.9900351325455127,
+        "speed": 1,
+        "date": "2025-12-14"
+      },
+      {
+        "id": 61231,
+        "player": "이 모드는 아이스 유자 차인데 변사체야",
+        "score": 791.018,
+        "accuracy": 0.9899456521739131,
+        "speed": 1,
+        "date": "2026-09-05"
+      },
+      {
+        "id": 23484,
+        "player": "Kael_Veyra",
+        "score": 780.197,
+        "accuracy": 0.9896673064619321,
+        "speed": 1,
+        "date": "2025-07-06"
+      },
+      {
+        "id": 24382,
+        "player": "Monika",
+        "score": 821.883,
+        "accuracy": 0.988752,
+        "speed": 1,
+        "date": "2025-07-22"
+      },
+      {
+        "id": 41891,
+        "player": "Shyeah",
+        "score": 746.813,
+        "accuracy": 0.9887416160970935,
+        "speed": 1,
+        "date": "2026-04-03"
+      },
+      {
+        "id": 54206,
+        "player": "Gardener_park",
+        "score": 744.106,
+        "accuracy": 0.9886617694027467,
+        "speed": 1,
+        "date": "2026-07-06"
+      },
+      {
+        "id": 7839,
+        "player": "blueswitch",
+        "score": 734.609,
+        "accuracy": 0.9883754397185801,
+        "speed": 1,
+        "date": "2024-04-09"
+      },
+      {
+        "id": 37471,
+        "player": "kid",
+        "score": 726.87,
+        "accuracy": 0.9881347812200575,
+        "speed": 1,
+        "date": "2026-01-01"
+      },
+      {
+        "id": 10741,
+        "player": "CloverYe_QF",
+        "score": 718.409,
+        "accuracy": 0.9878637671889992,
+        "speed": 1,
+        "date": "2024-07-24"
+      },
+      {
+        "id": 52900,
+        "player": "Trusler",
+        "score": 700.484,
+        "accuracy": 0.9872605363984674,
+        "speed": 1,
+        "date": "2026-07-19"
+      },
+      {
+        "id": 4615,
+        "player": "얼음구이",
+        "score": 691.895,
+        "accuracy": 0.9869565217391304,
+        "speed": 1,
+        "date": "2023-09-21"
+      },
+      {
+        "id": 10546,
+        "player": "yue",
+        "score": 449.293,
+        "accuracy": 0.9869321817018555,
+        "speed": 1.2,
+        "date": "2024-05-25"
+      },
+      {
+        "id": 32359,
+        "player": "seven_mc",
+        "score": 673.07,
+        "accuracy": 0.9862531969309463,
+        "speed": 1,
+        "date": "2025-12-03"
+      },
+      {
+        "id": 30671,
+        "player": "DGames",
+        "score": 590.409,
+        "accuracy": 0.9862085459183674,
+        "speed": 1,
+        "date": "2025-11-08"
+      },
+      {
+        "id": 19538,
+        "player": "Flowey",
+        "score": 662.464,
+        "accuracy": 0.985832801531589,
+        "speed": 1,
+        "date": "2025-05-04"
+      },
+      {
+        "id": 24298,
+        "player": "Monika",
+        "score": 594.552,
+        "accuracy": 0.9857575757575757,
+        "speed": 1,
+        "date": "2025-07-21"
+      },
+      {
+        "id": 7311,
+        "player": "LT38",
+        "score": 578.958,
+        "accuracy": 0.9850239234449761,
+        "speed": 1,
+        "date": "2024-03-09"
+      },
+      {
+        "id": 41744,
+        "player": "极光Aurxy",
+        "score": 632.48,
+        "accuracy": 0.9845378957467221,
+        "speed": 1,
+        "date": "2026-03-26"
+      },
+      {
+        "id": 10950,
+        "player": "스클",
+        "score": 624.19,
+        "accuracy": 0.984149072296865,
+        "speed": 1,
+        "date": "2024-08-16"
+      },
+      {
+        "id": 18343,
+        "player": "みけ",
+        "score": 538.524,
+        "accuracy": 0.9828389154704944,
+        "speed": 1,
+        "date": "2025-04-06"
+      },
+      {
+        "id": 32226,
+        "player": "seven_mc",
+        "score": 592.605,
+        "accuracy": 0.9825247366741142,
+        "speed": 1,
+        "date": "2025-11-30"
+      },
+      {
+        "id": 32409,
+        "player": "Corner",
+        "score": 500.947,
+        "accuracy": 0.9821861057998725,
+        "speed": 1,
+        "date": "2025-11-24"
+      },
+      {
+        "id": 39841,
+        "player": "민타 ",
+        "score": 580.076,
+        "accuracy": 0.981809462915601,
+        "speed": 1,
+        "date": "2026-03-07"
+      },
+      {
+        "id": 4706,
+        "player": "김김김만식",
+        "score": 493.702,
+        "accuracy": 0.9816921606118547,
+        "speed": 1,
+        "date": "2023-10-19"
+      },
+      {
+        "id": 23335,
+        "player": "Aimmm_",
+        "score": 509.037,
+        "accuracy": 0.9809250398724082,
+        "speed": 1,
+        "date": "2025-03-30"
+      },
+      {
+        "id": 50542,
+        "player": "xiaoyuY",
+        "score": 557.476,
+        "accuracy": 0.9803993610223642,
+        "speed": 1,
+        "date": "2026-07-02"
+      },
+      {
+        "id": 5859,
+        "player": "crabbynike",
+        "score": 542.269,
+        "accuracy": 0.9793516448419035,
+        "speed": 1,
+        "date": "2024-01-01"
+      },
+      {
+        "id": 69599,
+        "player": "Roland_00",
+        "score": 444.12,
+        "accuracy": 0.9790512575612862,
+        "speed": 1,
+        "date": "2026-11-01"
+      },
+      {
+        "id": 15318,
+        "player": "Snowcove",
+        "score": 413.047,
+        "accuracy": 0.9764322087842138,
+        "speed": 1,
+        "date": "2024-10-12"
+      },
+      {
+        "id": 4426,
+        "player": "Kekman301",
+        "score": 277.987,
+        "accuracy": 0.9753745616831367,
+        "speed": 1.1,
+        "date": "2023-09-24"
+      },
+      {
+        "id": 37707,
+        "player": "Magsulmer",
+        "score": 406.69,
+        "accuracy": 0.9741637464160561,
+        "speed": 1,
+        "date": "2026-02-12"
+      },
+      {
+        "id": 41345,
+        "player": "DawnWind_",
+        "score": 377.514,
+        "accuracy": 0.973998728544183,
+        "speed": 1,
+        "date": "2026-03-28"
+      },
+      {
+        "id": 3683,
+        "player": "Dehznik",
+        "score": 356.859,
+        "accuracy": 0.9738420050761422,
+        "speed": 1,
+        "date": "2023-07-27"
+      },
+      {
+        "id": 10995,
+        "player": "iri1a1c",
+        "score": 253.981,
+        "accuracy": 0.9726910828025478,
+        "speed": 1.5,
+        "date": "2024-08-18"
+      },
+      {
+        "id": 18353,
+        "player": "이 모드는 아이스 유자 차인데 변사체야",
+        "score": 379.677,
+        "accuracy": 0.9704683020070086,
+        "speed": 1,
+        "date": "2025-04-06"
+      }
+    ],
+    "equal": [
+      {
+        "id": 3930,
+        "player": "iri1a1c",
+        "score": 823.538,
+        "accuracy": 0.9907259354013431,
+        "speed": 1,
+        "date": "2023-08-15"
+      }
+    ],
+    "lowBand": [
+      {
+        "id": 10995,
+        "player": "iri1a1c",
+        "score": 253.981,
+        "accuracy": 0.9726910828025478,
+        "speed": 1.5,
+        "date": "2024-08-18"
+      }
+    ],
+    "bestDescExcluded": [],
+    "bestAscIncluded": [
+      {
+        "id": 10995,
+        "player": "iri1a1c",
+        "score": 253.981,
+        "accuracy": 0.9726910828025478,
+        "speed": 1.5,
+        "date": "2024-08-18"
+      }
+    ],
+    "allAsc": [
+      {
+        "id": 10995,
+        "player": "iri1a1c",
+        "score": 253.981,
+        "accuracy": 0.9726910828025478,
+        "speed": 1.5,
+        "date": "2024-08-18"
+      },
+      {
+        "id": 4426,
+        "player": "Kekman301",
+        "score": 277.987,
+        "accuracy": 0.9753745616831367,
+        "speed": 1.1,
+        "date": "2023-09-24"
+      },
+      {
+        "id": 3683,
+        "player": "Dehznik",
+        "score": 356.859,
+        "accuracy": 0.9738420050761422,
+        "speed": 1,
+        "date": "2023-07-27"
+      },
+      {
+        "id": 41345,
+        "player": "DawnWind_",
+        "score": 377.514,
+        "accuracy": 0.973998728544183,
+        "speed": 1,
+        "date": "2026-03-28"
+      },
+      {
+        "id": 18353,
+        "player": "이 모드는 아이스 유자 차인데 변사체야",
+        "score": 379.677,
+        "accuracy": 0.9704683020070086,
+        "speed": 1,
+        "date": "2025-04-06"
+      },
+      {
+        "id": 37707,
+        "player": "Magsulmer",
+        "score": 406.69,
+        "accuracy": 0.9741637464160561,
+        "speed": 1,
+        "date": "2026-02-12"
+      },
+      {
+        "id": 15318,
+        "player": "Snowcove",
+        "score": 413.047,
+        "accuracy": 0.9764322087842138,
+        "speed": 1,
+        "date": "2024-10-12"
+      },
+      {
+        "id": 69599,
+        "player": "Roland_00",
+        "score": 444.12,
+        "accuracy": 0.9790512575612862,
+        "speed": 1,
+        "date": "2026-11-01"
+      },
+      {
+        "id": 10546,
+        "player": "yue",
+        "score": 449.293,
+        "accuracy": 0.9869321817018555,
+        "speed": 1.2,
+        "date": "2024-05-25"
+      },
+      {
+        "id": 4706,
+        "player": "김김김만식",
+        "score": 493.702,
+        "accuracy": 0.9816921606118547,
+        "speed": 1,
+        "date": "2023-10-19"
+      },
+      {
+        "id": 32409,
+        "player": "Corner",
+        "score": 500.947,
+        "accuracy": 0.9821861057998725,
+        "speed": 1,
+        "date": "2025-11-24"
+      },
+      {
+        "id": 23335,
+        "player": "Aimmm_",
+        "score": 509.037,
+        "accuracy": 0.9809250398724082,
+        "speed": 1,
+        "date": "2025-03-30"
+      },
+      {
+        "id": 18343,
+        "player": "みけ",
+        "score": 538.524,
+        "accuracy": 0.9828389154704944,
+        "speed": 1,
+        "date": "2025-04-06"
+      },
+      {
+        "id": 5859,
+        "player": "crabbynike",
+        "score": 542.269,
+        "accuracy": 0.9793516448419035,
+        "speed": 1,
+        "date": "2024-01-01"
+      },
+      {
+        "id": 50542,
+        "player": "xiaoyuY",
+        "score": 557.476,
+        "accuracy": 0.9803993610223642,
+        "speed": 1,
+        "date": "2026-07-02"
+      },
+      {
+        "id": 4981,
+        "player": "zsry",
+        "score": 576.291,
+        "accuracy": 0.9920345489443377,
+        "speed": 1.3,
+        "date": "2023-11-09"
+      },
+      {
+        "id": 7311,
+        "player": "LT38",
+        "score": 578.958,
+        "accuracy": 0.9850239234449761,
+        "speed": 1,
+        "date": "2024-03-09"
+      },
+      {
+        "id": 39841,
+        "player": "민타 ",
+        "score": 580.076,
+        "accuracy": 0.981809462915601,
+        "speed": 1,
+        "date": "2026-03-07"
+      },
+      {
+        "id": 30671,
+        "player": "DGames",
+        "score": 590.409,
+        "accuracy": 0.9862085459183674,
+        "speed": 1,
+        "date": "2025-11-08"
+      },
+      {
+        "id": 32226,
+        "player": "seven_mc",
+        "score": 592.605,
+        "accuracy": 0.9825247366741142,
+        "speed": 1,
+        "date": "2025-11-30"
+      },
+      {
+        "id": 24298,
+        "player": "Monika",
+        "score": 594.552,
+        "accuracy": 0.9857575757575757,
+        "speed": 1,
+        "date": "2025-07-21"
+      },
+      {
+        "id": 10950,
+        "player": "스클",
+        "score": 624.19,
+        "accuracy": 0.984149072296865,
+        "speed": 1,
+        "date": "2024-08-16"
+      },
+      {
+        "id": 41744,
+        "player": "极光Aurxy",
+        "score": 632.48,
+        "accuracy": 0.9845378957467221,
+        "speed": 1,
+        "date": "2026-03-26"
+      },
+      {
+        "id": 19538,
+        "player": "Flowey",
+        "score": 662.464,
+        "accuracy": 0.985832801531589,
+        "speed": 1,
+        "date": "2025-05-04"
+      },
+      {
+        "id": 32359,
+        "player": "seven_mc",
+        "score": 673.07,
+        "accuracy": 0.9862531969309463,
+        "speed": 1,
+        "date": "2025-12-03"
+      },
+      {
+        "id": 4615,
+        "player": "얼음구이",
+        "score": 691.895,
+        "accuracy": 0.9869565217391304,
+        "speed": 1,
+        "date": "2023-09-21"
+      },
+      {
+        "id": 52900,
+        "player": "Trusler",
+        "score": 700.484,
+        "accuracy": 0.9872605363984674,
+        "speed": 1,
+        "date": "2026-07-19"
+      },
+      {
+        "id": 10741,
+        "player": "CloverYe_QF",
+        "score": 718.409,
+        "accuracy": 0.9878637671889992,
+        "speed": 1,
+        "date": "2024-07-24"
+      },
+      {
+        "id": 37471,
+        "player": "kid",
+        "score": 726.87,
+        "accuracy": 0.9881347812200575,
+        "speed": 1,
+        "date": "2026-01-01"
+      },
+      {
+        "id": 7839,
+        "player": "blueswitch",
+        "score": 734.609,
+        "accuracy": 0.9883754397185801,
+        "speed": 1,
+        "date": "2024-04-09"
+      },
+      {
+        "id": 54206,
+        "player": "Gardener_park",
+        "score": 744.106,
+        "accuracy": 0.9886617694027467,
+        "speed": 1,
+        "date": "2026-07-06"
+      },
+      {
+        "id": 41891,
+        "player": "Shyeah",
+        "score": 746.813,
+        "accuracy": 0.9887416160970935,
+        "speed": 1,
+        "date": "2026-04-03"
+      },
+      {
+        "id": 23484,
+        "player": "Kael_Veyra",
+        "score": 780.197,
+        "accuracy": 0.9896673064619321,
+        "speed": 1,
+        "date": "2025-07-06"
+      },
+      {
+        "id": 61231,
+        "player": "이 모드는 아이스 유자 차인데 변사체야",
+        "score": 791.018,
+        "accuracy": 0.9899456521739131,
+        "speed": 1,
+        "date": "2026-09-05"
+      },
+      {
+        "id": 35193,
+        "player": "Imdaps",
+        "score": 794.579,
+        "accuracy": 0.9900351325455127,
+        "speed": 1,
+        "date": "2025-12-14"
+      },
+      {
+        "id": 21373,
+        "player": "-De4Lence-",
+        "score": 799.353,
+        "accuracy": 0.990153452685422,
+        "speed": 1,
+        "date": "2025-06-03"
+      },
+      {
+        "id": 10951,
+        "player": "도페",
+        "score": 801.822,
+        "accuracy": 0.990213920817369,
+        "speed": 1,
+        "date": "2024-08-15"
+      },
+      {
+        "id": 4922,
+        "player": "리온",
+        "score": 814.542,
+        "accuracy": 0.9905180684362008,
+        "speed": 1,
+        "date": "2023-10-11"
+      },
+      {
+        "id": 24382,
+        "player": "Monika",
+        "score": 821.883,
+        "accuracy": 0.988752,
+        "speed": 1,
+        "date": "2025-07-22"
+      },
+      {
+        "id": 3930,
+        "player": "iri1a1c",
+        "score": 823.538,
+        "accuracy": 0.9907259354013431,
+        "speed": 1,
+        "date": "2023-08-15"
+      },
+      {
+        "id": 42694,
+        "player": "zhiyuano",
+        "score": 829.918,
+        "accuracy": 0.9908698433002877,
+        "speed": 1,
+        "date": "2026-04-11"
+      },
+      {
+        "id": 8860,
+        "player": "Kekman301",
+        "score": 830.31,
+        "accuracy": 0.9908785942492012,
+        "speed": 1,
+        "date": "2023-09-17"
+      },
+      {
+        "id": 35473,
+        "player": "poggerdell",
+        "score": 841.098,
+        "accuracy": 0.991115372323426,
+        "speed": 1,
+        "date": "2026-01-17"
+      },
+      {
+        "id": 24694,
+        "player": "Sate熙",
+        "score": 845.305,
+        "accuracy": 0.9912056283978254,
+        "speed": 1,
+        "date": "2025-07-22"
+      },
+      {
+        "id": 32437,
+        "player": "seven_mc",
+        "score": 846.452,
+        "accuracy": 0.9912300319488818,
+        "speed": 1,
+        "date": "2025-12-04"
+      },
+      {
+        "id": 5570,
+        "player": "김김김만식",
+        "score": 867.926,
+        "accuracy": 0.9916719846841098,
+        "speed": 1,
+        "date": "2023-12-23"
+      },
+      {
+        "id": 18225,
+        "player": "Plonee",
+        "score": 904.35,
+        "accuracy": 0.9923617769255353,
+        "speed": 1,
+        "date": "2025-04-04"
+      },
+      {
+        "id": 24672,
+        "player": "XiaoMiJie",
+        "score": 935.366,
+        "accuracy": 0.991312,
+        "speed": 1,
+        "date": "2025-07-26"
+      },
+      {
+        "id": 19587,
+        "player": "Nathanle1",
+        "score": 962.646,
+        "accuracy": 0.9933322673488967,
+        "speed": 1,
+        "date": "2025-05-05"
+      },
+      {
+        "id": 39907,
+        "player": "Flowey",
+        "score": 1006.34,
+        "accuracy": 0.9939699296225208,
+        "speed": 1,
+        "date": "2026-03-08"
+      },
+      {
+        "id": 71889,
+        "player": "isazhangge",
+        "score": 1018.07,
+        "accuracy": 0.9941298784388996,
+        "speed": 1,
+        "date": "2026-11-17"
+      },
+      {
+        "id": 52859,
+        "player": "Cinomiya",
+        "score": 1018.35,
+        "accuracy": 0.9941336317135551,
+        "speed": 1,
+        "date": "2026-02-18"
+      },
+      {
+        "id": 23585,
+        "player": "AzureSoulQwQ",
+        "score": 1018.35,
+        "accuracy": 0.9927360000000001,
+        "speed": 1,
+        "date": "2025-07-10"
+      },
+      {
+        "id": 30869,
+        "player": "VIPmakura",
+        "score": 1021.47,
+        "accuracy": 0.9927839999999999,
+        "speed": 1,
+        "date": "2025-11-10"
+      },
+      {
+        "id": 21323,
+        "player": "Snowcove",
+        "score": 1062.04,
+        "accuracy": 0.993376,
+        "speed": 1,
+        "date": "2025-06-02"
+      },
+      {
+        "id": 40153,
+        "player": "Rascko",
+        "score": 1067.21,
+        "accuracy": 0.9947536788227767,
+        "speed": 1,
+        "date": "2026-03-12"
+      },
+      {
+        "id": 38445,
+        "player": "유림",
+        "score": 1076.07,
+        "accuracy": 0.993568,
+        "speed": 1,
+        "date": "2026-02-11"
+      },
+      {
+        "id": 67947,
+        "player": "我事阿硕",
+        "score": 1078.43,
+        "accuracy": 0.9948865452221157,
+        "speed": 1,
+        "date": "2026-10-22"
+      },
+      {
+        "id": 44265,
+        "player": "雨姐Kate120",
+        "score": 1096.13,
+        "accuracy": 0.9950895713371721,
+        "speed": 1,
+        "date": "2026-05-02"
+      },
+      {
+        "id": 71887,
+        "player": "nichimo.",
+        "score": 1116.62,
+        "accuracy": 0.9953149984010233,
+        "speed": 1,
+        "date": "2026-11-16"
+      },
+      {
+        "id": 64384,
+        "player": "terminal_lingbai",
+        "score": 1129.07,
+        "accuracy": 0.9954472843450479,
+        "speed": 1,
+        "date": "2026-09-30"
+      },
+      {
+        "id": 40258,
+        "player": "Imdaps",
+        "score": 1145.58,
+        "accuracy": 0.9956174024312221,
+        "speed": 1,
+        "date": "2026-03-13"
+      },
+      {
+        "id": 10878,
+        "player": "tairud",
+        "score": 1205.59,
+        "accuracy": 0.9950880000000001,
+        "speed": 1,
+        "date": "2024-08-12"
+      },
+      {
+        "id": 48405,
+        "player": "Magsulmer",
+        "score": 1227.97,
+        "accuracy": 0.995312,
+        "speed": 1,
+        "date": "2026-06-14"
+      },
+      {
+        "id": 71637,
+        "player": "Monika",
+        "score": 1295.91,
+        "accuracy": 0.995936,
+        "speed": 1,
+        "date": "2026-11-15"
+      },
+      {
+        "id": 66859,
+        "player": "hodu",
+        "score": 1309.07,
+        "accuracy": 0.996048,
+        "speed": 1,
+        "date": "2026-10-16"
+      },
+      {
+        "id": 66013,
+        "player": "neibi",
+        "score": 1401.26,
+        "accuracy": 0.9976647472808701,
+        "speed": 1,
+        "date": "2026-10-09"
+      },
+      {
+        "id": 58988,
+        "player": "DawnWind_",
+        "score": 1416.61,
+        "accuracy": 0.9977607165706974,
+        "speed": 1,
+        "date": "2026-08-21"
+      },
+      {
+        "id": 25390,
+        "player": "晓七绪丶",
+        "score": 1435.12,
+        "accuracy": 0.9978733610489287,
+        "speed": 1,
+        "date": "2025-08-05"
+      }
+    ],
+    "bestDesc": [
+      {
+        "id": 25390,
+        "player": "晓七绪丶",
+        "score": 1435.12,
+        "accuracy": 0.9978733610489287,
+        "speed": 1,
+        "date": "2025-08-05"
+      },
+      {
+        "id": 58988,
+        "player": "DawnWind_",
+        "score": 1416.61,
+        "accuracy": 0.9977607165706974,
+        "speed": 1,
+        "date": "2026-08-21"
+      },
+      {
+        "id": 66013,
+        "player": "neibi",
+        "score": 1401.26,
+        "accuracy": 0.9976647472808701,
+        "speed": 1,
+        "date": "2026-10-09"
+      },
+      {
+        "id": 66859,
+        "player": "hodu",
+        "score": 1309.07,
+        "accuracy": 0.996048,
+        "speed": 1,
+        "date": "2026-10-16"
+      },
+      {
+        "id": 71637,
+        "player": "Monika",
+        "score": 1295.91,
+        "accuracy": 0.995936,
+        "speed": 1,
+        "date": "2026-11-15"
+      },
+      {
+        "id": 48405,
+        "player": "Magsulmer",
+        "score": 1227.97,
+        "accuracy": 0.995312,
+        "speed": 1,
+        "date": "2026-06-14"
+      },
+      {
+        "id": 10878,
+        "player": "tairud",
+        "score": 1205.59,
+        "accuracy": 0.9950880000000001,
+        "speed": 1,
+        "date": "2024-08-12"
+      },
+      {
+        "id": 40258,
+        "player": "Imdaps",
+        "score": 1145.58,
+        "accuracy": 0.9956174024312221,
+        "speed": 1,
+        "date": "2026-03-13"
+      },
+      {
+        "id": 64384,
+        "player": "terminal_lingbai",
+        "score": 1129.07,
+        "accuracy": 0.9954472843450479,
+        "speed": 1,
+        "date": "2026-09-30"
+      },
+      {
+        "id": 71887,
+        "player": "nichimo.",
+        "score": 1116.62,
+        "accuracy": 0.9953149984010233,
+        "speed": 1,
+        "date": "2026-11-16"
+      },
+      {
+        "id": 44265,
+        "player": "雨姐Kate120",
+        "score": 1096.13,
+        "accuracy": 0.9950895713371721,
+        "speed": 1,
+        "date": "2026-05-02"
+      },
+      {
+        "id": 67947,
+        "player": "我事阿硕",
+        "score": 1078.43,
+        "accuracy": 0.9948865452221157,
+        "speed": 1,
+        "date": "2026-10-22"
+      },
+      {
+        "id": 38445,
+        "player": "유림",
+        "score": 1076.07,
+        "accuracy": 0.993568,
+        "speed": 1,
+        "date": "2026-02-11"
+      },
+      {
+        "id": 40153,
+        "player": "Rascko",
+        "score": 1067.21,
+        "accuracy": 0.9947536788227767,
+        "speed": 1,
+        "date": "2026-03-12"
+      },
+      {
+        "id": 21323,
+        "player": "Snowcove",
+        "score": 1062.04,
+        "accuracy": 0.993376,
+        "speed": 1,
+        "date": "2025-06-02"
+      },
+      {
+        "id": 30869,
+        "player": "VIPmakura",
+        "score": 1021.47,
+        "accuracy": 0.9927839999999999,
+        "speed": 1,
+        "date": "2025-11-10"
+      },
+      {
+        "id": 52859,
+        "player": "Cinomiya",
+        "score": 1018.35,
+        "accuracy": 0.9941336317135551,
+        "speed": 1,
+        "date": "2026-02-18"
+      },
+      {
+        "id": 23585,
+        "player": "AzureSoulQwQ",
+        "score": 1018.35,
+        "accuracy": 0.9927360000000001,
+        "speed": 1,
+        "date": "2025-07-10"
+      },
+      {
+        "id": 71889,
+        "player": "isazhangge",
+        "score": 1018.07,
+        "accuracy": 0.9941298784388996,
+        "speed": 1,
+        "date": "2026-11-17"
+      },
+      {
+        "id": 39907,
+        "player": "Flowey",
+        "score": 1006.34,
+        "accuracy": 0.9939699296225208,
+        "speed": 1,
+        "date": "2026-03-08"
+      },
+      {
+        "id": 19587,
+        "player": "Nathanle1",
+        "score": 962.646,
+        "accuracy": 0.9933322673488967,
+        "speed": 1,
+        "date": "2025-05-05"
+      },
+      {
+        "id": 24672,
+        "player": "XiaoMiJie",
+        "score": 935.366,
+        "accuracy": 0.991312,
+        "speed": 1,
+        "date": "2025-07-26"
+      },
+      {
+        "id": 18225,
+        "player": "Plonee",
+        "score": 904.35,
+        "accuracy": 0.9923617769255353,
+        "speed": 1,
+        "date": "2025-04-04"
+      },
+      {
+        "id": 5570,
+        "player": "김김김만식",
+        "score": 867.926,
+        "accuracy": 0.9916719846841098,
+        "speed": 1,
+        "date": "2023-12-23"
+      },
+      {
+        "id": 32437,
+        "player": "seven_mc",
+        "score": 846.452,
+        "accuracy": 0.9912300319488818,
+        "speed": 1,
+        "date": "2025-12-04"
+      },
+      {
+        "id": 24694,
+        "player": "Sate熙",
+        "score": 845.305,
+        "accuracy": 0.9912056283978254,
+        "speed": 1,
+        "date": "2025-07-22"
+      },
+      {
+        "id": 35473,
+        "player": "poggerdell",
+        "score": 841.098,
+        "accuracy": 0.991115372323426,
+        "speed": 1,
+        "date": "2026-01-17"
+      },
+      {
+        "id": 8860,
+        "player": "Kekman301",
+        "score": 830.31,
+        "accuracy": 0.9908785942492012,
+        "speed": 1,
+        "date": "2023-09-17"
+      },
+      {
+        "id": 42694,
+        "player": "zhiyuano",
+        "score": 829.918,
+        "accuracy": 0.9908698433002877,
+        "speed": 1,
+        "date": "2026-04-11"
+      },
+      {
+        "id": 3930,
+        "player": "iri1a1c",
+        "score": 823.538,
+        "accuracy": 0.9907259354013431,
+        "speed": 1,
+        "date": "2023-08-15"
+      },
+      {
+        "id": 4922,
+        "player": "리온",
+        "score": 814.542,
+        "accuracy": 0.9905180684362008,
+        "speed": 1,
+        "date": "2023-10-11"
+      },
+      {
+        "id": 10951,
+        "player": "도페",
+        "score": 801.822,
+        "accuracy": 0.990213920817369,
+        "speed": 1,
+        "date": "2024-08-15"
+      },
+      {
+        "id": 21373,
+        "player": "-De4Lence-",
+        "score": 799.353,
+        "accuracy": 0.990153452685422,
+        "speed": 1,
+        "date": "2025-06-03"
+      },
+      {
+        "id": 61231,
+        "player": "이 모드는 아이스 유자 차인데 변사체야",
+        "score": 791.018,
+        "accuracy": 0.9899456521739131,
+        "speed": 1,
+        "date": "2026-09-05"
+      },
+      {
+        "id": 41891,
+        "player": "Shyeah",
+        "score": 746.813,
+        "accuracy": 0.9887416160970935,
+        "speed": 1,
+        "date": "2026-04-03"
+      },
+      {
+        "id": 54206,
+        "player": "Gardener_park",
+        "score": 744.106,
+        "accuracy": 0.9886617694027467,
+        "speed": 1,
+        "date": "2026-07-06"
+      },
+      {
+        "id": 7839,
+        "player": "blueswitch",
+        "score": 734.609,
+        "accuracy": 0.9883754397185801,
+        "speed": 1,
+        "date": "2024-04-09"
+      },
+      {
+        "id": 37471,
+        "player": "kid",
+        "score": 726.87,
+        "accuracy": 0.9881347812200575,
+        "speed": 1,
+        "date": "2026-01-01"
+      },
+      {
+        "id": 10741,
+        "player": "CloverYe_QF",
+        "score": 718.409,
+        "accuracy": 0.9878637671889992,
+        "speed": 1,
+        "date": "2024-07-24"
+      },
+      {
+        "id": 52900,
+        "player": "Trusler",
+        "score": 700.484,
+        "accuracy": 0.9872605363984674,
+        "speed": 1,
+        "date": "2026-07-19"
+      },
+      {
+        "id": 4615,
+        "player": "얼음구이",
+        "score": 691.895,
+        "accuracy": 0.9869565217391304,
+        "speed": 1,
+        "date": "2023-09-21"
+      },
+      {
+        "id": 41744,
+        "player": "极光Aurxy",
+        "score": 632.48,
+        "accuracy": 0.9845378957467221,
+        "speed": 1,
+        "date": "2026-03-26"
+      },
+      {
+        "id": 10950,
+        "player": "스클",
+        "score": 624.19,
+        "accuracy": 0.984149072296865,
+        "speed": 1,
+        "date": "2024-08-16"
+      },
+      {
+        "id": 30671,
+        "player": "DGames",
+        "score": 590.409,
+        "accuracy": 0.9862085459183674,
+        "speed": 1,
+        "date": "2025-11-08"
+      },
+      {
+        "id": 39841,
+        "player": "민타 ",
+        "score": 580.076,
+        "accuracy": 0.981809462915601,
+        "speed": 1,
+        "date": "2026-03-07"
+      },
+      {
+        "id": 7311,
+        "player": "LT38",
+        "score": 578.958,
+        "accuracy": 0.9850239234449761,
+        "speed": 1,
+        "date": "2024-03-09"
+      },
+      {
+        "id": 4981,
+        "player": "zsry",
+        "score": 576.291,
+        "accuracy": 0.9920345489443377,
+        "speed": 1.3,
+        "date": "2023-11-09"
+      },
+      {
+        "id": 50542,
+        "player": "xiaoyuY",
+        "score": 557.476,
+        "accuracy": 0.9803993610223642,
+        "speed": 1,
+        "date": "2026-07-02"
+      },
+      {
+        "id": 5859,
+        "player": "crabbynike",
+        "score": 542.269,
+        "accuracy": 0.9793516448419035,
+        "speed": 1,
+        "date": "2024-01-01"
+      },
+      {
+        "id": 23335,
+        "player": "Aimmm_",
+        "score": 509.037,
+        "accuracy": 0.9809250398724082,
+        "speed": 1,
+        "date": "2025-03-30"
+      },
+      {
+        "id": 10546,
+        "player": "yue",
+        "score": 449.293,
+        "accuracy": 0.9869321817018555,
+        "speed": 1.2,
+        "date": "2024-05-25"
+      },
+      {
+        "id": 69599,
+        "player": "Roland_00",
+        "score": 444.12,
+        "accuracy": 0.9790512575612862,
+        "speed": 1,
+        "date": "2026-11-01"
+      },
+      {
+        "id": 3683,
+        "player": "Dehznik",
+        "score": 356.859,
+        "accuracy": 0.9738420050761422,
+        "speed": 1,
+        "date": "2023-07-27"
+      }
+    ],
+    "name": [
+      {
+        "id": 58988,
+        "player": "DawnWind_",
+        "score": 1416.61,
+        "accuracy": 0.9977607165706974,
+        "speed": 1,
+        "date": "2026-08-21"
+      },
+      {
+        "id": 71637,
+        "player": "Monika",
+        "score": 1295.91,
+        "accuracy": 0.995936,
+        "speed": 1,
+        "date": "2026-11-15"
+      },
+      {
+        "id": 40258,
+        "player": "Imdaps",
+        "score": 1145.58,
+        "accuracy": 0.9956174024312221,
+        "speed": 1,
+        "date": "2026-03-13"
+      },
+      {
+        "id": 64384,
+        "player": "terminal_lingbai",
+        "score": 1129.07,
+        "accuracy": 0.9954472843450479,
+        "speed": 1,
+        "date": "2026-09-30"
+      },
+      {
+        "id": 48405,
+        "player": "Magsulmer",
+        "score": 1227.97,
+        "accuracy": 0.995312,
+        "speed": 1,
+        "date": "2026-06-14"
+      },
+      {
+        "id": 44265,
+        "player": "雨姐Kate120",
+        "score": 1096.13,
+        "accuracy": 0.9950895713371721,
+        "speed": 1,
+        "date": "2026-05-02"
+      },
+      {
+        "id": 10878,
+        "player": "tairud",
+        "score": 1205.59,
+        "accuracy": 0.9950880000000001,
+        "speed": 1,
+        "date": "2024-08-12"
+      },
+      {
+        "id": 40153,
+        "player": "Rascko",
+        "score": 1067.21,
+        "accuracy": 0.9947536788227767,
+        "speed": 1,
+        "date": "2026-03-12"
+      },
+      {
+        "id": 52859,
+        "player": "Cinomiya",
+        "score": 1018.35,
+        "accuracy": 0.9941336317135551,
+        "speed": 1,
+        "date": "2026-02-18"
+      },
+      {
+        "id": 71889,
+        "player": "isazhangge",
+        "score": 1018.07,
+        "accuracy": 0.9941298784388996,
+        "speed": 1,
+        "date": "2026-11-17"
+      },
+      {
+        "id": 19587,
+        "player": "Nathanle1",
+        "score": 962.646,
+        "accuracy": 0.9933322673488967,
+        "speed": 1,
+        "date": "2025-05-05"
+      },
+      {
+        "id": 30869,
+        "player": "VIPmakura",
+        "score": 1021.47,
+        "accuracy": 0.9927839999999999,
+        "speed": 1,
+        "date": "2025-11-10"
+      },
+      {
+        "id": 23585,
+        "player": "AzureSoulQwQ",
+        "score": 1018.35,
+        "accuracy": 0.9927360000000001,
+        "speed": 1,
+        "date": "2025-07-10"
+      },
+      {
+        "id": 24672,
+        "player": "XiaoMiJie",
+        "score": 935.366,
+        "accuracy": 0.991312,
+        "speed": 1,
+        "date": "2025-07-26"
+      },
+      {
+        "id": 24694,
+        "player": "Sate熙",
+        "score": 845.305,
+        "accuracy": 0.9912056283978254,
+        "speed": 1,
+        "date": "2025-07-22"
+      },
+      {
+        "id": 8860,
+        "player": "Kekman301",
+        "score": 830.31,
+        "accuracy": 0.9908785942492012,
+        "speed": 1,
+        "date": "2023-09-17"
+      },
+      {
+        "id": 42694,
+        "player": "zhiyuano",
+        "score": 829.918,
+        "accuracy": 0.9908698433002877,
+        "speed": 1,
+        "date": "2026-04-11"
+      },
+      {
+        "id": 3930,
+        "player": "iri1a1c",
+        "score": 823.538,
+        "accuracy": 0.9907259354013431,
+        "speed": 1,
+        "date": "2023-08-15"
+      },
+      {
+        "id": 35193,
+        "player": "Imdaps",
+        "score": 794.579,
+        "accuracy": 0.9900351325455127,
+        "speed": 1,
+        "date": "2025-12-14"
+      },
+      {
+        "id": 23484,
+        "player": "Kael_Veyra",
+        "score": 780.197,
+        "accuracy": 0.9896673064619321,
+        "speed": 1,
+        "date": "2025-07-06"
+      },
+      {
+        "id": 24382,
+        "player": "Monika",
+        "score": 821.883,
+        "accuracy": 0.988752,
+        "speed": 1,
+        "date": "2025-07-22"
+      },
+      {
+        "id": 41891,
+        "player": "Shyeah",
+        "score": 746.813,
+        "accuracy": 0.9887416160970935,
+        "speed": 1,
+        "date": "2026-04-03"
+      },
+      {
+        "id": 54206,
+        "player": "Gardener_park",
+        "score": 744.106,
+        "accuracy": 0.9886617694027467,
+        "speed": 1,
+        "date": "2026-07-06"
+      },
+      {
+        "id": 30671,
+        "player": "DGames",
+        "score": 590.409,
+        "accuracy": 0.9862085459183674,
+        "speed": 1,
+        "date": "2025-11-08"
+      },
+      {
+        "id": 24298,
+        "player": "Monika",
+        "score": 594.552,
+        "accuracy": 0.9857575757575757,
+        "speed": 1,
+        "date": "2025-07-21"
+      },
+      {
+        "id": 41744,
+        "player": "极光Aurxy",
+        "score": 632.48,
+        "accuracy": 0.9845378957467221,
+        "speed": 1,
+        "date": "2026-03-26"
+      },
+      {
+        "id": 23335,
+        "player": "Aimmm_",
+        "score": 509.037,
+        "accuracy": 0.9809250398724082,
+        "speed": 1,
+        "date": "2025-03-30"
+      },
+      {
+        "id": 50542,
+        "player": "xiaoyuY",
+        "score": 557.476,
+        "accuracy": 0.9803993610223642,
+        "speed": 1,
+        "date": "2026-07-02"
+      },
+      {
+        "id": 5859,
+        "player": "crabbynike",
+        "score": 542.269,
+        "accuracy": 0.9793516448419035,
+        "speed": 1,
+        "date": "2024-01-01"
+      },
+      {
+        "id": 69599,
+        "player": "Roland_00",
+        "score": 444.12,
+        "accuracy": 0.9790512575612862,
+        "speed": 1,
+        "date": "2026-11-01"
+      },
+      {
+        "id": 4426,
+        "player": "Kekman301",
+        "score": 277.987,
+        "accuracy": 0.9753745616831367,
+        "speed": 1.1,
+        "date": "2023-09-24"
+      },
+      {
+        "id": 37707,
+        "player": "Magsulmer",
+        "score": 406.69,
+        "accuracy": 0.9741637464160561,
+        "speed": 1,
+        "date": "2026-02-12"
+      },
+      {
+        "id": 41345,
+        "player": "DawnWind_",
+        "score": 377.514,
+        "accuracy": 0.973998728544183,
+        "speed": 1,
+        "date": "2026-03-28"
+      },
+      {
+        "id": 10995,
+        "player": "iri1a1c",
+        "score": 253.981,
+        "accuracy": 0.9726910828025478,
+        "speed": 1.5,
+        "date": "2024-08-18"
+      }
+    ],
+    "zero": [],
+    "negative": [],
+    "contradictory": []
+  }
+}

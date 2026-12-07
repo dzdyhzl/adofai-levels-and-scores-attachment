@@ -1,0 +1,531 @@
+{
+  "checks": [
+    {
+      "name": "old link default first20 and global cards unchanged",
+      "pass": true
+    },
+    {
+      "name": "default full valid77 order across four pages",
+      "pass": true,
+      "detail": {
+        "rows": 77,
+        "expected": 77
+      }
+    },
+    {
+      "name": "native lower bound resets page1 and URL",
+      "pass": true
+    },
+    {
+      "name": "inclusive lower800 complete40 rows",
+      "pass": true,
+      "detail": {
+        "rows": 40,
+        "expected": 40
+      }
+    },
+    {
+      "name": "two bounds complete69 rows across four pages",
+      "pass": true,
+      "detail": {
+        "rows": 69,
+        "expected": 69
+      }
+    },
+    {
+      "name": "global cards remain full valid collection under range",
+      "pass": true
+    },
+    {
+      "name": "name AND range complete34 rows over two pages",
+      "pass": true,
+      "detail": {
+        "rows": 34,
+        "expected": 34
+      }
+    },
+    {
+      "name": "clear only name preserves range and focuses name",
+      "pass": true
+    },
+    {
+      "name": "leading zero ID AND250-300 only253.981",
+      "pass": true,
+      "detail": {
+        "rows": 1,
+        "expected": 1
+      }
+    },
+    {
+      "name": "case and whitespace name AND range",
+      "pass": true
+    },
+    {
+      "name": "best representative before range excludes #54 high representative",
+      "pass": true
+    },
+    {
+      "name": "best score ascending representative passes same range",
+      "pass": true
+    },
+    {
+      "name": "switch all restores in-range low score pass",
+      "pass": true
+    },
+    {
+      "name": "equal closed endpoints exact823.538",
+      "pass": true,
+      "detail": {
+        "rows": 1,
+        "expected": 1
+      }
+    },
+    {
+      "name": "contradictory bounds retained with explicit empty hint",
+      "pass": true
+    },
+    {
+      "name": "real collection zero upper excludes all not empty bound",
+      "pass": true,
+      "detail": {
+        "rows": 0,
+        "expected": 0
+      }
+    },
+    {
+      "name": "zero URL preserved",
+      "pass": true
+    },
+    {
+      "name": "negative decimal bound allowed",
+      "pass": true,
+      "detail": {
+        "rows": 0,
+        "expected": 0
+      }
+    },
+    {
+      "name": "clearing both ranges restores old default77",
+      "pass": true,
+      "detail": {
+        "rows": 77,
+        "expected": 77
+      }
+    },
+    {
+      "name": "invalid URL sanitized NaN",
+      "pass": true
+    },
+    {
+      "name": "invalid URL sanitized Infinity",
+      "pass": true
+    },
+    {
+      "name": "invalid URL sanitized 1e309",
+      "pass": true
+    },
+    {
+      "name": "invalid URL sanitized 0x10",
+      "pass": true
+    },
+    {
+      "name": "invalid URL sanitized oops",
+      "pass": true
+    },
+    {
+      "name": "invalid URL sanitized %20",
+      "pass": true
+    },
+    {
+      "name": "invalid URL sanitized empty",
+      "pass": true
+    },
+    {
+      "name": "numeric URL canonical and superpage clamped, unrelated URL and anchor kept",
+      "pass": true
+    },
+    {
+      "name": "range score ascending complete69",
+      "pass": true,
+      "detail": {
+        "rows": 69,
+        "expected": 69
+      }
+    },
+    {
+      "name": "best range score descending complete53 unique players",
+      "pass": true,
+      "detail": {
+        "rows": 53,
+        "expected": 53
+      }
+    },
+    {
+      "name": "actual clipboard CtrlV current complete range page2 URL",
+      "pass": true
+    },
+    {
+      "name": "copied actual URL new tab every cell same",
+      "pass": true
+    },
+    {
+      "name": "cache disabled reload new document every cell same",
+      "pass": true
+    },
+    {
+      "name": "continuous range native input final value and URL",
+      "pass": true
+    },
+    {
+      "name": "back restores before continuous range input",
+      "pass": true
+    },
+    {
+      "name": "forward restores final continuous range input",
+      "pass": true
+    },
+    {
+      "name": "continuous name input final value with range retained",
+      "pass": true
+    },
+    {
+      "name": "one back restores before continuous name edit",
+      "pass": true
+    },
+    {
+      "name": "one forward restores final continuous name edit",
+      "pass": true
+    },
+    {
+      "name": "native Tab reaches upper bound",
+      "pass": true
+    },
+    {
+      "name": "native narrow select operates and retains range",
+      "pass": true
+    },
+    {
+      "name": "390px page no horizontal overflow",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scrollWidth": 380
+      }
+    },
+    {
+      "name": "real clipboard permission denied",
+      "pass": true
+    },
+    {
+      "name": "denied clipboard provides focused fully selected current manual URL",
+      "pass": true
+    },
+    {
+      "name": "manual selected URL actual CtrlC CtrlV matches",
+      "pass": true
+    },
+    {
+      "name": "view changes clear stale manual link and receipt",
+      "pass": true
+    },
+    {
+      "name": "no browser runtime exceptions",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "active public database requests have no Cookie or Authorization",
+      "pass": true,
+      "detail": {
+        "requests": 45
+      }
+    }
+  ],
+  "evidence": {
+    "final": {
+      "url": "http://localhost:8107/level.html?id=2059&ref=0900&returnTo=index.html%3Fsearch%3D1%26artist%3DCamellia&minScoreV2=250&maxScoreV2=301&player=%2354&scoreV2=desc#passesPanel",
+      "meta": "匹配 1 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+      "empty": false,
+      "emptyText": "没有匹配的通关记录，请修改玩家或 ScoreV2 区间。",
+      "page": 1,
+      "mode": "all",
+      "min": "250",
+      "max": "301",
+      "player": "#54",
+      "sort": "desc",
+      "cards": [
+        "首通\nDehznik\nWorld's First\n2023-07-27",
+        "最高得分\njate\n4,070.00\n2025-01-09",
+        "最高准度\njate\n100.0000%\n2025-01-09",
+        "最高速度\niri1a1c\n1.5\n2024-08-18"
+      ]
+    },
+    "history": {
+      "before": {
+        "url": "http://localhost:8107/level.html?id=2059&ref=0900&returnTo=index.html%3Fsearch%3D1%26artist%3DCamellia&minScoreV2=250&maxScoreV2=1500#passesPanel",
+        "meta": "匹配 69 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": false,
+        "emptyText": "没有匹配的通关记录，请修改玩家或 ScoreV2 区间。",
+        "page": 1,
+        "mode": "all",
+        "min": "250",
+        "max": "1500",
+        "player": "",
+        "sort": "",
+        "cards": [
+          "首通\nDehznik\nWorld's First\n2023-07-27",
+          "最高得分\njate\n4,070.00\n2025-01-09",
+          "最高准度\njate\n100.0000%\n2025-01-09",
+          "最高速度\niri1a1c\n1.5\n2024-08-18"
+        ]
+      },
+      "after": {
+        "url": "http://localhost:8107/level.html?id=2059&ref=0900&returnTo=index.html%3Fsearch%3D1%26artist%3DCamellia&minScoreV2=823.5&maxScoreV2=1500#passesPanel",
+        "meta": "匹配 30 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": false,
+        "emptyText": "没有匹配的通关记录，请修改玩家或 ScoreV2 区间。",
+        "page": 1,
+        "mode": "all",
+        "min": "823.5",
+        "max": "1500",
+        "player": "",
+        "sort": "",
+        "cards": [
+          "首通\nDehznik\nWorld's First\n2023-07-27",
+          "最高得分\njate\n4,070.00\n2025-01-09",
+          "最高准度\njate\n100.0000%\n2025-01-09",
+          "最高速度\niri1a1c\n1.5\n2024-08-18"
+        ]
+      }
+    },
+    "requests": [
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "method": "GET",
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+        "method": "GET",
+        "credentialHeaders": []
+      }
+    ]
+  },
+  "passed": 47,
+  "total": 47
+}

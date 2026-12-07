@@ -1,0 +1,52 @@
+{
+  "previousAttempt": {
+    "outcome": "Failed to fetch",
+    "levelRequestDurationMs": 20152.7,
+    "status": 0,
+    "passesPanelHidden": true
+  },
+  "result": {
+    "width": 390,
+    "scrollWidth": 380,
+    "min": "250",
+    "max": "300",
+    "total": 77,
+    "timeOrigin": 1796606481806.1,
+    "rows": [
+      [
+        "iri1a1c",
+        "253.981"
+      ]
+    ]
+  },
+  "requests": [
+    {
+      "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+      "status": 200
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties",
+      "status": 200
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/passes/level/2059",
+      "status": 200
+    }
+  ],
+  "visual": {
+    "paintWaitMs": 1150,
+    "opacity": "1",
+    "rect": {
+      "x": 20,
+      "y": 64,
+      "width": 340,
+      "height": 1008,
+      "top": 64,
+      "right": 360,
+      "bottom": 1072,
+      "left": 20
+    },
+    "width": 390,
+    "scrollWidth": 380
+  }
+}

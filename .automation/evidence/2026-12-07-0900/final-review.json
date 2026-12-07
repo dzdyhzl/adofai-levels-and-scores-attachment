@@ -1,0 +1,74 @@
+{
+  "syntax": [
+    {
+      "file": "level.html",
+      "scripts": 1,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "scripts": 1,
+      "pass": true
+    },
+    {
+      "file": "assets/common.js",
+      "scripts": 1,
+      "pass": true
+    }
+  ],
+  "formats": [
+    {
+      "file": "level.html",
+      "bom": true,
+      "crlf": true,
+      "loneLf": false
+    },
+    {
+      "file": "index.html",
+      "bom": true,
+      "crlf": true,
+      "loneLf": false
+    },
+    {
+      "file": "README.md",
+      "bom": false,
+      "crlf": true,
+      "loneLf": false
+    },
+    {
+      "file": "assets/level.css",
+      "bom": false,
+      "crlf": false,
+      "loneLf": true
+    },
+    {
+      "file": "assets/common.js",
+      "bom": false,
+      "crlf": false,
+      "loneLf": true
+    }
+  ],
+  "checks": {
+    "checks.json": {
+      "passed": 47,
+      "total": 47
+    },
+    "boundary-checks.json": {
+      "passed": 11,
+      "total": 11
+    },
+    "race-checks.json": {
+      "passed": 8,
+      "total": 8
+    },
+    "regression-checks.json": {
+      "passed": 12,
+      "total": 12
+    }
+  },
+  "redundancy": {
+    "result": "Reuse existing complete valid collection, passSortValue, sortedPasses, bestPasses, name, pagination and URL/share/history. Unified three filter inputs/events using one existing editing boolean; removed three single-use sort aliases. No extra comparator/representative, data cache, API, dependency, framework, draft state or clear-all control."
+  },
+  "diffCheck": true,
+  "diffNumstat": "4\t3\tREADME.md\n1\t1\tassets/common.js\n10\t0\tassets/level.css\n4\t4\tindex.html\n58\t21\tlevel.html\n"
+}

@@ -1,0 +1,212 @@
+{
+  "before": {
+    "chromeIds": [
+      46720,
+      4164,
+      38680,
+      43416,
+      51244,
+      9072,
+      31364,
+      28544,
+      47024,
+      30812
+    ],
+    "processes": [
+      {
+        "ProcessId": 46720,
+        "ParentProcessId": 29932,
+        "Name": "chrome.exe"
+      },
+      {
+        "ProcessId": 4164,
+        "ParentProcessId": 46720,
+        "Name": "chrome.exe"
+      },
+      {
+        "ProcessId": 38680,
+        "ParentProcessId": 46720,
+        "Name": "chrome.exe"
+      },
+      {
+        "ProcessId": 43416,
+        "ParentProcessId": 46720,
+        "Name": "chrome.exe"
+      },
+      {
+        "ProcessId": 51244,
+        "ParentProcessId": 46720,
+        "Name": "chrome.exe"
+      },
+      {
+        "ProcessId": 9072,
+        "ParentProcessId": 46720,
+        "Name": "chrome.exe"
+      },
+      {
+        "ProcessId": 47340,
+        "ParentProcessId": 36964,
+        "Name": "python.exe"
+      },
+      {
+        "ProcessId": 31364,
+        "ParentProcessId": 46720,
+        "Name": "chrome.exe"
+      },
+      {
+        "ProcessId": 28544,
+        "ParentProcessId": 46720,
+        "Name": "chrome.exe"
+      },
+      {
+        "ProcessId": 47024,
+        "ParentProcessId": 46720,
+        "Name": "chrome.exe"
+      },
+      {
+        "ProcessId": 30812,
+        "ParentProcessId": 46720,
+        "Name": "chrome.exe"
+      }
+    ],
+    "ports": [
+      {
+        "LocalAddress": "127.0.0.1",
+        "LocalPort": 9407,
+        "OwningProcess": 46720
+      },
+      {
+        "LocalAddress": "127.0.0.1",
+        "LocalPort": 8107,
+        "OwningProcess": 47340
+      }
+    ],
+    "capturedAt": "2026-12-07T09:22:11.5009443+08:00"
+  },
+  "browser": {
+    "receipt": {}
+  },
+  "alive": [],
+  "listeners": [],
+  "connections": [
+    {
+      "port": 9407,
+      "error": "ECONNREFUSED",
+      "closed": true
+    },
+    {
+      "port": 8107,
+      "error": "ECONNREFUSED",
+      "closed": true
+    }
+  ],
+  "jobs": [
+    {
+      "id": "pwsh-a3ce5b434b6541eb",
+      "status": "killed",
+      "detail": "killed before exit; 本轮真实浏览器验收与截图已完成，仅关闭自有8107静态服务",
+      "label": "python -m http.server 8107 --bind 127.0.0.1"
+    },
+    {
+      "id": "pwsh-1d28d12e37d54a9b",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0900/research.mjs"
+    },
+    {
+      "id": "pwsh-1681186bec404514",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0900/research-final.mjs"
+    },
+    {
+      "id": "pwsh-8cb7913d69c34534",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0900/research-actions.mjs"
+    },
+    {
+      "id": "pwsh-ff1dc5a97df5495d",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0900/official-toggle.mjs"
+    },
+    {
+      "id": "pwsh-7fdf8ce3932d4d4e",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0900/verify.mjs"
+    },
+    {
+      "id": "pwsh-962488a68e5d42c4",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0900/diagnose.mjs"
+    },
+    {
+      "id": "pwsh-73dbf63eebe34350",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0900/verify.mjs"
+    },
+    {
+      "id": "pwsh-2c6e3f5f1e8c4ada",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0900/verify.mjs"
+    },
+    {
+      "id": "pwsh-6311e891a7924b3e",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0900/boundary.mjs"
+    },
+    {
+      "id": "pwsh-79c4668a3aaf4037",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0900/races.mjs"
+    },
+    {
+      "id": "pwsh-3f82c9a50f8c4916",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0900/regression.mjs"
+    },
+    {
+      "id": "pwsh-26725e3f93114ab8",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "label": "git branch --show-current; git rev-parse HEAD; git remote get-url origin; git ls-remote origin refs/heads/main; git diff --check"
+    },
+    {
+      "id": "pwsh-1f8452ee848c4203",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0900/regression.mjs"
+    },
+    {
+      "id": "pwsh-e15638d02cd84a0a",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "label": "Get-CimInstance Win32_Process | Where-Object { $_.ProcessId -eq 46720 -or $_.ParentProcessId -eq 46720 -or $_.ProcessId -eq 47340 -or $_.CommandLine -like '*tuf-20261207-0900/profile*' } | Select-Object ProcessId,ParentProcessId,Name; Get-NetTCPConnection -State Listen -ErrorAction SilentlyContinue | Where-Object { $_.LocalPort -in 9407,8107 } | Select-Object LocalAddress,LocalPort,OwningProcess"
+    },
+    {
+      "id": "pwsh-8f3e17add72f472e",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0900/final-native.mjs"
+    },
+    {
+      "id": "pwsh-af62916863684b61",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "label": "node C:/Users/18595/AppData/Local/Temp/tuf-20261207-0900/final-native.mjs"
+    }
+  ],
+  "jobOutputsCollected": 17,
+  "terminals": [],
+  "delegations": [],
+  "scheduleCalls": 0,
+  "passed": true
+}

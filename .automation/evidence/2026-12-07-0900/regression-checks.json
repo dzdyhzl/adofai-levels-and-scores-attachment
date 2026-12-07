@@ -1,0 +1,328 @@
+{
+  "checks": [
+    {
+      "name": "search omit query produces page2 twenty cards",
+      "pass": true,
+      "detail": {
+        "ids": [
+          "3593",
+          "3597",
+          "3621",
+          "3659",
+          "3694",
+          "3749",
+          "3780",
+          "3810",
+          "3819",
+          "3823",
+          "3833",
+          "3841",
+          "3846",
+          "3863",
+          "3929",
+          "3933",
+          "3935",
+          "3936",
+          "3937",
+          "3938"
+        ]
+      }
+    },
+    {
+      "name": "search actual copy CtrlV keeps fields ranges and page2",
+      "pass": true
+    },
+    {
+      "name": "search copied URL new tab fields every card same",
+      "pass": true
+    },
+    {
+      "name": "search rating native expansion public response200",
+      "pass": true
+    },
+    {
+      "name": "search CDN metadata native public response200 without downloading",
+      "pass": true
+    },
+    {
+      "name": "exact level search public omit response and single2059 card",
+      "pass": true
+    },
+    {
+      "name": "ranking existing full-board name page2 remains usable",
+      "pass": true
+    },
+    {
+      "name": "ranking actual clipboard current page2 URL",
+      "pass": true
+    },
+    {
+      "name": "ranking copied URL new tab every cell same",
+      "pass": true
+    },
+    {
+      "name": "ranking cache-disabled refresh new document every cell same",
+      "pass": true
+    },
+    {
+      "name": "search and ranking active public API no Cookie or Authorization",
+      "pass": true,
+      "detail": {
+        "count": 49
+      }
+    },
+    {
+      "name": "regression browser runtime exceptions zero",
+      "pass": true
+    }
+  ],
+  "detail": {
+    "requests": [
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels?limit=20&offset=0&sort=RECENT_ASC&query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000%2C+artist%3Acamellia",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels?limit=20&offset=20&sort=RECENT_ASC&query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000%2C+artist%3Acamellia",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels?limit=20&offset=40&sort=RECENT_ASC&query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000%2C+artist%3Acamellia",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels?limit=20&offset=60&sort=RECENT_ASC&query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000%2C+artist%3Acamellia",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels?limit=20&offset=80&sort=RECENT_ASC&query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000%2C+artist%3Acamellia",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/3593/ratings",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/3593/cdnData",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/difficulties",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v2/database/levels/byId/2059",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=0",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=100",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=200",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=300",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=400",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=500",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=600",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=700",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=800",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=900",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1000",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1100",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1200",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1300",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1400",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1500",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1600",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1700",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1800",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1900",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2000",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2100",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2200",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2300",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2400",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2500",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2600",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2700",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2800",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2900",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3000",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3100",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3200",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3300",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3400",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3500",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3600",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3700",
+        "extraInfo": true,
+        "credentialHeaders": []
+      },
+      {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3800",
+        "extraInfo": true,
+        "credentialHeaders": []
+      }
+    ]
+  }
+}

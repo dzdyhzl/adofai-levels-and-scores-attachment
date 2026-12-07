@@ -1,0 +1,125 @@
+{
+  "kind": "Real native input and separately constructed in-memory calculations. Constructed records are not upstream data and no API response was mocked.",
+  "checks": [
+    {
+      "name": "native Enter jumps range page2",
+      "pass": true
+    },
+    {
+      "name": "native unfinished exponent is inactive not zero",
+      "pass": true
+    },
+    {
+      "name": "native zero bound active and serialized",
+      "pass": true
+    },
+    {
+      "name": "CONSTRUCTED calculation unbounded",
+      "pass": true,
+      "detail": {
+        "name": "unbounded",
+        "rows": [
+          "zero",
+          "negative",
+          "positive",
+          "null",
+          "missing",
+          "empty",
+          "NaN",
+          "Infinity",
+          "negativeInfinity"
+        ],
+        "scores": [
+          "0",
+          "-0.5",
+          "1.5",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        "empty": "暂无公开有效通关记录。"
+      }
+    },
+    {
+      "name": "CONSTRUCTED calculation zeroEqual",
+      "pass": true,
+      "detail": {
+        "name": "zeroEqual",
+        "rows": [
+          "zero"
+        ],
+        "scores": [
+          "0"
+        ],
+        "empty": "没有匹配的通关记录，请修改玩家或 ScoreV2 区间。"
+      }
+    },
+    {
+      "name": "CONSTRUCTED calculation negativeToZero",
+      "pass": true,
+      "detail": {
+        "name": "negativeToZero",
+        "rows": [
+          "zero",
+          "negative"
+        ],
+        "scores": [
+          "0",
+          "-0.5"
+        ],
+        "empty": "没有匹配的通关记录，请修改玩家或 ScoreV2 区间。"
+      }
+    },
+    {
+      "name": "CONSTRUCTED calculation lowerZero",
+      "pass": true,
+      "detail": {
+        "name": "lowerZero",
+        "rows": [
+          "zero",
+          "positive"
+        ],
+        "scores": [
+          "0",
+          "1.5"
+        ],
+        "empty": "没有匹配的通关记录，请修改玩家或 ScoreV2 区间。"
+      }
+    },
+    {
+      "name": "CONSTRUCTED calculation upperNegative",
+      "pass": true,
+      "detail": {
+        "name": "upperNegative",
+        "rows": [
+          "negative"
+        ],
+        "scores": [
+          "-0.5"
+        ],
+        "empty": "没有匹配的通关记录，请修改玩家或 ScoreV2 区间。"
+      }
+    },
+    {
+      "name": "CONSTRUCTED calculation contradictory",
+      "pass": true,
+      "detail": {
+        "name": "contradictory",
+        "rows": [],
+        "scores": [],
+        "empty": "ScoreV2 下限大于上限，请修改区间。"
+      }
+    },
+    {
+      "name": "CONSTRUCTED zero renders as 0",
+      "pass": true
+    },
+    {
+      "name": "constructed calculations restored real77 collection",
+      "pass": true
+    }
+  ]
+}

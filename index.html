@@ -312,7 +312,7 @@
       if (levelId == null) return [];
       try {
         const res = await fetch(`${base}/v2/database/levels/${levelId}/ratings`, {
-          credentials: "include",
+          credentials: "omit",
           headers: { Accept: "application/json" }
         });
         if (!res.ok) return [];
@@ -327,7 +327,7 @@
       if (levelId == null) return null;
       try {
         const res = await fetch(`${base}/v2/database/levels/${levelId}/cdnData`, {
-          credentials: "include",
+          credentials: "omit",
           headers: { Accept: "application/json" }
         });
         if (!res.ok) return null;
@@ -699,7 +699,7 @@
       });
       if (query) params.set("query", query);
       const res = await fetch(`${base}/v2/database/levels?${params}`, {
-        credentials: "include",
+        credentials: "omit",
         headers: { Accept: "application/json" }
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -972,7 +972,7 @@
             ? `/v2/database/levels/byId/${encodeURIComponent(id)}`
             : `/v2/database/levels/${encodeURIComponent(id)}`;
           const res = await fetch(base + endpoint, {
-            credentials: "include",
+            credentials: "omit",
             headers: { Accept: "application/json" }
           });
           if (!res.ok) throw new Error(`HTTP ${res.status}`);

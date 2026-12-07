@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "name": "real pass request paused while loading",
+      "pass": true
+    },
+    {
+      "name": "actual async load restores latest back-navigation range and name",
+      "pass": true,
+      "detail": {
+        "url": "http://localhost:8107/level.html?id=2059&minScoreV2=250&maxScoreV2=300&player=%2354&ref=race#passesPanel",
+        "total": 77,
+        "min": "250",
+        "max": "300",
+        "player": "#54",
+        "rows": [
+          [
+            "iri1a1c",
+            "253.981"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "actual clipboard granted permission before race",
+      "pass": true
+    },
+    {
+      "name": "actual granted clipboard callback paused after operation",
+      "pass": true
+    },
+    {
+      "name": "old granted clipboard completion cannot restore stale receipt or manual link",
+      "pass": true,
+      "detail": {
+        "url": "http://localhost:8107/level.html?id=2059&minScoreV2=250&maxScoreV2=900&player=%2354&ref=race#passesPanel",
+        "status": "",
+        "manualHidden": true
+      }
+    },
+    {
+      "name": "actual clipboard denied permission before race",
+      "pass": true
+    },
+    {
+      "name": "actual denied clipboard callback paused after operation",
+      "pass": true
+    },
+    {
+      "name": "old denied clipboard completion cannot restore stale receipt or manual link",
+      "pass": true,
+      "detail": {
+        "url": "http://localhost:8107/level.html?id=2059&minScoreV2=250&maxScoreV2=900&player=%2354&ref=race#passesPanel",
+        "status": "",
+        "manualHidden": true
+      }
+    }
+  ],
+  "detail": {
+    "loaded": {
+      "url": "http://localhost:8107/level.html?id=2059&minScoreV2=250&maxScoreV2=300&player=%2354&ref=race#passesPanel",
+      "total": 77,
+      "min": "250",
+      "max": "300",
+      "player": "#54",
+      "rows": [
+        [
+          "iri1a1c",
+          "253.981"
+        ]
+      ]
+    },
+    "granted": {
+      "url": "http://localhost:8107/level.html?id=2059&minScoreV2=250&maxScoreV2=900&player=%2354&ref=race#passesPanel",
+      "status": "",
+      "manualHidden": true
+    },
+    "denied": {
+      "url": "http://localhost:8107/level.html?id=2059&minScoreV2=250&maxScoreV2=900&player=%2354&ref=race#passesPanel",
+      "status": "",
+      "manualHidden": true
+    }
+  },
+  "method": "Real public request paused then continued; actual clipboard operation completion paused at URL guard. No response or clipboard API was mocked."
+}

@@ -1,0 +1,102 @@
+{
+  "states": [
+    {
+      "label": "default SCR desc Hide Reclears on",
+      "hide": "on",
+      "dir": "transform: rotate(180deg);",
+      "rows": [
+        {
+          "href": "/passes/3930",
+          "text": ""
+        }
+      ],
+      "inputs": [
+        {
+          "type": "checkbox",
+          "placeholder": ""
+        },
+        {
+          "type": "text",
+          "placeholder": "Search player names"
+        }
+      ]
+    },
+    {
+      "label": "all records SCR desc",
+      "hide": "off",
+      "dir": "transform: rotate(180deg);",
+      "rows": [
+        {
+          "href": "/passes/3930",
+          "text": ""
+        },
+        {
+          "href": "/passes/10995",
+          "text": ""
+        }
+      ],
+      "inputs": [
+        {
+          "type": "checkbox",
+          "placeholder": ""
+        },
+        {
+          "type": "text",
+          "placeholder": "Search player names"
+        }
+      ]
+    },
+    {
+      "label": "all records SCR asc",
+      "hide": "off",
+      "dir": "transform: rotate(0deg);",
+      "rows": [
+        {
+          "href": "/passes/10995",
+          "text": ""
+        },
+        {
+          "href": "/passes/3930",
+          "text": ""
+        }
+      ],
+      "inputs": [
+        {
+          "type": "checkbox",
+          "placeholder": ""
+        },
+        {
+          "type": "text",
+          "placeholder": "Search player names"
+        }
+      ]
+    },
+    {
+      "label": "SCR asc Hide Reclears on",
+      "hide": "on",
+      "dir": "transform: rotate(0deg);",
+      "rows": [
+        {
+          "href": "/passes/3930",
+          "text": ""
+        }
+      ],
+      "inputs": [
+        {
+          "type": "checkbox",
+          "placeholder": ""
+        },
+        {
+          "type": "text",
+          "placeholder": "Search player names"
+        }
+      ]
+    }
+  ],
+  "observations": [
+    "First parent-label click had no effect; corrected by clicking actual toggle track and waiting data-state",
+    "Actual mouse/keyboard name search and SCR/toggle interactions",
+    "No score range input observed on detail",
+    "No login/Connect/OAuth/SSO operation; session response not read"
+  ]
+}

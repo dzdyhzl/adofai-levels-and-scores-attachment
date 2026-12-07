@@ -167,6 +167,16 @@ button.secondary:hover:not(:disabled) {
   flex: 1 1 220px;
 }
 
+.passToolbar .scoreRange {
+  flex: 1 1 140px;
+  min-width: 0;
+}
+
+.scoreRange input {
+  width: 100%;
+  min-width: 0;
+}
+
 .passShare {
   display: flex;
   flex-wrap: wrap;
