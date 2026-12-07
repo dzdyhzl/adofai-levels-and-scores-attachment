@@ -1,7 +1,7 @@
 {
   "pass": true,
   "scenarioCount": 22,
-  "assertionCount": 39,
+  "assertionCount": 38,
   "results": [
     {
       "name": "old URL",
@@ -1450,10 +1450,6 @@
         {
           "behavior": "new range restored",
           "pass": true
-        },
-        {
-          "behavior": "denied fallback focus and selection",
-          "pass": true
         }
       ],
       "share": {
@@ -1462,7 +1458,14 @@
         "url": "",
         "selected": 0,
         "focus": "shareBoardView"
-      }
+      },
+      "skippedAssertions": [
+        {
+          "behavior": "denied fallback focus and selection",
+          "status": "not_exercised",
+          "reason": "Native clipboard write succeeded (manual=false, status=已复制); original guarded condition was vacuously true and is excluded from actual assertion count. No system paste or denied manual fallback tested."
+        }
+      ]
     },
     {
       "name": "real refresh",
@@ -1569,5 +1572,7 @@
         }
       ]
     }
-  ]
+  ],
+  "skippedAssertionCount": 1,
+  "auditCorrection": "Final raw capture audit removed unexercised clipboard-denial conditional guard; actual22 scenarios38 assertions pass, one skipped. No new behavior run or production change."
 }
