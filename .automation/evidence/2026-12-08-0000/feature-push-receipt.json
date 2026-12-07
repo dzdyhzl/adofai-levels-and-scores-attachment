@@ -1,0 +1,272 @@
+{
+  "kind": "feature",
+  "sha": "96249b113e069db0bffbc7e79301c99055beba92",
+  "pushExit": 0,
+  "stdout": [
+    ""
+  ],
+  "stderr": [
+    "To https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git",
+    "   e8b63fc..96249b1  main -> main",
+    ""
+  ],
+  "live": "96249b113e069db0bffbc7e79301c99055beba92\trefs/heads/main",
+  "tracking": "0\t0",
+  "dirty": [
+    "?? .automation/ITERATION.md",
+    "?? .automation/MODEL_PROBE.json",
+    "?? .automation/SCHEDULE_PROMPT.md",
+    "?? .automation/STATE.json",
+    "?? .automation/evidence/2026-12-07-1000/local-initial.json",
+    "?? .automation/evidence/2026-12-07-1000/local-region-desktop.png",
+    "?? .automation/evidence/2026-12-07-1000/local-region-mobile.png",
+    "?? .automation/evidence/2026-12-07-1000/network-and-retry.json",
+    "?? .automation/evidence/2026-12-07-1000/official-after-retry.png",
+    "?? .automation/evidence/2026-12-07-1000/official-before.json",
+    "?? .automation/evidence/2026-12-07-1000/official-before.png",
+    "?? .automation/evidence/2026-12-07-1000/official-board-before-filter.png",
+    "?? .automation/evidence/2026-12-07-1000/official-china-result.json",
+    "?? .automation/evidence/2026-12-07-1000/official-china-result.png",
+    "?? .automation/evidence/2026-12-07-1000/official-china-selected.png",
+    "?? .automation/evidence/2026-12-07-1000/official-controls.json",
+    "?? .automation/evidence/2026-12-07-1000/official-country-options.json",
+    "?? .automation/evidence/2026-12-07-1000/official-country-options.png",
+    "?? .automation/evidence/2026-12-07-1000/official-filter-open.json",
+    "?? .automation/evidence/2026-12-07-1000/official-filter-open.png",
+    "?? .automation/evidence/2026-12-07-1000/official-hit-test.json",
+    "?? .automation/evidence/2026-12-07-1000/official-region-interaction.json",
+    "?? .automation/evidence/2026-12-07-1000/public-api.json",
+    "?? .automation/evidence/2026-12-07-1300/core-attempt.json",
+    "?? .automation/evidence/2026-12-07-1300/official-before.png",
+    "?? .automation/evidence/2026-12-07-1300/official-current.png",
+    "?? .automation/evidence/2026-12-07-1300/official-filter.png",
+    "?? .automation/evidence/2026-12-07-1300/race-attempt.json",
+    "?? .mnemon/documents/active/tuf-6bccf18f.md",
+    "?? .mnemon/documents/active/tuf-8abbb1e9.md",
+    "?? .mnemon/documents/active/tuf-93240030.md",
+    "?? .mnemon/documents/active/tuf-c8c86642.md",
+    "?? .mnemon/documents/active/tuf-e560d714.md",
+    "?? .mnemon/documents/active/tuf-f24b97fb.md",
+    "?? .mnemon/documents/active/tuf-f6e3177f.md",
+    "?? .mnemon/documents/active/tuf-ff39919d.md",
+    "?? .mnemon/documents/active/tuf-scorev2-4e052251.md",
+    "?? .mnemon/documents/active/tuf-scorev2-5738c2f9.md",
+    "?? .mnemon/documents/active/tuf-url-79e12025.md",
+    "?? .mnemon/documents/active/tuf-url-7ffe96ec.md",
+    "?? .mnemon/documents/active/tuf-url-9eb9f8fc.md",
+    "?? .mnemon/documents/index.json",
+    "?? .mnemon/runtime/MEMORY.md",
+    "?? .mnemon/runtime/USER.md",
+    "?? .mnemon/runtime/memories.json"
+  ],
+  "records": [
+    {
+      "args": [
+        "branch",
+        "--show-current"
+      ],
+      "exit": 0,
+      "stdout": [
+        "main",
+        ""
+      ],
+      "stderr": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "stdout": [
+        "96249b113e069db0bffbc7e79301c99055beba92",
+        ""
+      ],
+      "stderr": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        "remote",
+        "get-url",
+        "origin"
+      ],
+      "exit": 0,
+      "stdout": [
+        "https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git",
+        ""
+      ],
+      "stderr": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        "remote",
+        "get-url",
+        "--push",
+        "origin"
+      ],
+      "exit": 0,
+      "stdout": [
+        "https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git",
+        ""
+      ],
+      "stderr": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        "ls-remote",
+        "origin",
+        "refs/heads/main"
+      ],
+      "exit": 0,
+      "stdout": [
+        "e8b63fc548f8a3bbea7b24dacdccacf1f73eeb45\trefs/heads/main",
+        ""
+      ],
+      "stderr": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        "diff",
+        "--cached",
+        "--name-only"
+      ],
+      "exit": 0,
+      "stdout": [
+        ""
+      ],
+      "stderr": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        "diff",
+        "--name-only"
+      ],
+      "exit": 0,
+      "stdout": [
+        ""
+      ],
+      "stderr": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        "push",
+        "origin",
+        "main"
+      ],
+      "exit": 0,
+      "stdout": [
+        ""
+      ],
+      "stderr": [
+        "To https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git",
+        "   e8b63fc..96249b1  main -> main",
+        ""
+      ]
+    },
+    {
+      "args": [
+        "ls-remote",
+        "origin",
+        "refs/heads/main"
+      ],
+      "exit": 0,
+      "stdout": [
+        "96249b113e069db0bffbc7e79301c99055beba92\trefs/heads/main",
+        ""
+      ],
+      "stderr": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        "rev-list",
+        "--left-right",
+        "--count",
+        "HEAD...origin/main"
+      ],
+      "exit": 0,
+      "stdout": [
+        "0\t0",
+        ""
+      ],
+      "stderr": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        "status",
+        "--porcelain=v1",
+        "--untracked-files=all"
+      ],
+      "exit": 0,
+      "stdout": [
+        "?? .automation/ITERATION.md",
+        "?? .automation/MODEL_PROBE.json",
+        "?? .automation/SCHEDULE_PROMPT.md",
+        "?? .automation/STATE.json",
+        "?? .automation/evidence/2026-12-07-1000/local-initial.json",
+        "?? .automation/evidence/2026-12-07-1000/local-region-desktop.png",
+        "?? .automation/evidence/2026-12-07-1000/local-region-mobile.png",
+        "?? .automation/evidence/2026-12-07-1000/network-and-retry.json",
+        "?? .automation/evidence/2026-12-07-1000/official-after-retry.png",
+        "?? .automation/evidence/2026-12-07-1000/official-before.json",
+        "?? .automation/evidence/2026-12-07-1000/official-before.png",
+        "?? .automation/evidence/2026-12-07-1000/official-board-before-filter.png",
+        "?? .automation/evidence/2026-12-07-1000/official-china-result.json",
+        "?? .automation/evidence/2026-12-07-1000/official-china-result.png",
+        "?? .automation/evidence/2026-12-07-1000/official-china-selected.png",
+        "?? .automation/evidence/2026-12-07-1000/official-controls.json",
+        "?? .automation/evidence/2026-12-07-1000/official-country-options.json",
+        "?? .automation/evidence/2026-12-07-1000/official-country-options.png",
+        "?? .automation/evidence/2026-12-07-1000/official-filter-open.json",
+        "?? .automation/evidence/2026-12-07-1000/official-filter-open.png",
+        "?? .automation/evidence/2026-12-07-1000/official-hit-test.json",
+        "?? .automation/evidence/2026-12-07-1000/official-region-interaction.json",
+        "?? .automation/evidence/2026-12-07-1000/public-api.json",
+        "?? .automation/evidence/2026-12-07-1300/core-attempt.json",
+        "?? .automation/evidence/2026-12-07-1300/official-before.png",
+        "?? .automation/evidence/2026-12-07-1300/official-current.png",
+        "?? .automation/evidence/2026-12-07-1300/official-filter.png",
+        "?? .automation/evidence/2026-12-07-1300/race-attempt.json",
+        "?? .mnemon/documents/active/tuf-6bccf18f.md",
+        "?? .mnemon/documents/active/tuf-8abbb1e9.md",
+        "?? .mnemon/documents/active/tuf-93240030.md",
+        "?? .mnemon/documents/active/tuf-c8c86642.md",
+        "?? .mnemon/documents/active/tuf-e560d714.md",
+        "?? .mnemon/documents/active/tuf-f24b97fb.md",
+        "?? .mnemon/documents/active/tuf-f6e3177f.md",
+        "?? .mnemon/documents/active/tuf-ff39919d.md",
+        "?? .mnemon/documents/active/tuf-scorev2-4e052251.md",
+        "?? .mnemon/documents/active/tuf-scorev2-5738c2f9.md",
+        "?? .mnemon/documents/active/tuf-url-79e12025.md",
+        "?? .mnemon/documents/active/tuf-url-7ffe96ec.md",
+        "?? .mnemon/documents/active/tuf-url-9eb9f8fc.md",
+        "?? .mnemon/documents/index.json",
+        "?? .mnemon/runtime/MEMORY.md",
+        "?? .mnemon/runtime/USER.md",
+        "?? .mnemon/runtime/memories.json",
+        ""
+      ],
+      "stderr": [
+        ""
+      ]
+    }
+  ],
+  "pass": true
+}

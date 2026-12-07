@@ -25,6 +25,20 @@
 
 - 每轮主动评估新功能、现有功能扩展及有实际使用价值的 UI 优化，至少交付一项可验收的新功能或新增交互能力。开始前明确场景、历史差异和验收条件；结束后记录用户可见结果与验收证据，维护已交付能力和去重排序的功能/UI 待办，避免原地转圈。仅探索、文档、代码整理、旧问题修复或纯装饰调整不能单独计为新增功能成果；确有阻碍则如实标记受阻。
 
+## 2026-12-08 00:00 轮次（success，公开谱面多标签 AND/OR）
+
+- worker tuf-20261208-0000，实际 00:28 启动；provider=xingchi/model=gpt-6.1-sol/reasoning_effort=max/cwd 固定，独立完成，无委派/新goal/调度。00点此前只预检，并无重复运行 worker。起点 main/HEAD/live origin=e8b63fc548f8a3bbea7b24dacdccacf1f73eeb45；写/资源/stage/commit/push 前核 enabled/self/currentRun/stop/main/真实 remote/live，无外部提交。STATE 完全由 lead 维护，本人未写。
+- NEW：练习者可同时选择 Rolling 与 Good For Improvement 找交集，或切 OR 找任一标签；与原 BPM/难度/其他搜索条件 AND，复用分页补扫/排序/URL/历史/分享。16点仅单选；23点三项明确归属的未提交代码与场景由本轮审阅并最终集成，文档本身不算 NEW。先写本轮 [scenario](evidence/2026-12-08-0000/scenario.md)，确认继承代码已有23点编码前契约，任何本轮补改前再立契约；实际无需补改产品。
+- 默认/URL/失败：未选不限、默认 AND；重复 tagId 去重并按目录序保存，空/非法/不存在精确值丢弃，非法/空 tagOp 回 AND；旧单标签保持原集合，ref/hash 保留。精确 levelId 优先；目录阻断带标签明确停止而不发宽泛 levels，清除/刷新可恢复。清除恢复无标签/AND/隐藏结果并焦点回 ID。
+- 本轮最终验收：[core](evidence/2026-12-08-0000/core.json) 12场景/16实际断言（15行为+1运行异常诊断），[390px](evidence/2026-12-08-0000/mobile.json) 3场景/6行为断言，合计15场景/22实际断言，最终全部通过、无未触发 guard。覆盖真实鼠标清除、受控浏览器历史/重复非法空URL、模式与页2、精确ID、公开空交集、BPM180/P1–G20组合、真实目录网络阻断及清除/刷新恢复、Shift多选/Tab/Enter/focus。历史为 Page.navigateToHistoryEntry、URL为 Page.navigate；窄屏是桌面Chrome 390×844（scrollWidth380），不称手机OS实机picker。[验收边界](evidence/2026-12-08-0000/verification.md)。
+- 本轮公开交叉：[主动集合](evidence/2026-12-08-0000/public-comparison.json) 3次 GET 显式 credentials:omit，ID3000–4000 AND42/OR132，2集合断言逐ID与继承899条无facet raw独立计算一致；没有调用产品过滤函数。raw来自23点，不伪称本轮新抓。新空profile/独立context的 [官网真实鼠标键盘](evidence/2026-12-08-0000/official-final.json) 保持 Rolling/GFI 两项，ANY1267→ALL362，公开请求 quantifier any/all 同步；官网 P1–U20等范围不同，不直接与本地132/42相等。官网自动请求按浏览器默认，主动omit另列；未读Cookie/token/认证响应，未进入/点击任何登录、Connect、OAuth/SSO入口。
+- 继承与未执行：23点10场景13断言/15公开levels GET/无异常，另4公开集合AND42/OR132/单Rolling80/排Tech21，仅列继承。旧单标签页2/等价、Ctrl多选、AND、补页/刷新/真实BackForward、系统clipboard写读和新tab已部分验过，本轮未机械重跑。23点clear遮挡与后续中断项不计继承通过，本轮已补。此次未执行系统clipboard/拒绝手动链接、新tab、Debugger时序、手机OSpicker、Pages部署；不把guard或失败当pass。
+- 精简/格式：[最终审阅](evidence/2026-12-08-0000/final-review.json) 复用原 URL controls/default/reset/query/scan/refill/filter/sort/pager/token；替换原单tag/simple分支，DOM selectedOptions唯一状态，无第二过滤/排序/分页/cache或状态副本，无确认死代码可额外删。产品diff index.html +34/-11、README +1/-1，未改继承字节：HTML SHA256 7804d55546e9ee19daed7fc094376cbcd4ac78d5e651ba98a094d3bada49d1b1，BOM/1247CRLF/0LF；README b84f3ceaee3bef2461c133b8d36aa06d30795ab2bdc679edd930c84211525809，无BOM/136CRLF/0LF。1内联脚本编译、50静态ID唯一、diff/staged check通过，无build依赖。
+- 临时失败：[attempts](evidence/2026-12-08-0000/attempts.json) 如实记录转义语法、React DOM序列化、搜索文字拼接、隐藏input遮挡、Enter缺text、CDP断连恢复viewport和Temp BOM解析；先查实际作用再有限修正，不给产品加假修复，失败与重跑不计断言。初次关闭后立即检查Chrome尚在收尾，随后非忙轮询复核全部退出，没有重发关闭/误kill。
+- [本人资源](evidence/2026-12-08-0000/resources-final.json)：marker=tuf-20261208-0000-d71e；Chrome51488 parent29436 creation1796661057599/9547，server51132 parent40164 creation1796661086690/8247，核marker/父PID/创建毫秒/端口owner及全部children后正常Browser.close、专属shutdown HTTP200。进程树全退、两端口空；server job pwsh-b7caa6e2da17413e exit0已收。无terminal；后续短驱动PID/creation未提前记录、退出后不可恢复，如实未知。六个旧unknown完全未访问/retry，不以本scope结果断言历史全退，未碰Harness52216。Temp/profile留存。
+- 功能提交完整SHA 96249b113e069db0bffbc7e79301c99055beba92，17明确paths定向add，commit exit0、push exit0；原回执 e8b63fc..96249b1 main -> main，live完整SHA一致，tracking0/0、staged/trackedDirty空。见 [首次真实回执](evidence/2026-12-08-0000/feature-push-receipt.json)。本交接/首次回执另作docs提交，最后docs SHA和push回执留Temp/closing避免自引用循环；push不等于Pages部署。
+- 保护与历史：原45保护成员全部保留且哈希不变，17个.mnemon只核元数据/哈希、未读内容/写/stage。无 cognition_scan/update_entries/remove_entries/verify 工具，不能伪造对齐。21/23原blocked历史保留，23未交付代码安全stopped后才由本轮接续；unknown无栈不编造网站/模型故障。20点ScoreV2总分区间已交付事实合并文末清单，移除过期候选。
+
 ## 2026-12-07 20:00 轮次（success，排名 ScoreV2 总分区间）
 
 - 本轮 worker tuf-20261207-2000，occurrence=2026-12-07T12:00:00.000Z；实际provider=xingchi/model=gpt-6.1-sol/reasoning_effort=max/cwd固定，独立完成，无委派/新协调/goal/调度。起点main ab4e5c9397021bcb39f74a5a9725fd0a5e6d0742。STATE全程root独占未写；写/提交/推送前核enabled/self/main/真实origin/deliveryPolicy。
@@ -277,9 +291,14 @@
 
 - 2026-12-07 19:00：排名多条件一次清除地区/姓名/十数值上下界、跳页/回首页，保留scope/排序，鼠标/键盘/URL历史/分享/防抖异步组合；12去重场景/26行为断言通过，功能提交015485c55b633b6217bd15b85c09ef8ccc1d58e2已在origin/main。一次清除交互已交付，移出候选。
 
+- 2026-12-07 20:00：排名 ScoreV2 总分闭区间 minTotalScoreV2/maxTotalScoreV2，原精度/0值/原条件AND及URL/分页组合；22场景38实际断言+1未触发skip，3独立公开范围64/8/1。功能6ee97c21d3669ff51dd48456aa39ae46ab88ce5f、最终计数更正e8b63fc548f8a3bbea7b24dacdccacf1f73eeb45已交付，移出候选。
+
+- 2026-12-08 00:00：公开谱面多标签 AND/OR，与原查询/数值难度/排序分页及重复tagId URL组合，默认AND/旧URL/非法值/目录失败明确停止。功能96249b113e069db0bffbc7e79301c99055beba92已交付；本轮15场景22实际断言，2独立公开集合及1官网真实ANY/ALL前后另列；23点未提交实现由本轮完成集成交付，多标签组合移出候选。
+
 ## 后续功能/UI 待办（按用户价值排序，待核实候选）
 
-1. 排名ScoreV2总分区间：通过数区间已于17点交付；若继续分段查找，须新一轮独立公开核实官网Total Score与totalScoreV2的精度/缺失/单位/范围语义，再定义与已有总分generalScore范围不同的用户场景。十排序已有ScoreV2，不把排序或重复通过数当NEW。
-2. 多标签选谱组合：本轮已交付单标签，官网实际有Simple/Advanced入口；下一轮须独立操作核实多标签AND/OR的请求与排除语义，再决定是否有“兼具玩法/练习特点”新价值，不假设单ID请求已证明全部布尔语义，不重做单选或硬编码目录。
+1. 排名 Universal 通过数区间：面向分段寻找全谱系完成度玩家；先公开核实 totalPassesUniversal 的字段/缺失/0值/范围，与已交付 totalPasses 明确区分，再定义可验收场景。
+2. 多标签可见摘要与单项移除：多选长目录时让练习者看清当前选择并一次移除指定项，保留AND/OR和剩余条件；须有真实操作减少与键盘/窄屏验收，不能只做装饰或重交付组合。
+3. 标签排除（NOT）：若公开数据与原生交互都可稳定核实，可用于“Rolling但排除Tech”等选择；尚未交付，需独立验证与include组合、旧URL/非法值/空集及分享语义，不把继承API排除断言当已实现功能。
 
-排名多条件一次清除、公开标签单选、排名通过数区间、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、排名姓名定位、搜索/详情/排名URL恢复均已交付，不重复列为新成果。下一轮须先由lead收集本次完整closing并维护STATE，再核对enabled/占用/分支/真实远端/用户文件；从以上尚未核实的候选公开研究后选一个可验收的新能力，不回旧scope无界调查。
+排名ScoreV2总分区间、多标签AND/OR、一次清除、单标签、通过数区间、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、姓名定位及三页URL恢复均已交付，不重复列为NEW。下一轮先由lead收齐完整closing并维护STATE，再核enabled/占用/分支/真实远端/用户文件；从未交付候选公开研究后选择一项可验收能力，避免旧scope无界调查。

@@ -1,0 +1,105 @@
+{
+  "worker": "tuf-20261208-0000",
+  "provider": "xingchi",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "max",
+  "cwd": "G:/adofai/code/level and score attachment",
+  "temp": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-0000-d71e",
+  "jobs": [
+    {
+      "id": "pwsh-b7caa6e2da17413e",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261208-0000-d71e/server.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796661086326,
+      "finishedAt": 1796661701258,
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-2412407c72f547a2",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261208-0000-d71e/core.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796661154911,
+      "finishedAt": 1796661170136,
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-59f3a44aad554134",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261208-0000-d71e/official-start.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796661168044,
+      "finishedAt": 1796661174703,
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-560fba0d9dec4623",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261208-0000-d71e/mobile.mjs'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796661244744,
+      "finishedAt": 1796661269220,
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-9c039443d884465c",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261208-0000-d71e/official-flow.mjs'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796661504909,
+      "finishedAt": 1796661508925,
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-16be5f781b0d4562",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261208-0000-d71e/mobile.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796661543658,
+      "finishedAt": 1796661547550,
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-bdf96d66ac964e36",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261208-0000-d71e/official-finish.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796661544686,
+      "finishedAt": 1796661547010,
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-fd67c6c97a7d402c",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261208-0000-d71e/feature-commit.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796661828885,
+      "finishedAt": 1796661833584,
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-5012ead01c484c5f",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261208-0000-d71e/feature-push.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796661862624,
+      "finishedAt": 1796661872582,
+      "outputCollected": true
+    }
+  ],
+  "terminals": [],
+  "delegations": [],
+  "historicalUnknownJobs": "Six excluded IDs in original task were not accessed/retried; no claim about outside-scope cleanup.",
+  "documents": "Final docs commit/push job outputs and last receipt belong to closing/Temp to avoid self-reference.",
+  "cognition": "SDK does not expose cognition_scan/update_entries/remove_entries/verify; no calls or protected .mnemon writes."
+}
