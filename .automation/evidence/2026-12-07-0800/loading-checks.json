@@ -1,0 +1,57 @@
+{
+  "checks": [
+    {
+      "name": "加载中隐藏分享且未发布部分榜单或缓存",
+      "category": "browser-network",
+      "pass": true,
+      "detail": {
+        "loading": true,
+        "allPlayers": null,
+        "boardHidden": true,
+        "shareVisible": false,
+        "url": "http://127.0.0.1:8097/ranking.html?ref=loading&player=a&page=2#boardPanel",
+        "cache": null
+      }
+    },
+    {
+      "name": "加载中历史往返按最新URL完整恢复并显示后定位",
+      "category": "browser-network",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8097/ranking.html?ref=loading&player=a&sortField=totalScoreV2&sortOrder=asc&page=2#boardPanel",
+        "page": 2,
+        "query": "a",
+        "sort": "totalScoreV2",
+        "order": "asc",
+        "total": 3882,
+        "firstId": "11040",
+        "top": 62
+      }
+    },
+    {
+      "name": "真实批次网络失败后无部分成功或分享缓存",
+      "category": "browser-network",
+      "pass": true,
+      "detail": {
+        "failedRequests": 2,
+        "text": "加载失败：Failed to fetch。线上部署请确认 functions/ 代理已生效，本地请通过 HTTP 服务器打开。",
+        "allPlayers": null,
+        "boardHidden": true,
+        "shareVisible": false,
+        "url": "http://127.0.0.1:8097/ranking.html?ref=failure&player=a&page=2#boardPanel",
+        "cache": null
+      }
+    }
+  ],
+  "resources": {
+    "contexts": [
+      "40C48AA59CF8A7C5AFE6DE7D09613A0A",
+      "661E5D0BC601469996F67F103DCC02DA"
+    ],
+    "targets": [
+      "B1A4AE66D097AE7AB7FC49F72E44AEC8",
+      "8FBD516EEE812CA30BE4041F013ED7D6"
+    ]
+  },
+  "contextsDisposed": true
+}

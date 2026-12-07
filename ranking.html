@@ -40,6 +40,7 @@
         </label>
         <label>排序方向
           <select id="sortOrder">
+            <option value="">无排序（原始榜单顺序）</option>
             <option value="desc" selected>降序</option>
             <option value="asc">升序</option>
           </select>
@@ -81,9 +82,18 @@
           <input id="playerSearch" type="search" placeholder="玩家名或 #玩家ID" autocomplete="off" aria-describedby="playerSearchHint">
           <button id="clearPlayerSearch" type="button" disabled>清除姓名</button>
         </div>
-        <p id="playerSearchHint" class="rangeHint">搜索覆盖完整榜单，并与分数范围同时生效。榜内位置按当前排序和分数范围计算，姓名搜索保留原位置；同分按玩家 ID 升序。本页数据范围与官网默认官方排位口径不同。</p>
+        <p id="playerSearchHint" class="rangeHint">搜索覆盖完整榜单，并与分数范围同时生效。榜内位置按当前排序和分数范围计算，姓名搜索保留原位置；启用排序时同分按玩家 ID 升序。本页数据范围与官网默认官方排位口径不同。</p>
         <p id="playerSearchStatus" role="status" aria-live="polite"></p>
       </form>
+      <div class="boardShare">
+        <button id="shareBoardView" type="button">复制当前榜单链接</button>
+        <span id="shareBoardStatus" class="rangeHint" role="status" aria-live="polite"></span>
+        <div id="manualBoardShare" hidden>
+          <label for="boardShareUrl">手动复制链接</label>
+          <input id="boardShareUrl" type="text" readonly>
+        </div>
+      </div>
+      <p class="rangeHint">链接保存当前姓名、范围、排序和页码；榜单为实时视图，数据及榜内位置可能变化。</p>
       <div class="tableWrap">
         <table>
           <thead>
@@ -140,6 +150,10 @@
     const playerSearch = document.getElementById("playerSearch");
     const clearPlayerSearch = document.getElementById("clearPlayerSearch");
     const playerSearchStatus = document.getElementById("playerSearchStatus");
+    const shareBoardView = document.getElementById("shareBoardView");
+    const shareBoardStatus = document.getElementById("shareBoardStatus");
+    const manualBoardShare = document.getElementById("manualBoardShare");
+    const boardShareUrl = document.getElementById("boardShareUrl");
     const pager = document.getElementById("pager");
     const pageNumbers = document.getElementById("pageNumbers");
     const jumpInput = document.getElementById("jumpInput");
@@ -156,6 +170,7 @@
     let allPlayers = null;
     let loading = false;
     let filterTimer = null;
+    let editingFilter = null;
     let lastPages = 1;
 
     for (const filter of RANGE_FILTERS) {
@@ -170,6 +185,42 @@
       sortField.append(option);
     }
     sortField.value = "rankedScore";
+
+    const boardInputs = { player: playerSearch, sortField, sortOrder };
+    for (const filter of RANGE_FILTERS) {
+      for (const input of [filter.minInput, filter.maxInput]) boardInputs[input.id] = input;
+    }
+    const boardDefaults = new Map(Object.values(boardInputs).map((input) => [input,
+      input.tagName === "SELECT" ? (input.querySelector("[selected]") || input.options[0]).value : input.defaultValue]));
+
+    function syncBoardUrl(method) {
+      const url = new URL(location.href);
+      for (const [key, input] of Object.entries(boardInputs)) {
+        if (input.value === boardDefaults.get(input)) url.searchParams.delete(key);
+        else url.searchParams.set(key, input.value);
+      }
+      if (page === 1) url.searchParams.delete("page");
+      else url.searchParams.set("page", page);
+      if (url.href !== location.href) history[method](null, "", url);
+      manualBoardShare.hidden = true;
+      shareBoardStatus.textContent = "";
+    }
+
+    function restoreBoardView() {
+      clearTimeout(filterTimer);
+      editingFilter = null;
+      const params = new URLSearchParams(location.search);
+      for (const [key, input] of Object.entries(boardInputs)) {
+        let value = params.get(key) ?? boardDefaults.get(input);
+        if (input.tagName === "SELECT" && ![...input.options].some((option) => option.value === value)) value = boardDefaults.get(input);
+        if (input.type === "number") value = value.trim() && Number.isFinite(Number(value)) ? String(Number(value)) : "";
+        input.value = value;
+      }
+      const requestedPage = Number(params.get("page"));
+      page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
+      renderPage("replaceState");
+      if (!boardPanel.hidden && location.hash === "#boardPanel") boardPanel.scrollIntoView({ block: "start" });
+    }
 
     function createPlayerBox(player) {
       const wrap = document.createElement("div");
@@ -244,6 +295,7 @@
           return true;
         })
       );
+      if (!sortOrder.value) return list;
       return list.sort((a, b) => {
         const av = Number(a[field]);
         const bv = Number(b[field]);
@@ -254,7 +306,7 @@
       });
     }
 
-    function renderPage() {
+    function renderPage(historyMethod = "pushState") {
       if (!allPlayers) return;
       const { ranges, invalid } = getActiveRanges();
       const board = getFilteredPlayers();
@@ -322,6 +374,7 @@
       renderPageNumbers(pageNumbers, page, pages, goToPage);
       pager.hidden = list.length === 0;
       boardPanel.hidden = false;
+      syncBoardUrl(historyMethod);
     }
 
     const FETCH_LIMIT = 100;
@@ -428,8 +481,7 @@
           allPlayers = list;
           writeLeaderboardCache(list);
         }
-        page = 1;
-        renderPage();
+        restoreBoardView();
         statusPanel.hidden = true;
       } catch (error) {
         statusEl.textContent = `加载失败：${error.message}。线上部署请确认 functions/ 代理已生效，本地请通过 HTTP 服务器打开。`;
@@ -440,20 +492,27 @@
       }
     }
 
-    function resetPage() {
+    function resetPage(historyMethod = "pushState") {
       clearTimeout(filterTimer);
+      editingFilter = null;
       page = 1;
-      renderPage();
+      renderPage(historyMethod);
     }
 
-    function scheduleRender() {
-      clearTimeout(filterTimer);
-      filterTimer = setTimeout(resetPage, 400);
+    for (const input of Object.values(boardInputs)) {
+      if (input.tagName === "SELECT") {
+        input.addEventListener("change", () => resetPage());
+      } else {
+        input.addEventListener("input", () => {
+          clearTimeout(filterTimer);
+          filterTimer = setTimeout(() => {
+            resetPage(editingFilter === input ? "replaceState" : "pushState");
+            editingFilter = document.activeElement === input ? input : null;
+          }, 400);
+        });
+        input.addEventListener("blur", () => { editingFilter = null; });
+      }
     }
-
-    sortField.addEventListener("change", resetPage);
-    sortOrder.addEventListener("change", resetPage);
-    playerSearch.addEventListener("input", scheduleRender);
     document.getElementById("playerSearchForm").addEventListener("submit", (event) => {
       event.preventDefault();
       resetPage();
@@ -463,12 +522,29 @@
       resetPage();
       playerSearch.focus();
     });
-    for (const filter of RANGE_FILTERS) {
-      filter.minInput.addEventListener("input", scheduleRender);
-      filter.maxInput.addEventListener("input", scheduleRender);
-    }
+    addEventListener("popstate", restoreBoardView);
+    shareBoardView.addEventListener("click", async () => {
+      const currentUrl = location.href;
+      const url = new URL(currentUrl);
+      url.hash = "boardPanel";
+      try {
+        await navigator.clipboard.writeText(url.href);
+        if (location.href !== currentUrl) return;
+        manualBoardShare.hidden = true;
+        shareBoardStatus.textContent = "已复制，打开链接即可恢复当前榜单视图。";
+      } catch {
+        if (location.href !== currentUrl) return;
+        manualBoardShare.hidden = false;
+        boardShareUrl.value = url.href;
+        boardShareUrl.focus();
+        boardShareUrl.select();
+        shareBoardStatus.textContent = "无法自动复制，请手动复制已选中的链接。";
+      }
+    });
 
     function goToPage(target) {
+      clearTimeout(filterTimer);
+      editingFilter = null;
       page = Math.min(Math.max(1, Math.round(target)), lastPages);
       renderPage();
       boardPanel.scrollIntoView({ block: "start" });
@@ -487,6 +563,7 @@
       if (event.key === "Enter") submitJump();
     });
 
+    restoreBoardView();
     loadBoard();
   </script>
 </body>

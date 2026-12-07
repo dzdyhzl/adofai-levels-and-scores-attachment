@@ -1,0 +1,44 @@
+{
+  "formats": {
+    "ranking.html": {
+      "sha256": "d45174fa2a95ba6fa720280dd219c0ff6982f6e49964c5609ab9c5ccc917765b",
+      "bom": true,
+      "crlf": 131,
+      "lf": 440
+    },
+    "assets/ranking.css": {
+      "sha256": "272a4c824549ad3cf27d7732e8473a92ec64217a940f88fce59e31438fce8bfa",
+      "bom": false,
+      "crlf": 0,
+      "lf": 254
+    },
+    "README.md": {
+      "sha256": "e918a512ecacd69943cb2954f389ab5483cd963d54dbbb62fe41255d7af14d54",
+      "bom": false,
+      "crlf": 131,
+      "lf": 0
+    }
+  },
+  "mobile": {
+    "url": "http://127.0.0.1:8097/ranking.html?ref=0800&player=%2300013#boardPanel",
+    "focus": true,
+    "selection": [
+      0,
+      70
+    ],
+    "width": 390,
+    "scrollWidth": 390,
+    "hint": "搜索覆盖完整榜单，并与分数范围同时生效。榜内位置按当前排序和分数范围计算，姓名搜索保留原位置；启用排序时同分按玩家 ID 升序。本页数据范围与官网默认官方排位口径不同。",
+    "permission": "denied"
+  },
+  "finalRecheck": {
+    "scriptSyntax": true,
+    "restoredA2": {
+      "firstId": 340,
+      "position": 145,
+      "rows": 50
+    },
+    "diffCheck": true
+  },
+  "cleanup": "原scheduleRender及排序/姓名/范围分散事件删除，boardInputs复用原控件统一URL和事件；全量缓存、过滤、比较器、分页保持一个路径。无新API、依赖、状态副本。补充无排序时原始顺序，条件提示已限定启用排序时的ID同分规则。"
+}

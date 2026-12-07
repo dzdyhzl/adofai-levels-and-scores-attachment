@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "name": "真实剪贴板成功异步回执不覆盖随后视图",
+      "category": "browser-debugger-timing",
+      "pass": true,
+      "detail": {
+        "permission": "granted",
+        "breakpointLine": 532,
+        "changedUrl": "http://127.0.0.1:8097/ranking.html?ref=stale&player=%2300013#boardPanel",
+        "url": "http://127.0.0.1:8097/ranking.html?ref=stale&player=%2300013#boardPanel",
+        "player": "#00013",
+        "status": "",
+        "manualHidden": true,
+        "first": "13",
+        "method": "真实navigator.clipboard，CDP暂停await后续回执，在暂停期间恢复新URL后继续；未替换剪贴板函数或数据。"
+      }
+    },
+    {
+      "name": "真实剪贴板拒绝异步回执不覆盖随后视图",
+      "category": "browser-debugger-timing",
+      "pass": true,
+      "detail": {
+        "permission": "denied",
+        "breakpointLine": 536,
+        "changedUrl": "http://127.0.0.1:8097/ranking.html?ref=stale&player=%2300013#boardPanel",
+        "url": "http://127.0.0.1:8097/ranking.html?ref=stale&player=%2300013#boardPanel",
+        "player": "#00013",
+        "status": "",
+        "manualHidden": true,
+        "first": "13",
+        "method": "真实navigator.clipboard，CDP暂停await后续回执，在暂停期间恢复新URL后继续；未替换剪贴板函数或数据。"
+      }
+    }
+  ],
+  "resources": {
+    "contextId": "B739C1F359C747579C9C1D839DE2B81A",
+    "target": "197A64A211900CCBB74F9BE83BA37DF4"
+  }
+}

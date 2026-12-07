@@ -1,0 +1,52 @@
+{
+  "officialUrl": "https://tuforums.com/leaderboard",
+  "officialObservedSortRequest": "https://api.tuforums.com/v3/players/leaderboard?query=Dehznik&sortBy=totalScoreV2&order=asc&offset=0&limit=30&flagField=isBanned&flagMode=hide&filters=%7B%22country%22%3A%22%22%7D",
+  "operations": [
+    "鼠标聚焦Search by player name，输入Dehznik并Enter：3843变1；官方#138、搜索#1。",
+    "鼠标展开sort和filter图标；实际选择器可见14个排序字段、13个范围字段；新增Ranked score rank，输入下限100。",
+    "实际Total Score升序已观察到sortBy=totalScoreV2&order=asc的公开请求；随后Ranked score rank Min100的控件显示100 - 3843。活动页切换与选择器重新编号曾使早期等待失败，修正激活页面并复查后取得实证。"
+  ],
+  "api": {
+    "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=0",
+    "status": 200,
+    "count": 3882,
+    "fields": [
+      "id",
+      "name",
+      "country",
+      "isBanned",
+      "pfp",
+      "rankedScore",
+      "generalScore",
+      "totalScoreV2",
+      "ppScore",
+      "wfScore",
+      "score12K",
+      "averageXacc",
+      "universalPassCount",
+      "worldsFirstCount",
+      "totalPasses",
+      "rankedScoreRank",
+      "rank"
+    ],
+    "examples": [
+      {
+        "id": 25,
+        "name": "Jipper",
+        "rankedScore": 475719.3138346354,
+        "generalScore": 2802673.7716373205,
+        "ppScore": 870094.7675247192,
+        "averageXacc": 0.9970746050302329
+      },
+      {
+        "id": 69,
+        "name": "Kekman301",
+        "rankedScore": 325156.41600076744,
+        "generalScore": 1317071.9646072388,
+        "ppScore": 290680.86293029785,
+        "averageXacc": 0.9989165015362346
+      }
+    ]
+  },
+  "safety": "全新系统Temp profile；未点击Sign in/Where am I?/登录/Connect/OAuth；未读Cookie/token/凭据。主动公开fetch credentials:omit。官网自身启动会发/v2/auth/session（未由工作者调用/读取会话响应）；后续阻断auth路径。"
+}

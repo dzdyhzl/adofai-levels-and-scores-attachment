@@ -1,0 +1,86 @@
+{
+  "checks": [
+    {
+      "name": "详情ScoreV2升序与best选择1.5x代表",
+      "category": "regression-browser",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8097/level.html?id=2059&records=best&player=%2300054&scoreV2=asc&accuracy=&speed=desc&time=&ref=0800#passesPanel",
+        "rows": [
+          "iri1a1c\t253.981\t97.2691%\t1.5\t2942\t70\t33\t64\t16\t15\t2024-08-18"
+        ]
+      }
+    },
+    {
+      "name": "详情ScoreV2真实刷新同代表同URL",
+      "category": "regression-browser",
+      "pass": true,
+      "detail": {
+        "newOrigin": 1796602753639.7
+      }
+    },
+    {
+      "name": "详情ScoreV2降序best选择1x代表",
+      "category": "regression-browser",
+      "pass": true,
+      "detail": "iri1a1c\t823.538\t99.0726%\t1\t3042\t19\t45\t11\t8\t2\t2023-08-15"
+    },
+    {
+      "name": "详情all恢复同玩家两条Score记录",
+      "category": "regression-browser",
+      "pass": true,
+      "detail": "iri1a1c\t823.538\t99.0726%\t1\t3042\t19\t45\t11\t8\t2\t2023-08-15\niri1a1c\t253.981\t97.2691%\t1.5\t2942\t70\t33\t64\t16\t15\t2024-08-18"
+    },
+    {
+      "name": "搜索URL恢复Camellia第2页20卡",
+      "category": "regression-browser",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8097/index.html?ref=0800&artistName=Camellia&search=1&page=2#result",
+        "artist": "Camellia",
+        "ids": [
+          "96",
+          "97",
+          "100",
+          "101",
+          "110",
+          "112",
+          "116",
+          "117",
+          "119",
+          "120",
+          "123",
+          "124",
+          "139",
+          "140",
+          "142",
+          "145",
+          "149",
+          "155",
+          "161",
+          "162"
+        ]
+      }
+    },
+    {
+      "name": "搜索禁缓存刷新逐卡恢复",
+      "category": "regression-browser",
+      "pass": true,
+      "detail": {
+        "before": 1796602754997.4,
+        "after": 1796602756746.9
+      }
+    },
+    {
+      "name": "相邻页运行异常为零",
+      "category": "regression-browser",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "resources": {
+    "context": "73A2E36C6598E6812ECDB1549832679E",
+    "target": "B5B6A15B951801402303A1EECEBDBDFC"
+  }
+}

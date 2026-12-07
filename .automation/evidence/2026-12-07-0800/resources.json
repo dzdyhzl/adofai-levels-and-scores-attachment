@@ -1,0 +1,99 @@
+{
+  "browser": {
+    "mainPid": 45768,
+    "childPids": [
+      51332,
+      40652,
+      32412,
+      19872,
+      4484,
+      58064,
+      20168
+    ],
+    "port": 9397,
+    "profile": "C:/Users/18595/AppData/Local/Temp/tuf-20261207-0800-profile",
+    "browserCloseReceipt": {},
+    "contextsBeforeClose": [],
+    "remainingPids": [],
+    "remainingProfileProcesses": [],
+    "socketAfterClose": "ECONNREFUSED"
+  },
+  "server": {
+    "pid": 40016,
+    "port": 8097,
+    "jobId": "pwsh-59001d3a7a254d16",
+    "jobStatus": "killed",
+    "remainingPids": [],
+    "socketAfterClose": "ECONNREFUSED"
+  },
+  "listenersAfterCleanup": [],
+  "jobs": [
+    {
+      "id": "pwsh-59001d3a7a254d16",
+      "status": "killed",
+      "detail": "killed before exit; 本轮排名浏览器验收完成，关闭自有8097静态服务。",
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-fa26ac5d62a64af5",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-604161d84a214d13",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-64075bae13e14020",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-0642ff63b37d4e5c",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-2a07684c5dad464b",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-51c1a98bf3634d6d",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-8302584d6e9e40c4",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-701c844aef474b5c",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "outputCollected": true
+    },
+    {
+      "id": "pwsh-6383f417bd4f40ae",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "outputCollected": true
+    }
+  ],
+  "terminals": [],
+  "delegatedChildren": [],
+  "temporaryScripts": "仅留系统Temp，未纳入仓库；未删除或清理用户资料。",
+  "notes": [
+    "所有已登记Chrome PID和Python PID不存在；本轮profile匹配进程为空；9397/8097均无监听且连接拒绝。",
+    "仅关闭本轮资源。全部相关job_output已收集，包括修正前测试器exit1及最终exit0。"
+  ]
+}

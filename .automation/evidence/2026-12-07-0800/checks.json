@@ -1,0 +1,825 @@
+{
+  "checks": [
+    {
+      "name": "排名内联脚本语法",
+      "category": "syntax",
+      "pass": true,
+      "detail": {
+        "scripts": 1
+      }
+    },
+    {
+      "name": "全新上下文完整无flag榜单加载",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "total": 3882,
+        "responses": 39,
+        "statuses": [
+          200
+        ],
+        "unique": 3882
+      }
+    },
+    {
+      "name": "默认参数省略且保留ref和锚点",
+      "category": "browser",
+      "pass": true,
+      "detail": "http://127.0.0.1:8097/ranking.html?ref=0800#boardPanel"
+    },
+    {
+      "name": "异步显示后榜单锚点定位",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "top": 62,
+        "scrollY": 106
+      }
+    },
+    {
+      "name": "大小写空白姓名恢复原位置",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8097/ranking.html?ref=0800&player=++dEhZnIk++#boardPanel",
+        "page": 1,
+        "values": {
+          "player": "  dEhZnIk  ",
+          "sortField": "rankedScore",
+          "sortOrder": "desc",
+          "minRankedScore": "",
+          "maxRankedScore": "",
+          "minGeneralScore": "",
+          "maxGeneralScore": "",
+          "minPpScore": "",
+          "maxPpScore": "",
+          "minAverageXacc": "",
+          "maxAverageXacc": ""
+        },
+        "total": 3882,
+        "pages": 1,
+        "summary": "姓名 / ID 匹配 1 人（当前分数范围 3,882 人）",
+        "meta": "共 3,882 名玩家（每页 50 人）",
+        "rows": [
+          {
+            "id": "13",
+            "position": "141",
+            "name": "Dehznik",
+            "cells": [
+              "141",
+              "Dehznik",
+              "NZ",
+              "36,593.57",
+              "2,424.73",
+              "99.15%",
+              "844",
+              "306"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "前导零ID恢复",
+      "category": "browser",
+      "pass": true,
+      "detail": [
+        {
+          "id": "13",
+          "position": "141",
+          "name": "Dehznik",
+          "cells": [
+            "141",
+            "Dehznik",
+            "NZ",
+            "36,593.57",
+            "2,424.73",
+            "99.15%",
+            "844",
+            "306"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Unicode原文URL和姓名恢复",
+      "category": "browser",
+      "pass": true,
+      "detail": [
+        {
+          "id": "497",
+          "position": "3",
+          "name": "느슨냥",
+          "cells": [
+            "3",
+            "느슨냥",
+            "KR",
+            "322,091.87",
+            "102,997.59",
+            "99.54%",
+            "127",
+            "44"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "新URL恢复改前a第2页逐行ID位置",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "page": 2,
+        "rows": 50,
+        "first": {
+          "id": "340",
+          "position": "145",
+          "name": "Laletix_",
+          "cells": [
+            "145",
+            "Laletix_",
+            "CN",
+            "36,187.70",
+            "0.00",
+            "99.38%",
+            "51",
+            "5"
+          ]
+        },
+        "last": {
+          "id": "7",
+          "position": "250",
+          "name": "Alpha",
+          "cells": [
+            "250",
+            "Alpha",
+            "KR",
+            "20,360.61",
+            "494.23",
+            "99.34%",
+            "47",
+            "9"
+          ]
+        }
+      }
+    },
+    {
+      "name": "真实剪贴板成功并CtrlV读回",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "copied": "http://127.0.0.1:8097/ranking.html?ref=0800&player=a&page=2#boardPanel"
+      }
+    },
+    {
+      "name": "复制链接新标签同条件同序同原位置逐单元格",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "target": "E4EFE95CD0AB39B0EB89B8E228B33391",
+        "rows": 50,
+        "first": "340"
+      }
+    },
+    {
+      "name": "禁缓存真实刷新同50行及新timeOrigin",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "beforeTimeOrigin": 1796602684643.9,
+        "afterTimeOrigin": 1796602692526.7,
+        "rows": 50
+      }
+    },
+    {
+      "name": "八个范围排序姓名页码完整URL恢复",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "player": "a",
+        "sortField": "totalScoreV2",
+        "sortOrder": "asc",
+        "minRankedScore": "1000",
+        "maxRankedScore": "100000",
+        "minGeneralScore": "0",
+        "maxGeneralScore": "10000000",
+        "minPpScore": "0",
+        "maxPpScore": "1000000",
+        "minAverageXacc": "95",
+        "maxAverageXacc": "100"
+      }
+    },
+    {
+      "name": "组合范围链接再开同数据范围行序位置",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8097/ranking.html?ref=0800&player=a&sortField=totalScoreV2&sortOrder=asc&minRankedScore=1000&maxRankedScore=100000&minGeneralScore=0&maxGeneralScore=10000000&minPpScore=0&maxPpScore=1000000&minAverageXacc=95&maxAverageXacc=100&page=2#boardPanel",
+        "rows": 50
+      }
+    },
+    {
+      "name": "清除姓名保留全部范围排序回首页并聚焦",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "player": "",
+        "sortField": "totalScoreV2",
+        "sortOrder": "asc",
+        "minRankedScore": "1000",
+        "maxRankedScore": "100000",
+        "minGeneralScore": "0",
+        "maxGeneralScore": "10000000",
+        "minPpScore": "0",
+        "maxPpScore": "1000000",
+        "minAverageXacc": "95",
+        "maxAverageXacc": "100"
+      }
+    },
+    {
+      "name": "后退恢复清除前全部条件50行",
+      "category": "browser",
+      "pass": true,
+      "detail": "http://127.0.0.1:8097/ranking.html?ref=0800&player=a&sortField=totalScoreV2&sortOrder=asc&minRankedScore=1000&maxRankedScore=100000&minGeneralScore=0&maxGeneralScore=10000000&minPpScore=0&maxPpScore=1000000&minAverageXacc=95&maxAverageXacc=100&page=2#boardPanel"
+    },
+    {
+      "name": "前进恢复清除后视图",
+      "category": "browser",
+      "pass": true,
+      "detail": "http://127.0.0.1:8097/ranking.html?ref=0800&sortField=totalScoreV2&sortOrder=asc&minRankedScore=1000&maxRankedScore=100000&minGeneralScore=0&maxGeneralScore=10000000&minPpScore=0&maxPpScore=1000000&minAverageXacc=95&maxAverageXacc=100#boardPanel"
+    },
+    {
+      "name": "显式无排序按上游完整输入顺序恢复",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "page": 2,
+        "first": {
+          "id": "340",
+          "position": "145",
+          "name": "Laletix_",
+          "cells": [
+            "145",
+            "Laletix_",
+            "CN",
+            "36,187.70",
+            "0.00",
+            "99.38%",
+            "51",
+            "5"
+          ]
+        },
+        "field": "ppScore"
+      }
+    },
+    {
+      "name": "排序字段刷新恢复 rankedScore",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "field": "rankedScore",
+        "first": "11040",
+        "rows": 50
+      }
+    },
+    {
+      "name": "排序字段刷新恢复 generalScore",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "field": "generalScore",
+        "first": "11040",
+        "rows": 50
+      }
+    },
+    {
+      "name": "排序字段刷新恢复 ppScore",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "field": "ppScore",
+        "first": "283",
+        "rows": 50
+      }
+    },
+    {
+      "name": "排序字段刷新恢复 totalScoreV2",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "field": "totalScoreV2",
+        "first": "11040",
+        "rows": 50
+      }
+    },
+    {
+      "name": "排序字段刷新恢复 wfScore",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "field": "wfScore",
+        "first": "456",
+        "rows": 50
+      }
+    },
+    {
+      "name": "排序字段刷新恢复 score12K",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "field": "score12K",
+        "first": "323",
+        "rows": 50
+      }
+    },
+    {
+      "name": "排序字段刷新恢复 averageXacc",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "field": "averageXacc",
+        "first": "3829",
+        "rows": 50
+      }
+    },
+    {
+      "name": "排序字段刷新恢复 totalPasses",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "field": "totalPasses",
+        "first": "1058",
+        "rows": 50
+      }
+    },
+    {
+      "name": "排序字段刷新恢复 universalPassCount",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "field": "universalPassCount",
+        "first": "332",
+        "rows": 50
+      }
+    },
+    {
+      "name": "排序字段刷新恢复 worldsFirstCount",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "field": "worldsFirstCount",
+        "first": "462",
+        "rows": 50
+      }
+    },
+    {
+      "name": "非法非有限空范围排序页码清洗且保留他参锚点",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8097/ranking.html?ref=0800&maxAverageXacc=100#other",
+        "page": 1,
+        "values": {
+          "player": "",
+          "sortField": "rankedScore",
+          "sortOrder": "desc",
+          "minRankedScore": "",
+          "maxRankedScore": "",
+          "minGeneralScore": "",
+          "maxGeneralScore": "",
+          "minPpScore": "",
+          "maxPpScore": "",
+          "minAverageXacc": "",
+          "maxAverageXacc": "100"
+        },
+        "total": 3882,
+        "pages": 78,
+        "summary": "",
+        "meta": "共 3,882 名玩家（每页 50 人）",
+        "rowCount": 50,
+        "first": {
+          "id": "25",
+          "position": "1",
+          "name": "Jipper",
+          "cells": [
+            "1",
+            "Jipper",
+            "KR",
+            "475,719.31",
+            "870,094.77",
+            "99.71%",
+            "253",
+            "82"
+          ]
+        },
+        "last": {
+          "id": "238",
+          "position": "50",
+          "name": "Shasen",
+          "cells": [
+            "50",
+            "Shasen",
+            "RU",
+            "84,543.42",
+            "0.00",
+            "99.61%",
+            "79",
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "name": "零分闭区间与越界末页夹取",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "page": 46,
+        "pages": 46,
+        "rows": 21,
+        "url": "http://127.0.0.1:8097/ranking.html?ref=0800&minPpScore=0&maxPpScore=0&page=46#boardPanel"
+      }
+    },
+    {
+      "name": "矛盾范围保留AND空结果且页码回1",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8097/ranking.html?ref=0800&minRankedScore=10&maxRankedScore=0#boardPanel",
+        "page": 1,
+        "values": {
+          "player": "",
+          "sortField": "rankedScore",
+          "sortOrder": "desc",
+          "minRankedScore": "10",
+          "maxRankedScore": "0",
+          "minGeneralScore": "",
+          "maxGeneralScore": "",
+          "minPpScore": "",
+          "maxPpScore": "",
+          "minAverageXacc": "",
+          "maxAverageXacc": ""
+        },
+        "total": 3882,
+        "pages": 1,
+        "summary": "",
+        "meta": "共 3,882 名玩家，分数范围内 0 人（每页 50 人）",
+        "rows": [
+          {
+            "id": null,
+            "position": "当前分数范围内没有玩家。",
+            "name": null,
+            "cells": [
+              "当前分数范围内没有玩家。"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "非法页码回首页 0",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "input": "0",
+        "page": 1
+      }
+    },
+    {
+      "name": "非法页码回首页 -2",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "input": "-2",
+        "page": 1
+      }
+    },
+    {
+      "name": "非法页码回首页 1.5",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "input": "1.5",
+        "page": 1
+      }
+    },
+    {
+      "name": "非法页码回首页 NaN",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "input": "NaN",
+        "page": 1
+      }
+    },
+    {
+      "name": "非法页码回首页 Infinity",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "input": "Infinity",
+        "page": 1
+      }
+    },
+    {
+      "name": "非法页码回首页 9007199254740992",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "input": "9007199254740992",
+        "page": 1
+      }
+    },
+    {
+      "name": "合法负数小数指数范围数值规范化",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "player": "",
+        "sortField": "rankedScore",
+        "sortOrder": "desc",
+        "minRankedScore": "",
+        "maxRankedScore": "",
+        "minGeneralScore": "-2.5",
+        "maxGeneralScore": "10000000000",
+        "minPpScore": "",
+        "maxPpScore": "",
+        "minAverageXacc": "",
+        "maxAverageXacc": ""
+      }
+    },
+    {
+      "name": "连续姓名输入只增加一个历史步骤",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "before": 31,
+        "after": 32
+      }
+    },
+    {
+      "name": "一次后退直接恢复输入前空视图",
+      "category": "browser",
+      "pass": true,
+      "detail": "http://127.0.0.1:8097/ranking.html?ref=0800#boardPanel"
+    },
+    {
+      "name": "一次前进恢复最终连续输入",
+      "category": "browser",
+      "pass": true,
+      "detail": "http://127.0.0.1:8097/ranking.html?ref=0800&player=abc#boardPanel"
+    },
+    {
+      "name": "连续范围输入合并历史",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "before": 33,
+        "after": 34
+      }
+    },
+    {
+      "name": "范围后退恢复空下界",
+      "category": "browser",
+      "pass": true,
+      "detail": "http://127.0.0.1:8097/ranking.html?ref=0800#boardPanel"
+    },
+    {
+      "name": "防抖草稿不污染当次分享快照",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "copied": "http://127.0.0.1:8097/ranking.html?ref=0800&player=a&page=2#boardPanel",
+        "final": "http://127.0.0.1:8097/ranking.html?ref=0800&player=pending-change#boardPanel"
+      }
+    },
+    {
+      "name": "前后退取消尚未应用防抖",
+      "category": "browser",
+      "pass": true,
+      "detail": "http://127.0.0.1:8097/ranking.html?ref=0800#boardPanel"
+    },
+    {
+      "name": "真实剪贴板denied后手动链接全选聚焦",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "permission": "denied",
+        "value": "http://127.0.0.1:8097/ranking.html?ref=0800&player=%2300013#boardPanel",
+        "active": true,
+        "selected": true,
+        "status": "无法自动复制，请手动复制已选中的链接。"
+      }
+    },
+    {
+      "name": "拒绝后原生CtrlC及CtrlV可操作",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "pasted": "http://127.0.0.1:8097/ranking.html?ref=0800&player=%2300013#boardPanel"
+      }
+    },
+    {
+      "name": "390px分享手动链接无页面横向溢出",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scrollWidth": 390,
+        "share": {
+          "x": 36.66666793823242,
+          "y": 407.5323181152344,
+          "width": 156,
+          "height": 40,
+          "top": 407.5323181152344,
+          "right": 192.66666793823242,
+          "bottom": 447.5323181152344,
+          "left": 36.66666793823242
+        },
+        "manual": {
+          "x": 36.66666793823242,
+          "y": 509.2200622558594,
+          "width": 316.66668701171875,
+          "height": 38,
+          "top": 509.2200622558594,
+          "right": 353.3333549499512,
+          "bottom": 547.2200622558594,
+          "left": 36.66666793823242
+        },
+        "table": 820,
+        "tableClient": 315
+      }
+    },
+    {
+      "name": "原生键盘排序可用",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "player": "#00013",
+        "sortField": "rankedScore",
+        "sortOrder": "asc",
+        "minRankedScore": "",
+        "maxRankedScore": "",
+        "minGeneralScore": "",
+        "maxGeneralScore": "",
+        "minPpScore": "",
+        "maxPpScore": "",
+        "minAverageXacc": "",
+        "maxAverageXacc": ""
+      }
+    },
+    {
+      "name": "390px原生Enter姓名ID可用",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "row": {
+          "id": "9185",
+          "position": "8",
+          "name": "tnqj",
+          "cells": [
+            "8",
+            "tnqj",
+            "XX",
+            "0.00",
+            "0.00",
+            "99.17%",
+            "1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "主动公开榜单请求无凭据头且交互无额外API",
+      "category": "browser",
+      "pass": true,
+      "detail": {
+        "leaderboardRequests": 39,
+        "leaderboardCredentialHeaderCount": 0,
+        "interactionExtraLeaderboardRequests": 0,
+        "automaticResourceHeaders": {
+          "requestCount": 99,
+          "domains": {
+            "cdn.discordapp.com": 99
+          },
+          "headerNames": [
+            "cookie"
+          ],
+          "note": "浏览器自动头像等资源的匿名Cookie头；只读取头名称，未读取保存Cookie值；主动公开leaderboard请求均无Cookie/Authorization。"
+        }
+      }
+    },
+    {
+      "name": "浏览器运行异常为零",
+      "category": "browser",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "requests": {
+    "leaderboard": [
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=0",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=100",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=200",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=300",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=400",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=500",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=600",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=700",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=800",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=900",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1000",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1100",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1200",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1300",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1400",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1500",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1600",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1700",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1800",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1900",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2000",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2100",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2200",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2300",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2400",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2500",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2600",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2700",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2800",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2900",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3000",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3100",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3200",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3300",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3400",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3500",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3600",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3700",
+      "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3800"
+    ],
+    "leaderboardCount": 39,
+    "automaticImages": 1035
+  },
+  "statuses": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "resources": {
+    "targets": [
+      "197A64A211900CCBB74F9BE83BA37DF4",
+      "E4EFE95CD0AB39B0EB89B8E228B33391"
+    ],
+    "contexts": [
+      "B739C1F359C747579C9C1D839DE2B81A"
+    ]
+  },
+  "automaticResourceHeaders": {
+    "requestCount": 99,
+    "domains": {
+      "cdn.discordapp.com": 99
+    },
+    "headerNames": [
+      "cookie"
+    ],
+    "note": "浏览器自动头像等资源的匿名Cookie头；只读取头名称，未读取保存Cookie值；主动公开leaderboard请求均无Cookie/Authorization。"
+  }
+}
