@@ -25,6 +25,21 @@
 
 - 每轮主动评估新功能、现有功能扩展及有实际使用价值的 UI 优化，至少交付一项可验收的新功能或新增交互能力。开始前明确场景、历史差异和验收条件；结束后记录用户可见结果与验收证据，维护已交付能力和去重排序的功能/UI 待办，避免原地转圈。仅探索、文档、代码整理、旧问题修复或纯装饰调整不能单独计为新增功能成果；确有阻碍则如实标记受阻。
 
+## 2026-12-07 19:00 轮次（success，排名多条件一次清除）
+
+- worker tuf-20261207-1900，实际provider=xingchi/model=gpt-6.1-sol/reasoning_effort=max/cwd固定，独立完成；未委派、开协调会话、goal或schedule。18点仅预检not_started，未补记产品成果。起点main 41380cbf3ce3d7dcc2ec91c2d5ffb59714f5f324；每次写/commit/push前核enabled/self/main/真实origin/deliveryPolicy，无stop变化，STATE始终lead独占未写。
+- NEW交互：[排名页](../ranking.html)新增「清除筛选」，一次清空地区、姓名及全部十个数值边界，清跳页框、回第1页；保留当前scope和排序（包括无排序），焦点回玩家输入，原生button/可见说明/现有live状态。保留scope避免清筛选意外扩大选定集合，保留排序便于继续比较；旧「清除姓名」仍单清姓名。无条件第2页也回首页；首页重复清除不改URL/不增历史。旧URL默认含义不变，无关query和锚点保留。
+- [编码前场景](evidence/2026-12-07-1900/scenario.md)先定义复杂public/CN/a/十边界/通过数升序/第2页的用户目标、旧差异与验收。改前真实原生流程清姓名1+地区1+十边界10，共12个控件重置操作；新1次激活得到同样独立50行，少11个控件重置操作，不把每个按键另凑次数。[改前/旧流程](evidence/2026-12-07-1900/before-and-old-flow.json)。
+- [官网真实公开操作](evidence/2026-12-07-1900/official-interaction.json)：新系统Temp空Chrome profile+独立context，native姓名Jipper、Filter Total Passes实际0–300、South Korea得到2人，点击reset SVG后姓名/地区/统计chip全清，回3842人，默认Ranked Score不变。备用排序操作超时，根因未完全确认，不推断其reset语义。未操作login/Sign in/OAuth/SSO/Connect/Where am I，未读已有profile、凭据、Cookie/token或认证响应。
+- [主动公开GET](evidence/2026-12-07-1900/public-api-summary.json)显式credentials:omit，filters.totalPasses=[0,300]/country=KR、query=Jipper、flagField=isBanned/flagMode=hide返回HTTP200/count2，ID25 Jipper/253和6667 Jun1459/0；官网query可匹配用户名，不等同本地name-only契约。39页全200独立3881人，public排除literal isBanned true为3842；官网自动session/头像与主动omit准确区分。[独立Python Decimal预期](evidence/2026-12-07-1900/independent-expected.json)不调用产品函数，先范围/排序定位后地区/姓名，5视图50个ID+位置去重保存；原始raw留本轮Temp，若重算先复制oracle.py与raw到Temp，避免覆盖仓库精简结果。
+- 最终12去重场景/26行为断言全部通过：[UI 11/24](evidence/2026-12-07-1900/ui-final.json)和[async 1/2](evidence/2026-12-07-1900/async-final.json)顶层pass=true（UI每条results.pass=true）。旧URL50行全部cells保持；一次清12控件/page/jump/URL、public/升序保留与独立行序、repeat、Back/Forward、新文档分享/真实刷新、零值空结果Enter、矛盾范围Space、complete无排序第2页、390px Tab/Enter/focus/无页面横溢、400ms防抖未执行前清除后650ms无晚回写/多历史均通过。[桌面](evidence/2026-12-07-1900/local-cleared.png)/[390px](evidence/2026-12-07-1900/local-390.png)。浏览器历史是Page.navigateToHistoryEntry受控浏览器导航，不冒称原生浏览器快捷键。
+- 真实clipboard-write denied后manual链接获焦点且全选，未做系统剪贴板粘贴。异步native分享后Debugger暂停真实失败回调于既有URL guard前，受控调用实际注册clear listener，再resume；旧回调未重开旧链接/覆盖新行。暂停时不是原生并发鼠标，不mock Promise/payload。[方法失败与修正](evidence/2026-12-07-1900/method-attempts.json)如实保留导航同URL旧文档、fixed nav遮挡、CDP Enter缺text、暂停DOM click不执行、证据计数误当数组等，均不计通过或捏造产品bug。
+- 实现后及precommit[精简审阅](evidence/2026-12-07-1900/final-review.json)：产品仅ranking.html +12/0、README +1/0；复用RANGE_FILTERS/boardDefaults/resetPage和原render/URL/history/share guards、flex-wrap CSS，无新helper/兼容分支/过滤排序副本/cache/状态copy/API/依赖；未新增失效逻辑可删，原单清姓名有独立价值。1个非空inline script及common.js语法、37静态ID唯一、diff/staged check和完整final diff审阅通过。UTF8 BOM及原混合分区保留：149CRLF+466LF→151CRLF+476LF；README135→136CRLF无BOM。工具曾归一化格式，按旧独立SHA精确恢复后重检；提交后产品SHA与审阅一致。
+- 功能提交015485c55b633b6217bd15b85c09ef8ccc1d58e2，feat: clear leaderboard filters in one action，18明确paths定向add。commit与实际git push origin main均exit0；原回执41380cb..015485c main -> main；ls-remote完整SHA同功能提交，0/0、staged/trackedDirty空。[功能推送回执](evidence/2026-12-07-1900/feature-push-receipt.json)。本交接+该回执另作docs提交；docs完整SHA与第二push原回执放closing/Temp receipt，避免自引用循环。没有实际核验Pages部署，不等同部署成功。
+- [资源与15作业](evidence/2026-12-07-1900/resources-and-jobs.json)：marker=tuf-20261207-1900-b72c，Chrome38604/parent50268/creation1796641568361ms、CDP9497，Python45876/parent29976/creation1796641677418ms、static8197。结束前核PID/parent/创建毫秒/marker/命令/端口owner，Browser.close正常关闭；静态WindowsStop的pwsh-7d90cd945a354de2 exit1为刻意停止。15个本轮job均完成且输出收齐，最终两端口无监听/marker进程无，未开terminal，Temp/profile保留。部分短前台/最终驱动已退出才查OS身份，缺其OS创建时戳，保留bounded退出/job回执，不补造。五个历史unknown完全未查/重试；有限本轮范围不证明历史未识别资源全退，未动SearchFilterHost/未知DSH。
+- [保护集合](evidence/2026-12-07-1900/protection.json)：43初始成员全在、未stage；42哈希不变，.mnemon/documents/index.json哈希外部变化及[新路径](evidence/2026-12-07-1900/external-additions.json).mnemon/documents/active/tuf-c8c86642.md来源未知，均未读内容/写/编辑/stage/清理。未add-A/force/reset/clean或删除用户文件。当前SDK无cognition接口，不造接口、不写.mnemon；GitHub已关联不再问建仓。
+- 产品无阻碍。实时URL不冻结上游，本地榜内位置非官网rank；清除已交付，后续从文末剩余候选重新公开核实，收到本完整closing前由lead保持占用并维护STATE。
+
 ## 2026-12-07 17:00 轮次（success，排名通过数区间）
 
 - worker `tuf-20261207-1700`，实际 provider=xingchi/model=gpt-6.1-sol/reasoning_effort=max/cwd固定，独立完成，无后续委派/goal/schedule。起点 main `d2c9f72f1661336f5207100253c1dcd380ff75d6`；STATE始终lead独占，worker未写，提交/推送前均再核enabled/self、main、真实origin和远端完整SHA，无stop/policy变化。
@@ -248,10 +263,11 @@
 
 - 2026-12-07 17:00：排名通过数闭区间及与两个scope、地区/姓名、原八范围、十排序/无排序、位置/分页/URL历史分享组合，39去重场景/66行为断言通过，功能提交8230930351454d99cb832774c6dd69068a3d47ea已在origin/main。通过数区间不再作为候选，不解释成近期活跃度。
 
+- 2026-12-07 19:00：排名多条件一次清除地区/姓名/十数值上下界、跳页/回首页，保留scope/排序，鼠标/键盘/URL历史/分享/防抖异步组合；12去重场景/26行为断言通过，功能提交015485c55b633b6217bd15b85c09ef8ccc1d58e2已在origin/main。一次清除交互已交付，移出候选。
+
 ## 后续功能/UI 待办（按用户价值排序，待核实候选）
 
-1. 排名多条件一次清除：叠加十个数值上下界、地区和姓名后可一次回到明确定义的初始视图；先决定scope/排序是否保留，验证初始视图、Back/Forward、URL、原生鼠标与键盘。当前只有清姓名；不是重做URL分享/恢复。
-2. 排名ScoreV2总分区间：通过数区间已于17点交付；若继续分段查找，须新一轮独立公开核实官网Total Score与totalScoreV2的精度/缺失/单位/范围语义，再定义与已有总分generalScore范围不同的用户场景。十排序已有ScoreV2，不把排序或重复通过数当NEW。
-3. 多标签选谱组合：本轮已交付单标签，官网实际有Simple/Advanced入口；下一轮须独立操作核实多标签AND/OR的请求与排除语义，再决定是否有“兼具玩法/练习特点”新价值，不假设单ID请求已证明全部布尔语义，不重做单选或硬编码目录。
+1. 排名ScoreV2总分区间：通过数区间已于17点交付；若继续分段查找，须新一轮独立公开核实官网Total Score与totalScoreV2的精度/缺失/单位/范围语义，再定义与已有总分generalScore范围不同的用户场景。十排序已有ScoreV2，不把排序或重复通过数当NEW。
+2. 多标签选谱组合：本轮已交付单标签，官网实际有Simple/Advanced入口；下一轮须独立操作核实多标签AND/OR的请求与排除语义，再决定是否有“兼具玩法/练习特点”新价值，不假设单ID请求已证明全部布尔语义，不重做单选或硬编码目录。
 
-公开标签单选、排名通过数区间、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、排名姓名定位、搜索/详情/排名URL恢复均已交付，不重复列为新成果。下一轮须先由lead收集本次完整closing并维护STATE，再核对enabled/占用/分支/真实远端/用户文件；从以上尚未核实的候选公开研究后选一个可验收的新能力，不回旧scope无界调查。
+排名多条件一次清除、公开标签单选、排名通过数区间、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、排名姓名定位、搜索/详情/排名URL恢复均已交付，不重复列为新成果。下一轮须先由lead收集本次完整closing并维护STATE，再核对enabled/占用/分支/真实远端/用户文件；从以上尚未核实的候选公开研究后选一个可验收的新能力，不回旧scope无界调查。

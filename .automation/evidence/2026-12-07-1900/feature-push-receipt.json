@@ -1,0 +1,140 @@
+{
+  "mode": "feature",
+  "beforeGate": {
+    "enabled": true,
+    "worker": "tuf-20261207-1900",
+    "policy": {
+      "mode": "commit_and_push",
+      "remote": "origin",
+      "branch": "main",
+      "requireRelevantChecks": true,
+      "authorization": "用户已在结构化问题中选择自动提交并推送 main",
+      "authorizedAt": "2026-12-06T17:17:15.386Z"
+    },
+    "checkedAt": "2026-12-07T11:33:43.740Z"
+  },
+  "beforeRemote": {
+    "args": [
+      "ls-remote",
+      "origin",
+      "refs/heads/main"
+    ],
+    "exitCode": 0,
+    "stdout": "41380cbf3ce3d7dcc2ec91c2d5ffb59714f5f324\trefs/heads/main\n",
+    "stderr": ""
+  },
+  "paths": [
+    "ranking.html",
+    "README.md",
+    ".automation/evidence/2026-12-07-1900/async-final.json",
+    ".automation/evidence/2026-12-07-1900/before-and-old-flow.json",
+    ".automation/evidence/2026-12-07-1900/external-additions.json",
+    ".automation/evidence/2026-12-07-1900/final-review.json",
+    ".automation/evidence/2026-12-07-1900/independent-expected.json",
+    ".automation/evidence/2026-12-07-1900/local-390.png",
+    ".automation/evidence/2026-12-07-1900/local-cleared.png",
+    ".automation/evidence/2026-12-07-1900/method-attempts.json",
+    ".automation/evidence/2026-12-07-1900/official-interaction.json",
+    ".automation/evidence/2026-12-07-1900/protection.json",
+    ".automation/evidence/2026-12-07-1900/public-api-summary.json",
+    ".automation/evidence/2026-12-07-1900/resources-and-jobs.json",
+    ".automation/evidence/2026-12-07-1900/scenario.md",
+    ".automation/evidence/2026-12-07-1900/ui-final.json",
+    ".automation/evidence/2026-12-07-1900/verification.md",
+    ".automation/evidence/2026-12-07-1900/oracle.py"
+  ],
+  "add": {
+    "args": [
+      "add",
+      "--",
+      "ranking.html",
+      "README.md",
+      ".automation/evidence/2026-12-07-1900/async-final.json",
+      ".automation/evidence/2026-12-07-1900/before-and-old-flow.json",
+      ".automation/evidence/2026-12-07-1900/external-additions.json",
+      ".automation/evidence/2026-12-07-1900/final-review.json",
+      ".automation/evidence/2026-12-07-1900/independent-expected.json",
+      ".automation/evidence/2026-12-07-1900/local-390.png",
+      ".automation/evidence/2026-12-07-1900/local-cleared.png",
+      ".automation/evidence/2026-12-07-1900/method-attempts.json",
+      ".automation/evidence/2026-12-07-1900/official-interaction.json",
+      ".automation/evidence/2026-12-07-1900/protection.json",
+      ".automation/evidence/2026-12-07-1900/public-api-summary.json",
+      ".automation/evidence/2026-12-07-1900/resources-and-jobs.json",
+      ".automation/evidence/2026-12-07-1900/scenario.md",
+      ".automation/evidence/2026-12-07-1900/ui-final.json",
+      ".automation/evidence/2026-12-07-1900/verification.md",
+      ".automation/evidence/2026-12-07-1900/oracle.py"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": "warning: in the working copy of 'ranking.html', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-07-1900/async-final.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-07-1900/before-and-old-flow.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-07-1900/external-additions.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-07-1900/final-review.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-07-1900/independent-expected.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-07-1900/method-attempts.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-07-1900/official-interaction.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-07-1900/oracle.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-07-1900/protection.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-07-1900/public-api-summary.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-07-1900/resources-and-jobs.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-07-1900/scenario.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-07-1900/ui-final.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '.automation/evidence/2026-12-07-1900/verification.md', LF will be replaced by CRLF the next time Git touches it\n"
+  },
+  "check": {
+    "args": [
+      "diff",
+      "--cached",
+      "--check"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "stat": {
+    "args": [
+      "diff",
+      "--cached",
+      "--stat"
+    ],
+    "exitCode": 0,
+    "stdout": " .../evidence/2026-12-07-1900/async-final.json      |  89 +++\n .../2026-12-07-1900/before-and-old-flow.json       | 105 +++\n .../2026-12-07-1900/external-additions.json        |   6 +\n .../evidence/2026-12-07-1900/final-review.json     |  60 ++\n .../2026-12-07-1900/independent-expected.json      | 844 +++++++++++++++++++++\n .automation/evidence/2026-12-07-1900/local-390.png | Bin 0 -> 101040 bytes\n .../evidence/2026-12-07-1900/local-cleared.png     | Bin 0 -> 257641 bytes\n .../evidence/2026-12-07-1900/method-attempts.json  |  56 ++\n .../2026-12-07-1900/official-interaction.json      |  45 ++\n .automation/evidence/2026-12-07-1900/oracle.py     |  20 +\n .../evidence/2026-12-07-1900/protection.json       | 523 +++++++++++++\n .../2026-12-07-1900/public-api-summary.json        |  56 ++\n .../2026-12-07-1900/resources-and-jobs.json        | 294 +++++++\n .automation/evidence/2026-12-07-1900/scenario.md   |  22 +\n .automation/evidence/2026-12-07-1900/ui-final.json | 318 ++++++++\n .../evidence/2026-12-07-1900/verification.md       |  21 +\n README.md                                          |   1 +\n ranking.html                                       |  12 +\n 18 files changed, 2472 insertions(+)\n",
+    "stderr": ""
+  },
+  "commit": {
+    "args": [
+      "commit",
+      "-m",
+      "feat: clear leaderboard filters in one action"
+    ],
+    "exitCode": 0,
+    "stdout": "[main 015485c] feat: clear leaderboard filters in one action\n 18 files changed, 2472 insertions(+)\n create mode 100644 .automation/evidence/2026-12-07-1900/async-final.json\n create mode 100644 .automation/evidence/2026-12-07-1900/before-and-old-flow.json\n create mode 100644 .automation/evidence/2026-12-07-1900/external-additions.json\n create mode 100644 .automation/evidence/2026-12-07-1900/final-review.json\n create mode 100644 .automation/evidence/2026-12-07-1900/independent-expected.json\n create mode 100644 .automation/evidence/2026-12-07-1900/local-390.png\n create mode 100644 .automation/evidence/2026-12-07-1900/local-cleared.png\n create mode 100644 .automation/evidence/2026-12-07-1900/method-attempts.json\n create mode 100644 .automation/evidence/2026-12-07-1900/official-interaction.json\n create mode 100644 .automation/evidence/2026-12-07-1900/oracle.py\n create mode 100644 .automation/evidence/2026-12-07-1900/protection.json\n create mode 100644 .automation/evidence/2026-12-07-1900/public-api-summary.json\n create mode 100644 .automation/evidence/2026-12-07-1900/resources-and-jobs.json\n create mode 100644 .automation/evidence/2026-12-07-1900/scenario.md\n create mode 100644 .automation/evidence/2026-12-07-1900/ui-final.json\n create mode 100644 .automation/evidence/2026-12-07-1900/verification.md\n",
+    "stderr": ""
+  },
+  "head": "015485c55b633b6217bd15b85c09ef8ccc1d58e2",
+  "beforePush": {
+    "enabled": true,
+    "worker": "tuf-20261207-1900",
+    "policy": {
+      "mode": "commit_and_push",
+      "remote": "origin",
+      "branch": "main",
+      "requireRelevantChecks": true,
+      "authorization": "用户已在结构化问题中选择自动提交并推送 main",
+      "authorizedAt": "2026-12-06T17:17:15.386Z"
+    },
+    "checkedAt": "2026-12-07T11:33:45.975Z"
+  },
+  "push": {
+    "args": [
+      "push",
+      "origin",
+      "main"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": "To https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git\n   41380cb..015485c  main -> main\n"
+  },
+  "remote": {
+    "args": [
+      "ls-remote",
+      "origin",
+      "refs/heads/main"
+    ],
+    "exitCode": 0,
+    "stdout": "015485c55b633b6217bd15b85c09ef8ccc1d58e2\trefs/heads/main\n",
+    "stderr": ""
+  },
+  "divergence": "0\t0",
+  "stagedFinal": "",
+  "trackedDirty": ""
+}
