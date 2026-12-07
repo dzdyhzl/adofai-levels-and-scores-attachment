@@ -56,6 +56,14 @@
             <input id="vfxerName" placeholder="如 2seehyun（可选）">
           </label>
         </div>
+        <div class="row">
+          <label>谱面标签（公开目录）
+            <select id="tagId" disabled>
+              <option value="">全部标签</option>
+            </select>
+          </label>
+        </div>
+        <p class="hint">按玩法、练习特点或特效等公开标签选谱，可与其他条件组合。标签沿用官方名称；精确谱面 ID 查询优先于全部筛选条件。</p>
       </div>
       <div class="searchActions">
         <button id="queryBtn" type="button">查询</button>
@@ -226,6 +234,7 @@
     const charterInput = document.getElementById("charterName");
     const vfxerInput = document.getElementById("vfxerName");
     const matchModeInput = document.getElementById("matchMode");
+    const tagInput = document.getElementById("tagId");
     const queryBtn = document.getElementById("queryBtn");
     const clearSearch = document.getElementById("clearSearch");
     const shareSearch = document.getElementById("shareSearch");
@@ -269,7 +278,7 @@
     let eligibleLevels = [];
     let serverTotal = 0;
     let serverExhausted = false;
-    let lastScanQuery = null;
+    let lastScanKey = null;
 
     const SPECIAL_DIFFICULTY_GROUPS = [
       { key: "Unranked", match: (name) => /^unranked$/i.test(name) },
@@ -301,6 +310,26 @@
     }
 
     const difficultiesReady = buildSpecialDifficultyInputs();
+    const tagsReady = buildTagOptions();
+
+    async function buildTagOptions() {
+      try {
+        const tags = await fetchJson(`${API_BASE}/v2/database/difficulties/tags`);
+        const groups = new Map();
+        for (const tag of tags) {
+          if (!groups.has(tag.group)) {
+            const group = document.createElement("optgroup");
+            group.label = tag.group;
+            tagInput.append(group);
+            groups.set(tag.group, group);
+          }
+          groups.get(tag.group).append(new Option(tag.name, String(tag.id)));
+        }
+        tagInput.disabled = false;
+      } catch {
+        tagInput.options[0].textContent = "标签目录加载失败，请刷新重试";
+      }
+    }
 
     function normalizeText(value) {
       return String(value ?? "")
@@ -583,7 +612,7 @@
 
     const numericControls = [minHourInput, minMinInput, minSecInput, maxHourInput, maxMinInput, maxSecInput,
       minTilesInput, maxTilesInput, minBpmInput, maxBpmInput, minIdInput, maxIdInput];
-    const urlControls = [idInput, songInput, artistInput, charterInput, vfxerInput, matchModeInput,
+    const urlControls = [idInput, songInput, artistInput, charterInput, vfxerInput, matchModeInput, tagInput,
       ...numericControls, minDiffInput, maxDiffInput, ...sortControls.map(({ input }) => input)];
     const defaultSearchValues = new Map(urlControls.map((input) => [input,
       input.tagName === "SELECT" ? (input.querySelector("option[selected]") || input.options[0]).value : input.defaultValue]));
@@ -615,7 +644,7 @@
       clearTimeout(filterTimer);
       ++searchToken;
       editingFilter = null;
-      await difficultiesReady;
+      await Promise.all([difficultiesReady, tagsReady]);
       const params = new URLSearchParams(location.search);
       for (const input of urlControls) {
         let value = params.get(input.id) ?? defaultSearchValues.get(input);
@@ -698,6 +727,9 @@
         sort: scan.sort
       });
       if (query) params.set("query", query);
+      if (scan.tagId) params.set("facetQuery", JSON.stringify({
+        v: 1, combine: "and", tags: { mode: "simple", op: "or", ids: [Number(scan.tagId)] }
+      }));
       const res = await fetch(`${base}/v2/database/levels?${params}`, {
         credentials: "omit",
         headers: { Accept: "application/json" }
@@ -890,16 +922,17 @@
     async function doSearch(page, options = {}) {
       clearTimeout(filterTimer);
       const token = ++searchToken;
-      const scan = { query: buildQuery(), sort: buildSortParam(), filters: getFilterState() };
+      const scan = { query: buildQuery(), sort: buildSortParam(), filters: getFilterState(), tagId: tagInput.value };
+      const scanKey = JSON.stringify([scan.query, scan.sort, scan.tagId]);
       syncSearchUrl(options.historyMethod || "pushState", true, page);
       shareSearch.disabled = true;
-      if (options.fresh !== false || (lastScanQuery !== null && scan.query !== lastScanQuery)) {
+      if (options.fresh !== false || scanKey !== lastScanKey) {
         scannedLevels = [];
         eligibleLevels = [];
         serverTotal = 0;
         serverExhausted = false;
       }
-      lastScanQuery = scan.query;
+      lastScanKey = scanKey;
       queryBtn.disabled = true;
       statusEl.textContent = "查询中…";
       statusEl.classList.remove("error");
@@ -950,9 +983,18 @@
 
     async function query(page = 1, historyMethod = "pushState") {
       clearTimeout(filterTimer);
-      await difficultiesReady;
+      await Promise.all([difficultiesReady, tagsReady]);
       const base = API_BASE;
       const id = idInput.value.trim();
+      if (!id && tagInput.disabled && new URLSearchParams(location.search).get("tagId")) {
+        resultEl.hidden = true;
+        filterPanel.hidden = true;
+        shareSearch.disabled = true;
+        statusEl.textContent = "标签目录加载失败，未执行查询。请刷新重试或清除全部条件。";
+        statusEl.classList.remove("loading");
+        statusEl.classList.add("error");
+        return;
+      }
 
       if (id) {
         const token = ++searchToken;
@@ -1019,7 +1061,7 @@
       control.addEventListener("input", scheduleFilterSearch);
       control.addEventListener("blur", () => { editingFilter = null; });
     }
-    for (const control of [...sortControls.map(({ input }) => input), matchModeInput]) {
+    for (const control of [...sortControls.map(({ input }) => input), matchModeInput, tagInput]) {
       control.addEventListener("change", () => {
         if (!filterPanel.hidden) doSearch(1);
       });

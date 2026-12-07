@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-07T08:36:07.366196+00:00",
+  "route": "xingchi/gpt-6.1-sol/reasoning_effort=max",
+  "branch": "main",
+  "remote": "b2e9ff0eab866648d3d5fffe13000021e51fc459",
+  "protectedFiles": {
+    "count": 41,
+    "unchangedCount": 39,
+    "externalChangesObserved": [
+      ".automation/STATE.json",
+      ".mnemon/documents/index.json"
+    ],
+    "workerWroteAnyProtectedFile": false,
+    "allRemainUntracked": true,
+    "staged": []
+  },
+  "product": {
+    "index.html": {
+      "sha256": "043180a0680ef1a011eea9fe5e7d1fe193d7e8bf4c9dcd3b0e61dbdc8d67d918",
+      "bom": true,
+      "CRLF": 1224,
+      "bareLF": 0
+    },
+    "README.md": {
+      "sha256": "e457fb5e1fbbeb5c053e53277b1e843be81240fe43a321f4d1744aca2954764e",
+      "bom": false,
+      "CRLF": 135,
+      "bareLF": 0
+    }
+  },
+  "simplification": {
+    "removed": "Removed old query-only lastScanQuery cache identity and its conditional; replaced with the one current query/sort/tag key. No extra cache or copied persistent state.",
+    "reused": [
+      "urlControls/defaultSearchValues/select validation/restore/clear",
+      "original doSearch, snapshot, token, refill and pagination",
+      "original share/manual focus-select and detail return link",
+      "existing public API proxy prefix and fetchJson"
+    ],
+    "notAdded": [
+      "dependency",
+      "separate tag client filter",
+      "parallel sort/filter implementation",
+      "hardcoded tag directory",
+      "compatibility abstraction"
+    ]
+  },
+  "postChecks": {
+    "syntax": "syntax PASS 2",
+    "uniqueStaticIds": 48,
+    "diffCheck": true,
+    "encodingPreserved": true,
+    "fullDiffReviewed": true,
+    "unusedOldCacheReference": false
+  }
+}

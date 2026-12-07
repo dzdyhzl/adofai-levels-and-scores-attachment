@@ -1,0 +1,169 @@
+{
+  "method": "CDP Network URL blocking; Fetch response hold/release for controlled timing, real public responses, no Debugger or payload fabrication",
+  "checks": [
+    {
+      "name": "failed directory does not silently broaden tagged query",
+      "passed": true,
+      "actual": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "name": "real clear escapes catalog failure and old untagged search works",
+      "passed": true,
+      "actual": [
+        "",
+        true,
+        20
+      ],
+      "expected": [
+        "",
+        true,
+        20
+      ]
+    },
+    {
+      "name": "exact ID still works with directory unavailable",
+      "passed": true,
+      "actual": [
+        2059
+      ],
+      "expected": [
+        2059
+      ]
+    },
+    {
+      "name": "controlled old Rolling response actually paused",
+      "passed": true,
+      "actual": [
+        200,
+        true,
+        true
+      ],
+      "expected": [
+        200,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "new Tech result settles while old Rolling is held",
+      "passed": true,
+      "actual": [
+        "52",
+        [
+          3012,
+          3015,
+          3019,
+          3026,
+          3028,
+          3030,
+          3042,
+          3044,
+          3051,
+          3053,
+          3057,
+          3058,
+          3059,
+          3060,
+          3062,
+          3064,
+          3065,
+          3073,
+          3074,
+          3076
+        ]
+      ],
+      "expected": [
+        "52",
+        [
+          3012,
+          3015,
+          3019,
+          3026,
+          3028,
+          3030,
+          3042,
+          3044,
+          3051,
+          3053,
+          3057,
+          3058,
+          3059,
+          3060,
+          3062,
+          3064,
+          3065,
+          3073,
+          3074,
+          3076
+        ]
+      ]
+    },
+    {
+      "name": "released old response cannot overwrite or append to Tech",
+      "passed": true,
+      "actual": [
+        "52",
+        [
+          3012,
+          3015,
+          3019,
+          3026,
+          3028,
+          3030,
+          3042,
+          3044,
+          3051,
+          3053,
+          3057,
+          3058,
+          3059,
+          3060,
+          3062,
+          3064,
+          3065,
+          3073,
+          3074,
+          3076
+        ]
+      ],
+      "expected": [
+        "52",
+        [
+          3012,
+          3015,
+          3019,
+          3026,
+          3028,
+          3030,
+          3042,
+          3044,
+          3051,
+          3053,
+          3057,
+          3058,
+          3059,
+          3060,
+          3062,
+          3064,
+          3065,
+          3073,
+          3074,
+          3076
+        ]
+      ]
+    }
+  ]
+}

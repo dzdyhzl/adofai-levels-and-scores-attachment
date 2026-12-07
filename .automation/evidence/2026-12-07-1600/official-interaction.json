@@ -1,0 +1,16 @@
+{
+  "url": "https://tuforums.com/levels",
+  "profile": "new empty system Temp profile; fresh browser context",
+  "keyboard": "mouse focus Filter list; Input.insertText Rolling; ArrowLeft/ArrowRight native key events",
+  "typed": "Rolling",
+  "tagSelected": "Rolling\nPlay Style\nToggle all\nRolling",
+  "total": 874,
+  "publicLevelRequests": [
+    "https://api.tuforums.com/v2/database/levels?limit=50&offset=0&query=&sort=CLEARS_DESC&deletedFilter=hide&clearedFilter=show&pguRange=P1,U20&availableDlFilter=show&facetQuery=%7B%22v%22:1,%22combine%22:%22and%22,%22tags%22:%7B%22mode%22:%22simple%22,%22op%22:%22or%22,%22ids%22:%5B50%5D%7D%7D",
+    "https://api.tuforums.com/v2/database/levels?limit=50&offset=0&query=&sort=CLEARS_DESC&deletedFilter=hide&clearedFilter=show&pguRange=P1,U20&availableDlFilter=show&facetQuery=%7B%22v%22:1,%22combine%22:%22and%22,%22tags%22:%7B%22mode%22:%22simple%22,%22op%22:%22or%22,%22ids%22:%5B50%5D%7D%7D",
+    "https://api.tuforums.com/v2/database/levels?limit=50&offset=0&query=&sort=CLEARS_DESC&deletedFilter=hide&clearedFilter=show&pguRange=P1,U20&availableDlFilter=show",
+    "https://api.tuforums.com/v2/database/levels?limit=50&offset=0&query=&sort=CLEARS_DESC&deletedFilter=hide&clearedFilter=show&pguRange=P1,U20&availableDlFilter=show",
+    "https://api.tuforums.com/v2/database/levels?limit=50&offset=0&query=&sort=CLEARS_DESC&deletedFilter=hide&clearedFilter=show&pguRange=P1,U20&availableDlFilter=show&facetQuery=%7B%22v%22:1,%22combine%22:%22and%22,%22tags%22:%7B%22mode%22:%22simple%22,%22op%22:%22or%22,%22ids%22:%5B50%5D%7D%7D"
+  ],
+  "auth": "No login/Connect/SSO interaction, no cookie/token/profile/auth-response read. Website automatic resources distinct from active public credentials:omit fetches."
+}

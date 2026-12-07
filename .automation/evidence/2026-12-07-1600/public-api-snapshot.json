@@ -1,0 +1,437 @@
+{
+  "at": "2026-12-07T08:13:14.306Z",
+  "method": "GET",
+  "credentials": "omit",
+  "tags": {
+    "status": 200,
+    "list": [
+      {
+        "id": 49,
+        "name": "Pseudo",
+        "group": "Play Style"
+      },
+      {
+        "id": 50,
+        "name": "Rolling",
+        "group": "Play Style"
+      },
+      {
+        "id": 51,
+        "name": "Indexing",
+        "group": "Play Style"
+      },
+      {
+        "id": 52,
+        "name": "Tech",
+        "group": "Play Style"
+      },
+      {
+        "id": 78,
+        "name": "Swing / Triplet",
+        "group": "Play Style"
+      },
+      {
+        "id": 92,
+        "name": "Key Count (8k+)",
+        "group": "Play Style"
+      },
+      {
+        "id": 93,
+        "name": "Key Count (12k+)",
+        "group": "Play Style"
+      },
+      {
+        "id": 94,
+        "name": "Key Count (16k)",
+        "group": "Play Style"
+      },
+      {
+        "id": 54,
+        "name": "Key Count+ (17k+)",
+        "group": "Play Style"
+      },
+      {
+        "id": 82,
+        "name": "Fun To Play",
+        "group": "Gameplay"
+      },
+      {
+        "id": 83,
+        "name": "Good For Improvement",
+        "group": "Gameplay"
+      },
+      {
+        "id": 84,
+        "name": "Challenging",
+        "group": "Gameplay"
+      },
+      {
+        "id": 86,
+        "name": "Balanced",
+        "group": "Gameplay"
+      },
+      {
+        "id": 87,
+        "name": "Unbalanced",
+        "group": "Gameplay"
+      },
+      {
+        "id": 88,
+        "name": "Stamina",
+        "group": "Gameplay"
+      },
+      {
+        "id": 85,
+        "name": "Readable",
+        "group": "Gameplay"
+      },
+      {
+        "id": 89,
+        "name": "Hard To Read",
+        "group": "Gameplay"
+      },
+      {
+        "id": 79,
+        "name": "PACL2",
+        "group": "Required Mods"
+      },
+      {
+        "id": 22,
+        "name": "Youtube Stream",
+        "group": "Required Mods"
+      },
+      {
+        "id": 29,
+        "name": "Key Limiter",
+        "group": "Required Mods"
+      },
+      {
+        "id": 33,
+        "name": "1 Key Limit",
+        "group": "Key Limit"
+      },
+      {
+        "id": 34,
+        "name": "2 Key Limit",
+        "group": "Key Limit"
+      },
+      {
+        "id": 35,
+        "name": "4 Key Limit",
+        "group": "Key Limit"
+      },
+      {
+        "id": 74,
+        "name": "6 Key Limit",
+        "group": "Key Limit"
+      },
+      {
+        "id": 36,
+        "name": "8 Key Limit",
+        "group": "Key Limit"
+      },
+      {
+        "id": 37,
+        "name": "10 Key Limit",
+        "group": "Key Limit"
+      },
+      {
+        "id": 38,
+        "name": "12 Key Limit",
+        "group": "Key Limit"
+      },
+      {
+        "id": 39,
+        "name": "16 Key Limit",
+        "group": "Key Limit"
+      },
+      {
+        "id": 40,
+        "name": "Overlap Allowed",
+        "group": "Key Limit"
+      },
+      {
+        "id": 41,
+        "name": "2-Hand Pseudos",
+        "group": "Key Limit"
+      },
+      {
+        "id": 42,
+        "name": "Onhand/Offhand Limit",
+        "group": "Key Limit"
+      },
+      {
+        "id": 43,
+        "name": "Variable Key Limit",
+        "group": "Key Limit"
+      },
+      {
+        "id": 71,
+        "name": "No Large Keys",
+        "group": "Key Limit"
+      },
+      {
+        "id": 80,
+        "name": "4 Key Base Limit",
+        "group": "Key Limit"
+      },
+      {
+        "id": 81,
+        "name": "2 Key Base Limit",
+        "group": "Key Limit"
+      },
+      {
+        "id": 26,
+        "name": "Judgement Limit",
+        "group": "Judgement"
+      },
+      {
+        "id": 32,
+        "name": "HP Bar",
+        "group": "Judgement"
+      },
+      {
+        "id": 65,
+        "name": "Detailed Judgement",
+        "group": "Judgement"
+      },
+      {
+        "id": 75,
+        "name": "Timing Window Scale",
+        "group": "Judgement"
+      },
+      {
+        "id": 23,
+        "name": "Free Roam",
+        "group": "Gimmick"
+      },
+      {
+        "id": 44,
+        "name": "Multi Track",
+        "group": "Gimmick"
+      },
+      {
+        "id": 45,
+        "name": "Math",
+        "group": "Gimmick"
+      },
+      {
+        "id": 46,
+        "name": "RPG",
+        "group": "Gimmick"
+      },
+      {
+        "id": 47,
+        "name": "Memorization",
+        "group": "Gimmick"
+      },
+      {
+        "id": 48,
+        "name": "Unorthodox Reading",
+        "group": "Gimmick"
+      },
+      {
+        "id": 57,
+        "name": "Arrow Key",
+        "group": "Gimmick"
+      },
+      {
+        "id": 73,
+        "name": "Camera Required",
+        "group": "Gimmick"
+      },
+      {
+        "id": 3,
+        "name": "Full VFX",
+        "group": "VFX"
+      },
+      {
+        "id": 58,
+        "name": "Camera",
+        "group": "VFX"
+      },
+      {
+        "id": 1,
+        "name": "Filters",
+        "group": "VFX"
+      },
+      {
+        "id": 62,
+        "name": "Non-VFX",
+        "group": "VFX"
+      },
+      {
+        "id": 15,
+        "name": "Decorations",
+        "group": "VFX"
+      },
+      {
+        "id": 12,
+        "name": "Low VFX",
+        "group": "VFX"
+      },
+      {
+        "id": 91,
+        "name": "AI Imagery ",
+        "group": "VFX"
+      },
+      {
+        "id": 11,
+        "name": "DLC",
+        "group": "DLC"
+      },
+      {
+        "id": 13,
+        "name": "Hold",
+        "group": "DLC"
+      },
+      {
+        "id": 14,
+        "name": "Multi Planet",
+        "group": "DLC"
+      },
+      {
+        "id": 17,
+        "name": "30+ Minutes",
+        "group": "Marathon"
+      },
+      {
+        "id": 18,
+        "name": "45+ Minutes",
+        "group": "Marathon"
+      },
+      {
+        "id": 25,
+        "name": "1+ Hours",
+        "group": "Marathon"
+      },
+      {
+        "id": 30,
+        "name": "1.5+ Hours",
+        "group": "Marathon"
+      },
+      {
+        "id": 27,
+        "name": "2+ Hours",
+        "group": "Marathon"
+      },
+      {
+        "id": 63,
+        "name": "Timeless",
+        "group": "Marathon"
+      },
+      {
+        "id": 64,
+        "name": "Pure Perfect Basescore Edit",
+        "group": "Misc"
+      },
+      {
+        "id": 31,
+        "name": "Auto Tile",
+        "group": "Misc"
+      },
+      {
+        "id": 66,
+        "name": "Basescore Edit",
+        "group": "Misc"
+      },
+      {
+        "id": 77,
+        "name": "Evil",
+        "group": "TUFplay"
+      }
+    ]
+  },
+  "sample": {
+    "url": "https://api.tuforums.com/v2/database/levels?limit=100&offset=0&sort=RECENT_ASC&query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000&facetQuery=%7B%22v%22%3A1%2C%22combine%22%3A%22and%22%2C%22tags%22%3A%7B%22mode%22%3A%22simple%22%2C%22op%22%3A%22or%22%2C%22ids%22%3A%5B50%5D%7D%7D",
+    "status": 200,
+    "total": 80,
+    "results": [
+      {
+        "id": 3006,
+        "song": "Classic Pursuit (9-X)",
+        "diffId": 3,
+        "tagIds": [
+          50,
+          51,
+          62,
+          84,
+          85,
+          86
+        ]
+      },
+      {
+        "id": 3022,
+        "song": "EMOMOMO (MO-X)",
+        "diffId": 9,
+        "tagIds": [
+          12,
+          50,
+          51,
+          78,
+          82,
+          83,
+          86
+        ]
+      },
+      {
+        "id": 3042,
+        "song": "R",
+        "diffId": 12,
+        "tagIds": [
+          1,
+          50,
+          51,
+          52,
+          78,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88
+        ]
+      },
+      {
+        "id": 3048,
+        "song": "Turkish March",
+        "diffId": 12,
+        "tagIds": [
+          12,
+          49,
+          50,
+          51,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88
+        ]
+      },
+      {
+        "id": 3053,
+        "song": "GHOST (Easy)",
+        "diffId": 14,
+        "tagIds": [
+          3,
+          50,
+          51,
+          52,
+          78,
+          82,
+          83,
+          84
+        ]
+      }
+    ],
+    "savedSampleCount": 5
+  },
+  "independentBase": {
+    "query": "id:>=3000, id:<=4000",
+    "total": 899,
+    "completeProof": "independent-expected.json"
+  }
+}

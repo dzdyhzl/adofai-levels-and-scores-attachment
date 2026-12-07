@@ -1,0 +1,70 @@
+{
+  "scope": "Only jobs started by this worker; all outputs collected using job_output. Five historical unknown jobs never queried.",
+  "allCollected": true,
+  "terminalsStarted": 0,
+  "jobs": [
+    {
+      "id": "pwsh-2f5ba7a55881444b",
+      "kind": "pwsh",
+      "label": "python -u 'C:/Users/18595/AppData/Local/Temp/tuf-20261207-1600-c6e2/server.py'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796631212646,
+      "finishedAt": 1796632731814
+    },
+    {
+      "id": "pwsh-20eb7fd53ac046d8",
+      "kind": "pwsh",
+      "label": "$env:PYTHONIOENCODING='utf-8'; python -u 'C:/Users/18595/AppData/Local/Temp/tuf-20261207-1600-c6e2/test-core.py'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796631969401,
+      "finishedAt": 1796632004110
+    },
+    {
+      "id": "pwsh-ededd5505cdd4d76",
+      "kind": "pwsh",
+      "label": "$env:PYTHONIOENCODING='utf-8'; python -u 'C:/Users/18595/AppData/Local/Temp/tuf-20261207-1600-c6e2/test-ui.py'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796632161723,
+      "finishedAt": 1796632188829
+    },
+    {
+      "id": "pwsh-ab495297b9464522",
+      "kind": "pwsh",
+      "label": "$env:PYTHONIOENCODING='utf-8'; python -u 'C:/Users/18595/AppData/Local/Temp/tuf-20261207-1600-c6e2/test-edge.py'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796632235695,
+      "finishedAt": 1796632259259
+    },
+    {
+      "id": "pwsh-bbcf4bb36b4942ae",
+      "kind": "pwsh",
+      "label": "$env:PYTHONIOENCODING='utf-8'; python -u 'C:/Users/18595/AppData/Local/Temp/tuf-20261207-1600-c6e2/official-keyboard.py'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796632298339,
+      "finishedAt": 1796632326126
+    },
+    {
+      "id": "pwsh-2996b8c439624b1d",
+      "kind": "pwsh",
+      "label": "$env:PYTHONIOENCODING='utf-8'; python -u 'C:/Users/18595/AppData/Local/Temp/tuf-20261207-1600-c6e2/official-keyboard.py'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796632404136,
+      "finishedAt": 1796632432263
+    },
+    {
+      "id": "pwsh-7e03e832f9fd4043",
+      "kind": "pwsh",
+      "label": "$env:PYTHONIOENCODING='utf-8'; python 'C:/Users/18595/AppData/Local/Temp/tuf-20261207-1600-c6e2/capture-final.py'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796632630448,
+      "finishedAt": 1796632667336
+    }
+  ]
+}

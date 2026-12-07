@@ -1,0 +1,7 @@
+{
+  "oldPublicUrl": "https://api.tuforums.com/v2/database/levels?limit=20&offset=0&sort=RECENT_ASC&query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000&facetQuery=%7B%22v%22%3A1%2C%22combine%22%3A%22and%22%2C%22tags%22%3A%7B%22mode%22%3A%22simple%22%2C%22op%22%3A%22or%22%2C%22ids%22%3A%5B50%5D%7D%7D",
+  "status": 200,
+  "oldResponseHeldUntilNewResultVisible": true,
+  "delayAfterReleaseMs": 900,
+  "payloadModified": false
+}
