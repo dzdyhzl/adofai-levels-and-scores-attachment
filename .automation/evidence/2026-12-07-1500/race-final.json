@@ -1,0 +1,259 @@
+{
+  "at": "2026-12-07T07:24:37.663Z",
+  "checks": [
+    {
+      "name": "真实granted复制回执到达前切scope隔离旧回执",
+      "passed": true,
+      "permission": "granted",
+      "callbackLine": 569,
+      "changedAtRealCallback": {
+        "oldUrl": "http://localhost:8157/ranking.html?country=CN&minRankedScore=0&maxAverageXacc=100&sortField=ppScore&sortOrder=asc&ref=native&scope=public#boardPanel",
+        "url": "http://localhost:8157/ranking.html?country=CN&minRankedScore=0&maxAverageXacc=100&sortField=ppScore&sortOrder=asc&ref=native#boardPanel",
+        "scope": "",
+        "page": 1
+      },
+      "after": {
+        "scope": "",
+        "status": "",
+        "manual": false,
+        "url": "http://localhost:8157/ranking.html?country=CN&minRankedScore=0&maxAverageXacc=100&sortField=ppScore&sortOrder=asc&ref=native#boardPanel"
+      },
+      "timing": "Real clipboard Promise continuation paused at the existing guard. Runtime.evaluate changes the actual scope URL through history.pushState and existing restoreBoardView before resuming; no API/Promise/result mocked. Native scope control behavior verified separately."
+    },
+    {
+      "name": "真实denied复制回执到达前切scope隔离旧回执",
+      "passed": true,
+      "permission": "denied",
+      "callbackLine": 573,
+      "changedAtRealCallback": {
+        "oldUrl": "http://localhost:8157/ranking.html?country=CN&minRankedScore=0&maxAverageXacc=100&sortField=ppScore&sortOrder=asc&ref=native#boardPanel",
+        "url": "http://localhost:8157/ranking.html?country=CN&minRankedScore=0&maxAverageXacc=100&sortField=ppScore&sortOrder=asc&ref=native&scope=public#boardPanel",
+        "scope": "public",
+        "page": 1
+      },
+      "after": {
+        "scope": "public",
+        "status": "",
+        "manual": false,
+        "url": "http://localhost:8157/ranking.html?country=CN&minRankedScore=0&maxAverageXacc=100&sortField=ppScore&sortOrder=asc&ref=native&scope=public#boardPanel"
+      },
+      "timing": "Real clipboard Promise continuation paused at the existing guard. Runtime.evaluate changes the actual scope URL through history.pushState and existing restoreBoardView before resuming; no API/Promise/result mocked. Native scope control behavior verified separately."
+    },
+    {
+      "name": "完整公开请求加载中最新URL的scope和地区页码最终生效",
+      "passed": true,
+      "heldUrl": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=0",
+      "realRequestContinued": true,
+      "final": {
+        "url": "http://localhost:8157/ranking.html?scope=public&country=CN&page=2&ref=loading#boardPanel",
+        "scope": "public",
+        "page": 2,
+        "meta": "官网默认范围 · 共 3,843 名玩家（每页 50 人）",
+        "rows": [
+          {
+            "id": 5392,
+            "position": 151
+          },
+          {
+            "id": 471,
+            "position": 152
+          },
+          {
+            "id": 904,
+            "position": 153
+          },
+          {
+            "id": 2143,
+            "position": 154
+          },
+          {
+            "id": 437,
+            "position": 156
+          },
+          {
+            "id": 1609,
+            "position": 157
+          },
+          {
+            "id": 3158,
+            "position": 158
+          },
+          {
+            "id": 3649,
+            "position": 160
+          },
+          {
+            "id": 1479,
+            "position": 161
+          },
+          {
+            "id": 454,
+            "position": 162
+          },
+          {
+            "id": 1051,
+            "position": 165
+          },
+          {
+            "id": 14331,
+            "position": 166
+          },
+          {
+            "id": 1684,
+            "position": 167
+          },
+          {
+            "id": 2366,
+            "position": 172
+          },
+          {
+            "id": 9038,
+            "position": 174
+          },
+          {
+            "id": 1614,
+            "position": 183
+          },
+          {
+            "id": 762,
+            "position": 186
+          },
+          {
+            "id": 61,
+            "position": 195
+          },
+          {
+            "id": 4258,
+            "position": 205
+          },
+          {
+            "id": 1867,
+            "position": 206
+          },
+          {
+            "id": 270,
+            "position": 207
+          },
+          {
+            "id": 2394,
+            "position": 211
+          },
+          {
+            "id": 1288,
+            "position": 214
+          },
+          {
+            "id": 719,
+            "position": 215
+          },
+          {
+            "id": 2005,
+            "position": 223
+          },
+          {
+            "id": 9169,
+            "position": 226
+          },
+          {
+            "id": 356,
+            "position": 228
+          },
+          {
+            "id": 59,
+            "position": 229
+          },
+          {
+            "id": 3291,
+            "position": 230
+          },
+          {
+            "id": 3872,
+            "position": 236
+          },
+          {
+            "id": 204,
+            "position": 237
+          },
+          {
+            "id": 1265,
+            "position": 240
+          },
+          {
+            "id": 973,
+            "position": 241
+          },
+          {
+            "id": 441,
+            "position": 245
+          },
+          {
+            "id": 1682,
+            "position": 247
+          },
+          {
+            "id": 3853,
+            "position": 248
+          },
+          {
+            "id": 446,
+            "position": 253
+          },
+          {
+            "id": 1862,
+            "position": 257
+          },
+          {
+            "id": 3640,
+            "position": 258
+          },
+          {
+            "id": 7212,
+            "position": 260
+          },
+          {
+            "id": 3162,
+            "position": 261
+          },
+          {
+            "id": 1348,
+            "position": 262
+          },
+          {
+            "id": 4398,
+            "position": 263
+          },
+          {
+            "id": 468,
+            "position": 264
+          },
+          {
+            "id": 731,
+            "position": 267
+          },
+          {
+            "id": 359,
+            "position": 269
+          },
+          {
+            "id": 8031,
+            "position": 270
+          },
+          {
+            "id": 431,
+            "position": 272
+          },
+          {
+            "id": 3064,
+            "position": 275
+          },
+          {
+            "id": 9734,
+            "position": 276
+          }
+        ],
+        "cache": 3882
+      }
+    }
+  ],
+  "errors": []
+}

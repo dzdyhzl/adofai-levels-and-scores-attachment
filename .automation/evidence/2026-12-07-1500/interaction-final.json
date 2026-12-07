@@ -1,0 +1,538 @@
+{
+  "at": "2026-12-07T07:22:56.815Z",
+  "checks": [
+    {
+      "name": "真实鼠标和原生键盘切官网范围回首页并保留所有条件",
+      "passed": true,
+      "before": {
+        "url": "http://localhost:8157/ranking.html?country=CN&player=a&minRankedScore=0&maxAverageXacc=100&sortField=ppScore&sortOrder=asc&page=2&ref=native#boardPanel",
+        "page": 2,
+        "scope": "",
+        "country": "CN",
+        "player": "a",
+        "min": "0",
+        "max": "100",
+        "sort": "ppScore",
+        "order": "asc",
+        "rows": [
+          {
+            "id": 1983,
+            "position": 708
+          },
+          {
+            "id": 2011,
+            "position": 713
+          },
+          {
+            "id": 2135,
+            "position": 732
+          },
+          {
+            "id": 2156,
+            "position": 736
+          },
+          {
+            "id": 2221,
+            "position": 746
+          },
+          {
+            "id": 2225,
+            "position": 747
+          },
+          {
+            "id": 2246,
+            "position": 754
+          },
+          {
+            "id": 2261,
+            "position": 756
+          },
+          {
+            "id": 2262,
+            "position": 757
+          },
+          {
+            "id": 2281,
+            "position": 763
+          },
+          {
+            "id": 2366,
+            "position": 779
+          },
+          {
+            "id": 2395,
+            "position": 781
+          },
+          {
+            "id": 3016,
+            "position": 857
+          },
+          {
+            "id": 3064,
+            "position": 869
+          },
+          {
+            "id": 3302,
+            "position": 888
+          },
+          {
+            "id": 3351,
+            "position": 891
+          },
+          {
+            "id": 3622,
+            "position": 929
+          },
+          {
+            "id": 3730,
+            "position": 956
+          },
+          {
+            "id": 3738,
+            "position": 957
+          },
+          {
+            "id": 3932,
+            "position": 989
+          },
+          {
+            "id": 4015,
+            "position": 997
+          },
+          {
+            "id": 4044,
+            "position": 998
+          },
+          {
+            "id": 4133,
+            "position": 1009
+          },
+          {
+            "id": 4136,
+            "position": 1010
+          },
+          {
+            "id": 4138,
+            "position": 1012
+          },
+          {
+            "id": 4153,
+            "position": 1016
+          },
+          {
+            "id": 4179,
+            "position": 1023
+          },
+          {
+            "id": 4214,
+            "position": 1027
+          },
+          {
+            "id": 4222,
+            "position": 1031
+          },
+          {
+            "id": 4268,
+            "position": 1038
+          },
+          {
+            "id": 4278,
+            "position": 1039
+          },
+          {
+            "id": 4336,
+            "position": 1048
+          },
+          {
+            "id": 4403,
+            "position": 1057
+          },
+          {
+            "id": 4453,
+            "position": 1059
+          },
+          {
+            "id": 4572,
+            "position": 1074
+          },
+          {
+            "id": 4612,
+            "position": 1079
+          },
+          {
+            "id": 4637,
+            "position": 1082
+          },
+          {
+            "id": 4706,
+            "position": 1090
+          },
+          {
+            "id": 4743,
+            "position": 1091
+          },
+          {
+            "id": 5002,
+            "position": 1128
+          },
+          {
+            "id": 5037,
+            "position": 1134
+          },
+          {
+            "id": 5094,
+            "position": 1144
+          },
+          {
+            "id": 5234,
+            "position": 1161
+          },
+          {
+            "id": 5293,
+            "position": 1171
+          },
+          {
+            "id": 5362,
+            "position": 1185
+          },
+          {
+            "id": 5388,
+            "position": 1188
+          },
+          {
+            "id": 5412,
+            "position": 1192
+          },
+          {
+            "id": 5526,
+            "position": 1198
+          },
+          {
+            "id": 5567,
+            "position": 1206
+          },
+          {
+            "id": 5657,
+            "position": 1217
+          }
+        ],
+        "meta": "完整公开范围（原范围） · 共 3,882 名玩家（每页 50 人）",
+        "match": "地区 / 姓名 / ID 匹配 486 人（当前分数范围 3,882 人）",
+        "share": "",
+        "manual": false
+      },
+      "after": {
+        "url": "http://localhost:8157/ranking.html?country=CN&player=a&minRankedScore=0&maxAverageXacc=100&sortField=ppScore&sortOrder=asc&ref=native&scope=public#boardPanel",
+        "page": 1,
+        "scope": "public",
+        "country": "CN",
+        "player": "a",
+        "min": "0",
+        "max": "100",
+        "sort": "ppScore",
+        "order": "asc",
+        "rows": [
+          {
+            "id": 183,
+            "position": 122
+          },
+          {
+            "id": 190,
+            "position": 126
+          },
+          {
+            "id": 204,
+            "position": 139
+          },
+          {
+            "id": 267,
+            "position": 190
+          },
+          {
+            "id": 270,
+            "position": 193
+          },
+          {
+            "id": 295,
+            "position": 208
+          },
+          {
+            "id": 323,
+            "position": 223
+          },
+          {
+            "id": 340,
+            "position": 232
+          },
+          {
+            "id": 433,
+            "position": 293
+          },
+          {
+            "id": 438,
+            "position": 295
+          },
+          {
+            "id": 445,
+            "position": 298
+          },
+          {
+            "id": 448,
+            "position": 299
+          },
+          {
+            "id": 450,
+            "position": 301
+          },
+          {
+            "id": 456,
+            "position": 305
+          },
+          {
+            "id": 459,
+            "position": 306
+          },
+          {
+            "id": 460,
+            "position": 307
+          },
+          {
+            "id": 473,
+            "position": 311
+          },
+          {
+            "id": 475,
+            "position": 312
+          },
+          {
+            "id": 499,
+            "position": 324
+          },
+          {
+            "id": 505,
+            "position": 328
+          },
+          {
+            "id": 546,
+            "position": 347
+          },
+          {
+            "id": 566,
+            "position": 356
+          },
+          {
+            "id": 615,
+            "position": 379
+          },
+          {
+            "id": 645,
+            "position": 397
+          },
+          {
+            "id": 659,
+            "position": 403
+          },
+          {
+            "id": 741,
+            "position": 439
+          },
+          {
+            "id": 816,
+            "position": 468
+          },
+          {
+            "id": 904,
+            "position": 483
+          },
+          {
+            "id": 1005,
+            "position": 499
+          },
+          {
+            "id": 1051,
+            "position": 508
+          },
+          {
+            "id": 1054,
+            "position": 509
+          },
+          {
+            "id": 1133,
+            "position": 517
+          },
+          {
+            "id": 1134,
+            "position": 518
+          },
+          {
+            "id": 1141,
+            "position": 520
+          },
+          {
+            "id": 1152,
+            "position": 524
+          },
+          {
+            "id": 1160,
+            "position": 527
+          },
+          {
+            "id": 1246,
+            "position": 543
+          },
+          {
+            "id": 1253,
+            "position": 546
+          },
+          {
+            "id": 1265,
+            "position": 550
+          },
+          {
+            "id": 1340,
+            "position": 558
+          },
+          {
+            "id": 1413,
+            "position": 576
+          },
+          {
+            "id": 1529,
+            "position": 594
+          },
+          {
+            "id": 1684,
+            "position": 626
+          },
+          {
+            "id": 1691,
+            "position": 629
+          },
+          {
+            "id": 1736,
+            "position": 642
+          },
+          {
+            "id": 1790,
+            "position": 658
+          },
+          {
+            "id": 1804,
+            "position": 663
+          },
+          {
+            "id": 1865,
+            "position": 677
+          },
+          {
+            "id": 1897,
+            "position": 686
+          },
+          {
+            "id": 1979,
+            "position": 698
+          }
+        ],
+        "meta": "官网默认范围 · 共 3,843 名玩家（每页 50 人）",
+        "match": "地区 / 姓名 / ID 匹配 484 人（当前分数范围 3,843 人）",
+        "share": "",
+        "manual": false
+      }
+    },
+    {
+      "name": "前后退逐行恢复范围与页码",
+      "passed": true
+    },
+    {
+      "name": "清除姓名保留榜单范围和其余条件",
+      "passed": true
+    },
+    {
+      "name": "真实granted复制及Ctrl+V新文档恢复相同范围和行",
+      "passed": true,
+      "url": "http://localhost:8157/ranking.html?country=CN&minRankedScore=0&maxAverageXacc=100&sortField=ppScore&sortOrder=asc&ref=native&scope=public#boardPanel"
+    },
+    {
+      "name": "禁缓存刷新真实新文档恢复官网范围",
+      "passed": true
+    },
+    {
+      "name": "真实denied手动链接全选与原生Ctrl+C/V",
+      "passed": true,
+      "permission": "denied",
+      "manual": {
+        "value": "http://localhost:8157/ranking.html?country=CN&minRankedScore=0&maxAverageXacc=100&sortField=ppScore&sortOrder=asc&ref=native&scope=public#boardPanel",
+        "focus": true,
+        "start": 0,
+        "end": 148,
+        "status": "无法自动复制，请手动复制已选中的链接。"
+      }
+    },
+    {
+      "name": "390px范围原生键盘往返无页面横溢与表格内部横滚",
+      "passed": true,
+      "dim": {
+        "viewport": 390,
+        "body": 380,
+        "select": {
+          "x": 36.66666793823242,
+          "y": 132,
+          "width": 199.33334350585938,
+          "height": 38,
+          "top": 132,
+          "right": 236.0000114440918,
+          "bottom": 170,
+          "left": 36.66666793823242
+        }
+      },
+      "table": {
+        "width": 295,
+        "scroll": 820,
+        "left": 524.6666870117188,
+        "page": 380
+      }
+    }
+  ],
+  "errors": [],
+  "requests": [
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=0",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=100",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=200",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=300",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=400",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=500",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=600",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=700",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=800",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=900",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1000",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1100",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1200",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1300",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1400",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1500",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1600",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1700",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1800",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=1900",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2000",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2100",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2200",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2300",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2400",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2500",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2600",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2700",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2800",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=2900",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3000",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3100",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3200",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3300",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3400",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3500",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3600",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3700",
+    "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=3800"
+  ]
+}

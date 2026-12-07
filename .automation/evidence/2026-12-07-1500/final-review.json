@@ -1,0 +1,87 @@
+{
+  "at": "2026-12-07T07:28:42.571Z",
+  "startCommit": "da5934b312fde7538db08d1107c7664d0543ef62",
+  "branch": "main",
+  "origin": "https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git",
+  "remotePreflight": {
+    "lsRemoteExit": 0,
+    "fullSha": "da5934b312fde7538db08d1107c7664d0543ef62",
+    "fetchExit": 0,
+    "tracking": "0/0",
+    "stagedEmpty": true,
+    "originalUntrackedCount": 41
+  },
+  "authorization": {
+    "enabled": true,
+    "activeWorker": "tuf-20261207-1500",
+    "stopReceived": false,
+    "stateEditedByWorker": false
+  },
+  "checks": {
+    "counts": {
+      "core-final": 26,
+      "interaction-final": 7,
+      "race-final": 3
+    },
+    "total": 36,
+    "allPassed": true,
+    "allRuntimeErrorArraysEmpty": true,
+    "syntax": "vm.Script final inline ranking script passed",
+    "uniqueDomIds": true,
+    "diffCheckExit": 0,
+    "compactSnapshotIdsExactlyEqual": true
+  },
+  "scope": {
+    "default": "complete original range",
+    "public": "literal isBanned===true excluded",
+    "pipeline": "full→scope→numeric ranges/single original comparator→position→country AND name/ID→50/page",
+    "localPositionNotOfficialRank": true
+  },
+  "simplification": {
+    "removed": "Duplicate getActiveRanges() call inside getFilteredPlayers; caller passes existing ranges",
+    "reused": [
+      "one full loader",
+      "one slim data source",
+      "one five minute cache with key version changed",
+      "original comparator",
+      "boardInputs",
+      "URL/history",
+      "share URL guard",
+      "pager"
+    ],
+    "newDependencies": 0,
+    "newApiEndpoints": 0,
+    "newCacheCopies": 0,
+    "newSortCopies": 0,
+    "noUnusedOrDeadBranchesAdded": true
+  },
+  "productDiff": {
+    "ranking.html": "+19/-10",
+    "README.md": "+6/-5"
+  },
+  "productBytes": {
+    "ranking.html": {
+      "sha256": "9c5079fa0db01785116403946bbbf7042cd316cb8a9def03afea19f33480b5af",
+      "bom": "efbbbf",
+      "crlf": 143,
+      "lf": 465
+    },
+    "README.md": {
+      "sha256": "446a64be5cce9caaf04728d5d577dee0ba30ffca06f3ab6cc3a3a6566782d463",
+      "bom": "232054",
+      "crlf": 134,
+      "lf": 0
+    }
+  },
+  "encoding": "Original ranking UTF8 BOM and mixed HTML/footer CRLF plus inline JS LF retained; README CRLF. Git autocrlf warning does not indicate actual file rewrite.",
+  "cleanup": "Browser.close {} followed by all registered identities absent; both ports ECONNREFUSED. Resource/job receipts in own evidence.",
+  "limitations": [
+    "Two original own job IDs became unknown after harness interruption; each queried once, not all historical job receipts recovered.",
+    "Root cause of 15:14 harness failure unknown.",
+    "Original older three unknown jobs untouched.",
+    "Live URL data is not snapshot; local positions are not official rank.",
+    "Cloudflare Pages deployment not verified; push is not deployment.",
+    "SDK has no cognition tools; no .mnemon writes."
+  ],
+  "preflightFailure": "One PowerShell Get-Content without explicit UTF8 misdecoded STATE and ConvertFrom-Json failed before Git actions; corrected via dedicated read. STATE was not corrupted or edited."
+}

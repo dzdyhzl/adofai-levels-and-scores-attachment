@@ -1,0 +1,212 @@
+{
+  "at": "2026-12-07T07:08:56.676Z",
+  "counts": {
+    "all": 3882,
+    "public": 3843,
+    "flagTrue": 39,
+    "flagFalse": 3843,
+    "other": 0,
+    "allChina": 1060,
+    "publicChina": 1054
+  },
+  "sameIds": true,
+  "sameOrder": true,
+  "removed": [
+    {
+      "id": 421,
+      "isBanned": true,
+      "country": "AU"
+    },
+    {
+      "id": 2174,
+      "isBanned": true,
+      "country": "CN"
+    },
+    {
+      "id": 11468,
+      "isBanned": true,
+      "country": "XX"
+    },
+    {
+      "id": 1849,
+      "isBanned": true,
+      "country": "KR"
+    },
+    {
+      "id": 6449,
+      "isBanned": true,
+      "country": "XX"
+    },
+    {
+      "id": 20,
+      "isBanned": true,
+      "country": "KR"
+    },
+    {
+      "id": 19,
+      "isBanned": true,
+      "country": "KR"
+    },
+    {
+      "id": 38,
+      "isBanned": true,
+      "country": "KR"
+    },
+    {
+      "id": 5307,
+      "isBanned": true,
+      "country": "CN"
+    },
+    {
+      "id": 14520,
+      "isBanned": true,
+      "country": "XX"
+    },
+    {
+      "id": 8103,
+      "isBanned": true,
+      "country": "CN"
+    },
+    {
+      "id": 14979,
+      "isBanned": true,
+      "country": "JP"
+    },
+    {
+      "id": 744,
+      "isBanned": true,
+      "country": "KR"
+    },
+    {
+      "id": 1543,
+      "isBanned": true,
+      "country": "CN"
+    },
+    {
+      "id": 1701,
+      "isBanned": true,
+      "country": "XX"
+    },
+    {
+      "id": 5281,
+      "isBanned": true,
+      "country": "XX"
+    },
+    {
+      "id": 3812,
+      "isBanned": true,
+      "country": "XX"
+    },
+    {
+      "id": 4083,
+      "isBanned": true,
+      "country": "CN"
+    },
+    {
+      "id": 2245,
+      "isBanned": true,
+      "country": "XX"
+    },
+    {
+      "id": 3277,
+      "isBanned": true,
+      "country": "XX"
+    },
+    {
+      "id": 9617,
+      "isBanned": true,
+      "country": "KR"
+    },
+    {
+      "id": 343,
+      "isBanned": true,
+      "country": "KR"
+    },
+    {
+      "id": 4951,
+      "isBanned": true,
+      "country": "KR"
+    },
+    {
+      "id": 2228,
+      "isBanned": true,
+      "country": "XX"
+    },
+    {
+      "id": 1545,
+      "isBanned": true,
+      "country": "XX"
+    },
+    {
+      "id": 918,
+      "isBanned": true,
+      "country": "KP"
+    },
+    {
+      "id": 1554,
+      "isBanned": true,
+      "country": "XX"
+    },
+    {
+      "id": 3916,
+      "isBanned": true,
+      "country": "XX"
+    },
+    {
+      "id": 501,
+      "isBanned": true,
+      "country": "JP"
+    },
+    {
+      "id": 997,
+      "isBanned": true,
+      "country": "KR"
+    },
+    {
+      "id": 7267,
+      "isBanned": true,
+      "country": "AF"
+    },
+    {
+      "id": 2107,
+      "isBanned": true,
+      "country": "CN"
+    },
+    {
+      "id": 743,
+      "isBanned": true,
+      "country": "BR"
+    },
+    {
+      "id": 13093,
+      "isBanned": true,
+      "country": "KR"
+    },
+    {
+      "id": 11751,
+      "isBanned": true,
+      "country": "VN"
+    },
+    {
+      "id": 5118,
+      "isBanned": true,
+      "country": "RU"
+    },
+    {
+      "id": 4470,
+      "isBanned": true,
+      "country": "AT"
+    },
+    {
+      "id": 3804,
+      "isBanned": true,
+      "country": "AT"
+    },
+    {
+      "id": 1328,
+      "isBanned": true,
+      "country": "XX"
+    }
+  ],
+  "security": "All active API requests are public GET with credentials:omit; no following/auth APIs."
+}

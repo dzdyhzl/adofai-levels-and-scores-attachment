@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-07T07:08:36.804Z",
+  "steps": [
+    "Mouse filter icon (corrected viewport)",
+    "Mouse Country or Region input",
+    "Keyboard China",
+    "Mouse China option"
+  ],
+  "page": {
+    "url": "https://tuforums.com/leaderboard",
+    "text": "Levels\nRankings\nCreators\nTools\nHelp\nSubmit\nSign in\nSee the past\nWhere am I?\nFilter Settings\n\nCountry or Region\n\nChina\n▼\n×\n\nAdd Stat Filters\n\nSelect stat to filter...\nAdd Filter\n1054 Total Results\n#5\n\nPLAYER | ID: 325\n\njate\n\n@jate_valery\n#1\n\nRANKED SCORE\n\n279,118.85\n\nTOTAL SCORE\n\n1,257,701.47\n\nAVERAGE X-ACC\n\n99.80%\n#10\n\nPLAYER | ID: 42\n\nC-jun\n\n@ckun\n#2\n\nRANKED SCORE\n\n202,925.86\n\nTOTAL SCORE\n\n530,486.98\n\nAVERAGE X-ACC\n\n99.73%\n#13\n\nPLAYER | ID: 3136\n\nKael_Veyra\n\n@Kael_Veyra\n#3\n\nRANKED SCORE\n\n181,823.00\n\nTOTAL SCORE\n\n468,684.60\n\nAVERAGE X-ACC\n\n99.90%\n#21\n\nPLAYER | ID: 2004\n\nLwsgg_\n\n@Lwsgg_\n#4\n\nRANKED SCORE\n\n145,511.12\n\nTOTAL SCORE\n\n433,839.72\n\nAVERAGE X-ACC\n\n99.79%\n#23\n\nPLAYER | ID: 3865\n\ntwSAR\n\n@twSAR\n#5\n\nRANKED SCORE\n\n136,235.83\n\nTOTAL SCORE\n\n273,564.92\n\nAVERAGE X-ACC\n\n99.66%"
+  },
+  "requests": [
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide&filters=%7B%22country%22%3A%22CN%22%7D",
+      "method": "GET",
+      "headerNames": [
+        "sec-ch-ua-platform",
+        "Cache-Control",
+        "Referer",
+        "Pragma",
+        "sec-ch-ua",
+        "sec-ch-ua-mobile",
+        "baggage",
+        "sentry-trace",
+        "Expires",
+        "User-Agent",
+        "Accept"
+      ]
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide&filters=%7B%22country%22%3A%22CN%22%7D",
+      "method": "OPTIONS",
+      "headerNames": [
+        "Accept",
+        "Access-Control-Request-Headers",
+        "Access-Control-Request-Method",
+        "Origin",
+        "Sec-Fetch-Mode",
+        "User-Agent"
+      ]
+    }
+  ],
+  "security": "No login/Sign in/Where am I?/Connect/OAuth/SSO. No cookie/token/profile/auth response read. Automatic official session/avatars distinguished from explicit public omit requests."
+}
