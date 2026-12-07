@@ -1,0 +1,169 @@
+{
+  "featureCommit": "6ee97c21d3669ff51dd48456aa39ae46ab88ce5f",
+  "baseline": "ab4e5c9397021bcb39f74a5a9725fd0a5e6d0742",
+  "paths": [
+    "ranking.html",
+    "README.md",
+    ".automation/evidence/2026-12-07-2000/code-checks.json",
+    ".automation/evidence/2026-12-07-2000/independent-expected.json",
+    ".automation/evidence/2026-12-07-2000/local-390.png",
+    ".automation/evidence/2026-12-07-2000/local-after.png",
+    ".automation/evidence/2026-12-07-2000/local-before.png",
+    ".automation/evidence/2026-12-07-2000/local-range.png",
+    ".automation/evidence/2026-12-07-2000/official-before.png",
+    ".automation/evidence/2026-12-07-2000/official-initial.json",
+    ".automation/evidence/2026-12-07-2000/official-interaction.json",
+    ".automation/evidence/2026-12-07-2000/official-upper-attempt.json",
+    ".automation/evidence/2026-12-07-2000/official-range.png",
+    ".automation/evidence/2026-12-07-2000/protection-precommit.json",
+    ".automation/evidence/2026-12-07-2000/public-range-checks.json",
+    ".automation/evidence/2026-12-07-2000/public-snapshot.json",
+    ".automation/evidence/2026-12-07-2000/resources-and-jobs.json",
+    ".automation/evidence/2026-12-07-2000/scenario.md",
+    ".automation/evidence/2026-12-07-2000/summary.md",
+    ".automation/evidence/2026-12-07-2000/verification-final.json"
+  ],
+  "ops": [
+    {
+      "command": [
+        "git",
+        "add",
+        "--",
+        "ranking.html",
+        "README.md",
+        ".automation/evidence/2026-12-07-2000/code-checks.json",
+        ".automation/evidence/2026-12-07-2000/independent-expected.json",
+        ".automation/evidence/2026-12-07-2000/local-390.png",
+        ".automation/evidence/2026-12-07-2000/local-after.png",
+        ".automation/evidence/2026-12-07-2000/local-before.png",
+        ".automation/evidence/2026-12-07-2000/local-range.png",
+        ".automation/evidence/2026-12-07-2000/official-before.png",
+        ".automation/evidence/2026-12-07-2000/official-initial.json",
+        ".automation/evidence/2026-12-07-2000/official-interaction.json",
+        ".automation/evidence/2026-12-07-2000/official-upper-attempt.json",
+        ".automation/evidence/2026-12-07-2000/official-range.png",
+        ".automation/evidence/2026-12-07-2000/protection-precommit.json",
+        ".automation/evidence/2026-12-07-2000/public-range-checks.json",
+        ".automation/evidence/2026-12-07-2000/public-snapshot.json",
+        ".automation/evidence/2026-12-07-2000/resources-and-jobs.json",
+        ".automation/evidence/2026-12-07-2000/scenario.md",
+        ".automation/evidence/2026-12-07-2000/summary.md",
+        ".automation/evidence/2026-12-07-2000/verification-final.json"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "stdoutLines": [
+        ""
+      ],
+      "stderrLines": [
+        "warning: in the working copy of 'ranking.html', LF will be replaced by CRLF the next time Git touches it",
+        "warning: in the working copy of '.automation/evidence/2026-12-07-2000/code-checks.json', LF will be replaced by CRLF the next time Git touches it",
+        "warning: in the working copy of '.automation/evidence/2026-12-07-2000/independent-expected.json', LF will be replaced by CRLF the next time Git touches it",
+        "warning: in the working copy of '.automation/evidence/2026-12-07-2000/official-initial.json', LF will be replaced by CRLF the next time Git touches it",
+        "warning: in the working copy of '.automation/evidence/2026-12-07-2000/official-interaction.json', LF will be replaced by CRLF the next time Git touches it",
+        "warning: in the working copy of '.automation/evidence/2026-12-07-2000/official-upper-attempt.json', LF will be replaced by CRLF the next time Git touches it",
+        "warning: in the working copy of '.automation/evidence/2026-12-07-2000/protection-precommit.json', LF will be replaced by CRLF the next time Git touches it",
+        "warning: in the working copy of '.automation/evidence/2026-12-07-2000/public-range-checks.json', LF will be replaced by CRLF the next time Git touches it",
+        "warning: in the working copy of '.automation/evidence/2026-12-07-2000/public-snapshot.json', LF will be replaced by CRLF the next time Git touches it",
+        "warning: in the working copy of '.automation/evidence/2026-12-07-2000/resources-and-jobs.json', LF will be replaced by CRLF the next time Git touches it",
+        "warning: in the working copy of '.automation/evidence/2026-12-07-2000/scenario.md', LF will be replaced by CRLF the next time Git touches it",
+        "warning: in the working copy of '.automation/evidence/2026-12-07-2000/summary.md', LF will be replaced by CRLF the next time Git touches it",
+        "warning: in the working copy of '.automation/evidence/2026-12-07-2000/verification-final.json', LF will be replaced by CRLF the next time Git touches it",
+        ""
+      ]
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "stdoutLines": [
+        ""
+      ],
+      "stderrLines": [
+        ""
+      ]
+    },
+    {
+      "command": [
+        "git",
+        "commit",
+        "-m",
+        "feat: add ScoreV2 total score range to player ranking"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "stdoutLines": [
+        "[main 6ee97c2] feat: add ScoreV2 total score range to player ranking",
+        " 20 files changed, 50318 insertions(+), 2 deletions(-)",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/code-checks.json",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/independent-expected.json",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/local-390.png",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/local-after.png",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/local-before.png",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/local-range.png",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/official-before.png",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/official-initial.json",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/official-interaction.json",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/official-range.png",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/official-upper-attempt.json",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/protection-precommit.json",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/public-range-checks.json",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/public-snapshot.json",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/resources-and-jobs.json",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/scenario.md",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/summary.md",
+        " create mode 100644 .automation/evidence/2026-12-07-2000/verification-final.json",
+        ""
+      ],
+      "stderrLines": [
+        ""
+      ]
+    },
+    {
+      "command": [
+        "git",
+        "push",
+        "origin",
+        "main"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "stdoutLines": [
+        ""
+      ],
+      "stderrLines": [
+        "To https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git",
+        "   ab4e5c9..6ee97c2  main -> main",
+        ""
+      ]
+    }
+  ],
+  "remote": "6ee97c21d3669ff51dd48456aa39ae46ab88ce5f\trefs/heads/main",
+  "tracking": "0\t0",
+  "tests": {
+    "pass": true,
+    "scenarios": 22,
+    "assertions": 39
+  },
+  "staged": "",
+  "trackedDirty": ".automation/HANDOFF.md",
+  "pushRaw": {
+    "command": [
+      "git",
+      "push",
+      "origin",
+      "main"
+    ],
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "",
+    "stderr": "To https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git\n   ab4e5c9..6ee97c2  main -> main\n"
+  },
+  "format": "stdoutLines/stderrLines reconstruct exact original text with join newline; empty final element preserves trailing newline",
+  "pagesDeploymentVerified": false
+}
