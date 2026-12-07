@@ -1,0 +1,2771 @@
+{
+  "method": "controlled URL restoration on real loaded public data; expected separately calculated with Python Decimal",
+  "scenarios": 20,
+  "assertions": 40,
+  "checks": [
+    {
+      "name": "old-url-before-after",
+      "assertions": [
+        {
+          "name": "all 50 row IDs unchanged",
+          "pass": true
+        },
+        {
+          "name": "all 50 cell texts unchanged",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "range-complete-p2",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 61,
+      "boardCount": 61,
+      "actual": {
+        "page": 2,
+        "pages": 2,
+        "url": "http://localhost:8177/ranking.html?minTotalPasses=100&maxTotalPasses=200&page=2",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 61 人（每页 50 人）",
+        "match": "",
+        "empty": false,
+        "inputs": [
+          "100",
+          "200"
+        ]
+      },
+      "rows": [
+        {
+          "id": 6199,
+          "position": 51,
+          "passes": 108
+        },
+        {
+          "id": 526,
+          "position": 52,
+          "passes": 108
+        },
+        {
+          "id": 692,
+          "position": 53,
+          "passes": 100
+        },
+        {
+          "id": 890,
+          "position": 54,
+          "passes": 112
+        },
+        {
+          "id": 9998,
+          "position": 55,
+          "passes": 105
+        },
+        {
+          "id": 4210,
+          "position": 56,
+          "passes": 133
+        },
+        {
+          "id": 14660,
+          "position": 57,
+          "passes": 142
+        },
+        {
+          "id": 187,
+          "position": 58,
+          "passes": 129
+        },
+        {
+          "id": 8440,
+          "position": 59,
+          "passes": 196
+        },
+        {
+          "id": 5767,
+          "position": 60,
+          "passes": 105
+        },
+        {
+          "id": 13810,
+          "position": 61,
+          "passes": 131
+        }
+      ]
+    },
+    {
+      "name": "range-public-p2",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 60,
+      "boardCount": 60,
+      "actual": {
+        "page": 2,
+        "pages": 2,
+        "url": "http://localhost:8177/ranking.html?scope=public&minTotalPasses=100&maxTotalPasses=200&page=2",
+        "meta": "官网默认范围 · 共 3,842 名玩家，数值范围内 60 人（每页 50 人）",
+        "match": "",
+        "empty": false,
+        "inputs": [
+          "100",
+          "200"
+        ]
+      },
+      "rows": [
+        {
+          "id": 526,
+          "position": 51,
+          "passes": 108
+        },
+        {
+          "id": 692,
+          "position": 52,
+          "passes": 100
+        },
+        {
+          "id": 890,
+          "position": 53,
+          "passes": 112
+        },
+        {
+          "id": 9998,
+          "position": 54,
+          "passes": 105
+        },
+        {
+          "id": 4210,
+          "position": 55,
+          "passes": 133
+        },
+        {
+          "id": 14660,
+          "position": 56,
+          "passes": 142
+        },
+        {
+          "id": 187,
+          "position": 57,
+          "passes": 129
+        },
+        {
+          "id": 8440,
+          "position": 58,
+          "passes": 196
+        },
+        {
+          "id": 5767,
+          "position": 59,
+          "passes": 105
+        },
+        {
+          "id": 13810,
+          "position": 60,
+          "passes": 131
+        }
+      ]
+    },
+    {
+      "name": "lower-only",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 81,
+      "boardCount": 81,
+      "actual": {
+        "page": 1,
+        "pages": 2,
+        "url": "http://localhost:8177/ranking.html?minTotalPasses=100&sortField=totalPasses&sortOrder=asc",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 81 人（每页 50 人）",
+        "match": "",
+        "empty": false,
+        "inputs": [
+          "100",
+          ""
+        ]
+      },
+      "rows": [
+        {
+          "id": 692,
+          "position": 1,
+          "passes": 100
+        },
+        {
+          "id": 3845,
+          "position": 2,
+          "passes": 100
+        },
+        {
+          "id": 5667,
+          "position": 3,
+          "passes": 100
+        },
+        {
+          "id": 314,
+          "position": 4,
+          "passes": 102
+        },
+        {
+          "id": 4811,
+          "position": 5,
+          "passes": 102
+        },
+        {
+          "id": 6102,
+          "position": 6,
+          "passes": 103
+        },
+        {
+          "id": 45,
+          "position": 7,
+          "passes": 105
+        },
+        {
+          "id": 282,
+          "position": 8,
+          "passes": 105
+        },
+        {
+          "id": 321,
+          "position": 9,
+          "passes": 105
+        },
+        {
+          "id": 5767,
+          "position": 10,
+          "passes": 105
+        },
+        {
+          "id": 9998,
+          "position": 11,
+          "passes": 105
+        },
+        {
+          "id": 54,
+          "position": 12,
+          "passes": 106
+        },
+        {
+          "id": 421,
+          "position": 13,
+          "passes": 106
+        },
+        {
+          "id": 1980,
+          "position": 14,
+          "passes": 106
+        },
+        {
+          "id": 10314,
+          "position": 15,
+          "passes": 106
+        },
+        {
+          "id": 70,
+          "position": 16,
+          "passes": 108
+        },
+        {
+          "id": 526,
+          "position": 17,
+          "passes": 108
+        },
+        {
+          "id": 6199,
+          "position": 18,
+          "passes": 108
+        },
+        {
+          "id": 1,
+          "position": 19,
+          "passes": 109
+        },
+        {
+          "id": 477,
+          "position": 20,
+          "passes": 109
+        },
+        {
+          "id": 10197,
+          "position": 21,
+          "passes": 109
+        },
+        {
+          "id": 8179,
+          "position": 22,
+          "passes": 110
+        },
+        {
+          "id": 41,
+          "position": 23,
+          "passes": 111
+        },
+        {
+          "id": 24,
+          "position": 24,
+          "passes": 112
+        },
+        {
+          "id": 890,
+          "position": 25,
+          "passes": 112
+        },
+        {
+          "id": 8918,
+          "position": 26,
+          "passes": 117
+        },
+        {
+          "id": 85,
+          "position": 27,
+          "passes": 118
+        },
+        {
+          "id": 973,
+          "position": 28,
+          "passes": 121
+        },
+        {
+          "id": 12,
+          "position": 29,
+          "passes": 122
+        },
+        {
+          "id": 469,
+          "position": 30,
+          "passes": 124
+        },
+        {
+          "id": 8527,
+          "position": 31,
+          "passes": 124
+        },
+        {
+          "id": 441,
+          "position": 32,
+          "passes": 125
+        },
+        {
+          "id": 497,
+          "position": 33,
+          "passes": 127
+        },
+        {
+          "id": 84,
+          "position": 34,
+          "passes": 128
+        },
+        {
+          "id": 187,
+          "position": 35,
+          "passes": 129
+        },
+        {
+          "id": 13810,
+          "position": 36,
+          "passes": 131
+        },
+        {
+          "id": 719,
+          "position": 37,
+          "passes": 132
+        },
+        {
+          "id": 4210,
+          "position": 38,
+          "passes": 133
+        },
+        {
+          "id": 660,
+          "position": 39,
+          "passes": 134
+        },
+        {
+          "id": 1468,
+          "position": 40,
+          "passes": 134
+        },
+        {
+          "id": 5,
+          "position": 41,
+          "passes": 142
+        },
+        {
+          "id": 14660,
+          "position": 42,
+          "passes": 142
+        },
+        {
+          "id": 69,
+          "position": 43,
+          "passes": 144
+        },
+        {
+          "id": 14282,
+          "position": 44,
+          "passes": 147
+        },
+        {
+          "id": 319,
+          "position": 45,
+          "passes": 148
+        },
+        {
+          "id": 684,
+          "position": 46,
+          "passes": 150
+        },
+        {
+          "id": 3682,
+          "position": 47,
+          "passes": 150
+        },
+        {
+          "id": 479,
+          "position": 48,
+          "passes": 152
+        },
+        {
+          "id": 4779,
+          "position": 49,
+          "passes": 154
+        },
+        {
+          "id": 7212,
+          "position": 50,
+          "passes": 160
+        }
+      ]
+    },
+    {
+      "name": "zero-upper-p2",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 0,
+      "boardCount": 0,
+      "actual": {
+        "page": 1,
+        "pages": 1,
+        "url": "http://localhost:8177/ranking.html?maxTotalPasses=0",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 0 人（每页 50 人）",
+        "match": "",
+        "empty": true,
+        "inputs": [
+          "",
+          "0"
+        ]
+      },
+      "rows": []
+    },
+    {
+      "name": "zero-equal",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 0,
+      "boardCount": 0,
+      "actual": {
+        "page": 1,
+        "pages": 1,
+        "url": "http://localhost:8177/ranking.html?minTotalPasses=0&maxTotalPasses=0",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 0 人（每页 50 人）",
+        "match": "",
+        "empty": true,
+        "inputs": [
+          "0",
+          "0"
+        ]
+      },
+      "rows": []
+    },
+    {
+      "name": "equal144",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 1,
+      "boardCount": 1,
+      "actual": {
+        "page": 1,
+        "pages": 1,
+        "url": "http://localhost:8177/ranking.html?minTotalPasses=144&maxTotalPasses=144",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 1 人（每页 50 人）",
+        "match": "",
+        "empty": false,
+        "inputs": [
+          "144",
+          "144"
+        ]
+      },
+      "rows": [
+        {
+          "id": 69,
+          "position": 1,
+          "passes": 144
+        }
+      ]
+    },
+    {
+      "name": "fractional",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 58,
+      "boardCount": 58,
+      "actual": {
+        "page": 1,
+        "pages": 2,
+        "url": "http://localhost:8177/ranking.html?minTotalPasses=100.5&maxTotalPasses=200.5",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 58 人（每页 50 人）",
+        "match": "",
+        "empty": false,
+        "inputs": [
+          "100.5",
+          "200.5"
+        ]
+      },
+      "rows": [
+        {
+          "id": 69,
+          "position": 1,
+          "passes": 144
+        },
+        {
+          "id": 497,
+          "position": 2,
+          "passes": 127
+        },
+        {
+          "id": 85,
+          "position": 3,
+          "passes": 118
+        },
+        {
+          "id": 421,
+          "position": 4,
+          "passes": 106
+        },
+        {
+          "id": 469,
+          "position": 5,
+          "passes": 124
+        },
+        {
+          "id": 314,
+          "position": 6,
+          "passes": 102
+        },
+        {
+          "id": 1,
+          "position": 7,
+          "passes": 109
+        },
+        {
+          "id": 41,
+          "position": 8,
+          "passes": 111
+        },
+        {
+          "id": 5,
+          "position": 9,
+          "passes": 142
+        },
+        {
+          "id": 54,
+          "position": 10,
+          "passes": 106
+        },
+        {
+          "id": 319,
+          "position": 11,
+          "passes": 148
+        },
+        {
+          "id": 477,
+          "position": 12,
+          "passes": 109
+        },
+        {
+          "id": 4811,
+          "position": 13,
+          "passes": 102
+        },
+        {
+          "id": 7031,
+          "position": 14,
+          "passes": 177
+        },
+        {
+          "id": 424,
+          "position": 15,
+          "passes": 188
+        },
+        {
+          "id": 84,
+          "position": 16,
+          "passes": 128
+        },
+        {
+          "id": 3296,
+          "position": 17,
+          "passes": 191
+        },
+        {
+          "id": 719,
+          "position": 18,
+          "passes": 132
+        },
+        {
+          "id": 246,
+          "position": 19,
+          "passes": 169
+        },
+        {
+          "id": 973,
+          "position": 20,
+          "passes": 121
+        },
+        {
+          "id": 441,
+          "position": 21,
+          "passes": 125
+        },
+        {
+          "id": 7212,
+          "position": 22,
+          "passes": 160
+        },
+        {
+          "id": 10197,
+          "position": 23,
+          "passes": 109
+        },
+        {
+          "id": 14282,
+          "position": 24,
+          "passes": 147
+        },
+        {
+          "id": 660,
+          "position": 25,
+          "passes": 134
+        },
+        {
+          "id": 6102,
+          "position": 26,
+          "passes": 103
+        },
+        {
+          "id": 8179,
+          "position": 27,
+          "passes": 110
+        },
+        {
+          "id": 3883,
+          "position": 28,
+          "passes": 166
+        },
+        {
+          "id": 24,
+          "position": 29,
+          "passes": 112
+        },
+        {
+          "id": 413,
+          "position": 30,
+          "passes": 177
+        },
+        {
+          "id": 70,
+          "position": 31,
+          "passes": 108
+        },
+        {
+          "id": 12,
+          "position": 32,
+          "passes": 122
+        },
+        {
+          "id": 282,
+          "position": 33,
+          "passes": 105
+        },
+        {
+          "id": 321,
+          "position": 34,
+          "passes": 105
+        },
+        {
+          "id": 45,
+          "position": 35,
+          "passes": 105
+        },
+        {
+          "id": 11798,
+          "position": 36,
+          "passes": 170
+        },
+        {
+          "id": 6581,
+          "position": 37,
+          "passes": 171
+        },
+        {
+          "id": 8918,
+          "position": 38,
+          "passes": 117
+        },
+        {
+          "id": 3682,
+          "position": 39,
+          "passes": 150
+        },
+        {
+          "id": 684,
+          "position": 40,
+          "passes": 150
+        },
+        {
+          "id": 1318,
+          "position": 41,
+          "passes": 183
+        },
+        {
+          "id": 4779,
+          "position": 42,
+          "passes": 154
+        },
+        {
+          "id": 1980,
+          "position": 43,
+          "passes": 106
+        },
+        {
+          "id": 111,
+          "position": 44,
+          "passes": 194
+        },
+        {
+          "id": 479,
+          "position": 45,
+          "passes": 152
+        },
+        {
+          "id": 8527,
+          "position": 46,
+          "passes": 124
+        },
+        {
+          "id": 1468,
+          "position": 47,
+          "passes": 134
+        },
+        {
+          "id": 10314,
+          "position": 48,
+          "passes": 106
+        },
+        {
+          "id": 6199,
+          "position": 49,
+          "passes": 108
+        },
+        {
+          "id": 526,
+          "position": 50,
+          "passes": 108
+        }
+      ]
+    },
+    {
+      "name": "negative-to-zero",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 0,
+      "boardCount": 0,
+      "actual": {
+        "page": 1,
+        "pages": 1,
+        "url": "http://localhost:8177/ranking.html?minTotalPasses=-1&maxTotalPasses=0",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 0 人（每页 50 人）",
+        "match": "",
+        "empty": true,
+        "inputs": [
+          "-1",
+          "0"
+        ]
+      },
+      "rows": []
+    },
+    {
+      "name": "contradiction",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 0,
+      "boardCount": 0,
+      "actual": {
+        "page": 1,
+        "pages": 1,
+        "url": "http://localhost:8177/ranking.html?minTotalPasses=200&maxTotalPasses=100",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 0 人（每页 50 人）",
+        "match": "",
+        "empty": true,
+        "inputs": [
+          "200",
+          "100"
+        ]
+      },
+      "rows": []
+    },
+    {
+      "name": "scope-country-old-range",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 7,
+      "boardCount": 25,
+      "actual": {
+        "page": 1,
+        "pages": 1,
+        "url": "http://localhost:8177/ranking.html?scope=public&country=CN&minTotalPasses=100&maxTotalPasses=200&minAverageXacc=99.5&minRankedScore=1000&sortField=totalPasses&sortOrder=asc",
+        "meta": "官网默认范围 · 共 3,842 名玩家，数值范围内 25 人（每页 50 人）",
+        "match": "地区 / 姓名 / ID 匹配 7 人（当前数值范围 25 人）",
+        "empty": false,
+        "inputs": [
+          "100",
+          "200"
+        ]
+      },
+      "rows": [
+        {
+          "id": 54,
+          "position": 4,
+          "passes": 106
+        },
+        {
+          "id": 10314,
+          "position": 6,
+          "passes": 106
+        },
+        {
+          "id": 973,
+          "position": 12,
+          "passes": 121
+        },
+        {
+          "id": 14282,
+          "position": 18,
+          "passes": 147
+        },
+        {
+          "id": 3682,
+          "position": 19,
+          "passes": 150
+        },
+        {
+          "id": 7212,
+          "position": 21,
+          "passes": 160
+        },
+        {
+          "id": 7031,
+          "position": 23,
+          "passes": 177
+        }
+      ]
+    },
+    {
+      "name": "unknown-country",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 790,
+      "boardCount": 2583,
+      "actual": {
+        "page": 1,
+        "pages": 16,
+        "url": "http://localhost:8177/ranking.html?country=unknown&minTotalPasses=1&maxTotalPasses=10&sortField=totalPasses&sortOrder=asc",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 2,583 人（每页 50 人）",
+        "match": "地区 / 姓名 / ID 匹配 790 人（当前数值范围 2,583 人）",
+        "empty": false,
+        "inputs": [
+          "1",
+          "10"
+        ]
+      },
+      "rows": [
+        {
+          "id": 465,
+          "position": 80,
+          "passes": 1
+        },
+        {
+          "id": 588,
+          "position": 105,
+          "passes": 1
+        },
+        {
+          "id": 666,
+          "position": 122,
+          "passes": 1
+        },
+        {
+          "id": 702,
+          "position": 127,
+          "passes": 1
+        },
+        {
+          "id": 727,
+          "position": 132,
+          "passes": 1
+        },
+        {
+          "id": 746,
+          "position": 136,
+          "passes": 1
+        },
+        {
+          "id": 835,
+          "position": 148,
+          "passes": 1
+        },
+        {
+          "id": 880,
+          "position": 150,
+          "passes": 1
+        },
+        {
+          "id": 881,
+          "position": 151,
+          "passes": 1
+        },
+        {
+          "id": 960,
+          "position": 153,
+          "passes": 1
+        },
+        {
+          "id": 1027,
+          "position": 156,
+          "passes": 1
+        },
+        {
+          "id": 1038,
+          "position": 157,
+          "passes": 1
+        },
+        {
+          "id": 1050,
+          "position": 158,
+          "passes": 1
+        },
+        {
+          "id": 1058,
+          "position": 159,
+          "passes": 1
+        },
+        {
+          "id": 1162,
+          "position": 161,
+          "passes": 1
+        },
+        {
+          "id": 1197,
+          "position": 163,
+          "passes": 1
+        },
+        {
+          "id": 1198,
+          "position": 164,
+          "passes": 1
+        },
+        {
+          "id": 1205,
+          "position": 165,
+          "passes": 1
+        },
+        {
+          "id": 1251,
+          "position": 167,
+          "passes": 1
+        },
+        {
+          "id": 1289,
+          "position": 169,
+          "passes": 1
+        },
+        {
+          "id": 1293,
+          "position": 170,
+          "passes": 1
+        },
+        {
+          "id": 1300,
+          "position": 171,
+          "passes": 1
+        },
+        {
+          "id": 1305,
+          "position": 172,
+          "passes": 1
+        },
+        {
+          "id": 1308,
+          "position": 173,
+          "passes": 1
+        },
+        {
+          "id": 1328,
+          "position": 174,
+          "passes": 1
+        },
+        {
+          "id": 1349,
+          "position": 175,
+          "passes": 1
+        },
+        {
+          "id": 1355,
+          "position": 176,
+          "passes": 1
+        },
+        {
+          "id": 1388,
+          "position": 178,
+          "passes": 1
+        },
+        {
+          "id": 1409,
+          "position": 180,
+          "passes": 1
+        },
+        {
+          "id": 1415,
+          "position": 182,
+          "passes": 1
+        },
+        {
+          "id": 1461,
+          "position": 184,
+          "passes": 1
+        },
+        {
+          "id": 1491,
+          "position": 187,
+          "passes": 1
+        },
+        {
+          "id": 1554,
+          "position": 191,
+          "passes": 1
+        },
+        {
+          "id": 1555,
+          "position": 192,
+          "passes": 1
+        },
+        {
+          "id": 1580,
+          "position": 193,
+          "passes": 1
+        },
+        {
+          "id": 1632,
+          "position": 194,
+          "passes": 1
+        },
+        {
+          "id": 1645,
+          "position": 195,
+          "passes": 1
+        },
+        {
+          "id": 1647,
+          "position": 196,
+          "passes": 1
+        },
+        {
+          "id": 1652,
+          "position": 197,
+          "passes": 1
+        },
+        {
+          "id": 1655,
+          "position": 198,
+          "passes": 1
+        },
+        {
+          "id": 1688,
+          "position": 199,
+          "passes": 1
+        },
+        {
+          "id": 1701,
+          "position": 201,
+          "passes": 1
+        },
+        {
+          "id": 1702,
+          "position": 202,
+          "passes": 1
+        },
+        {
+          "id": 1707,
+          "position": 203,
+          "passes": 1
+        },
+        {
+          "id": 1714,
+          "position": 204,
+          "passes": 1
+        },
+        {
+          "id": 1735,
+          "position": 205,
+          "passes": 1
+        },
+        {
+          "id": 1743,
+          "position": 206,
+          "passes": 1
+        },
+        {
+          "id": 1747,
+          "position": 207,
+          "passes": 1
+        },
+        {
+          "id": 1752,
+          "position": 209,
+          "passes": 1
+        },
+        {
+          "id": 1762,
+          "position": 210,
+          "passes": 1
+        }
+      ]
+    },
+    {
+      "name": "name-combination",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 327,
+      "boardCount": 806,
+      "actual": {
+        "page": 2,
+        "pages": 7,
+        "url": "http://localhost:8177/ranking.html?player=a&minTotalPasses=20&maxTotalPasses=200&sortField=totalScoreV2&page=2",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 806 人（每页 50 人）",
+        "match": "地区 / 姓名 / ID 匹配 327 人（当前数值范围 806 人）",
+        "empty": false,
+        "inputs": [
+          "20",
+          "200"
+        ]
+      },
+      "rows": [
+        {
+          "id": 14282,
+          "position": 144,
+          "passes": 147
+        },
+        {
+          "id": 61,
+          "position": 147,
+          "passes": 74
+        },
+        {
+          "id": 2974,
+          "position": 149,
+          "passes": 22
+        },
+        {
+          "id": 20,
+          "position": 150,
+          "passes": 77
+        },
+        {
+          "id": 4673,
+          "position": 151,
+          "passes": 63
+        },
+        {
+          "id": 7452,
+          "position": 152,
+          "passes": 28
+        },
+        {
+          "id": 619,
+          "position": 153,
+          "passes": 25
+        },
+        {
+          "id": 6079,
+          "position": 154,
+          "passes": 26
+        },
+        {
+          "id": 6,
+          "position": 157,
+          "passes": 70
+        },
+        {
+          "id": 1684,
+          "position": 159,
+          "passes": 44
+        },
+        {
+          "id": 413,
+          "position": 160,
+          "passes": 177
+        },
+        {
+          "id": 1253,
+          "position": 161,
+          "passes": 20
+        },
+        {
+          "id": 26,
+          "position": 162,
+          "passes": 36
+        },
+        {
+          "id": 56,
+          "position": 163,
+          "passes": 63
+        },
+        {
+          "id": 3291,
+          "position": 165,
+          "passes": 89
+        },
+        {
+          "id": 3158,
+          "position": 166,
+          "passes": 26
+        },
+        {
+          "id": 4066,
+          "position": 167,
+          "passes": 37
+        },
+        {
+          "id": 647,
+          "position": 168,
+          "passes": 44
+        },
+        {
+          "id": 4882,
+          "position": 173,
+          "passes": 34
+        },
+        {
+          "id": 1098,
+          "position": 175,
+          "passes": 44
+        },
+        {
+          "id": 3640,
+          "position": 177,
+          "passes": 99
+        },
+        {
+          "id": 454,
+          "position": 178,
+          "passes": 28
+        },
+        {
+          "id": 4360,
+          "position": 180,
+          "passes": 58
+        },
+        {
+          "id": 19,
+          "position": 184,
+          "passes": 61
+        },
+        {
+          "id": 904,
+          "position": 188,
+          "passes": 32
+        },
+        {
+          "id": 9169,
+          "position": 189,
+          "passes": 44
+        },
+        {
+          "id": 208,
+          "position": 192,
+          "passes": 36
+        },
+        {
+          "id": 2366,
+          "position": 193,
+          "passes": 29
+        },
+        {
+          "id": 6102,
+          "position": 195,
+          "passes": 103
+        },
+        {
+          "id": 722,
+          "position": 197,
+          "passes": 59
+        },
+        {
+          "id": 1265,
+          "position": 198,
+          "passes": 38
+        },
+        {
+          "id": 1076,
+          "position": 200,
+          "passes": 62
+        },
+        {
+          "id": 641,
+          "position": 201,
+          "passes": 55
+        },
+        {
+          "id": 5324,
+          "position": 202,
+          "passes": 29
+        },
+        {
+          "id": 270,
+          "position": 206,
+          "passes": 29
+        },
+        {
+          "id": 3883,
+          "position": 208,
+          "passes": 166
+        },
+        {
+          "id": 557,
+          "position": 209,
+          "passes": 27
+        },
+        {
+          "id": 44,
+          "position": 211,
+          "passes": 26
+        },
+        {
+          "id": 756,
+          "position": 213,
+          "passes": 42
+        },
+        {
+          "id": 8347,
+          "position": 219,
+          "passes": 45
+        },
+        {
+          "id": 2867,
+          "position": 222,
+          "passes": 44
+        },
+        {
+          "id": 84,
+          "position": 224,
+          "passes": 128
+        },
+        {
+          "id": 7,
+          "position": 230,
+          "passes": 47
+        },
+        {
+          "id": 38,
+          "position": 240,
+          "passes": 34
+        },
+        {
+          "id": 1760,
+          "position": 241,
+          "passes": 21
+        },
+        {
+          "id": 810,
+          "position": 243,
+          "passes": 73
+        },
+        {
+          "id": 4258,
+          "position": 244,
+          "passes": 26
+        },
+        {
+          "id": 2201,
+          "position": 247,
+          "passes": 95
+        },
+        {
+          "id": 648,
+          "position": 248,
+          "passes": 71
+        },
+        {
+          "id": 10948,
+          "position": 251,
+          "passes": 37
+        }
+      ]
+    },
+    {
+      "name": "id-leading-zero",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 1,
+      "boardCount": 61,
+      "actual": {
+        "page": 1,
+        "pages": 1,
+        "url": "http://localhost:8177/ranking.html?player=%2300069&minTotalPasses=100&maxTotalPasses=200",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 61 人（每页 50 人）",
+        "match": "地区 / 姓名 / ID 匹配 1 人（当前数值范围 61 人）",
+        "empty": false,
+        "inputs": [
+          "100",
+          "200"
+        ]
+      },
+      "rows": [
+        {
+          "id": 69,
+          "position": 1,
+          "passes": 144
+        }
+      ]
+    },
+    {
+      "name": "no-sort",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 61,
+      "boardCount": 61,
+      "actual": {
+        "page": 1,
+        "pages": 2,
+        "url": "http://localhost:8177/ranking.html?minTotalPasses=100&maxTotalPasses=200&sortOrder=",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 61 人（每页 50 人）",
+        "match": "",
+        "empty": false,
+        "inputs": [
+          "100",
+          "200"
+        ]
+      },
+      "rows": [
+        {
+          "id": 69,
+          "position": 1,
+          "passes": 144
+        },
+        {
+          "id": 497,
+          "position": 2,
+          "passes": 127
+        },
+        {
+          "id": 85,
+          "position": 3,
+          "passes": 118
+        },
+        {
+          "id": 421,
+          "position": 4,
+          "passes": 106
+        },
+        {
+          "id": 469,
+          "position": 5,
+          "passes": 124
+        },
+        {
+          "id": 314,
+          "position": 6,
+          "passes": 102
+        },
+        {
+          "id": 1,
+          "position": 7,
+          "passes": 109
+        },
+        {
+          "id": 41,
+          "position": 8,
+          "passes": 111
+        },
+        {
+          "id": 5,
+          "position": 9,
+          "passes": 142
+        },
+        {
+          "id": 54,
+          "position": 10,
+          "passes": 106
+        },
+        {
+          "id": 319,
+          "position": 11,
+          "passes": 148
+        },
+        {
+          "id": 477,
+          "position": 12,
+          "passes": 109
+        },
+        {
+          "id": 4811,
+          "position": 13,
+          "passes": 102
+        },
+        {
+          "id": 7031,
+          "position": 14,
+          "passes": 177
+        },
+        {
+          "id": 424,
+          "position": 15,
+          "passes": 188
+        },
+        {
+          "id": 84,
+          "position": 16,
+          "passes": 128
+        },
+        {
+          "id": 3296,
+          "position": 17,
+          "passes": 191
+        },
+        {
+          "id": 5667,
+          "position": 18,
+          "passes": 100
+        },
+        {
+          "id": 719,
+          "position": 19,
+          "passes": 132
+        },
+        {
+          "id": 246,
+          "position": 20,
+          "passes": 169
+        },
+        {
+          "id": 973,
+          "position": 21,
+          "passes": 121
+        },
+        {
+          "id": 441,
+          "position": 22,
+          "passes": 125
+        },
+        {
+          "id": 7212,
+          "position": 23,
+          "passes": 160
+        },
+        {
+          "id": 10197,
+          "position": 24,
+          "passes": 109
+        },
+        {
+          "id": 14282,
+          "position": 25,
+          "passes": 147
+        },
+        {
+          "id": 660,
+          "position": 26,
+          "passes": 134
+        },
+        {
+          "id": 6102,
+          "position": 27,
+          "passes": 103
+        },
+        {
+          "id": 8179,
+          "position": 28,
+          "passes": 110
+        },
+        {
+          "id": 3883,
+          "position": 29,
+          "passes": 166
+        },
+        {
+          "id": 24,
+          "position": 30,
+          "passes": 112
+        },
+        {
+          "id": 413,
+          "position": 31,
+          "passes": 177
+        },
+        {
+          "id": 70,
+          "position": 32,
+          "passes": 108
+        },
+        {
+          "id": 12,
+          "position": 33,
+          "passes": 122
+        },
+        {
+          "id": 282,
+          "position": 34,
+          "passes": 105
+        },
+        {
+          "id": 321,
+          "position": 35,
+          "passes": 105
+        },
+        {
+          "id": 45,
+          "position": 36,
+          "passes": 105
+        },
+        {
+          "id": 3845,
+          "position": 37,
+          "passes": 100
+        },
+        {
+          "id": 11798,
+          "position": 38,
+          "passes": 170
+        },
+        {
+          "id": 6581,
+          "position": 39,
+          "passes": 171
+        },
+        {
+          "id": 8918,
+          "position": 40,
+          "passes": 117
+        },
+        {
+          "id": 3682,
+          "position": 41,
+          "passes": 150
+        },
+        {
+          "id": 684,
+          "position": 42,
+          "passes": 150
+        },
+        {
+          "id": 1318,
+          "position": 43,
+          "passes": 183
+        },
+        {
+          "id": 4779,
+          "position": 44,
+          "passes": 154
+        },
+        {
+          "id": 1980,
+          "position": 45,
+          "passes": 106
+        },
+        {
+          "id": 111,
+          "position": 46,
+          "passes": 194
+        },
+        {
+          "id": 479,
+          "position": 47,
+          "passes": 152
+        },
+        {
+          "id": 8527,
+          "position": 48,
+          "passes": 124
+        },
+        {
+          "id": 1468,
+          "position": 49,
+          "passes": 134
+        },
+        {
+          "id": 10314,
+          "position": 50,
+          "passes": 106
+        }
+      ]
+    },
+    {
+      "name": "all-legacy-ranges",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 223,
+      "boardCount": 223,
+      "actual": {
+        "page": 1,
+        "pages": 5,
+        "url": "http://localhost:8177/ranking.html?minRankedScore=1000&maxRankedScore=300000&minGeneralScore=1000&maxGeneralScore=500000&minPpScore=1000&maxPpScore=300000&minAverageXacc=98&maxAverageXacc=100&minTotalPasses=20&maxTotalPasses=200&sortField=totalPasses",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 223 人（每页 50 人）",
+        "match": "",
+        "empty": false,
+        "inputs": [
+          "20",
+          "200"
+        ]
+      },
+      "rows": [
+        {
+          "id": 3296,
+          "position": 1,
+          "passes": 191
+        },
+        {
+          "id": 424,
+          "position": 2,
+          "passes": 188
+        },
+        {
+          "id": 1318,
+          "position": 3,
+          "passes": 183
+        },
+        {
+          "id": 413,
+          "position": 4,
+          "passes": 177
+        },
+        {
+          "id": 7031,
+          "position": 5,
+          "passes": 177
+        },
+        {
+          "id": 246,
+          "position": 6,
+          "passes": 169
+        },
+        {
+          "id": 3883,
+          "position": 7,
+          "passes": 166
+        },
+        {
+          "id": 7212,
+          "position": 8,
+          "passes": 160
+        },
+        {
+          "id": 3682,
+          "position": 9,
+          "passes": 150
+        },
+        {
+          "id": 319,
+          "position": 10,
+          "passes": 148
+        },
+        {
+          "id": 14282,
+          "position": 11,
+          "passes": 147
+        },
+        {
+          "id": 5,
+          "position": 12,
+          "passes": 142
+        },
+        {
+          "id": 84,
+          "position": 13,
+          "passes": 128
+        },
+        {
+          "id": 973,
+          "position": 14,
+          "passes": 121
+        },
+        {
+          "id": 1,
+          "position": 15,
+          "passes": 109
+        },
+        {
+          "id": 477,
+          "position": 16,
+          "passes": 109
+        },
+        {
+          "id": 10197,
+          "position": 17,
+          "passes": 109
+        },
+        {
+          "id": 1980,
+          "position": 18,
+          "passes": 106
+        },
+        {
+          "id": 282,
+          "position": 19,
+          "passes": 105
+        },
+        {
+          "id": 321,
+          "position": 20,
+          "passes": 105
+        },
+        {
+          "id": 6102,
+          "position": 21,
+          "passes": 103
+        },
+        {
+          "id": 4811,
+          "position": 22,
+          "passes": 102
+        },
+        {
+          "id": 3845,
+          "position": 23,
+          "passes": 100
+        },
+        {
+          "id": 5667,
+          "position": 24,
+          "passes": 100
+        },
+        {
+          "id": 37,
+          "position": 25,
+          "passes": 99
+        },
+        {
+          "id": 3640,
+          "position": 26,
+          "passes": 99
+        },
+        {
+          "id": 3,
+          "position": 27,
+          "passes": 98
+        },
+        {
+          "id": 349,
+          "position": 28,
+          "passes": 98
+        },
+        {
+          "id": 589,
+          "position": 29,
+          "passes": 98
+        },
+        {
+          "id": 108,
+          "position": 30,
+          "passes": 96
+        },
+        {
+          "id": 468,
+          "position": 31,
+          "passes": 96
+        },
+        {
+          "id": 2201,
+          "position": 32,
+          "passes": 95
+        },
+        {
+          "id": 3377,
+          "position": 33,
+          "passes": 95
+        },
+        {
+          "id": 604,
+          "position": 34,
+          "passes": 93
+        },
+        {
+          "id": 5222,
+          "position": 35,
+          "passes": 89
+        },
+        {
+          "id": 2446,
+          "position": 36,
+          "passes": 87
+        },
+        {
+          "id": 309,
+          "position": 37,
+          "passes": 86
+        },
+        {
+          "id": 10732,
+          "position": 38,
+          "passes": 86
+        },
+        {
+          "id": 4232,
+          "position": 39,
+          "passes": 85
+        },
+        {
+          "id": 574,
+          "position": 40,
+          "passes": 84
+        },
+        {
+          "id": 1562,
+          "position": 41,
+          "passes": 83
+        },
+        {
+          "id": 5756,
+          "position": 42,
+          "passes": 83
+        },
+        {
+          "id": 522,
+          "position": 43,
+          "passes": 82
+        },
+        {
+          "id": 9358,
+          "position": 44,
+          "passes": 82
+        },
+        {
+          "id": 12420,
+          "position": 45,
+          "passes": 82
+        },
+        {
+          "id": 1037,
+          "position": 46,
+          "passes": 80
+        },
+        {
+          "id": 189,
+          "position": 47,
+          "passes": 79
+        },
+        {
+          "id": 1480,
+          "position": 48,
+          "passes": 79
+        },
+        {
+          "id": 20,
+          "position": 49,
+          "passes": 77
+        },
+        {
+          "id": 61,
+          "position": 50,
+          "passes": 74
+        }
+      ]
+    },
+    {
+      "name": "page-clamp",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 61,
+      "boardCount": 61,
+      "actual": {
+        "page": 2,
+        "pages": 2,
+        "url": "http://localhost:8177/ranking.html?minTotalPasses=100&maxTotalPasses=200&page=2",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 61 人（每页 50 人）",
+        "match": "",
+        "empty": false,
+        "inputs": [
+          "100",
+          "200"
+        ]
+      },
+      "rows": [
+        {
+          "id": 6199,
+          "position": 51,
+          "passes": 108
+        },
+        {
+          "id": 526,
+          "position": 52,
+          "passes": 108
+        },
+        {
+          "id": 692,
+          "position": 53,
+          "passes": 100
+        },
+        {
+          "id": 890,
+          "position": 54,
+          "passes": 112
+        },
+        {
+          "id": 9998,
+          "position": 55,
+          "passes": 105
+        },
+        {
+          "id": 4210,
+          "position": 56,
+          "passes": 133
+        },
+        {
+          "id": 14660,
+          "position": 57,
+          "passes": 142
+        },
+        {
+          "id": 187,
+          "position": 58,
+          "passes": 129
+        },
+        {
+          "id": 8440,
+          "position": 59,
+          "passes": 196
+        },
+        {
+          "id": 5767,
+          "position": 60,
+          "passes": 105
+        },
+        {
+          "id": 13810,
+          "position": 61,
+          "passes": 131
+        }
+      ]
+    },
+    {
+      "name": "invalid-url-normalization",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 1060,
+      "boardCount": 3881,
+      "actual": {
+        "page": 2,
+        "pages": 22,
+        "url": "http://localhost:8177/ranking.html?country=CN&page=2",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家（每页 50 人）",
+        "match": "地区 / 姓名 / ID 匹配 1,060 人（当前数值范围 3,881 人）",
+        "empty": false,
+        "inputs": [
+          "",
+          ""
+        ]
+      },
+      "rows": [
+        {
+          "id": 340,
+          "position": 145,
+          "passes": 51
+        },
+        {
+          "id": 5392,
+          "position": 154,
+          "passes": 13
+        },
+        {
+          "id": 471,
+          "position": 155,
+          "passes": 76
+        },
+        {
+          "id": 904,
+          "position": 156,
+          "passes": 32
+        },
+        {
+          "id": 2143,
+          "position": 157,
+          "passes": 63
+        },
+        {
+          "id": 437,
+          "position": 159,
+          "passes": 13
+        },
+        {
+          "id": 1609,
+          "position": 160,
+          "passes": 54
+        },
+        {
+          "id": 3158,
+          "position": 161,
+          "passes": 26
+        },
+        {
+          "id": 3649,
+          "position": 163,
+          "passes": 39
+        },
+        {
+          "id": 1479,
+          "position": 164,
+          "passes": 52
+        },
+        {
+          "id": 454,
+          "position": 165,
+          "passes": 28
+        },
+        {
+          "id": 1051,
+          "position": 168,
+          "passes": 11
+        },
+        {
+          "id": 14331,
+          "position": 169,
+          "passes": 18
+        },
+        {
+          "id": 1684,
+          "position": 171,
+          "passes": 44
+        },
+        {
+          "id": 2366,
+          "position": 176,
+          "passes": 29
+        },
+        {
+          "id": 9038,
+          "position": 178,
+          "passes": 7
+        },
+        {
+          "id": 1614,
+          "position": 187,
+          "passes": 55
+        },
+        {
+          "id": 762,
+          "position": 191,
+          "passes": 62
+        },
+        {
+          "id": 61,
+          "position": 200,
+          "passes": 74
+        },
+        {
+          "id": 4258,
+          "position": 211,
+          "passes": 26
+        },
+        {
+          "id": 1867,
+          "position": 212,
+          "passes": 9
+        },
+        {
+          "id": 270,
+          "position": 213,
+          "passes": 29
+        },
+        {
+          "id": 2394,
+          "position": 217,
+          "passes": 20
+        },
+        {
+          "id": 1288,
+          "position": 220,
+          "passes": 40
+        },
+        {
+          "id": 719,
+          "position": 221,
+          "passes": 132
+        },
+        {
+          "id": 2005,
+          "position": 229,
+          "passes": 301
+        },
+        {
+          "id": 9169,
+          "position": 232,
+          "passes": 44
+        },
+        {
+          "id": 356,
+          "position": 234,
+          "passes": 45
+        },
+        {
+          "id": 59,
+          "position": 235,
+          "passes": 26
+        },
+        {
+          "id": 3291,
+          "position": 236,
+          "passes": 89
+        },
+        {
+          "id": 3872,
+          "position": 243,
+          "passes": 18
+        },
+        {
+          "id": 204,
+          "position": 244,
+          "passes": 23
+        },
+        {
+          "id": 1265,
+          "position": 247,
+          "passes": 38
+        },
+        {
+          "id": 973,
+          "position": 248,
+          "passes": 121
+        },
+        {
+          "id": 441,
+          "position": 252,
+          "passes": 125
+        },
+        {
+          "id": 1682,
+          "position": 254,
+          "passes": 12
+        },
+        {
+          "id": 3853,
+          "position": 255,
+          "passes": 61
+        },
+        {
+          "id": 446,
+          "position": 260,
+          "passes": 51
+        },
+        {
+          "id": 1862,
+          "position": 264,
+          "passes": 96
+        },
+        {
+          "id": 3640,
+          "position": 265,
+          "passes": 99
+        },
+        {
+          "id": 7212,
+          "position": 267,
+          "passes": 160
+        },
+        {
+          "id": 3162,
+          "position": 268,
+          "passes": 11
+        },
+        {
+          "id": 1348,
+          "position": 269,
+          "passes": 40
+        },
+        {
+          "id": 4398,
+          "position": 270,
+          "passes": 37
+        },
+        {
+          "id": 468,
+          "position": 271,
+          "passes": 96
+        },
+        {
+          "id": 731,
+          "position": 274,
+          "passes": 14
+        },
+        {
+          "id": 359,
+          "position": 277,
+          "passes": 22
+        },
+        {
+          "id": 8031,
+          "position": 278,
+          "passes": 46
+        },
+        {
+          "id": 431,
+          "position": 280,
+          "passes": 27
+        },
+        {
+          "id": 3064,
+          "position": 283,
+          "passes": 5
+        }
+      ]
+    },
+    {
+      "name": "exponent-zero-url",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 0,
+      "boardCount": 0,
+      "actual": {
+        "page": 1,
+        "pages": 1,
+        "url": "http://localhost:8177/ranking.html?minTotalPasses=0&maxTotalPasses=0",
+        "meta": "完整公开范围（原范围） · 共 3,881 名玩家，数值范围内 0 人（每页 50 人）",
+        "match": "",
+        "empty": true,
+        "inputs": [
+          "0",
+          "0"
+        ]
+      },
+      "rows": []
+    },
+    {
+      "name": "blank-new-legacy",
+      "assertions": [
+        {
+          "name": "independent IDs, positions and pass values on selected page",
+          "pass": true
+        },
+        {
+          "name": "page count, clamp and empty state",
+          "pass": true
+        }
+      ],
+      "count": 1054,
+      "boardCount": 3842,
+      "actual": {
+        "page": 2,
+        "pages": 22,
+        "url": "http://localhost:8177/ranking.html?scope=public&country=CN&sortField=totalPasses&page=2",
+        "meta": "官网默认范围 · 共 3,842 名玩家（每页 50 人）",
+        "match": "地区 / 姓名 / ID 匹配 1,054 人（当前数值范围 3,842 人）",
+        "empty": false,
+        "inputs": [
+          "",
+          ""
+        ]
+      },
+      "rows": [
+        {
+          "id": 42,
+          "position": 137,
+          "passes": 76
+        },
+        {
+          "id": 471,
+          "position": 138,
+          "passes": 76
+        },
+        {
+          "id": 61,
+          "position": 142,
+          "passes": 74
+        },
+        {
+          "id": 658,
+          "position": 143,
+          "passes": 73
+        },
+        {
+          "id": 810,
+          "position": 145,
+          "passes": 73
+        },
+        {
+          "id": 3865,
+          "position": 146,
+          "passes": 73
+        },
+        {
+          "id": 7403,
+          "position": 147,
+          "passes": 73
+        },
+        {
+          "id": 2650,
+          "position": 152,
+          "passes": 72
+        },
+        {
+          "id": 638,
+          "position": 153,
+          "passes": 71
+        },
+        {
+          "id": 648,
+          "position": 154,
+          "passes": 71
+        },
+        {
+          "id": 3136,
+          "position": 155,
+          "passes": 71
+        },
+        {
+          "id": 7847,
+          "position": 156,
+          "passes": 71
+        },
+        {
+          "id": 6491,
+          "position": 161,
+          "passes": 70
+        },
+        {
+          "id": 443,
+          "position": 163,
+          "passes": 68
+        },
+        {
+          "id": 1117,
+          "position": 164,
+          "passes": 68
+        },
+        {
+          "id": 3372,
+          "position": 166,
+          "passes": 68
+        },
+        {
+          "id": 2167,
+          "position": 169,
+          "passes": 67
+        },
+        {
+          "id": 10936,
+          "position": 170,
+          "passes": 67
+        },
+        {
+          "id": 1756,
+          "position": 177,
+          "passes": 65
+        },
+        {
+          "id": 546,
+          "position": 179,
+          "passes": 64
+        },
+        {
+          "id": 3895,
+          "position": 181,
+          "passes": 64
+        },
+        {
+          "id": 9415,
+          "position": 182,
+          "passes": 64
+        },
+        {
+          "id": 1124,
+          "position": 188,
+          "passes": 63
+        },
+        {
+          "id": 2143,
+          "position": 189,
+          "passes": 63
+        },
+        {
+          "id": 762,
+          "position": 197,
+          "passes": 62
+        },
+        {
+          "id": 2006,
+          "position": 202,
+          "passes": 61
+        },
+        {
+          "id": 3853,
+          "position": 203,
+          "passes": 61
+        },
+        {
+          "id": 645,
+          "position": 207,
+          "passes": 60
+        },
+        {
+          "id": 2218,
+          "position": 213,
+          "passes": 59
+        },
+        {
+          "id": 3245,
+          "position": 214,
+          "passes": 59
+        },
+        {
+          "id": 611,
+          "position": 221,
+          "passes": 57
+        },
+        {
+          "id": 1079,
+          "position": 222,
+          "passes": 57
+        },
+        {
+          "id": 4067,
+          "position": 223,
+          "passes": 57
+        },
+        {
+          "id": 621,
+          "position": 225,
+          "passes": 56
+        },
+        {
+          "id": 3183,
+          "position": 228,
+          "passes": 56
+        },
+        {
+          "id": 1614,
+          "position": 233,
+          "passes": 55
+        },
+        {
+          "id": 2215,
+          "position": 234,
+          "passes": 55
+        },
+        {
+          "id": 6479,
+          "position": 237,
+          "passes": 55
+        },
+        {
+          "id": 1609,
+          "position": 239,
+          "passes": 54
+        },
+        {
+          "id": 1885,
+          "position": 240,
+          "passes": 54
+        },
+        {
+          "id": 3480,
+          "position": 241,
+          "passes": 54
+        },
+        {
+          "id": 3919,
+          "position": 242,
+          "passes": 54
+        },
+        {
+          "id": 4097,
+          "position": 243,
+          "passes": 54
+        },
+        {
+          "id": 6474,
+          "position": 245,
+          "passes": 54
+        },
+        {
+          "id": 993,
+          "position": 247,
+          "passes": 53
+        },
+        {
+          "id": 1751,
+          "position": 249,
+          "passes": 53
+        },
+        {
+          "id": 11058,
+          "position": 252,
+          "passes": 53
+        },
+        {
+          "id": 1479,
+          "position": 253,
+          "passes": 52
+        },
+        {
+          "id": 4526,
+          "position": 254,
+          "passes": 52
+        },
+        {
+          "id": 13927,
+          "position": 255,
+          "passes": 52
+        }
+      ]
+    }
+  ]
+}

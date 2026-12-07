@@ -1,0 +1,87 @@
+{
+  "scenarios": 2,
+  "assertions": 4,
+  "attempts": [
+    {
+      "job": "pwsh-2a01b86d8968468c",
+      "exit": 1,
+      "error": "CDP timeout Runtime.evaluate"
+    },
+    {
+      "job": "pwsh-bc697a707aa540a1",
+      "exit": 1,
+      "error": "CDP timeout Runtime.evaluate"
+    },
+    {
+      "job": "pwsh-7f7888eab3d04285",
+      "exit": 1,
+      "error": "CDP timeout Runtime.evaluate"
+    }
+  ],
+  "lesson": "paused old target made awaitPromise Runtime helper stall. Fresh target, precomputed click coordinates and synchronous call-frame evaluation; successful earlier real-load result retained once.",
+  "checks": [
+    {
+      "name": "latest-range-during-full-load",
+      "assertions": [
+        {
+          "name": "paused real HTTP200 first response; latest scope/country/name/range/page restored after complete real fetch",
+          "pass": true
+        },
+        {
+          "name": "exact independent #69/144 row and position; no stale100–200 result",
+          "pass": true
+        }
+      ],
+      "paused": {
+        "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=0",
+        "status": 200
+      },
+      "actual": {
+        "count": 3881,
+        "scope": "public",
+        "country": "DE",
+        "player": "#69",
+        "range": [
+          "144",
+          "144"
+        ],
+        "page": 1,
+        "rows": [
+          {
+            "id": 69,
+            "position": 1,
+            "passes": 144
+          }
+        ]
+      },
+      "method": "controlled history change while real response held, no fake payload"
+    },
+    {
+      "name": "old-real-denied-share-callback",
+      "assertions": [
+        {
+          "name": "actual permission denied catch paused before existing URL guard",
+          "pass": true
+        },
+        {
+          "name": "controlled latest144 after resume retains hidden manual/status and independent #69 row",
+          "pass": true
+        }
+      ],
+      "lineNumber": 580,
+      "reason": "other",
+      "actual": {
+        "manualHidden": true,
+        "status": "",
+        "range": [
+          "144",
+          "144"
+        ],
+        "rows": [
+          69
+        ]
+      },
+      "method": "fresh real-data target; native click/real Promise rejection; synchronous evaluateOnCallFrame switch while paused"
+    }
+  ]
+}

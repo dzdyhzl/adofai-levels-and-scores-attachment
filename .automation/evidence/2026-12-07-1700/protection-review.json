@@ -1,0 +1,80 @@
+{
+  "at": "2026-12-07T09:28:38.043Z",
+  "baselineCount": 42,
+  "missing": [],
+  "changed": [
+    {
+      "path": ".mnemon/documents/index.json",
+      "before": "974B74D21E1AA179D6C05CA4D51F07FD58464084FCC83ECE8D7CDD5549101111",
+      "after": "9B3A67B32400F3E22CA5AE8AAA3769372C4F07BF86C30382B9DC699BE912CBDD",
+      "ownership": "unknown external source; protected/unread content/unstaged"
+    }
+  ],
+  "unchanged": [
+    ".automation/ITERATION.md",
+    ".automation/MODEL_PROBE.json",
+    ".automation/SCHEDULE_PROMPT.md",
+    ".automation/STATE.json",
+    ".automation/evidence/2026-12-07-1000/local-initial.json",
+    ".automation/evidence/2026-12-07-1000/local-region-desktop.png",
+    ".automation/evidence/2026-12-07-1000/local-region-mobile.png",
+    ".automation/evidence/2026-12-07-1000/network-and-retry.json",
+    ".automation/evidence/2026-12-07-1000/official-after-retry.png",
+    ".automation/evidence/2026-12-07-1000/official-before.json",
+    ".automation/evidence/2026-12-07-1000/official-before.png",
+    ".automation/evidence/2026-12-07-1000/official-board-before-filter.png",
+    ".automation/evidence/2026-12-07-1000/official-china-result.json",
+    ".automation/evidence/2026-12-07-1000/official-china-result.png",
+    ".automation/evidence/2026-12-07-1000/official-china-selected.png",
+    ".automation/evidence/2026-12-07-1000/official-controls.json",
+    ".automation/evidence/2026-12-07-1000/official-country-options.json",
+    ".automation/evidence/2026-12-07-1000/official-country-options.png",
+    ".automation/evidence/2026-12-07-1000/official-filter-open.json",
+    ".automation/evidence/2026-12-07-1000/official-filter-open.png",
+    ".automation/evidence/2026-12-07-1000/official-hit-test.json",
+    ".automation/evidence/2026-12-07-1000/official-region-interaction.json",
+    ".automation/evidence/2026-12-07-1000/public-api.json",
+    ".automation/evidence/2026-12-07-1300/core-attempt.json",
+    ".automation/evidence/2026-12-07-1300/official-before.png",
+    ".automation/evidence/2026-12-07-1300/official-current.png",
+    ".automation/evidence/2026-12-07-1300/official-filter.png",
+    ".automation/evidence/2026-12-07-1300/race-attempt.json",
+    ".mnemon/documents/active/tuf-8abbb1e9.md",
+    ".mnemon/documents/active/tuf-93240030.md",
+    ".mnemon/documents/active/tuf-e560d714.md",
+    ".mnemon/documents/active/tuf-f24b97fb.md",
+    ".mnemon/documents/active/tuf-f6e3177f.md",
+    ".mnemon/documents/active/tuf-scorev2-4e052251.md",
+    ".mnemon/documents/active/tuf-scorev2-5738c2f9.md",
+    ".mnemon/documents/active/tuf-url-79e12025.md",
+    ".mnemon/documents/active/tuf-url-7ffe96ec.md",
+    ".mnemon/documents/active/tuf-url-9eb9f8fc.md",
+    ".mnemon/runtime/MEMORY.md",
+    ".mnemon/runtime/USER.md",
+    ".mnemon/runtime/memories.json"
+  ],
+  "ownNew": [
+    ".automation/evidence/2026-12-07-1700/before.json",
+    ".automation/evidence/2026-12-07-1700/boundary-final.json",
+    ".automation/evidence/2026-12-07-1700/core-final.json",
+    ".automation/evidence/2026-12-07-1700/final-review.json",
+    ".automation/evidence/2026-12-07-1700/independent-expected.json",
+    ".automation/evidence/2026-12-07-1700/local-390-range.png",
+    ".automation/evidence/2026-12-07-1700/local-before.png",
+    ".automation/evidence/2026-12-07-1700/local-range-desktop.png",
+    ".automation/evidence/2026-12-07-1700/local-range-page2.png",
+    ".automation/evidence/2026-12-07-1700/official-range.json",
+    ".automation/evidence/2026-12-07-1700/official-range.png",
+    ".automation/evidence/2026-12-07-1700/public-api-summary.json",
+    ".automation/evidence/2026-12-07-1700/scenario.md",
+    ".automation/evidence/2026-12-07-1700/ui-final.json"
+  ],
+  "newExternal": [
+    {
+      "path": ".mnemon/documents/active/tuf-ff39919d.md",
+      "source": "unknown; content not read; preserve unstaged"
+    }
+  ],
+  "protectedStaged": [],
+  "noProtectedWritesByWorker": true
+}

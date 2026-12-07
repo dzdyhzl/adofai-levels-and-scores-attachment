@@ -1,0 +1,129 @@
+{
+  "method": "native CDP mouse/keyboard + real browser navigation and clipboard permission; new document URL read from selected real fallback, not system clipboard paste",
+  "scenarios": 8,
+  "assertions": 13,
+  "checks": [
+    {
+      "name": "native-count-bounds-reset-page",
+      "assertions": [
+        {
+          "name": "mouse/keyboard min100 + max200 filters actual public rows",
+          "pass": true
+        },
+        {
+          "name": "page resets1 preserving scope/sort/unrelated parameter",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "native-pager",
+      "assertions": [
+        {
+          "name": "Enter jump to2 shows independent final10 rows and positions",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "native-clear-name-preserves-bounds",
+      "assertions": [
+        {
+          "name": "clear-name retains new range and restores its page1 rows",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "browser-history",
+      "assertions": [
+        {
+          "name": "two native same-bound edits become exactly one new history entry",
+          "pass": true
+        },
+        {
+          "name": "real browser back restores prior200 and exact independent rows; forward restores202 and separately computed IDs",
+          "pass": true
+        }
+      ],
+      "beforeIndex": 13,
+      "afterIndex": 14
+    },
+    {
+      "name": "real-denied-share",
+      "assertions": [
+        {
+          "name": "actual clipboard-write permission denied",
+          "pass": true
+        },
+        {
+          "name": "fallback URL focused fully selected includes range/page",
+          "pass": true
+        }
+      ],
+      "permission": "denied",
+      "manual": {
+        "url": "http://localhost:8177/ranking.html?scope=public&sortField=totalPasses&keep=native&minTotalPasses=100&maxTotalPasses=200&page=2#boardPanel",
+        "focus": true,
+        "start": 0,
+        "end": 137
+      }
+    },
+    {
+      "name": "shared-new-document-refresh",
+      "assertions": [
+        {
+          "name": "new target opens selected real fallback URL with independent page2 rows",
+          "pass": true
+        },
+        {
+          "name": "ignoreCache refresh creates new document preserving exact rows",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "native-double-empty",
+      "assertions": [
+        {
+          "name": "both cleared bounds recover original scope/sort full rows",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "native-390-keyboard",
+      "assertions": [
+        {
+          "name": "Tab advances new lower to upper; typed range exact rows",
+          "pass": true
+        },
+        {
+          "name": "no outer horizontal overflow and table internal scroll",
+          "pass": true
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "scroll": 380,
+        "controls": [
+          {
+            "id": "minTotalPasses",
+            "width": 64,
+            "valid": true
+          },
+          {
+            "id": "maxTotalPasses",
+            "width": 64,
+            "valid": true
+          }
+        ],
+        "table": {
+          "width": 294,
+          "scroll": 977,
+          "moved": true
+        }
+      }
+    }
+  ]
+}

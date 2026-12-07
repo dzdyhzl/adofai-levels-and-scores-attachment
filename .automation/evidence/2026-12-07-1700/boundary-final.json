@@ -1,0 +1,195 @@
+{
+  "method": "constructed pure-function inputs only; expected IDs literal and independent of implementation; no allPlayers/API payload mutation",
+  "scenarios": 9,
+  "assertions": 9,
+  "checks": [
+    {
+      "name": "zero keeps numeric zero and numeric string",
+      "ranges": [
+        {
+          "key": "totalPasses",
+          "min": 0,
+          "max": 0
+        }
+      ],
+      "expected": [
+        1,
+        9
+      ],
+      "actual": [
+        1,
+        9
+      ],
+      "pass": true
+    },
+    {
+      "name": "lower only excludes missing/nonfinite/boolean",
+      "ranges": [
+        {
+          "key": "totalPasses",
+          "min": 0,
+          "max": null
+        }
+      ],
+      "expected": [
+        1,
+        9,
+        10
+      ],
+      "actual": [
+        1,
+        9,
+        10
+      ],
+      "pass": true
+    },
+    {
+      "name": "upper only accepts negative/zero",
+      "ranges": [
+        {
+          "key": "totalPasses",
+          "min": null,
+          "max": 0
+        }
+      ],
+      "expected": [
+        1,
+        9,
+        13
+      ],
+      "actual": [
+        1,
+        9,
+        13
+      ],
+      "pass": true
+    },
+    {
+      "name": "closed fractional equality",
+      "ranges": [
+        {
+          "key": "totalPasses",
+          "min": 1.5,
+          "max": 1.5
+        }
+      ],
+      "expected": [
+        10
+      ],
+      "actual": [
+        10
+      ],
+      "pass": true
+    },
+    {
+      "name": "negative closed endpoints",
+      "ranges": [
+        {
+          "key": "totalPasses",
+          "min": -1,
+          "max": 0
+        }
+      ],
+      "expected": [
+        1,
+        9,
+        13
+      ],
+      "actual": [
+        1,
+        9,
+        13
+      ],
+      "pass": true
+    },
+    {
+      "name": "contradiction stays empty",
+      "ranges": [
+        {
+          "key": "totalPasses",
+          "min": 2,
+          "max": 1
+        }
+      ],
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "name": "double-empty no active ranges preserves every row",
+      "ranges": [],
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "pass": true
+    },
+    {
+      "name": "old ranked score range uses same missing-value parser",
+      "ranges": [
+        {
+          "key": "rankedScore",
+          "min": 0,
+          "max": 0
+        }
+      ],
+      "expected": [
+        1,
+        9
+      ],
+      "actual": [
+        1,
+        9
+      ],
+      "pass": true
+    },
+    {
+      "name": "count and old range AND",
+      "ranges": [
+        {
+          "key": "totalPasses",
+          "min": 0,
+          "max": 2
+        },
+        {
+          "key": "rankedScore",
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "expected": [
+        10
+      ],
+      "actual": [
+        10
+      ],
+      "pass": true
+    }
+  ]
+}

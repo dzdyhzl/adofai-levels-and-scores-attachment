@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-07T09:21:37.133Z",
+  "syntax": [
+    {
+      "file": "ranking.html",
+      "inline": 0,
+      "pass": true
+    },
+    {
+      "file": "ranking.html",
+      "inline": 1,
+      "pass": true
+    }
+  ],
+  "files": [
+    {
+      "name": "ranking.html",
+      "sha256": "a68293d8875a29e4ddc4a52303be029623705e9ec55d1ce80b269bb452bf24b0",
+      "bom": true,
+      "CRLF": 149,
+      "bareLF": 466
+    },
+    {
+      "name": "README.md",
+      "sha256": "27b3b393d4667d764955d6159ad82032d2d568ec0adaa88e0a69d2234d4adeba",
+      "bom": false,
+      "CRLF": 135,
+      "bareLF": 0
+    }
+  ],
+  "simplification": {
+    "reused": [
+      "RANGE_FILTERS + boardInputs/default map/event binding",
+      "existing readRangeValue parser for player values; removed separate Number coercion that made missing values zero",
+      "single scope/range/filter/sort/position pipeline and50pager",
+      "existing slimPlayer/full fetch/v2 cache, URL/history/share guards",
+      "existing rangeRow CSS"
+    ],
+    "removed": [
+      "replaced redundant field Number conversion with existing parser, no extra parser/helper",
+      "no duplicate count filter/sort/cache/state implementation added"
+    ],
+    "newDependencies": 0,
+    "newAPI": 0,
+    "newCache": 0
+  },
+  "uniqueStaticIds": 35,
+  "diffCheck": true,
+  "diffStat": "2\t2\tREADME.md\n14\t7\tranking.html\n"
+}

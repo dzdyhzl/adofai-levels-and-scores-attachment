@@ -81,13 +81,19 @@
             <input id="maxPpScore" type="number" placeholder="上限">
           </div>
           <div class="rangeRow">
+            <span class="rangeLabel">通过数</span>
+            <input id="minTotalPasses" type="number" step="any" placeholder="下限" aria-label="通过数下限" aria-describedby="rangeHint">
+            <span class="rangeDash">~</span>
+            <input id="maxTotalPasses" type="number" step="any" placeholder="上限" aria-label="通过数上限" aria-describedby="rangeHint">
+          </div>
+          <div class="rangeRow">
             <span class="rangeLabel">平均 XAcc（%）</span>
             <input id="minAverageXacc" type="number" min="0" max="100" step="any" placeholder="下限">
             <span class="rangeDash">~</span>
             <input id="maxAverageXacc" type="number" min="0" max="100" step="any" placeholder="上限">
           </div>
         </div>
-        <p class="rangeHint">多个范围可同时生效，可只填一侧；平均 XAcc 按百分数填写（如 99.5）。</p>
+        <p id="rangeHint" class="rangeHint">多个范围同时生效，包含端点，可只填一侧；下限大于上限时无匹配。通过数是公开累计统计，不代表近期活跃度；0 有效，可用小数作阈值。平均 XAcc 按百分数填写（如 99.5）。</p>
       </div>
       <form id="playerSearchForm" class="playerSearch">
         <label for="playerSearch">查找玩家</label>
@@ -95,7 +101,7 @@
           <input id="playerSearch" type="search" placeholder="玩家名或 #玩家ID" autocomplete="off" aria-describedby="playerSearchHint">
           <button id="clearPlayerSearch" type="button" disabled>清除姓名</button>
         </div>
-        <p id="playerSearchHint" class="rangeHint">搜索覆盖所选榜单范围，并与地区、分数范围同时生效。榜内位置按所选范围、当前排序和分数范围计算，地区与姓名搜索保留原位置；启用排序时同分按玩家 ID 升序。</p>
+        <p id="playerSearchHint" class="rangeHint">搜索覆盖所选榜单范围，并与地区、数值范围同时生效。榜内位置按所选范围、当前排序和数值范围计算，地区与姓名搜索保留原位置；启用排序时同分按玩家 ID 升序。</p>
         <p id="playerSearchStatus" role="status" aria-live="polite"></p>
       </form>
       <div class="boardShare">
@@ -179,6 +185,7 @@
       { key: "rankedScore", min: "minRankedScore", max: "maxRankedScore" },
       { key: "generalScore", min: "minGeneralScore", max: "maxGeneralScore" },
       { key: "ppScore", min: "minPpScore", max: "maxPpScore" },
+      { key: "totalPasses", min: "minTotalPasses", max: "maxTotalPasses" },
       { key: "averageXacc", min: "minAverageXacc", max: "maxAverageXacc", percent: true }
     ];
 
@@ -313,8 +320,8 @@
       const fallback = direction === 1 ? Infinity : -Infinity;
       const list = players.filter((player) =>
         ranges.every(({ key, min, max }) => {
-          const value = Number(player[key]);
-          if (!Number.isFinite(value)) return false;
+          const value = readRangeValue(String(player[key] ?? ""));
+          if (value == null || !Number.isFinite(value)) return false;
           if (min != null && value < min) return false;
           if (max != null && value > max) return false;
           return true;
@@ -344,7 +351,7 @@
       );
       clearPlayerSearch.disabled = playerSearch.value.length === 0;
       playerSearchStatus.textContent = query || countryFilter.value
-        ? `地区 / 姓名 / ID 匹配 ${list.length.toLocaleString("zh-CN")} 人（当前分数范围 ${board.length.toLocaleString("zh-CN")} 人）`
+        ? `地区 / 姓名 / ID 匹配 ${list.length.toLocaleString("zh-CN")} 人（当前数值范围 ${board.length.toLocaleString("zh-CN")} 人）`
         : "";
       const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
       page = Math.min(Math.max(1, page), pages);
@@ -389,7 +396,7 @@
 
       if (!list.length) {
         const row = document.createElement("tr");
-        const cell = makeCell("当前条件下没有玩家，请修改榜单范围、地区、姓名 / ID 或分数范围。");
+        const cell = makeCell("当前条件下没有玩家，请修改榜单范围、地区、姓名 / ID 或数值范围。");
         cell.colSpan = 8;
         cell.className = "emptyPlayers";
         row.append(cell);
@@ -397,7 +404,7 @@
       }
 
       const filteredNote =
-        board.length === players.length ? "" : `，分数范围内 ${board.length.toLocaleString("zh-CN")} 人`;
+        board.length === players.length ? "" : `，数值范围内 ${board.length.toLocaleString("zh-CN")} 人`;
       const invalidNote = invalid ? "，范围输入有无效数字" : "";
       boardMeta.textContent = `${boardScope.selectedOptions[0].textContent} · 共 ${players.length.toLocaleString("zh-CN")} 名玩家${filteredNote}${invalidNote}（每页 ${PAGE_SIZE} 人）`;
       lastPages = pages;
