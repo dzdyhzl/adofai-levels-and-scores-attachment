@@ -1,0 +1,83 @@
+{
+  "at": "2026-12-07T09:31:43.463Z",
+  "baseline": "d2c9f72f1661336f5207100253c1dcd380ff75d6",
+  "branch": "main",
+  "origin": "https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git",
+  "featureSha": "8230930351454d99cb832774c6dd69068a3d47ea",
+  "paths": [
+    "README.md",
+    "ranking.html",
+    ".automation/evidence/2026-12-07-1700/scenario.md",
+    ".automation/evidence/2026-12-07-1700/before.json",
+    ".automation/evidence/2026-12-07-1700/official-range.json",
+    ".automation/evidence/2026-12-07-1700/official-range.png",
+    ".automation/evidence/2026-12-07-1700/local-before.png",
+    ".automation/evidence/2026-12-07-1700/public-api-summary.json",
+    ".automation/evidence/2026-12-07-1700/independent-expected.json",
+    ".automation/evidence/2026-12-07-1700/core-final.json",
+    ".automation/evidence/2026-12-07-1700/ui-final.json",
+    ".automation/evidence/2026-12-07-1700/boundary-final.json",
+    ".automation/evidence/2026-12-07-1700/async-final.json",
+    ".automation/evidence/2026-12-07-1700/final-review.json",
+    ".automation/evidence/2026-12-07-1700/local-range-desktop.png",
+    ".automation/evidence/2026-12-07-1700/local-range-page2.png",
+    ".automation/evidence/2026-12-07-1700/local-390-range.png",
+    ".automation/evidence/2026-12-07-1700/protection-review.json",
+    ".automation/evidence/2026-12-07-1700/verification.md",
+    ".automation/evidence/2026-12-07-1700/resources-register.json"
+  ],
+  "stagedCheck": {
+    "args": [
+      "diff",
+      "--cached",
+      "--check"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "commit": {
+    "args": [
+      "commit",
+      "-m",
+      "feat: filter player leaderboard by total passes range"
+    ],
+    "exit": 0,
+    "stdout": "[main 8230930] feat: filter player leaderboard by total passes range\n 20 files changed, 7020 insertions(+), 9 deletions(-)\n create mode 100644 .automation/evidence/2026-12-07-1700/async-final.json\n create mode 100644 .automation/evidence/2026-12-07-1700/before.json\n create mode 100644 .automation/evidence/2026-12-07-1700/boundary-final.json\n create mode 100644 .automation/evidence/2026-12-07-1700/core-final.json\n create mode 100644 .automation/evidence/2026-12-07-1700/final-review.json\n create mode 100644 .automation/evidence/2026-12-07-1700/independent-expected.json\n create mode 100644 .automation/evidence/2026-12-07-1700/local-390-range.png\n create mode 100644 .automation/evidence/2026-12-07-1700/local-before.png\n create mode 100644 .automation/evidence/2026-12-07-1700/local-range-desktop.png\n create mode 100644 .automation/evidence/2026-12-07-1700/local-range-page2.png\n create mode 100644 .automation/evidence/2026-12-07-1700/official-range.json\n create mode 100644 .automation/evidence/2026-12-07-1700/official-range.png\n create mode 100644 .automation/evidence/2026-12-07-1700/protection-review.json\n create mode 100644 .automation/evidence/2026-12-07-1700/public-api-summary.json\n create mode 100644 .automation/evidence/2026-12-07-1700/resources-register.json\n create mode 100644 .automation/evidence/2026-12-07-1700/scenario.md\n create mode 100644 .automation/evidence/2026-12-07-1700/ui-final.json\n create mode 100644 .automation/evidence/2026-12-07-1700/verification.md\n",
+    "stderr": ""
+  },
+  "push": {
+    "args": [
+      "push",
+      "origin",
+      "main"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "To https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git\n   d2c9f72..8230930  main -> main\n"
+  },
+  "actualLiveRemote": {
+    "args": [
+      "ls-remote",
+      "origin",
+      "refs/heads/main"
+    ],
+    "exit": 0,
+    "stdout": "8230930351454d99cb832774c6dd69068a3d47ea\trefs/heads/main\n",
+    "stderr": ""
+  },
+  "divergence": {
+    "args": [
+      "rev-list",
+      "--left-right",
+      "--count",
+      "HEAD...origin/main"
+    ],
+    "exit": 0,
+    "stdout": "0\t0\n",
+    "stderr": ""
+  },
+  "allThreeAuthorizationGuards": true,
+  "pagesDeployment": "not verified; Git push is not deployment proof",
+  "finalDocumentationSha": "reported in final closing, intentionally not self-referentially written here"
+}

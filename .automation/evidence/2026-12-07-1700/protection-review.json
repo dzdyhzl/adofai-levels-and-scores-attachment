@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T09:28:38.043Z",
+  "at": "2026-12-07T09:35:30.460Z",
   "baselineCount": 42,
   "missing": [],
   "changed": [
@@ -54,20 +54,8 @@
     ".mnemon/runtime/memories.json"
   ],
   "ownNew": [
-    ".automation/evidence/2026-12-07-1700/before.json",
-    ".automation/evidence/2026-12-07-1700/boundary-final.json",
-    ".automation/evidence/2026-12-07-1700/core-final.json",
-    ".automation/evidence/2026-12-07-1700/final-review.json",
-    ".automation/evidence/2026-12-07-1700/independent-expected.json",
-    ".automation/evidence/2026-12-07-1700/local-390-range.png",
-    ".automation/evidence/2026-12-07-1700/local-before.png",
-    ".automation/evidence/2026-12-07-1700/local-range-desktop.png",
-    ".automation/evidence/2026-12-07-1700/local-range-page2.png",
-    ".automation/evidence/2026-12-07-1700/official-range.json",
-    ".automation/evidence/2026-12-07-1700/official-range.png",
-    ".automation/evidence/2026-12-07-1700/public-api-summary.json",
-    ".automation/evidence/2026-12-07-1700/scenario.md",
-    ".automation/evidence/2026-12-07-1700/ui-final.json"
+    ".automation/evidence/2026-12-07-1700/feature-push-receipt.json",
+    ".automation/evidence/2026-12-07-1700/resources-final.json"
   ],
   "newExternal": [
     {

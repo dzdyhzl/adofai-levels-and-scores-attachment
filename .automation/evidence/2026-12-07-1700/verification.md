@@ -30,6 +30,8 @@
 
 ## 精简及 post-check
 
+证据也去重：保留独立预期的完整选中页，core-final中重复实际行数组改为SHA256与头尾样本；19组实际/独立预期摘要逐项相等，原场景/断言数量不变，不重跑产品测试凑数。
+
 仅ranking.html产品+14/-7、README+2/-2。复用RANGE_FILTERS、boardInputs/default map、400ms事件、同一过滤/排序/位置/50人分页、slimPlayer/v2缓存、URL/分享guard、rangeRow CSS。删除原独立Number(player[key])强制转换，复用既有readRangeValue处理字段值，避免null/空误作0；未增加helper/compat分支/缓存版本/第二排序/状态。无新依赖/API请求路径。
 
 实现后及precommit两次精简审查，确认无重复/unused/dead新增；精简后功能39/66通过、2个inline脚本vm.Script语法通过、静态ID35个无重复、git diff --check通过，完整diff人工审阅。编辑传输曾去BOM/统一换行，已恢复：ranking UTF8 BOM、HTML/尾部CRLF149行、inlineJS至关闭script LF466行（原143/465，新HTML6行和JS1行）；README无BOM/135CRLF。Git autocrlf提示仅是仓库既有换行策略，工作字节未再次归一化。

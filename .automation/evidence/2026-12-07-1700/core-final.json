@@ -42,7 +42,10 @@
           "200"
         ]
       },
-      "rows": [
+      "actualRowsSha256": "ad48bfbca216f87b943f16698d261e5cdbfeb36a5be3dc33e97fffa774d18282",
+      "expectedRowsSha256": "ad48bfbca216f87b943f16698d261e5cdbfeb36a5be3dc33e97fffa774d18282",
+      "rowCount": 11,
+      "firstThree": [
         {
           "id": 6199,
           "position": 51,
@@ -57,32 +60,9 @@
           "id": 692,
           "position": 53,
           "passes": 100
-        },
-        {
-          "id": 890,
-          "position": 54,
-          "passes": 112
-        },
-        {
-          "id": 9998,
-          "position": 55,
-          "passes": 105
-        },
-        {
-          "id": 4210,
-          "position": 56,
-          "passes": 133
-        },
-        {
-          "id": 14660,
-          "position": 57,
-          "passes": 142
-        },
-        {
-          "id": 187,
-          "position": 58,
-          "passes": 129
-        },
+        }
+      ],
+      "lastThree": [
         {
           "id": 8440,
           "position": 59,
@@ -126,7 +106,10 @@
           "200"
         ]
       },
-      "rows": [
+      "actualRowsSha256": "ab6ea9fc3a1fb63c1c67f5ef861115fdf6f5d0832d66a2149bb278ece09130bf",
+      "expectedRowsSha256": "ab6ea9fc3a1fb63c1c67f5ef861115fdf6f5d0832d66a2149bb278ece09130bf",
+      "rowCount": 10,
+      "firstThree": [
         {
           "id": 526,
           "position": 51,
@@ -141,27 +124,9 @@
           "id": 890,
           "position": 53,
           "passes": 112
-        },
-        {
-          "id": 9998,
-          "position": 54,
-          "passes": 105
-        },
-        {
-          "id": 4210,
-          "position": 55,
-          "passes": 133
-        },
-        {
-          "id": 14660,
-          "position": 56,
-          "passes": 142
-        },
-        {
-          "id": 187,
-          "position": 57,
-          "passes": 129
-        },
+        }
+      ],
+      "lastThree": [
         {
           "id": 8440,
           "position": 58,
@@ -205,7 +170,10 @@
           ""
         ]
       },
-      "rows": [
+      "actualRowsSha256": "1cf0995ca8da08f308da9f3021e156b8d78da9f64aabaa6538c7105857d57a5c",
+      "expectedRowsSha256": "1cf0995ca8da08f308da9f3021e156b8d78da9f64aabaa6538c7105857d57a5c",
+      "rowCount": 50,
+      "firstThree": [
         {
           "id": 692,
           "position": 1,
@@ -220,227 +188,9 @@
           "id": 5667,
           "position": 3,
           "passes": 100
-        },
-        {
-          "id": 314,
-          "position": 4,
-          "passes": 102
-        },
-        {
-          "id": 4811,
-          "position": 5,
-          "passes": 102
-        },
-        {
-          "id": 6102,
-          "position": 6,
-          "passes": 103
-        },
-        {
-          "id": 45,
-          "position": 7,
-          "passes": 105
-        },
-        {
-          "id": 282,
-          "position": 8,
-          "passes": 105
-        },
-        {
-          "id": 321,
-          "position": 9,
-          "passes": 105
-        },
-        {
-          "id": 5767,
-          "position": 10,
-          "passes": 105
-        },
-        {
-          "id": 9998,
-          "position": 11,
-          "passes": 105
-        },
-        {
-          "id": 54,
-          "position": 12,
-          "passes": 106
-        },
-        {
-          "id": 421,
-          "position": 13,
-          "passes": 106
-        },
-        {
-          "id": 1980,
-          "position": 14,
-          "passes": 106
-        },
-        {
-          "id": 10314,
-          "position": 15,
-          "passes": 106
-        },
-        {
-          "id": 70,
-          "position": 16,
-          "passes": 108
-        },
-        {
-          "id": 526,
-          "position": 17,
-          "passes": 108
-        },
-        {
-          "id": 6199,
-          "position": 18,
-          "passes": 108
-        },
-        {
-          "id": 1,
-          "position": 19,
-          "passes": 109
-        },
-        {
-          "id": 477,
-          "position": 20,
-          "passes": 109
-        },
-        {
-          "id": 10197,
-          "position": 21,
-          "passes": 109
-        },
-        {
-          "id": 8179,
-          "position": 22,
-          "passes": 110
-        },
-        {
-          "id": 41,
-          "position": 23,
-          "passes": 111
-        },
-        {
-          "id": 24,
-          "position": 24,
-          "passes": 112
-        },
-        {
-          "id": 890,
-          "position": 25,
-          "passes": 112
-        },
-        {
-          "id": 8918,
-          "position": 26,
-          "passes": 117
-        },
-        {
-          "id": 85,
-          "position": 27,
-          "passes": 118
-        },
-        {
-          "id": 973,
-          "position": 28,
-          "passes": 121
-        },
-        {
-          "id": 12,
-          "position": 29,
-          "passes": 122
-        },
-        {
-          "id": 469,
-          "position": 30,
-          "passes": 124
-        },
-        {
-          "id": 8527,
-          "position": 31,
-          "passes": 124
-        },
-        {
-          "id": 441,
-          "position": 32,
-          "passes": 125
-        },
-        {
-          "id": 497,
-          "position": 33,
-          "passes": 127
-        },
-        {
-          "id": 84,
-          "position": 34,
-          "passes": 128
-        },
-        {
-          "id": 187,
-          "position": 35,
-          "passes": 129
-        },
-        {
-          "id": 13810,
-          "position": 36,
-          "passes": 131
-        },
-        {
-          "id": 719,
-          "position": 37,
-          "passes": 132
-        },
-        {
-          "id": 4210,
-          "position": 38,
-          "passes": 133
-        },
-        {
-          "id": 660,
-          "position": 39,
-          "passes": 134
-        },
-        {
-          "id": 1468,
-          "position": 40,
-          "passes": 134
-        },
-        {
-          "id": 5,
-          "position": 41,
-          "passes": 142
-        },
-        {
-          "id": 14660,
-          "position": 42,
-          "passes": 142
-        },
-        {
-          "id": 69,
-          "position": 43,
-          "passes": 144
-        },
-        {
-          "id": 14282,
-          "position": 44,
-          "passes": 147
-        },
-        {
-          "id": 319,
-          "position": 45,
-          "passes": 148
-        },
-        {
-          "id": 684,
-          "position": 46,
-          "passes": 150
-        },
-        {
-          "id": 3682,
-          "position": 47,
-          "passes": 150
-        },
+        }
+      ],
+      "lastThree": [
         {
           "id": 479,
           "position": 48,
@@ -484,7 +234,11 @@
           "0"
         ]
       },
-      "rows": []
+      "actualRowsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "expectedRowsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rowCount": 0,
+      "firstThree": [],
+      "lastThree": []
     },
     {
       "name": "zero-equal",
@@ -512,7 +266,11 @@
           "0"
         ]
       },
-      "rows": []
+      "actualRowsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "expectedRowsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rowCount": 0,
+      "firstThree": [],
+      "lastThree": []
     },
     {
       "name": "equal144",
@@ -540,7 +298,17 @@
           "144"
         ]
       },
-      "rows": [
+      "actualRowsSha256": "3c4f156d2017ce89d12acf8515421878f2438a8db6fc3b92fd7ce59f52d4c364",
+      "expectedRowsSha256": "3c4f156d2017ce89d12acf8515421878f2438a8db6fc3b92fd7ce59f52d4c364",
+      "rowCount": 1,
+      "firstThree": [
+        {
+          "id": 69,
+          "position": 1,
+          "passes": 144
+        }
+      ],
+      "lastThree": [
         {
           "id": 69,
           "position": 1,
@@ -574,7 +342,10 @@
           "200.5"
         ]
       },
-      "rows": [
+      "actualRowsSha256": "836a0ef81e4794565a608c9fe766f1ea3b903ea684b610134e097a5359bb6461",
+      "expectedRowsSha256": "836a0ef81e4794565a608c9fe766f1ea3b903ea684b610134e097a5359bb6461",
+      "rowCount": 50,
+      "firstThree": [
         {
           "id": 69,
           "position": 1,
@@ -589,227 +360,9 @@
           "id": 85,
           "position": 3,
           "passes": 118
-        },
-        {
-          "id": 421,
-          "position": 4,
-          "passes": 106
-        },
-        {
-          "id": 469,
-          "position": 5,
-          "passes": 124
-        },
-        {
-          "id": 314,
-          "position": 6,
-          "passes": 102
-        },
-        {
-          "id": 1,
-          "position": 7,
-          "passes": 109
-        },
-        {
-          "id": 41,
-          "position": 8,
-          "passes": 111
-        },
-        {
-          "id": 5,
-          "position": 9,
-          "passes": 142
-        },
-        {
-          "id": 54,
-          "position": 10,
-          "passes": 106
-        },
-        {
-          "id": 319,
-          "position": 11,
-          "passes": 148
-        },
-        {
-          "id": 477,
-          "position": 12,
-          "passes": 109
-        },
-        {
-          "id": 4811,
-          "position": 13,
-          "passes": 102
-        },
-        {
-          "id": 7031,
-          "position": 14,
-          "passes": 177
-        },
-        {
-          "id": 424,
-          "position": 15,
-          "passes": 188
-        },
-        {
-          "id": 84,
-          "position": 16,
-          "passes": 128
-        },
-        {
-          "id": 3296,
-          "position": 17,
-          "passes": 191
-        },
-        {
-          "id": 719,
-          "position": 18,
-          "passes": 132
-        },
-        {
-          "id": 246,
-          "position": 19,
-          "passes": 169
-        },
-        {
-          "id": 973,
-          "position": 20,
-          "passes": 121
-        },
-        {
-          "id": 441,
-          "position": 21,
-          "passes": 125
-        },
-        {
-          "id": 7212,
-          "position": 22,
-          "passes": 160
-        },
-        {
-          "id": 10197,
-          "position": 23,
-          "passes": 109
-        },
-        {
-          "id": 14282,
-          "position": 24,
-          "passes": 147
-        },
-        {
-          "id": 660,
-          "position": 25,
-          "passes": 134
-        },
-        {
-          "id": 6102,
-          "position": 26,
-          "passes": 103
-        },
-        {
-          "id": 8179,
-          "position": 27,
-          "passes": 110
-        },
-        {
-          "id": 3883,
-          "position": 28,
-          "passes": 166
-        },
-        {
-          "id": 24,
-          "position": 29,
-          "passes": 112
-        },
-        {
-          "id": 413,
-          "position": 30,
-          "passes": 177
-        },
-        {
-          "id": 70,
-          "position": 31,
-          "passes": 108
-        },
-        {
-          "id": 12,
-          "position": 32,
-          "passes": 122
-        },
-        {
-          "id": 282,
-          "position": 33,
-          "passes": 105
-        },
-        {
-          "id": 321,
-          "position": 34,
-          "passes": 105
-        },
-        {
-          "id": 45,
-          "position": 35,
-          "passes": 105
-        },
-        {
-          "id": 11798,
-          "position": 36,
-          "passes": 170
-        },
-        {
-          "id": 6581,
-          "position": 37,
-          "passes": 171
-        },
-        {
-          "id": 8918,
-          "position": 38,
-          "passes": 117
-        },
-        {
-          "id": 3682,
-          "position": 39,
-          "passes": 150
-        },
-        {
-          "id": 684,
-          "position": 40,
-          "passes": 150
-        },
-        {
-          "id": 1318,
-          "position": 41,
-          "passes": 183
-        },
-        {
-          "id": 4779,
-          "position": 42,
-          "passes": 154
-        },
-        {
-          "id": 1980,
-          "position": 43,
-          "passes": 106
-        },
-        {
-          "id": 111,
-          "position": 44,
-          "passes": 194
-        },
-        {
-          "id": 479,
-          "position": 45,
-          "passes": 152
-        },
-        {
-          "id": 8527,
-          "position": 46,
-          "passes": 124
-        },
-        {
-          "id": 1468,
-          "position": 47,
-          "passes": 134
-        },
+        }
+      ],
+      "lastThree": [
         {
           "id": 10314,
           "position": 48,
@@ -853,7 +406,11 @@
           "0"
         ]
       },
-      "rows": []
+      "actualRowsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "expectedRowsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rowCount": 0,
+      "firstThree": [],
+      "lastThree": []
     },
     {
       "name": "contradiction",
@@ -881,7 +438,11 @@
           "100"
         ]
       },
-      "rows": []
+      "actualRowsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "expectedRowsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rowCount": 0,
+      "firstThree": [],
+      "lastThree": []
     },
     {
       "name": "scope-country-old-range",
@@ -909,7 +470,10 @@
           "200"
         ]
       },
-      "rows": [
+      "actualRowsSha256": "7ad52020653ec3857c0e59f9b06c53128eff5dea4a1740c89b8f60ecdd6127ea",
+      "expectedRowsSha256": "7ad52020653ec3857c0e59f9b06c53128eff5dea4a1740c89b8f60ecdd6127ea",
+      "rowCount": 7,
+      "firstThree": [
         {
           "id": 54,
           "position": 4,
@@ -924,12 +488,9 @@
           "id": 973,
           "position": 12,
           "passes": 121
-        },
-        {
-          "id": 14282,
-          "position": 18,
-          "passes": 147
-        },
+        }
+      ],
+      "lastThree": [
         {
           "id": 3682,
           "position": 19,
@@ -973,7 +534,10 @@
           "10"
         ]
       },
-      "rows": [
+      "actualRowsSha256": "6960fbd288b4e4b456067d906b0ed8c5e7649980ca01c982b1172bfaf66d3b64",
+      "expectedRowsSha256": "6960fbd288b4e4b456067d906b0ed8c5e7649980ca01c982b1172bfaf66d3b64",
+      "rowCount": 50,
+      "firstThree": [
         {
           "id": 465,
           "position": 80,
@@ -988,227 +552,9 @@
           "id": 666,
           "position": 122,
           "passes": 1
-        },
-        {
-          "id": 702,
-          "position": 127,
-          "passes": 1
-        },
-        {
-          "id": 727,
-          "position": 132,
-          "passes": 1
-        },
-        {
-          "id": 746,
-          "position": 136,
-          "passes": 1
-        },
-        {
-          "id": 835,
-          "position": 148,
-          "passes": 1
-        },
-        {
-          "id": 880,
-          "position": 150,
-          "passes": 1
-        },
-        {
-          "id": 881,
-          "position": 151,
-          "passes": 1
-        },
-        {
-          "id": 960,
-          "position": 153,
-          "passes": 1
-        },
-        {
-          "id": 1027,
-          "position": 156,
-          "passes": 1
-        },
-        {
-          "id": 1038,
-          "position": 157,
-          "passes": 1
-        },
-        {
-          "id": 1050,
-          "position": 158,
-          "passes": 1
-        },
-        {
-          "id": 1058,
-          "position": 159,
-          "passes": 1
-        },
-        {
-          "id": 1162,
-          "position": 161,
-          "passes": 1
-        },
-        {
-          "id": 1197,
-          "position": 163,
-          "passes": 1
-        },
-        {
-          "id": 1198,
-          "position": 164,
-          "passes": 1
-        },
-        {
-          "id": 1205,
-          "position": 165,
-          "passes": 1
-        },
-        {
-          "id": 1251,
-          "position": 167,
-          "passes": 1
-        },
-        {
-          "id": 1289,
-          "position": 169,
-          "passes": 1
-        },
-        {
-          "id": 1293,
-          "position": 170,
-          "passes": 1
-        },
-        {
-          "id": 1300,
-          "position": 171,
-          "passes": 1
-        },
-        {
-          "id": 1305,
-          "position": 172,
-          "passes": 1
-        },
-        {
-          "id": 1308,
-          "position": 173,
-          "passes": 1
-        },
-        {
-          "id": 1328,
-          "position": 174,
-          "passes": 1
-        },
-        {
-          "id": 1349,
-          "position": 175,
-          "passes": 1
-        },
-        {
-          "id": 1355,
-          "position": 176,
-          "passes": 1
-        },
-        {
-          "id": 1388,
-          "position": 178,
-          "passes": 1
-        },
-        {
-          "id": 1409,
-          "position": 180,
-          "passes": 1
-        },
-        {
-          "id": 1415,
-          "position": 182,
-          "passes": 1
-        },
-        {
-          "id": 1461,
-          "position": 184,
-          "passes": 1
-        },
-        {
-          "id": 1491,
-          "position": 187,
-          "passes": 1
-        },
-        {
-          "id": 1554,
-          "position": 191,
-          "passes": 1
-        },
-        {
-          "id": 1555,
-          "position": 192,
-          "passes": 1
-        },
-        {
-          "id": 1580,
-          "position": 193,
-          "passes": 1
-        },
-        {
-          "id": 1632,
-          "position": 194,
-          "passes": 1
-        },
-        {
-          "id": 1645,
-          "position": 195,
-          "passes": 1
-        },
-        {
-          "id": 1647,
-          "position": 196,
-          "passes": 1
-        },
-        {
-          "id": 1652,
-          "position": 197,
-          "passes": 1
-        },
-        {
-          "id": 1655,
-          "position": 198,
-          "passes": 1
-        },
-        {
-          "id": 1688,
-          "position": 199,
-          "passes": 1
-        },
-        {
-          "id": 1701,
-          "position": 201,
-          "passes": 1
-        },
-        {
-          "id": 1702,
-          "position": 202,
-          "passes": 1
-        },
-        {
-          "id": 1707,
-          "position": 203,
-          "passes": 1
-        },
-        {
-          "id": 1714,
-          "position": 204,
-          "passes": 1
-        },
-        {
-          "id": 1735,
-          "position": 205,
-          "passes": 1
-        },
-        {
-          "id": 1743,
-          "position": 206,
-          "passes": 1
-        },
+        }
+      ],
+      "lastThree": [
         {
           "id": 1747,
           "position": 207,
@@ -1252,7 +598,10 @@
           "200"
         ]
       },
-      "rows": [
+      "actualRowsSha256": "131780afdc2ec7b2d5f4222dee522c82ba30548511f21bc44b63940819c32994",
+      "expectedRowsSha256": "131780afdc2ec7b2d5f4222dee522c82ba30548511f21bc44b63940819c32994",
+      "rowCount": 50,
+      "firstThree": [
         {
           "id": 14282,
           "position": 144,
@@ -1267,227 +616,9 @@
           "id": 2974,
           "position": 149,
           "passes": 22
-        },
-        {
-          "id": 20,
-          "position": 150,
-          "passes": 77
-        },
-        {
-          "id": 4673,
-          "position": 151,
-          "passes": 63
-        },
-        {
-          "id": 7452,
-          "position": 152,
-          "passes": 28
-        },
-        {
-          "id": 619,
-          "position": 153,
-          "passes": 25
-        },
-        {
-          "id": 6079,
-          "position": 154,
-          "passes": 26
-        },
-        {
-          "id": 6,
-          "position": 157,
-          "passes": 70
-        },
-        {
-          "id": 1684,
-          "position": 159,
-          "passes": 44
-        },
-        {
-          "id": 413,
-          "position": 160,
-          "passes": 177
-        },
-        {
-          "id": 1253,
-          "position": 161,
-          "passes": 20
-        },
-        {
-          "id": 26,
-          "position": 162,
-          "passes": 36
-        },
-        {
-          "id": 56,
-          "position": 163,
-          "passes": 63
-        },
-        {
-          "id": 3291,
-          "position": 165,
-          "passes": 89
-        },
-        {
-          "id": 3158,
-          "position": 166,
-          "passes": 26
-        },
-        {
-          "id": 4066,
-          "position": 167,
-          "passes": 37
-        },
-        {
-          "id": 647,
-          "position": 168,
-          "passes": 44
-        },
-        {
-          "id": 4882,
-          "position": 173,
-          "passes": 34
-        },
-        {
-          "id": 1098,
-          "position": 175,
-          "passes": 44
-        },
-        {
-          "id": 3640,
-          "position": 177,
-          "passes": 99
-        },
-        {
-          "id": 454,
-          "position": 178,
-          "passes": 28
-        },
-        {
-          "id": 4360,
-          "position": 180,
-          "passes": 58
-        },
-        {
-          "id": 19,
-          "position": 184,
-          "passes": 61
-        },
-        {
-          "id": 904,
-          "position": 188,
-          "passes": 32
-        },
-        {
-          "id": 9169,
-          "position": 189,
-          "passes": 44
-        },
-        {
-          "id": 208,
-          "position": 192,
-          "passes": 36
-        },
-        {
-          "id": 2366,
-          "position": 193,
-          "passes": 29
-        },
-        {
-          "id": 6102,
-          "position": 195,
-          "passes": 103
-        },
-        {
-          "id": 722,
-          "position": 197,
-          "passes": 59
-        },
-        {
-          "id": 1265,
-          "position": 198,
-          "passes": 38
-        },
-        {
-          "id": 1076,
-          "position": 200,
-          "passes": 62
-        },
-        {
-          "id": 641,
-          "position": 201,
-          "passes": 55
-        },
-        {
-          "id": 5324,
-          "position": 202,
-          "passes": 29
-        },
-        {
-          "id": 270,
-          "position": 206,
-          "passes": 29
-        },
-        {
-          "id": 3883,
-          "position": 208,
-          "passes": 166
-        },
-        {
-          "id": 557,
-          "position": 209,
-          "passes": 27
-        },
-        {
-          "id": 44,
-          "position": 211,
-          "passes": 26
-        },
-        {
-          "id": 756,
-          "position": 213,
-          "passes": 42
-        },
-        {
-          "id": 8347,
-          "position": 219,
-          "passes": 45
-        },
-        {
-          "id": 2867,
-          "position": 222,
-          "passes": 44
-        },
-        {
-          "id": 84,
-          "position": 224,
-          "passes": 128
-        },
-        {
-          "id": 7,
-          "position": 230,
-          "passes": 47
-        },
-        {
-          "id": 38,
-          "position": 240,
-          "passes": 34
-        },
-        {
-          "id": 1760,
-          "position": 241,
-          "passes": 21
-        },
-        {
-          "id": 810,
-          "position": 243,
-          "passes": 73
-        },
-        {
-          "id": 4258,
-          "position": 244,
-          "passes": 26
-        },
+        }
+      ],
+      "lastThree": [
         {
           "id": 2201,
           "position": 247,
@@ -1531,7 +662,17 @@
           "200"
         ]
       },
-      "rows": [
+      "actualRowsSha256": "3c4f156d2017ce89d12acf8515421878f2438a8db6fc3b92fd7ce59f52d4c364",
+      "expectedRowsSha256": "3c4f156d2017ce89d12acf8515421878f2438a8db6fc3b92fd7ce59f52d4c364",
+      "rowCount": 1,
+      "firstThree": [
+        {
+          "id": 69,
+          "position": 1,
+          "passes": 144
+        }
+      ],
+      "lastThree": [
         {
           "id": 69,
           "position": 1,
@@ -1565,7 +706,10 @@
           "200"
         ]
       },
-      "rows": [
+      "actualRowsSha256": "98803838547259fc95c3c0008d6acfd4282905ff9c9c50a86e71a05a0b73f214",
+      "expectedRowsSha256": "98803838547259fc95c3c0008d6acfd4282905ff9c9c50a86e71a05a0b73f214",
+      "rowCount": 50,
+      "firstThree": [
         {
           "id": 69,
           "position": 1,
@@ -1580,227 +724,9 @@
           "id": 85,
           "position": 3,
           "passes": 118
-        },
-        {
-          "id": 421,
-          "position": 4,
-          "passes": 106
-        },
-        {
-          "id": 469,
-          "position": 5,
-          "passes": 124
-        },
-        {
-          "id": 314,
-          "position": 6,
-          "passes": 102
-        },
-        {
-          "id": 1,
-          "position": 7,
-          "passes": 109
-        },
-        {
-          "id": 41,
-          "position": 8,
-          "passes": 111
-        },
-        {
-          "id": 5,
-          "position": 9,
-          "passes": 142
-        },
-        {
-          "id": 54,
-          "position": 10,
-          "passes": 106
-        },
-        {
-          "id": 319,
-          "position": 11,
-          "passes": 148
-        },
-        {
-          "id": 477,
-          "position": 12,
-          "passes": 109
-        },
-        {
-          "id": 4811,
-          "position": 13,
-          "passes": 102
-        },
-        {
-          "id": 7031,
-          "position": 14,
-          "passes": 177
-        },
-        {
-          "id": 424,
-          "position": 15,
-          "passes": 188
-        },
-        {
-          "id": 84,
-          "position": 16,
-          "passes": 128
-        },
-        {
-          "id": 3296,
-          "position": 17,
-          "passes": 191
-        },
-        {
-          "id": 5667,
-          "position": 18,
-          "passes": 100
-        },
-        {
-          "id": 719,
-          "position": 19,
-          "passes": 132
-        },
-        {
-          "id": 246,
-          "position": 20,
-          "passes": 169
-        },
-        {
-          "id": 973,
-          "position": 21,
-          "passes": 121
-        },
-        {
-          "id": 441,
-          "position": 22,
-          "passes": 125
-        },
-        {
-          "id": 7212,
-          "position": 23,
-          "passes": 160
-        },
-        {
-          "id": 10197,
-          "position": 24,
-          "passes": 109
-        },
-        {
-          "id": 14282,
-          "position": 25,
-          "passes": 147
-        },
-        {
-          "id": 660,
-          "position": 26,
-          "passes": 134
-        },
-        {
-          "id": 6102,
-          "position": 27,
-          "passes": 103
-        },
-        {
-          "id": 8179,
-          "position": 28,
-          "passes": 110
-        },
-        {
-          "id": 3883,
-          "position": 29,
-          "passes": 166
-        },
-        {
-          "id": 24,
-          "position": 30,
-          "passes": 112
-        },
-        {
-          "id": 413,
-          "position": 31,
-          "passes": 177
-        },
-        {
-          "id": 70,
-          "position": 32,
-          "passes": 108
-        },
-        {
-          "id": 12,
-          "position": 33,
-          "passes": 122
-        },
-        {
-          "id": 282,
-          "position": 34,
-          "passes": 105
-        },
-        {
-          "id": 321,
-          "position": 35,
-          "passes": 105
-        },
-        {
-          "id": 45,
-          "position": 36,
-          "passes": 105
-        },
-        {
-          "id": 3845,
-          "position": 37,
-          "passes": 100
-        },
-        {
-          "id": 11798,
-          "position": 38,
-          "passes": 170
-        },
-        {
-          "id": 6581,
-          "position": 39,
-          "passes": 171
-        },
-        {
-          "id": 8918,
-          "position": 40,
-          "passes": 117
-        },
-        {
-          "id": 3682,
-          "position": 41,
-          "passes": 150
-        },
-        {
-          "id": 684,
-          "position": 42,
-          "passes": 150
-        },
-        {
-          "id": 1318,
-          "position": 43,
-          "passes": 183
-        },
-        {
-          "id": 4779,
-          "position": 44,
-          "passes": 154
-        },
-        {
-          "id": 1980,
-          "position": 45,
-          "passes": 106
-        },
-        {
-          "id": 111,
-          "position": 46,
-          "passes": 194
-        },
-        {
-          "id": 479,
-          "position": 47,
-          "passes": 152
-        },
+        }
+      ],
+      "lastThree": [
         {
           "id": 8527,
           "position": 48,
@@ -1844,7 +770,10 @@
           "200"
         ]
       },
-      "rows": [
+      "actualRowsSha256": "6b0441fe5104f5a642f186ec96ca531a7337714997b9005f415b1e0ed2d913dc",
+      "expectedRowsSha256": "6b0441fe5104f5a642f186ec96ca531a7337714997b9005f415b1e0ed2d913dc",
+      "rowCount": 50,
+      "firstThree": [
         {
           "id": 3296,
           "position": 1,
@@ -1859,227 +788,9 @@
           "id": 1318,
           "position": 3,
           "passes": 183
-        },
-        {
-          "id": 413,
-          "position": 4,
-          "passes": 177
-        },
-        {
-          "id": 7031,
-          "position": 5,
-          "passes": 177
-        },
-        {
-          "id": 246,
-          "position": 6,
-          "passes": 169
-        },
-        {
-          "id": 3883,
-          "position": 7,
-          "passes": 166
-        },
-        {
-          "id": 7212,
-          "position": 8,
-          "passes": 160
-        },
-        {
-          "id": 3682,
-          "position": 9,
-          "passes": 150
-        },
-        {
-          "id": 319,
-          "position": 10,
-          "passes": 148
-        },
-        {
-          "id": 14282,
-          "position": 11,
-          "passes": 147
-        },
-        {
-          "id": 5,
-          "position": 12,
-          "passes": 142
-        },
-        {
-          "id": 84,
-          "position": 13,
-          "passes": 128
-        },
-        {
-          "id": 973,
-          "position": 14,
-          "passes": 121
-        },
-        {
-          "id": 1,
-          "position": 15,
-          "passes": 109
-        },
-        {
-          "id": 477,
-          "position": 16,
-          "passes": 109
-        },
-        {
-          "id": 10197,
-          "position": 17,
-          "passes": 109
-        },
-        {
-          "id": 1980,
-          "position": 18,
-          "passes": 106
-        },
-        {
-          "id": 282,
-          "position": 19,
-          "passes": 105
-        },
-        {
-          "id": 321,
-          "position": 20,
-          "passes": 105
-        },
-        {
-          "id": 6102,
-          "position": 21,
-          "passes": 103
-        },
-        {
-          "id": 4811,
-          "position": 22,
-          "passes": 102
-        },
-        {
-          "id": 3845,
-          "position": 23,
-          "passes": 100
-        },
-        {
-          "id": 5667,
-          "position": 24,
-          "passes": 100
-        },
-        {
-          "id": 37,
-          "position": 25,
-          "passes": 99
-        },
-        {
-          "id": 3640,
-          "position": 26,
-          "passes": 99
-        },
-        {
-          "id": 3,
-          "position": 27,
-          "passes": 98
-        },
-        {
-          "id": 349,
-          "position": 28,
-          "passes": 98
-        },
-        {
-          "id": 589,
-          "position": 29,
-          "passes": 98
-        },
-        {
-          "id": 108,
-          "position": 30,
-          "passes": 96
-        },
-        {
-          "id": 468,
-          "position": 31,
-          "passes": 96
-        },
-        {
-          "id": 2201,
-          "position": 32,
-          "passes": 95
-        },
-        {
-          "id": 3377,
-          "position": 33,
-          "passes": 95
-        },
-        {
-          "id": 604,
-          "position": 34,
-          "passes": 93
-        },
-        {
-          "id": 5222,
-          "position": 35,
-          "passes": 89
-        },
-        {
-          "id": 2446,
-          "position": 36,
-          "passes": 87
-        },
-        {
-          "id": 309,
-          "position": 37,
-          "passes": 86
-        },
-        {
-          "id": 10732,
-          "position": 38,
-          "passes": 86
-        },
-        {
-          "id": 4232,
-          "position": 39,
-          "passes": 85
-        },
-        {
-          "id": 574,
-          "position": 40,
-          "passes": 84
-        },
-        {
-          "id": 1562,
-          "position": 41,
-          "passes": 83
-        },
-        {
-          "id": 5756,
-          "position": 42,
-          "passes": 83
-        },
-        {
-          "id": 522,
-          "position": 43,
-          "passes": 82
-        },
-        {
-          "id": 9358,
-          "position": 44,
-          "passes": 82
-        },
-        {
-          "id": 12420,
-          "position": 45,
-          "passes": 82
-        },
-        {
-          "id": 1037,
-          "position": 46,
-          "passes": 80
-        },
-        {
-          "id": 189,
-          "position": 47,
-          "passes": 79
-        },
+        }
+      ],
+      "lastThree": [
         {
           "id": 1480,
           "position": 48,
@@ -2123,7 +834,10 @@
           "200"
         ]
       },
-      "rows": [
+      "actualRowsSha256": "ad48bfbca216f87b943f16698d261e5cdbfeb36a5be3dc33e97fffa774d18282",
+      "expectedRowsSha256": "ad48bfbca216f87b943f16698d261e5cdbfeb36a5be3dc33e97fffa774d18282",
+      "rowCount": 11,
+      "firstThree": [
         {
           "id": 6199,
           "position": 51,
@@ -2138,32 +852,9 @@
           "id": 692,
           "position": 53,
           "passes": 100
-        },
-        {
-          "id": 890,
-          "position": 54,
-          "passes": 112
-        },
-        {
-          "id": 9998,
-          "position": 55,
-          "passes": 105
-        },
-        {
-          "id": 4210,
-          "position": 56,
-          "passes": 133
-        },
-        {
-          "id": 14660,
-          "position": 57,
-          "passes": 142
-        },
-        {
-          "id": 187,
-          "position": 58,
-          "passes": 129
-        },
+        }
+      ],
+      "lastThree": [
         {
           "id": 8440,
           "position": 59,
@@ -2207,7 +898,10 @@
           ""
         ]
       },
-      "rows": [
+      "actualRowsSha256": "eebfbe403071f265b77e519facad227bca97a55d366bb1bafe9b6806331bbaba",
+      "expectedRowsSha256": "eebfbe403071f265b77e519facad227bca97a55d366bb1bafe9b6806331bbaba",
+      "rowCount": 50,
+      "firstThree": [
         {
           "id": 340,
           "position": 145,
@@ -2222,227 +916,9 @@
           "id": 471,
           "position": 155,
           "passes": 76
-        },
-        {
-          "id": 904,
-          "position": 156,
-          "passes": 32
-        },
-        {
-          "id": 2143,
-          "position": 157,
-          "passes": 63
-        },
-        {
-          "id": 437,
-          "position": 159,
-          "passes": 13
-        },
-        {
-          "id": 1609,
-          "position": 160,
-          "passes": 54
-        },
-        {
-          "id": 3158,
-          "position": 161,
-          "passes": 26
-        },
-        {
-          "id": 3649,
-          "position": 163,
-          "passes": 39
-        },
-        {
-          "id": 1479,
-          "position": 164,
-          "passes": 52
-        },
-        {
-          "id": 454,
-          "position": 165,
-          "passes": 28
-        },
-        {
-          "id": 1051,
-          "position": 168,
-          "passes": 11
-        },
-        {
-          "id": 14331,
-          "position": 169,
-          "passes": 18
-        },
-        {
-          "id": 1684,
-          "position": 171,
-          "passes": 44
-        },
-        {
-          "id": 2366,
-          "position": 176,
-          "passes": 29
-        },
-        {
-          "id": 9038,
-          "position": 178,
-          "passes": 7
-        },
-        {
-          "id": 1614,
-          "position": 187,
-          "passes": 55
-        },
-        {
-          "id": 762,
-          "position": 191,
-          "passes": 62
-        },
-        {
-          "id": 61,
-          "position": 200,
-          "passes": 74
-        },
-        {
-          "id": 4258,
-          "position": 211,
-          "passes": 26
-        },
-        {
-          "id": 1867,
-          "position": 212,
-          "passes": 9
-        },
-        {
-          "id": 270,
-          "position": 213,
-          "passes": 29
-        },
-        {
-          "id": 2394,
-          "position": 217,
-          "passes": 20
-        },
-        {
-          "id": 1288,
-          "position": 220,
-          "passes": 40
-        },
-        {
-          "id": 719,
-          "position": 221,
-          "passes": 132
-        },
-        {
-          "id": 2005,
-          "position": 229,
-          "passes": 301
-        },
-        {
-          "id": 9169,
-          "position": 232,
-          "passes": 44
-        },
-        {
-          "id": 356,
-          "position": 234,
-          "passes": 45
-        },
-        {
-          "id": 59,
-          "position": 235,
-          "passes": 26
-        },
-        {
-          "id": 3291,
-          "position": 236,
-          "passes": 89
-        },
-        {
-          "id": 3872,
-          "position": 243,
-          "passes": 18
-        },
-        {
-          "id": 204,
-          "position": 244,
-          "passes": 23
-        },
-        {
-          "id": 1265,
-          "position": 247,
-          "passes": 38
-        },
-        {
-          "id": 973,
-          "position": 248,
-          "passes": 121
-        },
-        {
-          "id": 441,
-          "position": 252,
-          "passes": 125
-        },
-        {
-          "id": 1682,
-          "position": 254,
-          "passes": 12
-        },
-        {
-          "id": 3853,
-          "position": 255,
-          "passes": 61
-        },
-        {
-          "id": 446,
-          "position": 260,
-          "passes": 51
-        },
-        {
-          "id": 1862,
-          "position": 264,
-          "passes": 96
-        },
-        {
-          "id": 3640,
-          "position": 265,
-          "passes": 99
-        },
-        {
-          "id": 7212,
-          "position": 267,
-          "passes": 160
-        },
-        {
-          "id": 3162,
-          "position": 268,
-          "passes": 11
-        },
-        {
-          "id": 1348,
-          "position": 269,
-          "passes": 40
-        },
-        {
-          "id": 4398,
-          "position": 270,
-          "passes": 37
-        },
-        {
-          "id": 468,
-          "position": 271,
-          "passes": 96
-        },
-        {
-          "id": 731,
-          "position": 274,
-          "passes": 14
-        },
-        {
-          "id": 359,
-          "position": 277,
-          "passes": 22
-        },
+        }
+      ],
+      "lastThree": [
         {
           "id": 8031,
           "position": 278,
@@ -2486,7 +962,11 @@
           "0"
         ]
       },
-      "rows": []
+      "actualRowsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "expectedRowsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rowCount": 0,
+      "firstThree": [],
+      "lastThree": []
     },
     {
       "name": "blank-new-legacy",
@@ -2514,7 +994,10 @@
           ""
         ]
       },
-      "rows": [
+      "actualRowsSha256": "77b08a2d6b01b77ca3c28a5864b6af74cd08d2bf406d8a028802630f628723e0",
+      "expectedRowsSha256": "77b08a2d6b01b77ca3c28a5864b6af74cd08d2bf406d8a028802630f628723e0",
+      "rowCount": 50,
+      "firstThree": [
         {
           "id": 42,
           "position": 137,
@@ -2529,227 +1012,9 @@
           "id": 61,
           "position": 142,
           "passes": 74
-        },
-        {
-          "id": 658,
-          "position": 143,
-          "passes": 73
-        },
-        {
-          "id": 810,
-          "position": 145,
-          "passes": 73
-        },
-        {
-          "id": 3865,
-          "position": 146,
-          "passes": 73
-        },
-        {
-          "id": 7403,
-          "position": 147,
-          "passes": 73
-        },
-        {
-          "id": 2650,
-          "position": 152,
-          "passes": 72
-        },
-        {
-          "id": 638,
-          "position": 153,
-          "passes": 71
-        },
-        {
-          "id": 648,
-          "position": 154,
-          "passes": 71
-        },
-        {
-          "id": 3136,
-          "position": 155,
-          "passes": 71
-        },
-        {
-          "id": 7847,
-          "position": 156,
-          "passes": 71
-        },
-        {
-          "id": 6491,
-          "position": 161,
-          "passes": 70
-        },
-        {
-          "id": 443,
-          "position": 163,
-          "passes": 68
-        },
-        {
-          "id": 1117,
-          "position": 164,
-          "passes": 68
-        },
-        {
-          "id": 3372,
-          "position": 166,
-          "passes": 68
-        },
-        {
-          "id": 2167,
-          "position": 169,
-          "passes": 67
-        },
-        {
-          "id": 10936,
-          "position": 170,
-          "passes": 67
-        },
-        {
-          "id": 1756,
-          "position": 177,
-          "passes": 65
-        },
-        {
-          "id": 546,
-          "position": 179,
-          "passes": 64
-        },
-        {
-          "id": 3895,
-          "position": 181,
-          "passes": 64
-        },
-        {
-          "id": 9415,
-          "position": 182,
-          "passes": 64
-        },
-        {
-          "id": 1124,
-          "position": 188,
-          "passes": 63
-        },
-        {
-          "id": 2143,
-          "position": 189,
-          "passes": 63
-        },
-        {
-          "id": 762,
-          "position": 197,
-          "passes": 62
-        },
-        {
-          "id": 2006,
-          "position": 202,
-          "passes": 61
-        },
-        {
-          "id": 3853,
-          "position": 203,
-          "passes": 61
-        },
-        {
-          "id": 645,
-          "position": 207,
-          "passes": 60
-        },
-        {
-          "id": 2218,
-          "position": 213,
-          "passes": 59
-        },
-        {
-          "id": 3245,
-          "position": 214,
-          "passes": 59
-        },
-        {
-          "id": 611,
-          "position": 221,
-          "passes": 57
-        },
-        {
-          "id": 1079,
-          "position": 222,
-          "passes": 57
-        },
-        {
-          "id": 4067,
-          "position": 223,
-          "passes": 57
-        },
-        {
-          "id": 621,
-          "position": 225,
-          "passes": 56
-        },
-        {
-          "id": 3183,
-          "position": 228,
-          "passes": 56
-        },
-        {
-          "id": 1614,
-          "position": 233,
-          "passes": 55
-        },
-        {
-          "id": 2215,
-          "position": 234,
-          "passes": 55
-        },
-        {
-          "id": 6479,
-          "position": 237,
-          "passes": 55
-        },
-        {
-          "id": 1609,
-          "position": 239,
-          "passes": 54
-        },
-        {
-          "id": 1885,
-          "position": 240,
-          "passes": 54
-        },
-        {
-          "id": 3480,
-          "position": 241,
-          "passes": 54
-        },
-        {
-          "id": 3919,
-          "position": 242,
-          "passes": 54
-        },
-        {
-          "id": 4097,
-          "position": 243,
-          "passes": 54
-        },
-        {
-          "id": 6474,
-          "position": 245,
-          "passes": 54
-        },
-        {
-          "id": 993,
-          "position": 247,
-          "passes": 53
-        },
-        {
-          "id": 1751,
-          "position": 249,
-          "passes": 53
-        },
-        {
-          "id": 11058,
-          "position": 252,
-          "passes": 53
-        },
+        }
+      ],
+      "lastThree": [
         {
           "id": 1479,
           "position": 253,
@@ -2767,5 +1032,6 @@
         }
       ]
     }
-  ]
+  ],
+  "evidenceCompaction": "Actual rows compared exactly with independent Python expected rows, SHA256 retained to avoid duplicate full row arrays; complete independent selected pages remain in independent-expected.json. No product test rerun/count change."
 }

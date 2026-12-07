@@ -25,6 +25,20 @@
 
 - 每轮主动评估新功能、现有功能扩展及有实际使用价值的 UI 优化，至少交付一项可验收的新功能或新增交互能力。开始前明确场景、历史差异和验收条件；结束后记录用户可见结果与验收证据，维护已交付能力和去重排序的功能/UI 待办，避免原地转圈。仅探索、文档、代码整理、旧问题修复或纯装饰调整不能单独计为新增功能成果；确有阻碍则如实标记受阻。
 
+## 2026-12-07 17:00 轮次（success，排名通过数区间）
+
+- worker `tuf-20261207-1700`，实际 provider=xingchi/model=gpt-6.1-sol/reasoning_effort=max/cwd固定，独立完成，无后续委派/goal/schedule。起点 main `d2c9f72f1661336f5207100253c1dcd380ff75d6`；STATE始终lead独占，worker未写，提交/推送前均再核enabled/self、main、真实origin和远端完整SHA，无stop/policy变化。
+- **NEW可见价值**：排名新增通过数下限/上限，直接找100–200、至少100或精确累计通过规模的玩家。原来只有八个分数/XAcc上下界，通过数只支持十排序之一；本轮是排除区间外玩家的新能力，不重做排序、scope、地区、姓名或分享。通过数不解释成近期活跃度、独立谱面数。编码前已写 `evidence/2026-12-07-1700/scenario.md`。
+- 默认/位置/URL：双空保持旧集合；闭区间、单边无界、0有效，负数/有限小数作阈值不取整；下限大于上限保留且无结果；有边界时排除缺失/null/空/空白/非有限/非数值。两个scope、地区/unknown、姓名/#ID、原八范围AND。scope→全部数值范围→唯一排序→榜内位置→地区/姓名→50人分页；位置不是官网rank。新增 `minTotalPasses/maxTotalPasses` 自动随旧URL/history/分享路径，清姓名保留范围，双空恢复。
+- 本轮公开研究：新空Temp Edge profile+独立browser context，官网真实鼠标Filter/combobox/Add Filter、键盘Total Passes Enter和100/200+Tab；页面60结果，请求 `filters.totalPasses=[100,200]`。原生min0/max1544/step1；主动公开GET credentials:omit另取39页3881人（官网默认3842），全部int1–1544、无0/缺失。独立过滤GET完整61/官网60全部ID顺序，与Python Decimal从另一完整数据快照独立算出的集合一致。没有登录/Where am I?/Connect/OAuth/SSO/认证响应或既有profile/Cookie/token复用；官网自动session/头像与主动omit请求有区别。
+- 最终 **39去重场景/66行为断言全部通过**：core20/40（含改前CN/public/通过数降序第2页50行ID+全部单元格不变及19个真实数据URL组合）、native UI8/13、constructed boundary9/9、async2/4。scope/地区unknown/姓名ID/原八范围/排序无排序/页码夹取/独立位置/有限小数0与缺失均覆盖。实际permission=denied后手动链接焦点全选；新文档+真实刷新；连续编辑只新增1历史条目，Back200/Forward202核独立集合。390px原生Tab输入、无页面横向溢出、表格内部滚动通过。详见 `evidence/2026-12-07-1700/verification.md` 及该目录四个final JSON；截图/语法/失败重跑不凑数。
+- 异步与尝试边界：Fetch暂停真实HTTP200首响应时改最新scope/DE/#69/144–144/page999，完整加载后独立#69/位置1正确。真实denied Promise旧回调在Debugger暂停时受控切到新144范围，恢复后不污染手动链接/状态。前三次旧目标CDP Runtime.evaluate超时均job exit1、已收输出，不算产品失败/通过；改新真实数据target、预先计算点击坐标及同步调用帧求值后通过。受控history/暂停求值明确不同于原生键盘。
+- 实现后及precommit精简：仅产品 `ranking.html` +14/-7、README +2/-2；复用RANGE_FILTERS/boardInputs/defaults/事件、唯一过滤排序位置分页、slimPlayer/v2缓存、URL/share guards和rangeRow CSS。删除独立Number字段转换，复用既有readRangeValue，避免空值误作0；未新增helper/compat层/重复sort/cache/状态/API/依赖。精简后39/66，两个inline脚本vm.Script、35静态ID无重复、diff及staged --check和整diff审阅通过。BOM/原混合区域恢复：ranking149CRLF+466LF（原143+465，新HTML6/JS1行），README135CRLF无BOM。
+- 功能真实交付：`8230930351454d99cb832774c6dd69068a3d47ea`，`feat: filter player leaderboard by total passes range`；20个明确路径定向git add，commit退出0，`git push origin main`退出0，真实回执 `d2c9f72..8230930  main -> main`；实际 `ls-remote origin refs/heads/main` 完整SHA同功能提交，0/0。完整回执见 `evidence/2026-12-07-1700/feature-push-receipt.json`。随后本交接/资源/回执另作docs提交；最终docsSHA和第二次真实push回执见closing，避免自引用循环提交。Pages部署未核验。
+- 资源完整收尾：marker `tuf-20261207-1700-f4a7`，Browser40704/parent48624/creation1796634367850ms，CDP9477；Server51620/parent26808/creation1796634502065ms，8177。先因JSON毫秒/CIM微秒不完全相等的身份保护检查拒绝关闭（无副作用），核同PID/父/创建毫秒/profile/端口后Browser.close协议成功；精确身份Stop-Process静态服务，job `pwsh-e064d77d3ba94da7` completed exit1是刻意Windows停止，输出已收。含关闭前新children54636/14756、21个登记主/子/launch driver和3个记录驱动均已不存在，两端口无监听，terminal为空。三个调试尝试jobs `pwsh-2a01b86d8968468c`/`pwsh-bc697a707aa540a1`/`pwsh-7f7888eab3d04285` completed exit1且输出已收；早期短命失败驱动未留PID，只能声明job完成，已在台账限制说明。Temp脚本/大快照/profile保留。五个旧unknown jobs未查未retry；只证明本轮登记范围，不推断历史未标识进程已退出，未动SearchFilterHost/未知DSH。
+- 保护：初始42成员全部仍在、未stage；41原哈希不变，`.mnemon/documents/index.json` 外部变更来源未知，新增 `.mnemon/documents/active/tuf-ff39919d.md` 来源未知，两者未读内容/写/stage；基线已有tuf-url-79e12025.md未读且保护。按集合差异核对，不以总数42机械失败，无add-A/force/reset/clean/用户文件清理；不写保护.mnemon或伪造不存在cognition工具。
+- 未解语义：通过数仅公开累计统计，0/缺失边界是构造数据，并非当前样本；实时URL会随数据变化，位置并非官方rank，Pages部署未核验。没有产品阻碍。下一轮优先核实排名多条件一次清除的初始scope/URL/history/原生键盘行为；通过数区间已完成，不再候选重复。
+
 ## 2026-12-07 16:00 轮次（success，公开标签选谱）
 
 - 工作者 tuf-20261207-1600，实际启动 provider=xingchi、model=gpt-6.1-sol、reasoning_effort=max，独立完成，无后续委派/goal/schedule；起点 main b2e9ff0eab866648d3d5fffe13000021e51fc459。STATE由lead独占，worker始终未写；无用户stop或policy变更。
@@ -232,10 +246,12 @@
 
 - 2026-12-07 16:00：公开谱面标签分组单选及与原搜索全条件/排序/分页/URL组合，27/27去重场景、35/35行为断言通过，功能提交9de161de629e54f22b28e094663007f5b25064ad已在origin/main。单标签选谱入口已交付，不重复实现。
 
+- 2026-12-07 17:00：排名通过数闭区间及与两个scope、地区/姓名、原八范围、十排序/无排序、位置/分页/URL历史分享组合，39去重场景/66行为断言通过，功能提交8230930351454d99cb832774c6dd69068a3d47ea已在origin/main。通过数区间不再作为候选，不解释成近期活跃度。
+
 ## 后续功能/UI 待办（按用户价值排序，待核实候选）
 
-1. 排名数值条件扩展：现有只有排位/总分/PP/XAcc八上下界，核实总ScoreV2或通过数区间是否能带来“找目标分段/活跃度”新场景，并评估与十排序、两玩家范围和URL的组合。先做公开证据与具体场景，不把单纯加排序（已支持）当新功能。
-2. 排名多条件清除入口：用户叠加范围/地区/姓名后可一次回到明确定义的初始视图，需先决定是否保留玩家集合、验证历史返回/URL和键盘。现有只清姓名；该候选尚未实现，不以重做分享或恢复当新增。
+1. 排名多条件一次清除：叠加十个数值上下界、地区和姓名后可一次回到明确定义的初始视图；先决定scope/排序是否保留，验证初始视图、Back/Forward、URL、原生鼠标与键盘。当前只有清姓名；不是重做URL分享/恢复。
+2. 排名ScoreV2总分区间：通过数区间已于17点交付；若继续分段查找，须新一轮独立公开核实官网Total Score与totalScoreV2的精度/缺失/单位/范围语义，再定义与已有总分generalScore范围不同的用户场景。十排序已有ScoreV2，不把排序或重复通过数当NEW。
 3. 多标签选谱组合：本轮已交付单标签，官网实际有Simple/Advanced入口；下一轮须独立操作核实多标签AND/OR的请求与排除语义，再决定是否有“兼具玩法/练习特点”新价值，不假设单ID请求已证明全部布尔语义，不重做单选或硬编码目录。
 
-公开标签单选、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、排名姓名定位、搜索/详情/排名URL恢复均已交付，不重复列为新成果。下一轮须先由lead收集本次完整closing并维护STATE，再核对enabled/占用/分支/真实远端/用户文件；从以上尚未核实的候选公开研究后选一个可验收的新能力，不回旧scope无界调查。
+公开标签单选、排名通过数区间、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、排名姓名定位、搜索/详情/排名URL恢复均已交付，不重复列为新成果。下一轮须先由lead收集本次完整closing并维护STATE，再核对enabled/占用/分支/真实远端/用户文件；从以上尚未核实的候选公开研究后选一个可验收的新能力，不回旧scope无界调查。
