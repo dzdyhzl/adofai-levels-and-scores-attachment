@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-07T07:29:28.845Z",
+  "featureSha": "872be522dbbbd4a2f6f3c4823be1fcc0a49942bd",
+  "featureTitle": "feat: switch leaderboard between complete and public scopes",
+  "branch": "main",
+  "remote": "https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git",
+  "push": {
+    "cwd": "G:\\adofai\\code\\level and score attachment",
+    "kind": "foreground",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "aborted": false,
+    "timeoutMs": 30000,
+    "stdout": {
+      "text": "",
+      "truncated": false
+    },
+    "stderr": {
+      "text": "To https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git\n   da5934b..872be52  main -> main\n",
+      "truncated": false
+    },
+    "sandbox": {
+      "mode": "danger-full-access",
+      "denied": false
+    }
+  },
+  "verification": {
+    "cwd": "G:\\adofai\\code\\level and score attachment",
+    "kind": "foreground",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "aborted": false,
+    "timeoutMs": 10000,
+    "stdout": {
+      "text": "872be522dbbbd4a2f6f3c4823be1fcc0a49942bd\trefs/heads/main\n872be522dbbbd4a2f6f3c4823be1fcc0a49942bd\n0\t0\n",
+      "truncated": false
+    },
+    "stderr": {
+      "text": "",
+      "truncated": false
+    },
+    "sandbox": {
+      "mode": "danger-full-access",
+      "denied": false
+    }
+  },
+  "deployment": "Cloudflare Pages not verified; push is not deployment",
+  "docs": "Final HANDOFF/docs SHA and push receipt will be returned in closing to avoid self-reference loop."
+}

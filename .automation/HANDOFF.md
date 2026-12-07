@@ -25,6 +25,21 @@
 
 - 每轮主动评估新功能、现有功能扩展及有实际使用价值的 UI 优化，至少交付一项可验收的新功能或新增交互能力。开始前明确场景、历史差异和验收条件；结束后记录用户可见结果与验收证据，维护已交付能力和去重排序的功能/UI 待办，避免原地转圈。仅探索、文档、代码整理、旧问题修复或纯装饰调整不能单独计为新增功能成果；确有阻碍则如实标记受阻。
 
+## 2026-12-07 15:00 轮次（success，公开范围切换）
+
+- 工作者 tuf-20261207-1500，实际启动 provider=xingchi、model=gpt-6.1-sol、reasoning_effort=max，独立完成，无后续委派/目标/调度。起点 main da5934b312fde7538db08d1107c7664d0543ef62；STATE全部字段由lead维护，本工作者未写。15:14发生lead报告failed before it finished，根因unknown，15:17由同一工作者有限接续；不是新轮或替代写者。
+- **NEW能力**：排名新增「完整公开范围（原范围） / 官网默认范围」原生选择器，用户可按官网默认公开集合查看，同时保留原完整范围，并与国家/地区、姓名/#ID、八数值范围、十排序/无排序、50分页及URL分享/刷新/历史组合。切换回首页保留其它条件；完整范围为默认，旧URL不改变含义，scope=public选官网范围，空/非法scope回完整并省略。与13点地区和08点分享能力的差别是可选择玩家集合；两者不重复计新功能。
+- 编码前[场景契约](evidence/2026-12-07-1500/scenario.md)：全集→scope→原数值范围/唯一比较器→本页位置→地区AND姓名/ID→分页；地区选项仍来自全集。计数按所选集合，本地同分按ID，不冒称官方rank。UI明确数据口径；保留公开isBanned并版本化唯一5分钟cache键，避免旧cache缺字段。
+- 本轮[官方实际鼠标键盘操作](evidence/2026-12-07-1500/official-interaction.json)：全新Temp未登录Edge与独立context，Filter Settings→Country or Region→键盘China→鼠标China，官网1054，实际请求flagField=isBanned/flagMode=hide/filters.country=CN；[默认页](evidence/2026-12-07-1500/official-default.png)、[China](evidence/2026-12-07-1500/official-china.png)。独立公开credentials:omit读取完整3882/隐藏范围3843全部分页，3882个布尔字段中true39/false3843/其它0；按literal true排除后的ID集合及顺序与hide全集逐项相等，China1060/1054。[字段/请求/完整ID快照](evidence/2026-12-07-1500/public-api-snapshot.json)、[摘要](evidence/2026-12-07-1500/public-api-summary.json)。由字段及全量集合核实，不仅凭39人数差推断，不推断封禁原因或永久性。
+- 最终 **36/36**：[核心26](evidence/2026-12-07-1500/core-final.json)、[真实交互7](evidence/2026-12-07-1500/interaction-final.json)、[受控真实时序3](evidence/2026-12-07-1500/race-final.json)，errors均空。独立预期使用单独公开hide集合重算，旧无scope CN第2页50行逐项与改前相同；两范围true/false玩家、CN/unknown/姓名/ID、八范围/十排序/无排序、空结果/页码夹取、cache迁移通过。真实granted复制并原生粘贴新文档、刷新、前后退及denied手动全选Ctrl+C/V通过；390px文档380、表容器295/内容820可内部横滚。[最终CN第2页](evidence/2026-12-07-1500/local-public-china-page2.png)、[390px](evidence/2026-12-07-1500/local-390-controls.png)。
+- 时序边界明确：两种实际clipboard Promise回调在既有guard前由Debugger暂停，Runtime.evaluate通过真实history.pushState/restoreBoardView切scope再恢复，旧回执均未污染新视图；它是受控暂停，不说暂停时仍鼠标切换，也未mock Promise/结果。加载场景暂停真实首请求、改变最新scope/CN/page2后继续原请求，完整数据和50行符合独立预期。[复核步骤/试错/边界](evidence/2026-12-07-1500/verification.md)记录测试导航/焦点/权限/滚动条及Debugger求值修正，均不累计最终数量，不把截图/重跑/syntax另算用例。
+- [冗余与最终审阅](evidence/2026-12-07-1500/final-review.json)：删除getFilteredPlayers内重复getActiveRanges，复用renderPage单次解析结果；复用唯一全集加载、slim数据、原cache/比较器、boardInputs、URL/history、share guard及pager，无新增API/依赖/cache副本/排序副本/无据兼容层或unused/dead分支。最终排名页+19/-10、README+6/-5；精简后全部相关最终验收通过，vm.Script/DOM唯一ID/diff及staged check通过。保留排名UTF8 BOM、HTML/footer CRLF与inline JS LF混合格式；最终143CRLF/465LF，Git autocrlf warning不等于实际重写，产品SHA见审阅。
+- 功能提交 **872be522dbbbd4a2f6f3c4823be1fcc0a49942bd**，feat: switch leaderboard between complete and public scopes，2产品+18本轮必要证据共20路径。实际git push origin main退出0，回执`da5934b..872be52 main -> main`；随后git ls-remote退出0返回同一完整SHA，main跟踪0/0、受跟踪/staged干净。[真实交付回执](evidence/2026-12-07-1500/delivery.json)。本交接与该回执再作定向docs提交，最终docs完整SHA/push回执/远端核对放closing，避免自引用循环。
+- [资源](evidence/2026-12-07-1500/resources.json)/[Browser.close回执](evidence/2026-12-07-1500/browser-close.json)：主Edge30964及全部登记/后续11子、原Python9548、替代Python45076与精确原启动driver33748均已不存在，9457/8157无监听且ECONNREFUSED，无终端。原Python在中断时已退出，仅恢复唯一服务；结束时核实替代身份后停止，Windows退出1为刻意终止。Temp脚本/profile/中间证据保留，未删用户/旧资源。
+- [job账本](evidence/2026-12-07-1500/jobs-final.json)：14个本轮后台job中12个已收集，原服务pwsh-4e9f5d78076b41ad与原交互pwsh-fe100beb727f4fc6在中断后各一次读取为unknown，缺回执不得称全部历史job已收集；后者无存储结果不计验收。恢复可见4个job全部完成且收集；旧13/10三个unknown完全未查询。有限标识检查不证明未识别历史资源全部退出。
+- 41原未跟踪文件及.mnemon/初始化元数据原样保留且未暂存；仅定向明确路径，无add-A/force/reset/clean。禁止登录/Sign in/Connect/OAuth/SSO/Where am I?全程遵守，不读取现有profile/Cookie/token或认证响应；官网自动session/头像与主动omit区分。一次PowerShell默认编码读STATE导致预检JSON解析失败，专用UTF8读取核实有效且未改STATE，不称磁盘损坏。SDK无cognition工具，未造接口或写.mnemon。
+- 未解决产品阻塞：无。边界：两原job回执缺口和运行中断根因unknown保留；链接指实时数据不冻结，官方字段/人数未来可变，所选集合一致也不保证本地榜内位置等于官方rank；Cloudflare Pages部署未核验，push不等于部署。下一轮从下方去重候选公开核实后再选择新能力。
+
 ## 2026-12-07 13:00 轮次（国家/地区筛选已交付，独立交接）
 
 - 原实现/验收工作者 tuf-20261207-1300，独立核查与有限文档收尾 tuf-20261207-1300-handoff；实际启动参数均为 provider=xingchi、model=gpt-6.1-sol、reasoning_effort=max。后者先完成严格只读 closing，lead 收集真实 read_only_reconciliation_complete 后才授权只改本总交接和[独立交接事实](evidence/2026-12-07-1300/independent-handoff.md)并定向提交推送；没有新产品轮、替代产品编辑者或后续委派。
@@ -197,8 +212,12 @@
 
 - 2026-12-07 13:00：完整榜单国家/地区及unknown筛选，与姓名/#ID、八范围、十排序/无排序、原榜内位置、50人分页及URL恢复组合；54/54最终检查，功能提交fc07694a3663eade8e2092462d98e7776c015681已在origin/main。10点blocked历史保留，地区功能移出当前未交付待办。
 
+- 2026-12-07 15:00：排名完整公开/官网默认玩家集合切换，scope=public及旧链接完整默认，与地区/姓名/数值范围/排序/位置/分页/URL组合；36/36最终独立场景通过，功能提交872be522dbbbd4a2f6f3c4823be1fcc0a49942bd已在origin/main。公开范围切换移出待办，不重复实现。
+
 ## 后续功能/UI 待办（按用户价值排序，待核实候选）
 
-1. 排名公开范围切换：已有[官方请求](evidence/2026-12-07-1300/official-interaction.json)显示flagField=isBanned/flagMode=hide，且官网默认3843与本地无flag3882的范围不同。下一轮优先核实能否提供明确的公开默认范围/完整范围切换，并与地区、姓名、榜内位置及URL组合。此项仅依据现有公开范围差异留下候选，尚未核实所需字段、完整语义和交互可行性，不能把人数差直接等同于39个禁赛玩家，也不能冒称已实现或官方排名一致。
+1. 搜索或详情的公开谱面信息浏览扩展：核对官网公开页面和现有筛选项，优先寻找玩家能据此选谱的新字段、分类入口或有效组合；必须先确认数据与已有功能差异，不能只补装饰或把旧搜索再做一遍。该项只是价值方向，本轮未核实具体字段，不冒称上游已支持。
+2. 排名数值条件扩展：现有只有排位/总分/PP/XAcc八上下界，核实总ScoreV2或通过数区间是否能带来“找目标分段/活跃度”新场景，并评估与十排序、两玩家范围和URL的组合。先做公开证据与具体场景，不把单纯加排序（已支持）当新功能。
+3. 排名多条件清除入口：用户叠加范围/地区/姓名后可一次回到明确定义的初始视图，需先决定是否保留玩家集合、验证历史返回/URL和键盘。现有只清姓名；该候选尚未实现，不以重做分享或恢复当新增。
 
-原候选中的地区、ScoreV2显示/排序/区间、通关最佳/全部、排名姓名定位、搜索/详情/排名URL恢复均已交付，不重复列为新成果。下一轮须先由lead核对本次完整closing并维护STATE，再核对enabled、占用、分支/远端与用户文件；从现有公开范围候选做真实未登录核实后确定可验收的新能力，本次文档收尾未作新研究或实现。
+公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、排名姓名定位、搜索/详情/排名URL恢复均已交付，不重复列为新成果。下一轮须先由lead收集本次完整closing并维护STATE，再核对enabled/占用/分支/真实远端/用户文件；从以上尚未核实的候选公开研究后选一个可验收的新能力，不回旧scope无界调查。
