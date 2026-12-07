@@ -1,0 +1,61 @@
+{
+  "credentials": "omit",
+  "pass": true,
+  "checks": [
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=totalScoreV2&order=asc&limit=100&offset=0&filters=%7B%22totalScoreV2%22%3A%5B100000%2C200000%5D%7D",
+      "status": 200,
+      "expectedCount": 64,
+      "actualCount": 64,
+      "pass": true,
+      "first": [
+        {
+          "id": 451,
+          "totalScoreV2": 101697.60763549805
+        },
+        {
+          "id": 143,
+          "totalScoreV2": 103035.27790650725
+        },
+        {
+          "id": 973,
+          "totalScoreV2": 103487.16046142578
+        }
+      ]
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=totalScoreV2&order=asc&limit=100&offset=0&filters=%7B%22totalScoreV2%22%3A%5B0%2C0%5D%7D",
+      "status": 200,
+      "expectedCount": 8,
+      "actualCount": 8,
+      "pass": true,
+      "first": [
+        {
+          "id": 9185,
+          "totalScoreV2": 0
+        },
+        {
+          "id": 6268,
+          "totalScoreV2": 0
+        },
+        {
+          "id": 5782,
+          "totalScoreV2": 0
+        }
+      ]
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?sortBy=totalScoreV2&order=asc&limit=100&offset=0&filters=%7B%22totalScoreV2%22%3A%5B2522229.3479617834%2C2522229.3479617834%5D%7D",
+      "status": 200,
+      "expectedCount": 1,
+      "actualCount": 1,
+      "pass": true,
+      "first": [
+        {
+          "id": 25,
+          "totalScoreV2": 2522229.3479617834
+        }
+      ]
+    }
+  ]
+}

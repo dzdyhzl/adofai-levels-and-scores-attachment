@@ -75,6 +75,12 @@
             <input id="maxGeneralScore" type="number" placeholder="上限">
           </div>
           <div class="rangeRow">
+            <span class="rangeLabel">ScoreV2 总分</span>
+            <input id="minTotalScoreV2" type="number" step="any" placeholder="下限" aria-label="ScoreV2 总分下限" aria-describedby="scoreV2RangeHint rangeHint">
+            <span class="rangeDash">~</span>
+            <input id="maxTotalScoreV2" type="number" step="any" placeholder="上限" aria-label="ScoreV2 总分上限" aria-describedby="scoreV2RangeHint rangeHint">
+          </div>
+          <div class="rangeRow">
             <span class="rangeLabel">PP 分</span>
             <input id="minPpScore" type="number" placeholder="下限">
             <span class="rangeDash">~</span>
@@ -93,6 +99,7 @@
             <input id="maxAverageXacc" type="number" min="0" max="100" step="any" placeholder="上限">
           </div>
         </div>
+        <p id="scoreV2RangeHint" class="rangeHint">ScoreV2 总分对应官网 Total Score（totalScoreV2），与旧总分数（generalScore）分别筛选；按接口原始分值比较，不按展示位数取整。</p>
         <p id="rangeHint" class="rangeHint">多个范围同时生效，包含端点，可只填一侧；下限大于上限时无匹配。通过数是公开累计统计，不代表近期活跃度；0 有效，可用小数作阈值。平均 XAcc 按百分数填写（如 99.5）。</p>
       </div>
       <form id="playerSearchForm" class="playerSearch">
@@ -187,6 +194,7 @@
     const RANGE_FILTERS = [
       { key: "rankedScore", min: "minRankedScore", max: "maxRankedScore" },
       { key: "generalScore", min: "minGeneralScore", max: "maxGeneralScore" },
+      { key: "totalScoreV2", min: "minTotalScoreV2", max: "maxTotalScoreV2" },
       { key: "ppScore", min: "minPpScore", max: "maxPpScore" },
       { key: "totalPasses", min: "minTotalPasses", max: "maxTotalPasses" },
       { key: "averageXacc", min: "minAverageXacc", max: "maxAverageXacc", percent: true }

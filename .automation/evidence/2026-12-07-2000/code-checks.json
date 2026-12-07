@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "originalRecoveredHash": "1d9ee5044e3dad8203328f14685a4ec1589824cc3551b90f6ceee51022c14dda",
+  "map": {
+    "n": 148,
+    "m": 3
+  },
+  "original": {
+    "CRLF": 151,
+    "LF": 476,
+    "bom": true
+  },
+  "final": {
+    "CRLF": 158,
+    "LF": 477,
+    "bom": true
+  },
+  "inlineScriptsCompiled": 1,
+  "uniqueIds": 40,
+  "totalIds": 40,
+  "redundancy": "Added two inputs, one explanatory paragraph and one existing RANGE_FILTERS entry only; no new production functions/state/cache/listeners/sort copies/dependencies. Reuses parser, AND filter, slimPlayer/cache, URL serializer/restorer, history, clear, pagination, rendering."
+}

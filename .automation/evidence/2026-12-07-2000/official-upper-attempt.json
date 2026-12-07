@@ -1,0 +1,13 @@
+{
+  "method": "native coordinates on current second range-input, Ctrl+A, Input.insertText 200000, Tab",
+  "values": [
+    "100000",
+    "2522230"
+  ],
+  "requests": [
+    "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide&filters=%7B%22totalScoreV2%22%3A%5B100000%2C2522230%5D%2C%22country%22%3A%22%22%7D"
+  ],
+  "text": "Levels\nRankings\nCreators\nTools\nHelp\nSubmit\nSign in\nSee the past\nWhere am I?\nFilter Settings\n\nCountry or Region\n\nSelect Country or Region\n▼\n\nAdd Stat Filters\n\nSelect stat to filter...\nAdd Filter\nTotal Score\n100000 - 2522230\n×\n\nTotal Score\n\nMin\nMax",
+  "success": false,
+  "reason": "Native 200000 upper attempt did not change public upper value2522230 or filters request; not counted as successful native upper interaction."
+}

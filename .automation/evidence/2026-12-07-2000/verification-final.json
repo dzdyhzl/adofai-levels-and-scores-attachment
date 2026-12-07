@@ -1,0 +1,1573 @@
+{
+  "pass": true,
+  "scenarioCount": 22,
+  "assertionCount": 39,
+  "results": [
+    {
+      "name": "old URL",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "visible IDs and positions equal independent public snapshot",
+          "pass": true
+        },
+        {
+          "behavior": "page restored and clamped",
+          "pass": true
+        }
+      ],
+      "expectedCount": 1054,
+      "actual": [
+        {
+          "id": 5392,
+          "position": 151
+        },
+        {
+          "id": 471,
+          "position": 152
+        },
+        {
+          "id": 904,
+          "position": 153
+        },
+        {
+          "id": 2143,
+          "position": 154
+        },
+        {
+          "id": 437,
+          "position": 156
+        },
+        {
+          "id": 1609,
+          "position": 157
+        },
+        {
+          "id": 3158,
+          "position": 158
+        },
+        {
+          "id": 3649,
+          "position": 160
+        },
+        {
+          "id": 1479,
+          "position": 161
+        },
+        {
+          "id": 454,
+          "position": 162
+        },
+        {
+          "id": 1051,
+          "position": 165
+        },
+        {
+          "id": 14331,
+          "position": 166
+        },
+        {
+          "id": 1684,
+          "position": 167
+        },
+        {
+          "id": 2366,
+          "position": 172
+        },
+        {
+          "id": 9038,
+          "position": 174
+        },
+        {
+          "id": 1614,
+          "position": 183
+        },
+        {
+          "id": 762,
+          "position": 186
+        },
+        {
+          "id": 61,
+          "position": 195
+        },
+        {
+          "id": 4258,
+          "position": 205
+        },
+        {
+          "id": 1867,
+          "position": 206
+        },
+        {
+          "id": 270,
+          "position": 207
+        },
+        {
+          "id": 2394,
+          "position": 211
+        },
+        {
+          "id": 1288,
+          "position": 214
+        },
+        {
+          "id": 719,
+          "position": 215
+        },
+        {
+          "id": 2005,
+          "position": 223
+        },
+        {
+          "id": 9169,
+          "position": 226
+        },
+        {
+          "id": 356,
+          "position": 228
+        },
+        {
+          "id": 59,
+          "position": 229
+        },
+        {
+          "id": 3291,
+          "position": 230
+        },
+        {
+          "id": 3872,
+          "position": 236
+        },
+        {
+          "id": 204,
+          "position": 237
+        },
+        {
+          "id": 1265,
+          "position": 240
+        },
+        {
+          "id": 973,
+          "position": 241
+        },
+        {
+          "id": 441,
+          "position": 245
+        },
+        {
+          "id": 1682,
+          "position": 247
+        },
+        {
+          "id": 3853,
+          "position": 248
+        },
+        {
+          "id": 446,
+          "position": 253
+        },
+        {
+          "id": 1862,
+          "position": 257
+        },
+        {
+          "id": 3640,
+          "position": 258
+        },
+        {
+          "id": 7212,
+          "position": 260
+        },
+        {
+          "id": 3162,
+          "position": 261
+        },
+        {
+          "id": 1348,
+          "position": 262
+        },
+        {
+          "id": 4398,
+          "position": 263
+        },
+        {
+          "id": 468,
+          "position": 264
+        },
+        {
+          "id": 731,
+          "position": 267
+        },
+        {
+          "id": 359,
+          "position": 269
+        },
+        {
+          "id": 8031,
+          "position": 270
+        },
+        {
+          "id": 431,
+          "position": 272
+        },
+        {
+          "id": 3064,
+          "position": 275
+        },
+        {
+          "id": 9734,
+          "position": 276
+        }
+      ]
+    },
+    {
+      "name": "both bounds",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "visible IDs and positions equal independent public snapshot",
+          "pass": true
+        },
+        {
+          "behavior": "page restored and clamped",
+          "pass": true
+        }
+      ],
+      "expectedCount": 64,
+      "actual": [
+        {
+          "id": 2395,
+          "position": 1
+        },
+        {
+          "id": 8898,
+          "position": 2
+        },
+        {
+          "id": 791,
+          "position": 3
+        },
+        {
+          "id": 103,
+          "position": 4
+        },
+        {
+          "id": 357,
+          "position": 5
+        },
+        {
+          "id": 1939,
+          "position": 6
+        },
+        {
+          "id": 57,
+          "position": 7
+        },
+        {
+          "id": 429,
+          "position": 8
+        },
+        {
+          "id": 1029,
+          "position": 9
+        },
+        {
+          "id": 6314,
+          "position": 10
+        },
+        {
+          "id": 396,
+          "position": 11
+        },
+        {
+          "id": 611,
+          "position": 12
+        },
+        {
+          "id": 511,
+          "position": 13
+        },
+        {
+          "id": 9358,
+          "position": 14
+        },
+        {
+          "id": 808,
+          "position": 15
+        },
+        {
+          "id": 870,
+          "position": 16
+        },
+        {
+          "id": 201,
+          "position": 17
+        },
+        {
+          "id": 2218,
+          "position": 18
+        },
+        {
+          "id": 2174,
+          "position": 19
+        },
+        {
+          "id": 1367,
+          "position": 20
+        },
+        {
+          "id": 5219,
+          "position": 21
+        },
+        {
+          "id": 306,
+          "position": 22
+        },
+        {
+          "id": 676,
+          "position": 23
+        },
+        {
+          "id": 1275,
+          "position": 24
+        },
+        {
+          "id": 276,
+          "position": 25
+        },
+        {
+          "id": 681,
+          "position": 26
+        },
+        {
+          "id": 5024,
+          "position": 27
+        },
+        {
+          "id": 10876,
+          "position": 28
+        },
+        {
+          "id": 5222,
+          "position": 29
+        },
+        {
+          "id": 1540,
+          "position": 30
+        },
+        {
+          "id": 9415,
+          "position": 31
+        },
+        {
+          "id": 712,
+          "position": 32
+        },
+        {
+          "id": 658,
+          "position": 33
+        },
+        {
+          "id": 723,
+          "position": 34
+        },
+        {
+          "id": 309,
+          "position": 35
+        },
+        {
+          "id": 589,
+          "position": 36
+        },
+        {
+          "id": 65,
+          "position": 37
+        },
+        {
+          "id": 4097,
+          "position": 38
+        },
+        {
+          "id": 451,
+          "position": 39
+        },
+        {
+          "id": 976,
+          "position": 40
+        },
+        {
+          "id": 349,
+          "position": 41
+        },
+        {
+          "id": 2274,
+          "position": 42
+        },
+        {
+          "id": 37,
+          "position": 43
+        },
+        {
+          "id": 2650,
+          "position": 44
+        },
+        {
+          "id": 291,
+          "position": 45
+        },
+        {
+          "id": 4,
+          "position": 46
+        },
+        {
+          "id": 188,
+          "position": 47
+        },
+        {
+          "id": 1562,
+          "position": 48
+        },
+        {
+          "id": 443,
+          "position": 49
+        },
+        {
+          "id": 602,
+          "position": 50
+        }
+      ]
+    },
+    {
+      "name": "lower only",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "visible IDs and positions equal independent public snapshot",
+          "pass": true
+        },
+        {
+          "behavior": "page restored and clamped",
+          "pass": true
+        }
+      ],
+      "expectedCount": 119,
+      "actual": [
+        {
+          "id": 25,
+          "position": 1
+        },
+        {
+          "id": 69,
+          "position": 2
+        },
+        {
+          "id": 497,
+          "position": 3
+        },
+        {
+          "id": 85,
+          "position": 4
+        },
+        {
+          "id": 325,
+          "position": 5
+        },
+        {
+          "id": 196,
+          "position": 6
+        },
+        {
+          "id": 421,
+          "position": 7
+        },
+        {
+          "id": 3123,
+          "position": 8
+        },
+        {
+          "id": 469,
+          "position": 9
+        },
+        {
+          "id": 53,
+          "position": 10
+        },
+        {
+          "id": 42,
+          "position": 11
+        },
+        {
+          "id": 314,
+          "position": 12
+        },
+        {
+          "id": 1395,
+          "position": 13
+        },
+        {
+          "id": 3136,
+          "position": 14
+        },
+        {
+          "id": 207,
+          "position": 15
+        },
+        {
+          "id": 36,
+          "position": 16
+        },
+        {
+          "id": 1,
+          "position": 17
+        },
+        {
+          "id": 4716,
+          "position": 18
+        },
+        {
+          "id": 798,
+          "position": 19
+        },
+        {
+          "id": 778,
+          "position": 20
+        },
+        {
+          "id": 98,
+          "position": 21
+        },
+        {
+          "id": 2004,
+          "position": 22
+        },
+        {
+          "id": 41,
+          "position": 23
+        },
+        {
+          "id": 3865,
+          "position": 24
+        },
+        {
+          "id": 1152,
+          "position": 25
+        },
+        {
+          "id": 1941,
+          "position": 26
+        },
+        {
+          "id": 2395,
+          "position": 27
+        },
+        {
+          "id": 8898,
+          "position": 28
+        },
+        {
+          "id": 4926,
+          "position": 29
+        },
+        {
+          "id": 550,
+          "position": 30
+        },
+        {
+          "id": 7262,
+          "position": 31
+        },
+        {
+          "id": 578,
+          "position": 32
+        },
+        {
+          "id": 764,
+          "position": 33
+        },
+        {
+          "id": 791,
+          "position": 34
+        },
+        {
+          "id": 5266,
+          "position": 35
+        },
+        {
+          "id": 43,
+          "position": 36
+        },
+        {
+          "id": 574,
+          "position": 37
+        },
+        {
+          "id": 5,
+          "position": 38
+        },
+        {
+          "id": 601,
+          "position": 39
+        },
+        {
+          "id": 745,
+          "position": 40
+        },
+        {
+          "id": 54,
+          "position": 41
+        },
+        {
+          "id": 103,
+          "position": 42
+        },
+        {
+          "id": 250,
+          "position": 43
+        },
+        {
+          "id": 357,
+          "position": 44
+        },
+        {
+          "id": 1939,
+          "position": 45
+        },
+        {
+          "id": 3377,
+          "position": 46
+        },
+        {
+          "id": 57,
+          "position": 47
+        },
+        {
+          "id": 429,
+          "position": 48
+        },
+        {
+          "id": 108,
+          "position": 49
+        },
+        {
+          "id": 238,
+          "position": 50
+        }
+      ]
+    },
+    {
+      "name": "upper only",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "visible IDs and positions equal independent public snapshot",
+          "pass": true
+        },
+        {
+          "behavior": "page restored and clamped",
+          "pass": true
+        }
+      ],
+      "expectedCount": 3327,
+      "actual": [
+        {
+          "id": 5002,
+          "position": 1
+        },
+        {
+          "id": 744,
+          "position": 2
+        },
+        {
+          "id": 8905,
+          "position": 3
+        },
+        {
+          "id": 950,
+          "position": 4
+        },
+        {
+          "id": 9382,
+          "position": 5
+        },
+        {
+          "id": 3119,
+          "position": 6
+        },
+        {
+          "id": 4256,
+          "position": 7
+        },
+        {
+          "id": 222,
+          "position": 8
+        },
+        {
+          "id": 1578,
+          "position": 9
+        },
+        {
+          "id": 1393,
+          "position": 10
+        },
+        {
+          "id": 205,
+          "position": 11
+        },
+        {
+          "id": 12166,
+          "position": 12
+        },
+        {
+          "id": 882,
+          "position": 13
+        },
+        {
+          "id": 4163,
+          "position": 14
+        },
+        {
+          "id": 1631,
+          "position": 15
+        },
+        {
+          "id": 12406,
+          "position": 16
+        },
+        {
+          "id": 4127,
+          "position": 17
+        },
+        {
+          "id": 582,
+          "position": 18
+        },
+        {
+          "id": 4758,
+          "position": 19
+        },
+        {
+          "id": 1701,
+          "position": 20
+        },
+        {
+          "id": 2451,
+          "position": 21
+        },
+        {
+          "id": 482,
+          "position": 22
+        },
+        {
+          "id": 5900,
+          "position": 23
+        },
+        {
+          "id": 194,
+          "position": 24
+        },
+        {
+          "id": 3852,
+          "position": 25
+        },
+        {
+          "id": 8126,
+          "position": 26
+        },
+        {
+          "id": 13486,
+          "position": 27
+        },
+        {
+          "id": 2286,
+          "position": 28
+        },
+        {
+          "id": 813,
+          "position": 29
+        },
+        {
+          "id": 287,
+          "position": 30
+        },
+        {
+          "id": 289,
+          "position": 31
+        },
+        {
+          "id": 243,
+          "position": 32
+        },
+        {
+          "id": 419,
+          "position": 33
+        },
+        {
+          "id": 199,
+          "position": 34
+        },
+        {
+          "id": 493,
+          "position": 35
+        },
+        {
+          "id": 47,
+          "position": 36
+        },
+        {
+          "id": 815,
+          "position": 37
+        },
+        {
+          "id": 9824,
+          "position": 38
+        },
+        {
+          "id": 161,
+          "position": 39
+        },
+        {
+          "id": 2261,
+          "position": 40
+        },
+        {
+          "id": 109,
+          "position": 41
+        },
+        {
+          "id": 40,
+          "position": 42
+        },
+        {
+          "id": 4820,
+          "position": 43
+        },
+        {
+          "id": 4503,
+          "position": 44
+        },
+        {
+          "id": 79,
+          "position": 45
+        },
+        {
+          "id": 11673,
+          "position": 46
+        },
+        {
+          "id": 4572,
+          "position": 47
+        },
+        {
+          "id": 6595,
+          "position": 48
+        },
+        {
+          "id": 5382,
+          "position": 49
+        },
+        {
+          "id": 3902,
+          "position": 50
+        }
+      ]
+    },
+    {
+      "name": "zero exact",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "visible IDs and positions equal independent public snapshot",
+          "pass": true
+        },
+        {
+          "behavior": "page restored and clamped",
+          "pass": true
+        }
+      ],
+      "expectedCount": 8,
+      "actual": [
+        {
+          "id": 721,
+          "position": 1
+        },
+        {
+          "id": 1355,
+          "position": 2
+        },
+        {
+          "id": 2829,
+          "position": 3
+        },
+        {
+          "id": 4706,
+          "position": 4
+        },
+        {
+          "id": 4825,
+          "position": 5
+        },
+        {
+          "id": 5782,
+          "position": 6
+        },
+        {
+          "id": 6268,
+          "position": 7
+        },
+        {
+          "id": 9185,
+          "position": 8
+        }
+      ]
+    },
+    {
+      "name": "raw exact decimal",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "visible IDs and positions equal independent public snapshot",
+          "pass": true
+        },
+        {
+          "behavior": "page restored and clamped",
+          "pass": true
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "id": 25,
+          "position": 1
+        }
+      ]
+    },
+    {
+      "name": "rounded display differs",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "visible IDs and positions equal independent public snapshot",
+          "pass": true
+        },
+        {
+          "behavior": "page restored and clamped",
+          "pass": true
+        }
+      ],
+      "expectedCount": 0,
+      "actual": []
+    },
+    {
+      "name": "contradictory",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "visible IDs and positions equal independent public snapshot",
+          "pass": true
+        },
+        {
+          "behavior": "page restored and clamped",
+          "pass": true
+        }
+      ],
+      "expectedCount": 0,
+      "actual": []
+    },
+    {
+      "name": "old generalScore AND",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "visible IDs and positions equal independent public snapshot",
+          "pass": true
+        },
+        {
+          "behavior": "page restored and clamped",
+          "pass": true
+        }
+      ],
+      "expectedCount": 33,
+      "actual": [
+        {
+          "id": 2395,
+          "position": 1
+        },
+        {
+          "id": 8898,
+          "position": 2
+        },
+        {
+          "id": 103,
+          "position": 3
+        },
+        {
+          "id": 357,
+          "position": 4
+        },
+        {
+          "id": 6314,
+          "position": 5
+        },
+        {
+          "id": 611,
+          "position": 6
+        },
+        {
+          "id": 9358,
+          "position": 7
+        },
+        {
+          "id": 808,
+          "position": 8
+        },
+        {
+          "id": 870,
+          "position": 9
+        },
+        {
+          "id": 2218,
+          "position": 10
+        },
+        {
+          "id": 5219,
+          "position": 11
+        },
+        {
+          "id": 276,
+          "position": 12
+        },
+        {
+          "id": 681,
+          "position": 13
+        },
+        {
+          "id": 5024,
+          "position": 14
+        },
+        {
+          "id": 10876,
+          "position": 15
+        },
+        {
+          "id": 5222,
+          "position": 16
+        },
+        {
+          "id": 9415,
+          "position": 17
+        },
+        {
+          "id": 712,
+          "position": 18
+        },
+        {
+          "id": 658,
+          "position": 19
+        },
+        {
+          "id": 723,
+          "position": 20
+        },
+        {
+          "id": 309,
+          "position": 21
+        },
+        {
+          "id": 65,
+          "position": 22
+        },
+        {
+          "id": 4097,
+          "position": 23
+        },
+        {
+          "id": 349,
+          "position": 24
+        },
+        {
+          "id": 2274,
+          "position": 25
+        },
+        {
+          "id": 37,
+          "position": 26
+        },
+        {
+          "id": 2650,
+          "position": 27
+        },
+        {
+          "id": 4,
+          "position": 28
+        },
+        {
+          "id": 1562,
+          "position": 29
+        },
+        {
+          "id": 7031,
+          "position": 30
+        },
+        {
+          "id": 424,
+          "position": 31
+        },
+        {
+          "id": 3296,
+          "position": 32
+        },
+        {
+          "id": 246,
+          "position": 33
+        }
+      ]
+    },
+    {
+      "name": "scope region sort pagination",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "visible IDs and positions equal independent public snapshot",
+          "pass": true
+        },
+        {
+          "behavior": "page restored and clamped",
+          "pass": true
+        }
+      ],
+      "expectedCount": 435,
+      "actual": [
+        {
+          "id": 15672,
+          "position": 183
+        },
+        {
+          "id": 13026,
+          "position": 186
+        },
+        {
+          "id": 2296,
+          "position": 191
+        },
+        {
+          "id": 473,
+          "position": 192
+        },
+        {
+          "id": 9895,
+          "position": 193
+        },
+        {
+          "id": 9883,
+          "position": 196
+        },
+        {
+          "id": 4827,
+          "position": 201
+        },
+        {
+          "id": 10817,
+          "position": 206
+        },
+        {
+          "id": 821,
+          "position": 209
+        },
+        {
+          "id": 432,
+          "position": 211
+        },
+        {
+          "id": 9379,
+          "position": 212
+        },
+        {
+          "id": 2197,
+          "position": 213
+        },
+        {
+          "id": 2351,
+          "position": 214
+        },
+        {
+          "id": 5234,
+          "position": 215
+        },
+        {
+          "id": 427,
+          "position": 216
+        },
+        {
+          "id": 3964,
+          "position": 218
+        },
+        {
+          "id": 9884,
+          "position": 219
+        },
+        {
+          "id": 9284,
+          "position": 220
+        },
+        {
+          "id": 2068,
+          "position": 221
+        },
+        {
+          "id": 6695,
+          "position": 222
+        },
+        {
+          "id": 5764,
+          "position": 223
+        },
+        {
+          "id": 8786,
+          "position": 225
+        },
+        {
+          "id": 11756,
+          "position": 229
+        },
+        {
+          "id": 7823,
+          "position": 232
+        },
+        {
+          "id": 9108,
+          "position": 236
+        },
+        {
+          "id": 8704,
+          "position": 239
+        },
+        {
+          "id": 12080,
+          "position": 243
+        },
+        {
+          "id": 11237,
+          "position": 244
+        },
+        {
+          "id": 4220,
+          "position": 246
+        },
+        {
+          "id": 9340,
+          "position": 249
+        },
+        {
+          "id": 7975,
+          "position": 251
+        },
+        {
+          "id": 5552,
+          "position": 254
+        },
+        {
+          "id": 9193,
+          "position": 258
+        },
+        {
+          "id": 10947,
+          "position": 260
+        },
+        {
+          "id": 2170,
+          "position": 261
+        },
+        {
+          "id": 11095,
+          "position": 262
+        },
+        {
+          "id": 2141,
+          "position": 274
+        },
+        {
+          "id": 14589,
+          "position": 276
+        },
+        {
+          "id": 134,
+          "position": 277
+        },
+        {
+          "id": 1134,
+          "position": 278
+        },
+        {
+          "id": 11626,
+          "position": 279
+        },
+        {
+          "id": 9086,
+          "position": 284
+        },
+        {
+          "id": 492,
+          "position": 287
+        },
+        {
+          "id": 9297,
+          "position": 291
+        },
+        {
+          "id": 12104,
+          "position": 295
+        },
+        {
+          "id": 8622,
+          "position": 297
+        },
+        {
+          "id": 7514,
+          "position": 299
+        },
+        {
+          "id": 819,
+          "position": 302
+        },
+        {
+          "id": 13927,
+          "position": 303
+        },
+        {
+          "id": 6540,
+          "position": 308
+        }
+      ]
+    },
+    {
+      "name": "exact player ID",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "visible IDs and positions equal independent public snapshot",
+          "pass": true
+        },
+        {
+          "behavior": "page restored and clamped",
+          "pass": true
+        }
+      ],
+      "expectedCount": 1,
+      "actual": [
+        {
+          "id": 25,
+          "position": 1
+        }
+      ]
+    },
+    {
+      "name": "totalPasses AND",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "visible IDs and positions equal independent public snapshot",
+          "pass": true
+        },
+        {
+          "behavior": "page restored and clamped",
+          "pass": true
+        }
+      ],
+      "expectedCount": 13,
+      "actual": [
+        {
+          "id": 1,
+          "position": 1
+        },
+        {
+          "id": 41,
+          "position": 2
+        },
+        {
+          "id": 5,
+          "position": 3
+        },
+        {
+          "id": 54,
+          "position": 4
+        },
+        {
+          "id": 319,
+          "position": 5
+        },
+        {
+          "id": 477,
+          "position": 6
+        },
+        {
+          "id": 4,
+          "position": 7
+        },
+        {
+          "id": 7031,
+          "position": 8
+        },
+        {
+          "id": 424,
+          "position": 9
+        },
+        {
+          "id": 3296,
+          "position": 10
+        },
+        {
+          "id": 246,
+          "position": 11
+        },
+        {
+          "id": 973,
+          "position": 12
+        },
+        {
+          "id": 3153,
+          "position": 13
+        }
+      ]
+    },
+    {
+      "name": "native range input",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "rows independently correct",
+          "pass": true
+        },
+        {
+          "behavior": "page reset to 1",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "native sharing new document",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "new range restored",
+          "pass": true
+        },
+        {
+          "behavior": "denied fallback focus and selection",
+          "pass": true
+        }
+      ],
+      "share": {
+        "status": "已复制，打开链接即可恢复当前榜单视图。",
+        "manual": false,
+        "url": "",
+        "selected": 0,
+        "focus": "shareBoardView"
+      }
+    },
+    {
+      "name": "real refresh",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "range restored",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "native clear",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "new bounds empty",
+          "pass": true
+        },
+        {
+          "behavior": "scope sort focus preserved",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "390 native keyboard",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "new controls usable",
+          "pass": true
+        },
+        {
+          "behavior": "no page horizontal overflow",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "invalid URL boundary normalization",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "invalid new bounds become empty",
+          "pass": true
+        },
+        {
+          "behavior": "foreign query and hash preserved",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "finite negative fractional threshold",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "zero players included across signed boundary",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "controlled missing values fixture",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "only finite inclusive numbers and numeric strings match",
+          "pass": true
+        }
+      ],
+      "method": "controlled runtime allPlayers fixture; NOT public sample",
+      "expected": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "actual": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "controlled both-empty fixture",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "blank bounds preserve every record and raw order",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "native clear history back",
+      "pass": true,
+      "assertions": [
+        {
+          "behavior": "previous new range restored",
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

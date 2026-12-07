@@ -1,0 +1,44 @@
+{
+  "steps": [
+    "native mouse filter SVG",
+    "native combobox Total Score typing and Enter",
+    "native mouse Add Filter",
+    "native numeric 100000 and 200000 with Ctrl+A/Input.insertText/Tab"
+  ],
+  "controls": [
+    {
+      "i": 0,
+      "value": "0",
+      "min": "0",
+      "max": "2522230",
+      "step": "1"
+    },
+    {
+      "i": 1,
+      "value": "2522230",
+      "min": "0",
+      "max": "2522230",
+      "step": "1"
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide&filters=%7B%22totalScoreV2%22%3A%5B0%2C2522230%5D%2C%22country%22%3A%22%22%7D",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide&filters=%7B%22totalScoreV2%22%3A%5B0%2C2522230%5D%2C%22country%22%3A%22%22%7D",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide&filters=%7B%22totalScoreV2%22%3A%5B100000%2C2522230%5D%2C%22country%22%3A%22%22%7D",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide&filters=%7B%22totalScoreV2%22%3A%5B100000%2C2522230%5D%2C%22country%22%3A%22%22%7D",
+      "method": "OPTIONS"
+    }
+  ],
+  "text": "Levels\nRankings\nCreators\nTools\nHelp\nSubmit\nSign in\nSee the past\nWhere am I?\nFilter Settings\n\nCountry or Region\n\nSelect Country or Region\n▼\n\nAdd Stat Filters\n\nSelect stat to filter...\nAdd Filter\nTotal Score\n100000 - 2522230\n×\n\nTotal Score\n\nMin\nMax",
+  "limits": "Public page automatic session/avatar requests were not inspected; no auth control or response accessed. Proactive API requests separately credentials:omit."
+}
