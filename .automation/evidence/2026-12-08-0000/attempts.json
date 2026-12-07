@@ -1,0 +1,58 @@
+{
+  "counting": "Only final executed boolean assertions are counted. Failed attempts and unexecuted paths excluded.",
+  "attempts": [
+    {
+      "scope": "core script",
+      "error": "SyntaxError: Invalid or unexpected token",
+      "effect": "Compilation failed before assertions/network; corrected temporary URL prefix listener."
+    },
+    {
+      "scope": "official script",
+      "error": "Object reference chain is too long",
+      "effect": "Picker opened, no tag selected yet; inspected existing menu, changed DOM wait return to boolean."
+    },
+    {
+      "scope": "official picker",
+      "error": "Missing Good For Improvement",
+      "effect": "Rolling selected; search retained previous text; inspected value then native Ctrl+A replaced text."
+    },
+    {
+      "scope": "official quantifier",
+      "error": "Click obscured input[aria-label=\"Condition type\"]",
+      "effect": "ANY 1267 with both chips already successful; selected visible quantifier wrapper instead."
+    },
+    {
+      "scope": "mobile first attempt",
+      "error": "Wait timeout",
+      "effect": "5 assertions passed; Enter omitted carriage-return text, clear not activated. This attempt not counted as final run."
+    },
+    {
+      "scope": "mobile finish compilation",
+      "error": "SyntaxError: Invalid or unexpected token",
+      "effect": "Literal CR in temporary JS string; no operation, replaced with String.fromCharCode(13)."
+    },
+    {
+      "scope": "mobile resumed attempt",
+      "error": "mobile clear failed",
+      "effect": "Actual clear succeeded but width=758/docWidth748 after CDP override reset on prior disconnect; one failed width assertion preserved in Temp; reran all 6 at 390px in same session."
+    },
+    {
+      "scope": "static review",
+      "error": "Invalid regular expression: missing /; Unexpected token BOM",
+      "effect": "Temporary script escaping and BOM reading corrected; final static review passes."
+    },
+    {
+      "scope": "resource immediate check",
+      "error": "Owned resource still present; inspect identity before any action",
+      "effect": "Browser.close acknowledged and ports empty; Chrome root/crashpad still winding down at immediate check. Later identity recheck passed: owned roots/children absent and both ports empty; no retry/kill."
+    }
+  ],
+  "notExecuted": [
+    "system clipboard/manual fallback this round",
+    "full legacy single tag regression this round",
+    "new-tab sharing this round",
+    "Debugger timing this round",
+    "real mobile OS picker",
+    "Pages deployment verification"
+  ]
+}

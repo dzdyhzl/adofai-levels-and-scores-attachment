@@ -1,0 +1,46 @@
+{
+  "method": "native mouse + keyboard; only DOM/public levels GET inspected",
+  "before": {
+    "summary": [
+      "1267 Total Results",
+      "ANY"
+    ],
+    "chips": [
+      "Rolling",
+      "Good For Improvement"
+    ]
+  },
+  "after": {
+    "summary": [
+      "362 Total Results",
+      "ALL"
+    ],
+    "chips": [
+      "Rolling",
+      "Good For Improvement"
+    ]
+  },
+  "any": {
+    "url": "https://api.tuforums.com/v2/database/levels?limit=50&offset=0&query=&sort=CLEARS_DESC&deletedFilter=hide&clearedFilter=show&pguRange=P1,U20&availableDlFilter=show&facetQuery=%7B%22v%22:1,%22combine%22:%22and%22,%22tags%22:%7B%22mode%22:%22advanced%22,%22groups%22:%5B%7B%22quantifier%22:%22any%22,%22ids%22:%5B50,83%5D%7D%5D,%22betweenGroups%22:%22and%22,%22excludeIds%22:%5B%5D%7D%7D",
+    "method": "GET",
+    "status": 200,
+    "total": 1267,
+    "count": 50
+  },
+  "all": {
+    "url": "https://api.tuforums.com/v2/database/levels?limit=50&offset=0&query=&sort=CLEARS_DESC&deletedFilter=hide&clearedFilter=show&pguRange=P1,U20&availableDlFilter=show&facetQuery=%7B%22v%22:1,%22combine%22:%22and%22,%22tags%22:%7B%22mode%22:%22advanced%22,%22groups%22:%5B%7B%22quantifier%22:%22all%22,%22ids%22:%5B50,83%5D%7D%5D,%22betweenGroups%22:%22and%22,%22excludeIds%22:%5B%5D%7D%7D",
+    "method": "GET",
+    "status": 200,
+    "total": 362,
+    "count": 50
+  },
+  "requests": [
+    {
+      "url": "https://api.tuforums.com/v2/database/levels?limit=50&offset=0&query=&sort=CLEARS_DESC&deletedFilter=hide&clearedFilter=show&pguRange=P1,U20&availableDlFilter=show&facetQuery=%7B%22v%22:1,%22combine%22:%22and%22,%22tags%22:%7B%22mode%22:%22advanced%22,%22groups%22:%5B%7B%22quantifier%22:%22all%22,%22ids%22:%5B50,83%5D%7D%5D,%22betweenGroups%22:%22and%22,%22excludeIds%22:%5B%5D%7D%7D",
+      "method": "GET",
+      "status": 200
+    }
+  ],
+  "pass": true,
+  "credentialsNote": "official automatic requests use browser defaults; new empty profile/context; no cookies or auth responses read; active comparisons separately omit"
+}

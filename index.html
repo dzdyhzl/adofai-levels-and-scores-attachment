@@ -58,12 +58,18 @@
         </div>
         <div class="row">
           <label>谱面标签（公开目录）
-            <select id="tagId" disabled>
-              <option value="">全部标签</option>
+            <select id="tagId" multiple size="8" aria-describedby="tagSelectionHint" disabled>
+              <option value="" selected>不限标签（单击清空选择）</option>
+            </select>
+          </label>
+          <label>标签组合
+            <select id="tagOp">
+              <option value="and" selected>全部标签（AND，同时具备）</option>
+              <option value="or">任一标签（OR，至少一个）</option>
             </select>
           </label>
         </div>
-        <p class="hint">按玩法、练习特点或特效等公开标签选谱，可与其他条件组合。标签沿用官方名称；精确谱面 ID 查询优先于全部筛选条件。</p>
+        <p class="hint" id="tagSelectionHint">标签可多选：按住 Ctrl / Command 点击切换单项，Shift 连选；手机使用系统多选。单击“不限标签”清空选择。组合方式只作用于标签；与其他条件同时满足。标签沿用官方名称，精确谱面 ID 查询优先于全部筛选条件。</p>
       </div>
       <div class="searchActions">
         <button id="queryBtn" type="button">查询</button>
@@ -235,6 +241,7 @@
     const vfxerInput = document.getElementById("vfxerName");
     const matchModeInput = document.getElementById("matchMode");
     const tagInput = document.getElementById("tagId");
+    const tagOpInput = document.getElementById("tagOp");
     const queryBtn = document.getElementById("queryBtn");
     const clearSearch = document.getElementById("clearSearch");
     const shareSearch = document.getElementById("shareSearch");
@@ -612,7 +619,7 @@
 
     const numericControls = [minHourInput, minMinInput, minSecInput, maxHourInput, maxMinInput, maxSecInput,
       minTilesInput, maxTilesInput, minBpmInput, maxBpmInput, minIdInput, maxIdInput];
-    const urlControls = [idInput, songInput, artistInput, charterInput, vfxerInput, matchModeInput, tagInput,
+    const urlControls = [idInput, songInput, artistInput, charterInput, vfxerInput, matchModeInput, tagInput, tagOpInput,
       ...numericControls, minDiffInput, maxDiffInput, ...sortControls.map(({ input }) => input)];
     const defaultSearchValues = new Map(urlControls.map((input) => [input,
       input.tagName === "SELECT" ? (input.querySelector("option[selected]") || input.options[0]).value : input.defaultValue]));
@@ -621,7 +628,11 @@
       const url = new URL(location.href);
       for (const input of urlControls) {
         url.searchParams.delete(input.id);
-        if (active && input.value !== defaultSearchValues.get(input)) url.searchParams.set(input.id, input.value);
+        if (active && input.multiple) {
+          for (const option of input.selectedOptions) {
+            if (option.value) url.searchParams.append(input.id, option.value);
+          }
+        } else if (active && input.value !== defaultSearchValues.get(input)) url.searchParams.set(input.id, input.value);
       }
       for (const key of ["search", "special", "page"]) url.searchParams.delete(key);
       if (active) {
@@ -647,6 +658,12 @@
       await Promise.all([difficultiesReady, tagsReady]);
       const params = new URLSearchParams(location.search);
       for (const input of urlControls) {
+        if (input.multiple) {
+          const values = new Set(params.getAll(input.id).filter((value) =>
+            value && [...input.options].some((option) => option.value === value)));
+          for (const option of input.options) option.selected = values.size ? values.has(option.value) : option.value === "";
+          continue;
+        }
         let value = params.get(input.id) ?? defaultSearchValues.get(input);
         if (input.tagName === "SELECT" && ![...input.options].some((option) => option.value === value)) value = defaultSearchValues.get(input);
         if (input.type === "number" && value !== "" && (!Number.isFinite(Number(value)) || Number(value) < 0)) value = "";
@@ -727,8 +744,11 @@
         sort: scan.sort
       });
       if (query) params.set("query", query);
-      if (scan.tagId) params.set("facetQuery", JSON.stringify({
-        v: 1, combine: "and", tags: { mode: "simple", op: "or", ids: [Number(scan.tagId)] }
+      if (scan.tagIds.length) params.set("facetQuery", JSON.stringify({
+        v: 1, combine: "and", tags: {
+          mode: "advanced", groups: [{ quantifier: scan.tagOp === "and" ? "all" : "any", ids: scan.tagIds }],
+          betweenGroups: "and", excludeIds: []
+        }
       }));
       const res = await fetch(`${base}/v2/database/levels?${params}`, {
         credentials: "omit",
@@ -922,8 +942,10 @@
     async function doSearch(page, options = {}) {
       clearTimeout(filterTimer);
       const token = ++searchToken;
-      const scan = { query: buildQuery(), sort: buildSortParam(), filters: getFilterState(), tagId: tagInput.value };
-      const scanKey = JSON.stringify([scan.query, scan.sort, scan.tagId]);
+      const scan = { query: buildQuery(), sort: buildSortParam(), filters: getFilterState(),
+        tagIds: [...tagInput.selectedOptions].filter((option) => option.value).map((option) => Number(option.value)),
+        tagOp: tagOpInput.value };
+      const scanKey = JSON.stringify([scan.query, scan.sort, scan.tagIds, scan.tagOp]);
       syncSearchUrl(options.historyMethod || "pushState", true, page);
       shareSearch.disabled = true;
       if (options.fresh !== false || scanKey !== lastScanKey) {
@@ -986,7 +1008,7 @@
       await Promise.all([difficultiesReady, tagsReady]);
       const base = API_BASE;
       const id = idInput.value.trim();
-      if (!id && tagInput.disabled && new URLSearchParams(location.search).get("tagId")) {
+      if (!id && tagInput.disabled && new URLSearchParams(location.search).getAll("tagId").some(Boolean)) {
         resultEl.hidden = true;
         filterPanel.hidden = true;
         shareSearch.disabled = true;
@@ -1061,8 +1083,9 @@
       control.addEventListener("input", scheduleFilterSearch);
       control.addEventListener("blur", () => { editingFilter = null; });
     }
-    for (const control of [...sortControls.map(({ input }) => input), matchModeInput, tagInput]) {
+    for (const control of [...sortControls.map(({ input }) => input), matchModeInput, tagInput, tagOpInput]) {
       control.addEventListener("change", () => {
+        if (control === tagInput) tagInput.options[0].selected = ![...tagInput.selectedOptions].some((option) => option.value);
         if (!filterPanel.hidden) doSearch(1);
       });
     }

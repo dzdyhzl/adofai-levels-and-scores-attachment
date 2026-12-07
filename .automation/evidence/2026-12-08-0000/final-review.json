@@ -1,0 +1,44 @@
+{
+  "files": {
+    "index.html": {
+      "current": {
+        "sha256": "7804d55546e9ee19daed7fc094376cbcd4ac78d5e651ba98a094d3bada49d1b1",
+        "bom": true,
+        "crlf": 1247,
+        "bareLf": 0
+      },
+      "inherited": {
+        "sha256": "7804d55546e9ee19daed7fc094376cbcd4ac78d5e651ba98a094d3bada49d1b1",
+        "bom": true,
+        "crlf": 1247,
+        "bareLf": 0
+      },
+      "unchangedSinceInherited": true
+    },
+    "README.md": {
+      "current": {
+        "sha256": "b84f3ceaee3bef2461c133b8d36aa06d30795ab2bdc679edd930c84211525809",
+        "bom": false,
+        "crlf": 136,
+        "bareLf": 0
+      },
+      "inherited": {
+        "sha256": "b84f3ceaee3bef2461c133b8d36aa06d30795ab2bdc679edd930c84211525809",
+        "bom": false,
+        "crlf": 136,
+        "bareLf": 0
+      },
+      "unchangedSinceInherited": true
+    }
+  },
+  "scriptsCompiled": 1,
+  "staticIds": 50,
+  "duplicateIds": [],
+  "protectedMembers": 45,
+  "protectedChanged": [],
+  "redundancy": {
+    "result": "复用原URL/默认重置/扫描补页/筛选/排序/分页；继承diff替换单标签读写和simple请求，无第二过滤器/缓存/状态副本；没有另删有价值功能凑数",
+    "productModifiedThisRound": false
+  },
+  "pass": true
+}

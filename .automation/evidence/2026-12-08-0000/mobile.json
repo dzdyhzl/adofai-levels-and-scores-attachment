@@ -1,0 +1,207 @@
+{
+  "checks": [
+    {
+      "scenario": "390px真实布局",
+      "id": "no-overflow",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?tagId=50&tagId=83&tagOp=or&minId=3000&maxId=4000&search=1",
+        "selected": [
+          50,
+          83
+        ],
+        "mode": "or",
+        "ids": [
+          3000,
+          3002,
+          3003,
+          3005,
+          3006,
+          3007,
+          3008,
+          3009,
+          3010,
+          3011,
+          3012,
+          3013,
+          3014,
+          3015,
+          3018,
+          3022,
+          3023,
+          3024,
+          3035,
+          3037
+        ],
+        "focus": "levelId",
+        "width": 390,
+        "docWidth": 380
+      }
+    },
+    {
+      "scenario": "390px原生键盘多选",
+      "id": "before-single",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?tagId=50&tagOp=or&minId=3000&maxId=4000&search=1",
+        "selected": [
+          50
+        ],
+        "mode": "or",
+        "ids": [
+          3006,
+          3022,
+          3042,
+          3048,
+          3053,
+          3057,
+          3058,
+          3072,
+          3077,
+          3078,
+          3080,
+          3082,
+          3083,
+          3088,
+          3090,
+          3093,
+          3117,
+          3118,
+          3119,
+          3120
+        ],
+        "focus": "tagId",
+        "width": 390,
+        "docWidth": 380
+      }
+    },
+    {
+      "scenario": "390px原生键盘多选",
+      "id": "shift-adjacent",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?tagId=50&tagId=51&tagOp=or&minId=3000&maxId=4000&search=1",
+        "selected": [
+          50,
+          51
+        ],
+        "mode": "or",
+        "ids": [
+          3000,
+          3002,
+          3003,
+          3004,
+          3005,
+          3006,
+          3007,
+          3009,
+          3010,
+          3011,
+          3012,
+          3013,
+          3014,
+          3016,
+          3017,
+          3019,
+          3020,
+          3022,
+          3024,
+          3025
+        ],
+        "focus": "tagId",
+        "width": 390,
+        "docWidth": 380
+      }
+    },
+    {
+      "scenario": "390px原生键盘清除",
+      "id": "focus-mode",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?tagId=50&tagId=51&tagOp=or&minId=3000&maxId=4000&search=1",
+        "selected": [
+          50,
+          51
+        ],
+        "mode": "or",
+        "ids": [
+          3000,
+          3002,
+          3003,
+          3004,
+          3005,
+          3006,
+          3007,
+          3009,
+          3010,
+          3011,
+          3012,
+          3013,
+          3014,
+          3016,
+          3017,
+          3019,
+          3020,
+          3022,
+          3024,
+          3025
+        ],
+        "focus": "tagOp",
+        "width": 390,
+        "docWidth": 380
+      }
+    },
+    {
+      "scenario": "390px原生键盘清除",
+      "id": "focus-clear",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?tagId=50&tagId=51&tagOp=or&minId=3000&maxId=4000&search=1",
+        "selected": [
+          50,
+          51
+        ],
+        "mode": "or",
+        "ids": [
+          3000,
+          3002,
+          3003,
+          3004,
+          3005,
+          3006,
+          3007,
+          3009,
+          3010,
+          3011,
+          3012,
+          3013,
+          3014,
+          3016,
+          3017,
+          3019,
+          3020,
+          3022,
+          3024,
+          3025
+        ],
+        "focus": "clearSearch",
+        "width": 390,
+        "docWidth": 380
+      }
+    },
+    {
+      "scenario": "390px原生键盘清除",
+      "id": "reset-mode-tags",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html",
+        "selected": [],
+        "mode": "and",
+        "ids": [],
+        "focus": "levelId",
+        "width": 390,
+        "docWidth": 380
+      }
+    }
+  ]
+}

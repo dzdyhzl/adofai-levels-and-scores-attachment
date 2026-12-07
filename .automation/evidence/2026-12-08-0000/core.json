@@ -1,0 +1,594 @@
+{
+  "checks": [
+    {
+      "scenario": "原生清除全部",
+      "id": "before-or-two-tags",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?tagId=50&tagId=83&tagOp=or&minId=3000&maxId=4000&search=1",
+        "selected": [
+          50,
+          83
+        ],
+        "mode": "or",
+        "ids": [
+          3000,
+          3002,
+          3003,
+          3005,
+          3006,
+          3007,
+          3008,
+          3009,
+          3010,
+          3011,
+          3012,
+          3013,
+          3014,
+          3015,
+          3018,
+          3022,
+          3023,
+          3024,
+          3035,
+          3037
+        ],
+        "meta": "符合筛选条件 ≥20 条（已扫描 20 / 132），第 1 页（每页 20 条）",
+        "status": "搜索成功：id:>=3000, id:<=4000",
+        "hidden": false,
+        "focus": "levelId"
+      }
+    },
+    {
+      "scenario": "原生清除全部",
+      "id": "defaults-url-focus",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html",
+        "selected": [],
+        "mode": "and",
+        "ids": [],
+        "meta": "符合筛选条件 ≥20 条（已扫描 20 / 132），第 1 页（每页 20 条）",
+        "status": "",
+        "hidden": true,
+        "focus": "levelId"
+      }
+    },
+    {
+      "scenario": "清除历史模式恢复",
+      "id": "back-or",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?tagId=50&tagId=83&tagOp=or&minId=3000&maxId=4000&search=1",
+        "selected": [
+          50,
+          83
+        ],
+        "mode": "or",
+        "ids": [
+          3000,
+          3002,
+          3003,
+          3005,
+          3006,
+          3007,
+          3008,
+          3009,
+          3010,
+          3011,
+          3012,
+          3013,
+          3014,
+          3015,
+          3018,
+          3022,
+          3023,
+          3024,
+          3035,
+          3037
+        ],
+        "meta": "符合筛选条件 ≥20 条（已扫描 20 / 132），第 1 页（每页 20 条）",
+        "status": "搜索成功：id:>=3000, id:<=4000",
+        "hidden": false,
+        "focus": "levelId"
+      }
+    },
+    {
+      "scenario": "清除历史模式恢复",
+      "id": "forward-default",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html",
+        "selected": [],
+        "mode": "and",
+        "ids": [],
+        "meta": "符合筛选条件 ≥20 条（已扫描 20 / 132），第 1 页（每页 20 条）",
+        "status": "",
+        "hidden": true,
+        "focus": "levelId"
+      }
+    },
+    {
+      "scenario": "受控重复非法URL",
+      "id": "canonical",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?ref=keep&run=tuf0000-1&tagId=50&tagId=83&minId=3000&maxId=4000&search=1&page=2#result",
+        "selected": [
+          50,
+          83
+        ],
+        "mode": "and",
+        "ids": [
+          3199,
+          3401,
+          3493,
+          3514,
+          3610,
+          3632,
+          3640,
+          3665,
+          3678,
+          3716,
+          3717,
+          3725,
+          3741,
+          3744,
+          3759,
+          3764,
+          3765,
+          3826,
+          3838,
+          3847
+        ],
+        "meta": "符合筛选条件 41 条（已扫描 42 / 42），第 2 / 3 页（每页 20 条）",
+        "status": "搜索成功：id:>=3000, id:<=4000",
+        "hidden": false,
+        "focus": ""
+      }
+    },
+    {
+      "scenario": "受控重复非法URL",
+      "id": "rows-query-hash",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?ref=keep&run=tuf0000-1&tagId=50&tagId=83&minId=3000&maxId=4000&search=1&page=2#result",
+        "selected": [
+          50,
+          83
+        ],
+        "mode": "and",
+        "ids": [
+          3199,
+          3401,
+          3493,
+          3514,
+          3610,
+          3632,
+          3640,
+          3665,
+          3678,
+          3716,
+          3717,
+          3725,
+          3741,
+          3744,
+          3759,
+          3764,
+          3765,
+          3826,
+          3838,
+          3847
+        ],
+        "meta": "符合筛选条件 41 条（已扫描 42 / 42），第 2 / 3 页（每页 20 条）",
+        "status": "搜索成功：id:>=3000, id:<=4000",
+        "hidden": false,
+        "focus": ""
+      }
+    },
+    {
+      "scenario": "受控空非法默认URL",
+      "id": "no-facet",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?run=tuf0000-2&minId=3000&maxId=3040&search=1",
+        "selected": [],
+        "mode": "and",
+        "ids": [
+          3000,
+          3001,
+          3002,
+          3003,
+          3004,
+          3005,
+          3006,
+          3007,
+          3008,
+          3009,
+          3010,
+          3011,
+          3012,
+          3013,
+          3014,
+          3015,
+          3016,
+          3017,
+          3018,
+          3019
+        ],
+        "meta": "符合筛选条件 ≥20 条（已扫描 20 / 38），第 1 页（每页 20 条）",
+        "status": "搜索成功：id:>=3000, id:<=3040",
+        "hidden": false,
+        "focus": "levelId"
+      }
+    },
+    {
+      "scenario": "受控空非法默认URL",
+      "id": "canonical-default",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?run=tuf0000-2&minId=3000&maxId=3040&search=1",
+        "selected": [],
+        "mode": "and",
+        "ids": [
+          3000,
+          3001,
+          3002,
+          3003,
+          3004,
+          3005,
+          3006,
+          3007,
+          3008,
+          3009,
+          3010,
+          3011,
+          3012,
+          3013,
+          3014,
+          3015,
+          3016,
+          3017,
+          3018,
+          3019
+        ],
+        "meta": "符合筛选条件 ≥20 条（已扫描 20 / 38），第 1 页（每页 20 条）",
+        "status": "搜索成功：id:>=3000, id:<=3040",
+        "hidden": false,
+        "focus": "levelId"
+      }
+    },
+    {
+      "scenario": "精确ID优先",
+      "id": "by-id-only",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?run=tuf0000-3&levelId=3000&tagId=50&tagId=83&tagOp=or&minId=4000&maxId=3000&search=1",
+        "selected": [
+          50,
+          83
+        ],
+        "mode": "or",
+        "ids": [
+          3000
+        ],
+        "meta": "谱面 ID 3000",
+        "status": "查询成功：/v2/database/levels/byId/3000",
+        "hidden": false,
+        "focus": "levelId"
+      }
+    },
+    {
+      "scenario": "独立公开空交集",
+      "id": "empty",
+      "pass": true,
+      "detail": {
+        "zero": {
+          "id": 79,
+          "name": "PACL2",
+          "icon": null,
+          "color": "#e6609c",
+          "groupId": 4,
+          "sortOrder": 0,
+          "isCommunity": false,
+          "passWarningEnabled": true,
+          "description": null,
+          "wilsonZ": null,
+          "scoreOn": null,
+          "scoreOff": null,
+          "scoringMode": null,
+          "allowedBands": null,
+          "requireTopPlay": null,
+          "charterManagable": false,
+          "createdAt": "2026-07-12T09:25:34.000Z",
+          "updatedAt": "2026-07-12T09:25:34.000Z",
+          "group": "Required Mods",
+          "groupSortOrder": 3,
+          "settings": {
+            "wilsonZ": 1.96,
+            "scoreOn": 0.45,
+            "scoreOff": 0.35,
+            "scoringMode": "wilson",
+            "allowedBands": null,
+            "requireTopPlay": false
+          },
+          "isAutomatic": true
+        },
+        "url": "http://127.0.0.1:8247/index.html?run=tuf0000-4&tagId=50&tagId=79&minId=3000&maxId=4000&search=1",
+        "selected": [
+          50,
+          79
+        ],
+        "mode": "and",
+        "ids": [],
+        "meta": "未找到匹配的谱面",
+        "status": "搜索成功：id:>=3000, id:<=4000",
+        "hidden": false,
+        "focus": "levelId"
+      }
+    },
+    {
+      "scenario": "多标签AND原BPM难度",
+      "id": "independent-rows",
+      "pass": true,
+      "detail": {
+        "actual": {
+          "url": "http://127.0.0.1:8247/index.html?run=tuf0000-5&tagId=50&tagId=83&minBpm=180&maxBpm=180&minId=3000&maxId=4000&minDiff=P1&maxDiff=G20&search=1",
+          "selected": [
+            50,
+            83
+          ],
+          "mode": "and",
+          "ids": [
+            3042,
+            3154
+          ],
+          "meta": "符合筛选条件 2 条（已扫描 3 / 3），第 1 / 1 页（每页 20 条）",
+          "status": "搜索成功：bpm:>=180, bpm:<=180, id:>=3000, id:<=4000",
+          "hidden": false,
+          "focus": "levelId"
+        },
+        "expected": [
+          3042,
+          3154
+        ]
+      }
+    },
+    {
+      "scenario": "目录真实阻断",
+      "id": "explicit-no-wide-query",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?minId=3000&maxId=4000&tagId=50&tagId=83&tagOp=or&run=tuf0000-6",
+        "selected": [],
+        "mode": "or",
+        "ids": [],
+        "meta": "",
+        "status": "标签目录加载失败，未执行查询。请刷新重试或清除全部条件。",
+        "hidden": true,
+        "focus": "levelId"
+      }
+    },
+    {
+      "scenario": "目录失败精确ID",
+      "id": "still-prioritized",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?run=tuf0000-7&levelId=3000&search=1",
+        "selected": [],
+        "mode": "and",
+        "ids": [
+          3000
+        ],
+        "meta": "谱面 ID 3000",
+        "status": "查询成功：/v2/database/levels/byId/3000",
+        "hidden": false,
+        "focus": "levelId"
+      }
+    },
+    {
+      "scenario": "目录失败清除退出",
+      "id": "normal-query",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?run=tuf0000-7&search=1",
+        "selected": [],
+        "mode": "and",
+        "ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "meta": "符合筛选条件 ≥20 条（已扫描 20 / 16747），第 1 页（每页 20 条）",
+        "status": "搜索成功：全部谱面",
+        "hidden": false,
+        "focus": ""
+      }
+    },
+    {
+      "scenario": "目录重新加载恢复",
+      "id": "and-restored",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8247/index.html?run=tuf0000-8&tagId=50&tagId=83&minId=3000&maxId=4000&search=1",
+        "selected": [
+          50,
+          83
+        ],
+        "mode": "and",
+        "ids": [
+          3022,
+          3042,
+          3048,
+          3053,
+          3057,
+          3058,
+          3072,
+          3078,
+          3080,
+          3083,
+          3088,
+          3090,
+          3117,
+          3118,
+          3120,
+          3121,
+          3142,
+          3147,
+          3154,
+          3164
+        ],
+        "meta": "符合筛选条件 ≥20 条（已扫描 20 / 42），第 1 页（每页 20 条）",
+        "status": "搜索成功：id:>=3000, id:<=4000",
+        "hidden": false,
+        "focus": "levelId"
+      }
+    },
+    {
+      "scenario": "运行时",
+      "id": "no-exceptions",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://api.tuforums.com/v2/database/levels?limit=20&offset=0&sort=RECENT_ASC&query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000&facetQuery=%7B%22v%22%3A1%2C%22combine%22%3A%22and%22%2C%22tags%22%3A%7B%22mode%22%3A%22advanced%22%2C%22groups%22%3A%5B%7B%22quantifier%22%3A%22any%22%2C%22ids%22%3A%5B50%2C83%5D%7D%5D%2C%22betweenGroups%22%3A%22and%22%2C%22excludeIds%22%3A%5B%5D%7D%7D",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties/tags",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/levels?limit=20&offset=0&sort=RECENT_ASC&query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000&facetQuery=%7B%22v%22%3A1%2C%22combine%22%3A%22and%22%2C%22tags%22%3A%7B%22mode%22%3A%22advanced%22%2C%22groups%22%3A%5B%7B%22quantifier%22%3A%22all%22%2C%22ids%22%3A%5B50%2C83%5D%7D%5D%2C%22betweenGroups%22%3A%22and%22%2C%22excludeIds%22%3A%5B%5D%7D%7D",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/levels?limit=20&offset=20&sort=RECENT_ASC&query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000&facetQuery=%7B%22v%22%3A1%2C%22combine%22%3A%22and%22%2C%22tags%22%3A%7B%22mode%22%3A%22advanced%22%2C%22groups%22%3A%5B%7B%22quantifier%22%3A%22all%22%2C%22ids%22%3A%5B50%2C83%5D%7D%5D%2C%22betweenGroups%22%3A%22and%22%2C%22excludeIds%22%3A%5B%5D%7D%7D",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/levels?limit=20&offset=40&sort=RECENT_ASC&query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000&facetQuery=%7B%22v%22%3A1%2C%22combine%22%3A%22and%22%2C%22tags%22%3A%7B%22mode%22%3A%22advanced%22%2C%22groups%22%3A%5B%7B%22quantifier%22%3A%22all%22%2C%22ids%22%3A%5B50%2C83%5D%7D%5D%2C%22betweenGroups%22%3A%22and%22%2C%22excludeIds%22%3A%5B%5D%7D%7D",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties/tags",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/levels?limit=20&offset=0&sort=RECENT_ASC&query=id%3A%3E%3D3000%2C+id%3A%3C%3D3040",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties/tags",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/levels/byId/3000",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties/tags",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/levels?limit=20&offset=0&sort=RECENT_ASC&query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000&facetQuery=%7B%22v%22%3A1%2C%22combine%22%3A%22and%22%2C%22tags%22%3A%7B%22mode%22%3A%22advanced%22%2C%22groups%22%3A%5B%7B%22quantifier%22%3A%22all%22%2C%22ids%22%3A%5B50%2C79%5D%7D%5D%2C%22betweenGroups%22%3A%22and%22%2C%22excludeIds%22%3A%5B%5D%7D%7D",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties/tags",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/levels?limit=20&offset=0&sort=RECENT_ASC&query=bpm%3A%3E%3D180%2C+bpm%3A%3C%3D180%2C+id%3A%3E%3D3000%2C+id%3A%3C%3D4000&facetQuery=%7B%22v%22%3A1%2C%22combine%22%3A%22and%22%2C%22tags%22%3A%7B%22mode%22%3A%22advanced%22%2C%22groups%22%3A%5B%7B%22quantifier%22%3A%22all%22%2C%22ids%22%3A%5B50%2C83%5D%7D%5D%2C%22betweenGroups%22%3A%22and%22%2C%22excludeIds%22%3A%5B%5D%7D%7D",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties/tags",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties/tags",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/levels/byId/3000",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/levels?limit=20&offset=0&sort=RECENT_ASC",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties/tags",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/levels?limit=20&offset=0&sort=RECENT_ASC&query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000&facetQuery=%7B%22v%22%3A1%2C%22combine%22%3A%22and%22%2C%22tags%22%3A%7B%22mode%22%3A%22advanced%22%2C%22groups%22%3A%5B%7B%22quantifier%22%3A%22all%22%2C%22ids%22%3A%5B50%2C83%5D%7D%5D%2C%22betweenGroups%22%3A%22and%22%2C%22excludeIds%22%3A%5B%5D%7D%7D",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/levels?query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000&limit=100&offset=0&sort=RECENT_ASC&facetQuery=%7B%22v%22%3A1%2C%22combine%22%3A%22and%22%2C%22tags%22%3A%7B%22mode%22%3A%22advanced%22%2C%22groups%22%3A%5B%7B%22quantifier%22%3A%22all%22%2C%22ids%22%3A%5B50%2C83%5D%7D%5D%2C%22betweenGroups%22%3A%22and%22%2C%22excludeIds%22%3A%5B%5D%7D%7D",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/levels?query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000&limit=100&offset=0&sort=RECENT_ASC&facetQuery=%7B%22v%22%3A1%2C%22combine%22%3A%22and%22%2C%22tags%22%3A%7B%22mode%22%3A%22advanced%22%2C%22groups%22%3A%5B%7B%22quantifier%22%3A%22any%22%2C%22ids%22%3A%5B50%2C83%5D%7D%5D%2C%22betweenGroups%22%3A%22and%22%2C%22excludeIds%22%3A%5B%5D%7D%7D",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/levels?query=id%3A%3E%3D3000%2C+id%3A%3C%3D4000&limit=100&offset=100&sort=RECENT_ASC&facetQuery=%7B%22v%22%3A1%2C%22combine%22%3A%22and%22%2C%22tags%22%3A%7B%22mode%22%3A%22advanced%22%2C%22groups%22%3A%5B%7B%22quantifier%22%3A%22any%22%2C%22ids%22%3A%5B50%2C83%5D%7D%5D%2C%22betweenGroups%22%3A%22and%22%2C%22excludeIds%22%3A%5B%5D%7D%7D",
+      "method": "GET"
+    }
+  ],
+  "exceptions": []
+}
