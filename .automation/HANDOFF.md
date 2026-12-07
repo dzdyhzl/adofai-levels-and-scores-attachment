@@ -25,6 +25,23 @@
 
 - 每轮主动评估新功能、现有功能扩展及有实际使用价值的 UI 优化，至少交付一项可验收的新功能或新增交互能力。开始前明确场景、历史差异和验收条件；结束后记录用户可见结果与验收证据，维护已交付能力和去重排序的功能/UI 待办，避免原地转圈。仅探索、文档、代码整理、旧问题修复或纯装饰调整不能单独计为新增功能成果；确有阻碍则如实标记受阻。
 
+## 2026-12-07 09:00 轮次（success）
+
+- 工作者 tuf-20261207-0900；实际启动 provider=xingchi、model=gpt-6.1-sol、reasoning_effort=max。独立完成公开研究、产品实现、实际验收及交付，无后续委派/新调度/无限目标；起点 main **cb6b95006abb2acf259e310228cc29d0ee371985**，origin/main=0/0。STATE由lead独占，未编辑。
+- 新能力及价值：详情通关表新增 **ScoreV2 下限/上限闭区间筛选**，可查达到目标或位于分段的记录，与姓名/#ID、all/best、当前排序和分页组合，并随URL复制/刷新/历史恢复。改前仅显示和排序分数，无法直接找分段；02–08已有能力不重复计新成果。[改前](evidence/2026-12-07-0900/local-before.png)、[分段第2页](evidence/2026-12-07-0900/local-range-page2.png)、[最佳代表](evidence/2026-12-07-0900/local-best-range.png)、[390px控件](evidence/2026-12-07-0900/local-mobile-range.png)、[真实拒绝手动链接](evidence/2026-12-07-0900/local-mobile-manual.png)。
+- 编码前[场景契约](evidence/2026-12-07-0900/scenario.md)：完整有效集合→唯一当前比较器→all保留全部/best按playerId选首条→姓名与区间AND→20条分页。best检查已选代表是否达标，不从区间内另挑替代。双端包含，可独立空，0/负数/小数有效；有边界时排除缺失/空/非有限，矛盾不交换并提示空结果，双空恢复旧范围。minScoreV2/maxScoreV2按原生HTML十进制数（含指数）规范化，非法/非有限回空，默认省略、0保留；旧链接/默认all/四全局卡语义保留。条件变更回首页，清姓名保留范围；共用连续输入历史与ref/returnTo/其它锚点路径。
+- 本轮真实公开研究：全新系统Temp未登录Chrome在 https://tuforums.com/levels/2059 鼠标键盘搜索iri1a1c、切SCR及Hide Reclears。观察到姓名/排序/重过开关，未发现详情分数区间控件，不声称官网已有该功能；SCR升序且隐藏重过仍选高分，保留本地06当前排序取首条规则，不称官方最佳或排位。[官网实际状态](evidence/2026-12-07-0900/official-interactions.json)、[全部](evidence/2026-12-07-0900/official-all.png)、[升序全部](evidence/2026-12-07-0900/official-ascending.png)。
+- [本轮公开API快照](evidence/2026-12-07-0900/public-api.json)：2026-12-07T01:04:37.470Z GET /v2/database/passes/level/2059，credentials:omit/HTTP200，77有效/61玩家。#54 的 #3930=823.538/1×、#10995=253.981/1.5×重新采集；样本没有0/缺失。Python Decimal在真实快照上[独立计算](evidence/2026-12-07-0900/independent-expected.json)：≥800有40、250–1500有69、姓名a与该范围34、best/Score降序范围53、823.538相等端点1。#54在250–300仅253.981；best/降序为空，改升序包含，契约实际可见。
+- 最终 **78/78项行为/计算检查**：[验收与复核步骤](evidence/2026-12-07-0900/verification.md)、[主交互47](evidence/2026-12-07-0900/checks.json)、[边界11](evidence/2026-12-07-0900/boundary-checks.json)、[时序8](evidence/2026-12-07-0900/race-checks.json)、[相邻回归12](evidence/2026-12-07-0900/regression-checks.json)。四组最终job均exit0；另[最终审阅](evidence/2026-12-07-0900/final-review.json)三个改动脚本语法、diff --check及staged --check通过，不累计失败/重跑/补拍数字。边界中7项是明确构造内存计算（0/null/undefined/空/NaN/±Infinity等），非上游真实通关或mock响应，finally还原真实集合/URL；其它检查使用真实浏览器/数据。
+- 关键实效：真实77条及多页分段逐行与独立计算一致；旧前20行与四卡不变。姓名/前导零ID/模式/升降序、空结果、0/负小数/相等/矛盾/非法URL/超页/双空/清姓名保留范围；实际copy→Ctrl+V→新标签逐单元格、禁缓存刷新新timeOrigin、连续姓名/范围一步前后退；真正clipboard-write denied后的聚焦全选和Ctrl+C/V、390px原生Tab/select及内部表格横滚均通过。真实请求暂停期间最新历史恢复；真实成功/拒绝剪贴板回调暂停后切区间再继续均无旧回执/旧手动链接。搜索第2页复制、评级/CDN公开200取消下载、精确2059、排名第2页复制/新文档刷新回归通过，运行异常0。
+- 安全及约束修正：未操作Sign in/Where am I?/Connect/OAuth/SSO，不读取复用已有profile/Cookie/token/认证响应。官网自身session不读响应；主动公开API与自动资源/头像请求分开，不宣称所有资源无Cookie。发现旧共享fetch及搜索四处使用include后统一omit并真实回归，最终主动请求/extra-info头名称无Cookie/Authorization；此旧约束修正不计新增功能。
+- 冗余检查：复用完整有效集合、passSortValue、唯一sortedPasses/bestPasses、姓名/分页/URL分享/历史；三筛选复用控件字典和原有单个输入历史标志，删除三个只使用一次的排序别名；无额外比较器/代表逻辑、依赖、API、缓存、框架、草稿状态副本或清除全部控件。产品level **+58/-21**、CSS **+10**，公共fetch五处仅include→omit。level/index BOM/CRLF、README无BOM/CRLF、CSS/common.js LF保留；精简后完整检查与最终diff审阅通过。
+- 明确修改：[详情](../level.html)、[详情样式](../assets/level.css)、[共享公共请求](../assets/common.js)、[搜索公共请求](../index.html)、[README](../README.md)，以及本轮21份必要证据（13份场景/数据/检查/审阅/验收/资源，8张截图）。只定向stage这26项；本节另行定向提交。STATE/ITERATION/MODEL_PROBE/SCHEDULE_PROMPT/.mnemon保持初始化未跟踪，未编辑/暂存；所有脚本/profile仅系统Temp。
+- 真实功能提交 **93969fa1d94ad9cfdf4f7a9d819bf3b1612145dc**，题目feat: filter level passes by ScoreV2 range。首次git push origin main **exit0**，真实回执 **cb6b950..93969fa main -> main**；ls-remote完整SHA一致，HEAD...origin/main=0/0。本节在功能push回执后写入；最终文档完整SHA、第二次push真实回执、最终remote SHA与0/0见closing，以免自引用。
+- [资源退出实证](evidence/2026-12-07-0900/resources.json)：Browser.close真实回执{}，Chrome主PID46720及9个登记后代、Python47340均不存在；9407/8107无监听且ECONNREFUSED。静态服务job pwsh-a3ce5b434b6541eb killed；验收job pwsh-2c6e3f5f1e8c4ada、pwsh-6311e891a7924b3e、pwsh-79c4668a3aaf4037、pwsh-1f8452ee848c4203均completed/exit0。交付前17个相关job_output全收集、无运行job/terminal/后续委派；功能push job也已真实收集exit0，后续文档任务完成状态见closing。只关闭自有资源，未清理用户文件。
+- 过程与限制：独立日期UTC/本地时区差异、Chrome history.length上限50、官网首次无效切换、Temp转义及评级toggle空列表等待均已纠正后真实复验。补拍曾遇真实byId请求20秒后Failed to fetch；[实际恢复](evidence/2026-12-07-0900/final-native.json)重新加载新文档后三项公共请求200、77条及分段正确，等待实际绘制后目视核验，未加产品重试/兼容分支。无未解决产品阻塞，公开网络仍可能临时失败。URL是实时视图非冻结快照。Cloudflare Pages部署**未实际核验**，push不等于部署；SDK无cognition_scan/update/verify，未调用虚构工具或编辑.mnemon。
+- 下一轮：ScoreV2区间已交付并移出待办；优先排名国家/地区筛选，先真实选择公开Country or Region，明确原榜内位置/未知地区/姓名范围AND及URL口径。不要重复姓名定位、all/best、Score显示/排序/区间或已有搜索/详情/排名分享。
+
 ## 2026-12-07 08:00 轮次（success）
 
 - 工作者 tuf-20261207-0800，实际启动 provider=xingchi、model=gpt-6.1-sol、reasoning_effort=max；独立完成公开研究、实现和验收，无后续委派/新调度/无限目标。起始 main **432d7f26fe6b1cefb3c56b7cb12b6d2c683b0748**，origin/main=0/0；STATE由lead独占，未写入。
@@ -150,9 +167,10 @@
 
 - 2026-12-07 08:00：排名当前姓名/#ID、全部八范围、十字段排序/无排序、页码的URL分享与刷新/前后退恢复，复制/真实拒绝手动链接、连续输入历史合并与异步视图隔离；63项最终检查通过。排名状态分享已完成，不再列为待办。
 
+- 2026-12-07 09:00：详情通关表ScoreV2下限/上限闭区间，与姓名/#ID、all/best当前排序代表、分页和URL分享/刷新/历史组合；78项最终行为/计算检查通过，附真实API独立对照、390px和剪贴板/加载时序。已交付，不再列为候选。
+
 ## 后续功能/UI 待办（按用户价值排序，均尚未实现）
 
-1. 详情通关表ScoreV2最小/最大区间筛选，便于寻找达成分数目标的记录；先写清与姓名条件AND关系、best代表与范围过滤先后、缺失/0/非法/矛盾范围及URL契约。需实际公开交互研究和真实组合验收，不重复把分数显示/排序计为新增。
-2. 评估排名按国家/地区筛选：官网公开Filter Settings已显示Country or Region，现有完整集合有country字段；下一轮须真实选择并核对口径，再明确与范围/姓名/位置/URL关系和空地区行为，不只做探索报告。
+1. 排名按国家/地区筛选：官网公开Filter Settings已显示Country or Region，现有完整集合有country字段；下一轮须真实选择并核对公开API口径，明确与范围/姓名AND、原榜内位置保留、未知/空地区及URL关系，并实际交付和验收，不只做探索报告。
 
-下一轮优先评估第1项ScoreV2区间筛选。开始前核对STATE.enabled、分支/远端与近期提交，实际操作公开站，写明历史差异与验收场景。ScoreV2显示/排序、通关最佳/全部、排名姓名定位以及搜索/详情/排名URL分享恢复均已完成；候选不可行时继续选择可交付的新能力。
+下一轮优先排名国家/地区筛选。开始前核对STATE.enabled、分支/远端与近期提交，实际操作公开站，写明历史差异与验收场景。ScoreV2显示/排序/区间、通关最佳/全部、排名姓名定位以及搜索/详情/排名URL分享恢复均已完成；候选不可行时继续从当轮公开交互选择可交付的新能力。
