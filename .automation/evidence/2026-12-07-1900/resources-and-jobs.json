@@ -1,0 +1,294 @@
+{
+  "start": {
+    "marker": "tuf-20261207-1900-b72c",
+    "browser": {
+      "pid": 38604,
+      "parentPid": 50268,
+      "creationTimeMs": 1796641568361,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --remote-debugging-port=9497 --user-data-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile --no-first-run --no-default-browser-check --window-size=1380,960 about:blank "
+    },
+    "cdpPort": 9497,
+    "staticPort": 8197,
+    "protectedCount": 43,
+    "startedAt": "2026-12-07T11:06:08.7322482Z"
+  },
+  "browserProcessesBeforeClose": [
+    {
+      "pid": 38604,
+      "parentPid": 50268,
+      "creationTimeMs": 1796641568361,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --remote-debugging-port=9497 --user-data-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile --no-first-run --no-default-browser-check --window-size=1380,960 about:blank "
+    },
+    {
+      "pid": 22680,
+      "parentPid": 38604,
+      "creationTimeMs": 1796641568391,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=crashpad-handler --user-data-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=244,65568 --database=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile\\Crashpad --metrics-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=plat=Win64 --annotation=prod=Chrome --annotation=ver=158.0.8127.91 --initial-client-data=0x138,0x13c,0x140,0x114,0x144,0x7fff315e2540,0x7fff315e2550,0x7fff315e2560"
+    },
+    {
+      "pid": 40464,
+      "parentPid": 38604,
+      "creationTimeMs": 1796641568547,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile\" --no-pre-read-main-dll --gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --metrics-shmem-handle=1972,i,1106803870875914783,15529484883543649525,262144 --field-trial-handle=2124,i,15033790058427838529,15280910967274440119,262144 --variations-seed-version --pseudonymization-salt-handle=2140,i,11949657151152794516,3485425082911352940,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2120 /prefetch:2"
+    },
+    {
+      "pid": 16112,
+      "parentPid": 38604,
+      "creationTimeMs": 1796641568551,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=zh-CN --service-sandbox-type=none --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile\" --no-pre-read-main-dll --metrics-shmem-handle=2416,i,10125509447064874420,3726204731474599743,524288 --field-trial-handle=2124,i,15033790058427838529,15280910967274440119,262144 --variations-seed-version --pseudonymization-salt-handle=2140,i,11949657151152794516,3485425082911352940,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2428 /prefetch:11"
+    },
+    {
+      "pid": 58276,
+      "parentPid": 38604,
+      "creationTimeMs": 1796641568567,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=zh-CN --service-sandbox-type=service --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile\" --no-pre-read-main-dll --metrics-shmem-handle=2668,i,9890247806608490890,16781782871966796176,524288 --field-trial-handle=2124,i,15033790058427838529,15280910967274440119,262144 --variations-seed-version --pseudonymization-salt-handle=2140,i,11949657151152794516,3485425082911352940,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2636 /prefetch:13"
+    },
+    {
+      "pid": 39976,
+      "parentPid": 38604,
+      "creationTimeMs": 1796641568609,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --top-chrome-webui --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile\" --no-pre-read-main-dll --remote-debugging-port=9497 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --launch-time-ticks=594414412728 --metrics-shmem-handle=3992,i,3042664030647038709,14994393866642380460,1572864 --field-trial-handle=2124,i,15033790058427838529,15280910967274440119,262144 --variations-seed-version --pseudonymization-salt-handle=2140,i,11949657151152794516,3485425082911352940,4 --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=4000 /prefetch:1"
+    },
+    {
+      "pid": 43576,
+      "parentPid": 38604,
+      "creationTimeMs": 1796641568632,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile\" --no-pre-read-main-dll --remote-debugging-port=9497 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=6 --launch-time-ticks=594414435838 --metrics-shmem-handle=4368,i,10245195348517013253,2800797056384961229,1572864 --field-trial-handle=2124,i,15033790058427838529,15280910967274440119,262144 --variations-seed-version --pseudonymization-salt-handle=2140,i,11949657151152794516,3485425082911352940,4 --trace-process-track-uuid=3190708991934122588 --mojo-platform-channel-handle=4384 /prefetch:1"
+    },
+    {
+      "pid": 54680,
+      "parentPid": 38604,
+      "creationTimeMs": 1796641584693,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --top-chrome-webui --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile\" --no-pre-read-main-dll --remote-debugging-port=9497 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=37 --launch-time-ticks=594430493280 --metrics-shmem-handle=8076,i,16663527445226227241,15418285009745047437,1572864 --field-trial-handle=2124,i,15033790058427838529,15280910967274440119,262144 --variations-seed-version --pseudonymization-salt-handle=2140,i,11949657151152794516,3485425082911352940,4 --trace-process-track-uuid=3190709020982419907 --mojo-platform-channel-handle=7920 /prefetch:1"
+    },
+    {
+      "pid": 55204,
+      "parentPid": 38604,
+      "creationTimeMs": 1796641584705,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile\" --no-pre-read-main-dll --remote-debugging-port=9497 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=38 --launch-time-ticks=594430504269 --metrics-shmem-handle=6892,i,364890017066046484,6869862413085613224,1572864 --field-trial-handle=2124,i,15033790058427838529,15280910967274440119,262144 --variations-seed-version --pseudonymization-salt-handle=2140,i,11949657151152794516,3485425082911352940,4 --trace-process-track-uuid=3190709021919461756 --mojo-platform-channel-handle=8036 /prefetch:1"
+    },
+    {
+      "pid": 40120,
+      "parentPid": 38604,
+      "creationTimeMs": 1796641584705,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile\" --no-pre-read-main-dll --remote-debugging-port=9497 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=39 --launch-time-ticks=594430503769 --metrics-shmem-handle=7592,i,10383080464384467290,12731163461701036813,1572864 --field-trial-handle=2124,i,15033790058427838529,15280910967274440119,262144 --variations-seed-version --pseudonymization-salt-handle=2140,i,11949657151152794516,3485425082911352940,4 --trace-process-track-uuid=3190709022856503605 --mojo-platform-channel-handle=7588 /prefetch:1"
+    },
+    {
+      "pid": 15248,
+      "parentPid": 38604,
+      "creationTimeMs": 1796641814456,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile\" --no-pre-read-main-dll --remote-debugging-port=9497 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=53 --launch-time-ticks=594660260401 --metrics-shmem-handle=5704,i,4332366240356432089,4177777199721945251,1572864 --field-trial-handle=2124,i,15033790058427838529,15280910967274440119,262144 --variations-seed-version --pseudonymization-salt-handle=2140,i,11949657151152794516,3485425082911352940,4 --trace-process-track-uuid=3190709035975089491 --mojo-platform-channel-handle=5736 /prefetch:1"
+    },
+    {
+      "pid": 42620,
+      "parentPid": 38604,
+      "creationTimeMs": 1796642640177,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile\" --no-pre-read-main-dll --remote-debugging-port=9497 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=54 --launch-time-ticks=595485984128 --metrics-shmem-handle=7996,i,16686280147081617795,5485997161012990349,1572864 --field-trial-handle=2124,i,15033790058427838529,15280910967274440119,262144 --variations-seed-version --pseudonymization-salt-handle=2140,i,11949657151152794516,3485425082911352940,4 --trace-process-track-uuid=3190709036912131340 --mojo-platform-channel-handle=5804 /prefetch:1"
+    },
+    {
+      "pid": 29120,
+      "parentPid": 38604,
+      "creationTimeMs": 1796642738660,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile\" --no-pre-read-main-dll --remote-debugging-port=9497 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=55 --launch-time-ticks=595584466985 --metrics-shmem-handle=7764,i,11945569540195708066,11426589886750953749,1572864 --field-trial-handle=2124,i,15033790058427838529,15280910967274440119,262144 --variations-seed-version --pseudonymization-salt-handle=2140,i,11949657151152794516,3485425082911352940,4 --trace-process-track-uuid=3190709037849173189 --mojo-platform-channel-handle=4356 /prefetch:1"
+    },
+    {
+      "pid": 11944,
+      "parentPid": 38604,
+      "creationTimeMs": 1796642800196,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile\" --no-pre-read-main-dll --remote-debugging-port=9497 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=56 --launch-time-ticks=595646002439 --metrics-shmem-handle=5536,i,6710173099509351977,7521970155033504750,1572864 --field-trial-handle=2124,i,15033790058427838529,15280910967274440119,262144 --variations-seed-version --pseudonymization-salt-handle=2140,i,11949657151152794516,3485425082911352940,4 --trace-process-track-uuid=3190709038786215038 --mojo-platform-channel-handle=7752 /prefetch:1"
+    },
+    {
+      "pid": 11932,
+      "parentPid": 38604,
+      "creationTimeMs": 1796642847443,
+      "commandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\profile\" --no-pre-read-main-dll --remote-debugging-port=9497 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=57 --launch-time-ticks=595693249495 --metrics-shmem-handle=7328,i,14070036822294469295,6178631720375538051,1572864 --field-trial-handle=2124,i,15033790058427838529,15280910967274440119,262144 --variations-seed-version --pseudonymization-salt-handle=2140,i,11949657151152794516,3485425082911352940,4 --trace-process-track-uuid=3190709039723256887 --mojo-platform-channel-handle=4288 /prefetch:1"
+    }
+  ],
+  "final": {
+    "at": "2026-12-07T11:28:45.5299393Z",
+    "ports": [],
+    "remainingMarkerProcesses": [],
+    "browserClose": "Browser.close normal shutdown after PID/parent/creationTimeMs/marker/CDP owner checks",
+    "serverClose": "Intentional WindowsStop after PID/parent/creationTimeMs/command/port owner checks; job exit1 expected",
+    "tempRetained": true
+  },
+  "observedDriver": {
+    "pid": 42160,
+    "parentPid": 23668,
+    "creationTimeMs": 1796642728820,
+    "name": "node.exe",
+    "commandLine": "\"C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe\" C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\verify-ui.cjs"
+  },
+  "jobs": [
+    {
+      "id": "pwsh-c70930bb960b484d",
+      "kind": "pwsh",
+      "label": "& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe' 'C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\public-data.cjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796641676779,
+      "finishedAt": 1796641684827,
+      "outputCollected": true,
+      "intent": "completed success or documented method attempt"
+    },
+    {
+      "id": "pwsh-7d90cd945a354de2",
+      "kind": "pwsh",
+      "label": "$taskState=Get-Content -LiteralPath '.automation\\STATE.json' -Raw -Encoding UTF8 | ConvertFrom-Json\nif ($taskState.enabled -ne $true -or $taskState.activeWorker -ne 'tuf-20261207-1900' -or $taskState.deliveryPolicy.mode -ne 'commit_and_push' -or (git branch --show-current) -ne 'main' -or (git remote get-url origin) -ne 'https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git') { throw 'authorization gate closed' }\n& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe' -m http.server 8197 --bind 127.0.0.1 --directory 'G:\\adofai\\code\\level and score attachment'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796641676810,
+      "finishedAt": 1796642898064,
+      "outputCollected": true,
+      "intent": "intentional verified WindowsStop"
+    },
+    {
+      "id": "pwsh-f5f5e0b0db344a02",
+      "kind": "pwsh",
+      "label": "& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe' 'C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\official-range.cjs'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796641762074,
+      "finishedAt": 1796641782515,
+      "outputCollected": true,
+      "intent": "completed success or documented method attempt"
+    },
+    {
+      "id": "pwsh-7a2472e32400470b",
+      "kind": "pwsh",
+      "label": "& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe' 'C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\official-select.cjs'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796641857441,
+      "finishedAt": 1796641877874,
+      "outputCollected": true,
+      "intent": "completed success or documented method attempt"
+    },
+    {
+      "id": "pwsh-3d743fca48d3483a",
+      "kind": "pwsh",
+      "label": "& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe' 'C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\official-visible.cjs'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796641944771,
+      "finishedAt": 1796641965244,
+      "outputCollected": true,
+      "intent": "completed success or documented method attempt"
+    },
+    {
+      "id": "pwsh-7808b0eae3744c51",
+      "kind": "pwsh",
+      "label": "& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe' 'C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\official-select.cjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796642021558,
+      "finishedAt": 1796642032122,
+      "outputCollected": true,
+      "intent": "completed success or documented method attempt"
+    },
+    {
+      "id": "pwsh-0044f56cc7bd47ac",
+      "kind": "pwsh",
+      "label": "& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe' 'C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\official-configure.cjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796642074074,
+      "finishedAt": 1796642089678,
+      "outputCollected": true,
+      "intent": "completed success or documented method attempt"
+    },
+    {
+      "id": "pwsh-34e819d9ad09424e",
+      "kind": "pwsh",
+      "label": "& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe' 'C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\official-final.cjs'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796642243053,
+      "finishedAt": 1796642263502,
+      "outputCollected": true,
+      "intent": "completed success or documented method attempt"
+    },
+    {
+      "id": "pwsh-8de2415320ac4e9c",
+      "kind": "pwsh",
+      "label": "& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe' 'C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\official-clear.cjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796642318883,
+      "finishedAt": 1796642333965,
+      "outputCollected": true,
+      "intent": "completed success or documented method attempt"
+    },
+    {
+      "id": "pwsh-1cd5a16ccd3a4c69",
+      "kind": "pwsh",
+      "label": "& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe' 'C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\verify-ui.cjs'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796642547992,
+      "finishedAt": 1796642568639,
+      "outputCollected": true,
+      "intent": "completed success or documented method attempt"
+    },
+    {
+      "id": "pwsh-3a6b818d37204463",
+      "kind": "pwsh",
+      "label": "& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe' 'C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\verify-ui.cjs'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796642606351,
+      "finishedAt": 1796642627294,
+      "outputCollected": true,
+      "intent": "completed success or documented method attempt"
+    },
+    {
+      "id": "pwsh-f276aeb7991a4324",
+      "kind": "pwsh",
+      "label": "& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe' 'C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\verify-async.cjs'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796642639681,
+      "finishedAt": 1796642669602,
+      "outputCollected": true,
+      "intent": "completed success or documented method attempt"
+    },
+    {
+      "id": "pwsh-ee6db3494b544784",
+      "kind": "pwsh",
+      "label": "& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe' 'C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\verify-ui.cjs'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796642728525,
+      "finishedAt": 1796642767193,
+      "outputCollected": true,
+      "intent": "completed success or documented method attempt"
+    },
+    {
+      "id": "pwsh-30697fbdf0664a0e",
+      "kind": "pwsh",
+      "label": "& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe' 'C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\verify-ui.cjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796642799150,
+      "finishedAt": 1796642810776,
+      "outputCollected": true,
+      "intent": "completed success or documented method attempt"
+    },
+    {
+      "id": "pwsh-2664bb1634684a54",
+      "kind": "pwsh",
+      "label": "& 'C:\\Users\\18595\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe' 'C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\verify-async.cjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796642847004,
+      "finishedAt": 1796642856349,
+      "outputCollected": true,
+      "intent": "completed success or documented method attempt"
+    }
+  ],
+  "limitations": [
+    "Some short foreground/final drivers exited before an OS PID/creation timestamp snapshot; their bounded command exit status and job records are retained. No such process remains to kill.",
+    "Five historical unknown jobs were neither accessed nor retried. Empty current scope does not prove historical resources stopped.",
+    "No terminal was opened. Temp scripts/raw data/profile are retained."
+  ]
+}

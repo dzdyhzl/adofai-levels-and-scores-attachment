@@ -1,0 +1,56 @@
+{
+  "capturedAt": "2026-12-07T11:08:04.667Z",
+  "credentials": "omit",
+  "snapshot": {
+    "count": 3881,
+    "received": 3881,
+    "pages": 39,
+    "statuses": [
+      200
+    ],
+    "requestPattern": "GET https://api.tuforums.com/v3/players/leaderboard?sortBy=rankedScore&order=desc&limit=100&offset=0,100,...,3800",
+    "sha256": "2e4742b7770b9dbd6c2f8706a97f16d8298b5ea14fb0d1ff1bea7192363f1c9f",
+    "rawRetainedAt": "C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\public-raw.json"
+  },
+  "independentOracle": "Python Decimal in retained expected.py, no production functions called",
+  "publicCount": 3842,
+  "fields": [
+    "id",
+    "name",
+    "country",
+    "isBanned",
+    "rankedScore",
+    "generalScore",
+    "ppScore",
+    "averageXacc",
+    "totalPasses"
+  ],
+  "officialFilter": {
+    "url": "https://api.tuforums.com/v3/players/leaderboard?query=Jipper&sortBy=rankedScore&order=desc&offset=0&limit=100&flagField=isBanned&flagMode=hide&filters=%7B%22totalPasses%22%3A%5B0%2C300%5D%2C%22country%22%3A%22KR%22%7D",
+    "status": 200,
+    "credentials": "omit",
+    "count": 2,
+    "results": [
+      {
+        "id": 25,
+        "name": "Jipper",
+        "country": "KR",
+        "isBanned": false,
+        "totalPasses": 253
+      },
+      {
+        "id": 6667,
+        "name": "Jun1459",
+        "country": "KR",
+        "isBanned": false,
+        "totalPasses": 0
+      }
+    ],
+    "matchesOfficialCount": true
+  },
+  "limits": [
+    "Official automatic requests not claimed credentials:omit",
+    "Official search Jipper also returned Jun1459; do not equate official name search with the local name-only contract",
+    "Complete live GET snapshot is the existing local board data universe, not a frozen official ranking; no official rank equivalence inferred"
+  ]
+}

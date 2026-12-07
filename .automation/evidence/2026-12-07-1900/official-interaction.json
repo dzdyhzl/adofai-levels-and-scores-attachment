@@ -1,0 +1,45 @@
+{
+  "before": {
+    "name": "Jipper",
+    "country": "South Korea\n▼",
+    "ranges": [
+      "0",
+      "300"
+    ],
+    "chips": 1,
+    "sort": "Sort Settings\n\nSort Order\n\nSort by\n\nRanked Score",
+    "result": "2 Total Results",
+    "url": "https://tuforums.com/leaderboard"
+  },
+  "after": {
+    "name": "",
+    "country": "Select Country or Region\n▼",
+    "ranges": [],
+    "chips": 0,
+    "sort": "Sort Settings\n\nSort Order\n\nSort by\n\nRanked Score",
+    "result": "3842 Total Results",
+    "url": "https://tuforums.com/leaderboard"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide"
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide"
+    }
+  ],
+  "steps": [
+    "Native search Jipper (7 results)",
+    "Native Filter Settings -> Total Passes keyboard select/Add Filter",
+    "Native range edit actual 0–300",
+    "Native Country or Region search Korea -> South Korea",
+    "Native reset SVG"
+  ],
+  "limitations": [
+    "Changing alternate official sort not completed; observed default Ranked Score only",
+    "Original attempt minimum100 remained0, report actual0–300",
+    "Automatic website requests not claimed credentials:omit; separate active public GETs explicitly omit"
+  ]
+}

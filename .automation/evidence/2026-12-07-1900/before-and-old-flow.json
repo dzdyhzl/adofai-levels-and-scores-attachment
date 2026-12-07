@@ -1,0 +1,105 @@
+{
+  "before": {
+    "url": "http://127.0.0.1:8197/ranking.html?scope=public&country=CN&player=a&minRankedScore=0&maxRankedScore=1000000&minGeneralScore=0&maxGeneralScore=100000000&minPpScore=0&maxPpScore=1000000&minTotalPasses=1&maxTotalPasses=1000&minAverageXacc=0&maxAverageXacc=100&sortField=totalPasses&sortOrder=asc&page=2&source=1900#boardPanel",
+    "controls": {
+      "player": "a",
+      "country": "CN",
+      "scope": "public",
+      "sortField": "totalPasses",
+      "sortOrder": "asc",
+      "minRankedScore": "0",
+      "maxRankedScore": "1000000",
+      "minGeneralScore": "0",
+      "maxGeneralScore": "100000000",
+      "minPpScore": "0",
+      "maxPpScore": "1000000",
+      "minTotalPasses": "1",
+      "maxTotalPasses": "1000",
+      "minAverageXacc": "0",
+      "maxAverageXacc": "100"
+    },
+    "page": 2,
+    "rows": {
+      "rowCount": 50,
+      "sha256": "e9c4330770c6196071ccf838b6040c991dd15646a5b188600b6e6683b50baf90",
+      "first3": [
+        {
+          "id": 10703,
+          "position": 638
+        },
+        {
+          "id": 10871,
+          "position": 646
+        },
+        {
+          "id": 11320,
+          "position": 667
+        }
+      ],
+      "last": {
+        "id": 11069,
+        "position": 1177
+      }
+    },
+    "fullCellsSha256": "ce25dbcdaa97293675c405795cf6fb877770030c223fd061d573d8a6310bcdeb",
+    "retainedFullBefore": "C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261207-1900-b72c\\before.json"
+  },
+  "oldFlow": {
+    "controlResetOperations": 12,
+    "steps": [
+      "1 native Clear Name",
+      "1 native country select Home/Enter",
+      "10 native numeric ctrl+A/Backspace"
+    ],
+    "nameOnly": {
+      "player": "",
+      "country": "CN",
+      "scope": "public",
+      "sortField": "totalPasses",
+      "sortOrder": "asc",
+      "minRankedScore": "0",
+      "maxRankedScore": "1000000",
+      "minGeneralScore": "0",
+      "maxGeneralScore": "100000000",
+      "minPpScore": "0",
+      "maxPpScore": "1000000",
+      "minTotalPasses": "1",
+      "maxTotalPasses": "1000",
+      "minAverageXacc": "0",
+      "maxAverageXacc": "100"
+    },
+    "beforeIndependentPass": true,
+    "afterIndependentPass": true,
+    "after": {
+      "url": "http://127.0.0.1:8197/ranking.html?scope=public&sortField=totalPasses&sortOrder=asc&source=1900#boardPanel",
+      "page": 1,
+      "rows": {
+        "rowCount": 50,
+        "sha256": "d25dc8a92f89d26931474b544c3e21acc5c621a908755d6620807597160c7ec6",
+        "first3": [
+          {
+            "id": 32,
+            "position": 1
+          },
+          {
+            "id": 80,
+            "position": 2
+          },
+          {
+            "id": 91,
+            "position": 3
+          }
+        ],
+        "last": {
+          "id": 367,
+          "position": 50
+        }
+      }
+    }
+  },
+  "newFlow": {
+    "controlResetOperations": 1,
+    "uiScenario": "native one-click clears twelve",
+    "reduction": "12 separate control resets to 1 activation, 11 fewer; mouse clicks/keyboard chords within each old control reset not separately counted"
+  }
+}

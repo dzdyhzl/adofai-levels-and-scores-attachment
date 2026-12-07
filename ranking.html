@@ -100,8 +100,10 @@
         <div class="playerSearchControls">
           <input id="playerSearch" type="search" placeholder="玩家名或 #玩家ID" autocomplete="off" aria-describedby="playerSearchHint">
           <button id="clearPlayerSearch" type="button" disabled>清除姓名</button>
+          <button id="clearBoardFilters" type="button" aria-describedby="clearBoardFiltersHint">清除筛选</button>
         </div>
         <p id="playerSearchHint" class="rangeHint">搜索覆盖所选榜单范围，并与地区、数值范围同时生效。榜内位置按所选范围、当前排序和数值范围计算，地区与姓名搜索保留原位置；启用排序时同分按玩家 ID 升序。</p>
+        <p id="clearBoardFiltersHint" class="rangeHint">清除地区、姓名和所有数值范围，回到第 1 页；保留榜单范围与排序。</p>
         <p id="playerSearchStatus" role="status" aria-live="polite"></p>
       </form>
       <div class="boardShare">
@@ -171,6 +173,7 @@
     const regionNames = new Intl.DisplayNames(["zh-CN"], { type: "region" });
     const playerSearch = document.getElementById("playerSearch");
     const clearPlayerSearch = document.getElementById("clearPlayerSearch");
+    const clearBoardFilters = document.getElementById("clearBoardFilters");
     const playerSearchStatus = document.getElementById("playerSearchStatus");
     const shareBoardView = document.getElementById("shareBoardView");
     const shareBoardStatus = document.getElementById("shareBoardStatus");
@@ -565,6 +568,15 @@
       playerSearch.value = "";
       resetPage();
       playerSearch.focus();
+    });
+    clearBoardFilters.addEventListener("click", () => {
+      for (const input of [countryFilter, playerSearch, ...RANGE_FILTERS.flatMap(({ minInput, maxInput }) => [minInput, maxInput])]) {
+        input.value = boardDefaults.get(input);
+      }
+      jumpInput.value = "";
+      resetPage();
+      playerSearch.focus();
+      playerSearchStatus.textContent = "已清除地区、姓名和数值范围，回到第 1 页；保留榜单范围与排序。";
     });
     addEventListener("popstate", restoreBoardView);
     shareBoardView.addEventListener("click", async () => {

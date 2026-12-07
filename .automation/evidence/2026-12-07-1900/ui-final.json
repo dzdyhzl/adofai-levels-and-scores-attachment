@@ -1,0 +1,318 @@
+{
+  "pass": true,
+  "scenarioCount": 11,
+  "assertionCount": 24,
+  "results": [
+    {
+      "scenario": "old URL preserved",
+      "name": "50 IDs positions and all cells equal before implementation",
+      "pass": true,
+      "actual": {
+        "rows": 50
+      }
+    },
+    {
+      "scenario": "native one-click clears twelve",
+      "name": "twelve controls page and pending jump cleared",
+      "pass": true,
+      "actual": {
+        "player": "",
+        "country": "",
+        "scope": "public",
+        "sortField": "totalPasses",
+        "sortOrder": "asc",
+        "minRankedScore": "",
+        "maxRankedScore": "",
+        "minGeneralScore": "",
+        "maxGeneralScore": "",
+        "minPpScore": "",
+        "maxPpScore": "",
+        "minTotalPasses": "",
+        "maxTotalPasses": "",
+        "minAverageXacc": "",
+        "maxAverageXacc": ""
+      }
+    },
+    {
+      "scenario": "native one-click clears twelve",
+      "name": "scope and sort preserved with independent 50 rows",
+      "pass": true,
+      "actual": {
+        "rows": {
+          "rowCount": 50,
+          "sha256": "d25dc8a92f89d26931474b544c3e21acc5c621a908755d6620807597160c7ec6",
+          "first3": [
+            {
+              "id": 32,
+              "position": 1
+            },
+            {
+              "id": 80,
+              "position": 2
+            },
+            {
+              "id": 91,
+              "position": 3
+            }
+          ],
+          "last": {
+            "id": 367,
+            "position": 50
+          }
+        },
+        "meta": "官网默认范围 · 共 3,842 名玩家（每页 50 人）"
+      }
+    },
+    {
+      "scenario": "native one-click clears twelve",
+      "name": "only cleared parameters removed; custom query/hash retained",
+      "pass": true,
+      "actual": "http://127.0.0.1:8197/ranking.html?scope=public&sortField=totalPasses&sortOrder=asc&source=1900#boardPanel"
+    },
+    {
+      "scenario": "native one-click clears twelve",
+      "name": "one history entry and input focus/live confirmation",
+      "pass": true,
+      "actual": {
+        "historyBefore": 11,
+        "historyAfter": 12,
+        "focus": "playerSearch",
+        "status": "已清除地区、姓名和数值范围，回到第 1 页；保留榜单范围与排序。"
+      }
+    },
+    {
+      "scenario": "repeat clear has no duplicate history",
+      "name": "repeat retains URL rows and history index",
+      "pass": true,
+      "actual": {
+        "url": "http://127.0.0.1:8197/ranking.html?scope=public&sortField=totalPasses&sortOrder=asc&source=1900#boardPanel",
+        "index": 12
+      }
+    },
+    {
+      "scenario": "browser Back",
+      "name": "Back restores complete original controls page and 50 rows",
+      "pass": true,
+      "actual": {
+        "page": 2,
+        "url": "http://127.0.0.1:8197/ranking.html?scope=public&country=CN&player=a&minRankedScore=0&maxRankedScore=1000000&minGeneralScore=0&maxGeneralScore=100000000&minPpScore=0&maxPpScore=1000000&minTotalPasses=1&maxTotalPasses=1000&minAverageXacc=0&maxAverageXacc=100&sortField=totalPasses&sortOrder=asc&page=2&source=1900#boardPanel"
+      }
+    },
+    {
+      "scenario": "browser Forward",
+      "name": "Forward restores cleared view",
+      "pass": true,
+      "actual": {
+        "page": 1,
+        "url": "http://127.0.0.1:8197/ranking.html?scope=public&sortField=totalPasses&sortOrder=asc&source=1900#boardPanel"
+      }
+    },
+    {
+      "scenario": "real denied clipboard and new document",
+      "name": "actual permission denied and manual cleared URL focused selected",
+      "pass": true,
+      "actual": {
+        "permission": "denied",
+        "value": "http://127.0.0.1:8197/ranking.html?scope=public&sortField=totalPasses&sortOrder=asc&source=1900#boardPanel",
+        "focus": "boardShareUrl",
+        "start": 0,
+        "end": 106
+      }
+    },
+    {
+      "scenario": "real denied clipboard and new document",
+      "name": "new document recovers cleared controls and independent rows",
+      "pass": true,
+      "actual": {
+        "url": "http://127.0.0.1:8197/ranking.html?scope=public&sortField=totalPasses&sortOrder=asc&source=1900#boardPanel",
+        "rows": 50
+      }
+    },
+    {
+      "scenario": "real denied clipboard and new document",
+      "name": "actual reload recovers same cleared view",
+      "pass": true,
+      "actual": {
+        "url": "http://127.0.0.1:8197/ranking.html?scope=public&sortField=totalPasses&sortOrder=asc&source=1900#boardPanel"
+      }
+    },
+    {
+      "scenario": "zero empty result keyboard Enter",
+      "name": "expected pre-clear empty or second page",
+      "pass": true,
+      "actual": {
+        "page": 1,
+        "rows": 0
+      }
+    },
+    {
+      "scenario": "zero empty result keyboard Enter",
+      "name": "native Tab reaches clear button",
+      "pass": true,
+      "actual": "clearBoardFilters"
+    },
+    {
+      "scenario": "zero empty result keyboard Enter",
+      "name": "native activation clears and preserves scope/order plus independent rows",
+      "pass": true,
+      "actual": {
+        "url": "http://127.0.0.1:8197/ranking.html",
+        "rows": {
+          "rowCount": 50,
+          "sha256": "a41846ee26ba03d71996f3f6b407cbb23ede5bab3424169e93c849da61571cb3",
+          "first3": [
+            {
+              "id": 25,
+              "position": 1
+            },
+            {
+              "id": 69,
+              "position": 2
+            },
+            {
+              "id": 497,
+              "position": 3
+            }
+          ],
+          "last": {
+            "id": 238,
+            "position": 50
+          }
+        }
+      }
+    },
+    {
+      "scenario": "public contradictory bounds keyboard Space",
+      "name": "expected pre-clear empty or second page",
+      "pass": true,
+      "actual": {
+        "page": 1,
+        "rows": 0
+      }
+    },
+    {
+      "scenario": "public contradictory bounds keyboard Space",
+      "name": "native Tab reaches clear button",
+      "pass": true,
+      "actual": "clearBoardFilters"
+    },
+    {
+      "scenario": "public contradictory bounds keyboard Space",
+      "name": "native activation clears and preserves scope/order plus independent rows",
+      "pass": true,
+      "actual": {
+        "url": "http://127.0.0.1:8197/ranking.html?scope=public&sortOrder=",
+        "rows": {
+          "rowCount": 50,
+          "sha256": "8ba885988dce601f946dcdf87a8df1c54a7d4b22a16eb2ead23b8f8762174799",
+          "first3": [
+            {
+              "id": 25,
+              "position": 1
+            },
+            {
+              "id": 69,
+              "position": 2
+            },
+            {
+              "id": 497,
+              "position": 3
+            }
+          ],
+          "last": {
+            "id": 189,
+            "position": 50
+          }
+        }
+      }
+    },
+    {
+      "scenario": "complete unsorted unfiltered page two",
+      "name": "expected pre-clear empty or second page",
+      "pass": true,
+      "actual": {
+        "page": 2,
+        "rows": 50
+      }
+    },
+    {
+      "scenario": "complete unsorted unfiltered page two",
+      "name": "native Tab reaches clear button",
+      "pass": true,
+      "actual": "clearBoardFilters"
+    },
+    {
+      "scenario": "complete unsorted unfiltered page two",
+      "name": "native activation clears and preserves scope/order plus independent rows",
+      "pass": true,
+      "actual": {
+        "url": "http://127.0.0.1:8197/ranking.html?sortOrder=",
+        "rows": {
+          "rowCount": 50,
+          "sha256": "a41846ee26ba03d71996f3f6b407cbb23ede5bab3424169e93c849da61571cb3",
+          "first3": [
+            {
+              "id": 25,
+              "position": 1
+            },
+            {
+              "id": 69,
+              "position": 2
+            },
+            {
+              "id": 497,
+              "position": 3
+            }
+          ],
+          "last": {
+            "id": 238,
+            "position": 50
+          }
+        }
+      }
+    },
+    {
+      "scenario": "mobile native keyboard",
+      "name": "390px native Tab clear button focus",
+      "pass": true
+    },
+    {
+      "scenario": "mobile native keyboard",
+      "name": "390px activation correct without page overflow",
+      "pass": true,
+      "actual": {
+        "width": 390,
+        "doc": 380,
+        "button": {
+          "x": 144.6666717529297,
+          "y": 446.5140075683594,
+          "width": 100,
+          "height": 40,
+          "top": 446.5140075683594,
+          "right": 244.6666717529297,
+          "bottom": 486.5140075683594,
+          "left": 144.6666717529297
+        }
+      }
+    },
+    {
+      "scenario": "native edit immediately followed by clear cancels debounce",
+      "name": "pending numeric edit cleared immediately",
+      "pass": true,
+      "actual": {
+        "url": "http://127.0.0.1:8197/ranking.html?scope=public&sortField=totalPasses&sortOrder=asc&source=1900#boardPanel"
+      }
+    },
+    {
+      "scenario": "native edit immediately followed by clear cancels debounce",
+      "name": "after debounce interval no late history or rows reappear",
+      "pass": true,
+      "actual": {
+        "immediateHistory": 23,
+        "laterHistory": 23
+      }
+    }
+  ],
+  "historyMethod": "CDP Page.getNavigationHistory/navigateToHistoryEntry; native activation via Input mouse/key, no synthetic DOM event for UI cases",
+  "clipboard": "real denied permission and focused selected manual link; no system clipboard paste claimed"
+}

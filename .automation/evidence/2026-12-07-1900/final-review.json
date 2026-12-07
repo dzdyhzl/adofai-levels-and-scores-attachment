@@ -1,0 +1,60 @@
+{
+  "phase": "precommit",
+  "files": {
+    "ranking.html": {
+      "base": {
+        "bom": true,
+        "crlf": 149,
+        "loneLf": 466,
+        "sha256": "a68293d8875a29e4ddc4a52303be029623705e9ec55d1ce80b269bb452bf24b0"
+      },
+      "beforeFormat": {
+        "bom": true,
+        "crlf": 151,
+        "loneLf": 476,
+        "sha256": "1d9ee5044e3dad8203328f14685a4ec1589824cc3551b90f6ceee51022c14dda"
+      },
+      "final": {
+        "bom": true,
+        "crlf": 151,
+        "loneLf": 476,
+        "sha256": "1d9ee5044e3dad8203328f14685a4ec1589824cc3551b90f6ceee51022c14dda"
+      }
+    },
+    "README.md": {
+      "base": {
+        "bom": false,
+        "crlf": 135,
+        "loneLf": 0,
+        "sha256": "27b3b393d4667d764955d6159ad82032d2d568ec0adaa88e0a69d2234d4adeba"
+      },
+      "beforeFormat": {
+        "bom": false,
+        "crlf": 136,
+        "loneLf": 0,
+        "sha256": "7176433c7fa303641435f95a8a71f880a09d83f1f5135900ce9c22f47b9390c3"
+      },
+      "final": {
+        "bom": false,
+        "crlf": 136,
+        "loneLf": 0,
+        "sha256": "7176433c7fa303641435f95a8a71f880a09d83f1f5135900ce9c22f47b9390c3"
+      }
+    }
+  },
+  "reuse": [
+    "RANGE_FILTERS",
+    "boardDefaults",
+    "resetPage",
+    "renderPage",
+    "syncBoardUrl",
+    "original history/share guard",
+    "existing flex wrap CSS"
+  ],
+  "removed": "No new obsolete branch/helper to retain; all existing name-only behavior remains needed. No parallel filtering/sorting/state/cache or dependency added.",
+  "syntax": {
+    "nonemptyInlineScripts": 1,
+    "commonJs": true,
+    "uniqueIds": 37
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "notCountedAsPassingScenarios": true,
+  "noProductBugClaimedFromMethodFailures": true,
+  "attempts": [
+    {
+      "area": "evidence aggregation",
+      "error": "TypeError: rows.slice is not a function",
+      "reason": "assertion actual.rows can be a row count or a sequence; only sequences summarized, no product or test result changed"
+    },
+    {
+      "area": "official startup",
+      "error": "condition timed out document.querySelectorAll(\"button\").length>5",
+      "reason": "initial rendering delay and SVG icons not buttons"
+    },
+    {
+      "area": "official hidden controls",
+      "error": "condition timed out document.querySelectorAll(\"input[type=number]\").length===2 / Total Passes options / visible predicate",
+      "reason": "closed collapsible retains DOM; original mouse event and scroll hit incomplete; final visible/native events succeeded"
+    },
+    {
+      "area": "official sort",
+      "error": "condition timed out .sort.settings-class ancestor is-open",
+      "reason": "alternate sort not successfully observed, cause not fully established; no claim it preserves alternate sort"
+    },
+    {
+      "area": "Temp script",
+      "error": "SyntaxError: missing ) after argument list",
+      "reason": "nested string quotes corrected; not product error"
+    },
+    {
+      "area": "format preservation",
+      "error": "original byte reconstruction hash mismatch ranking.html",
+      "reason": "Git blob LF differs from working tree mixed format; original LF lines147–612 verified against prior SHA before restoring BOM/HTML CRLF/JS LF"
+    },
+    {
+      "area": "UI first navigation",
+      "error": "condition timed out !!document.querySelector(\"#clearBoardFilters\") && !boardPanel.hidden",
+      "reason": "same URL with hash reused old document; fixed actual reload"
+    },
+    {
+      "area": "UI first mouse clear",
+      "error": "condition timed out playerSearch.value===\"\" && countryFilter.value===\"\" && page===1",
+      "reason": "nearest scroll covered button with fixed nav; fixed instant center scroll plus hit test; native probe then succeeded with no runtime errors"
+    },
+    {
+      "area": "UI keyboard",
+      "error": "condition timed out page===1 && playerSearch.value===\"\" && countryFilter.value===\"\" && minTotalPasses.value===\"\"",
+      "reason": "CDP Enter lacked text/keypress payload; added actual Enter/Space text; final all24 assertions passed"
+    },
+    {
+      "area": "async initial method",
+      "error": "condition timed out playerSearch.value===\"\" && page===1",
+      "reason": "DOM click while Debugger paused did not execute listener; final controlled call to actual registered listener passed; excluded from native claims"
+    }
+  ]
+}

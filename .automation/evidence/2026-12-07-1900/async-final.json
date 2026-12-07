@@ -1,0 +1,89 @@
+{
+  "pass": true,
+  "scenarioCount": 1,
+  "assertionCount": 2,
+  "method": "Native share click with real Browser permission denied; Debugger pauses actual rejected clipboard promise before existing URL guard. Clear calls the actual registered click listener under evaluateOnCallFrame/includeCommandLineAPI, explicitly controlled JavaScript and not native concurrent mouse input; the earlier DOM click while paused did not execute its listener and is an excluded method failure. No mocked promise/payload/clipboard system paste.",
+  "permission": "denied",
+  "breakpointLine": 592,
+  "prior": {
+    "currentUrl": "http://127.0.0.1:8197/ranking.html?scope=public&country=CN&player=a&minRankedScore=0&maxRankedScore=1000000&minGeneralScore=0&maxGeneralScore=100000000&minPpScore=0&maxPpScore=1000000&minTotalPasses=1&maxTotalPasses=1000&minAverageXacc=0&maxAverageXacc=100&sortField=totalPasses&sortOrder=asc&page=2&source=1900async#boardPanel",
+    "href": "http://127.0.0.1:8197/ranking.html?scope=public&country=CN&player=a&minRankedScore=0&maxRankedScore=1000000&minGeneralScore=0&maxGeneralScore=100000000&minPpScore=0&maxPpScore=1000000&minTotalPasses=1&maxTotalPasses=1000&minAverageXacc=0&maxAverageXacc=100&sortField=totalPasses&sortOrder=asc&page=2&source=1900async#boardPanel"
+  },
+  "cleared": {
+    "href": "http://127.0.0.1:8197/ranking.html?scope=public&sortField=totalPasses&sortOrder=asc&source=1900async#boardPanel",
+    "controls": {
+      "player": "",
+      "country": "",
+      "scope": "public",
+      "sortField": "totalPasses",
+      "sortOrder": "asc",
+      "minRankedScore": "",
+      "maxRankedScore": "",
+      "minGeneralScore": "",
+      "maxGeneralScore": "",
+      "minPpScore": "",
+      "maxPpScore": "",
+      "minTotalPasses": "",
+      "maxTotalPasses": "",
+      "minAverageXacc": "",
+      "maxAverageXacc": ""
+    },
+    "page": 1,
+    "focus": "playerSearch"
+  },
+  "actual": {
+    "url": "http://127.0.0.1:8197/ranking.html?scope=public&sortField=totalPasses&sortOrder=asc&source=1900async#boardPanel",
+    "hidden": true,
+    "shareStatus": "",
+    "status": "已清除地区、姓名和数值范围，回到第 1 页；保留榜单范围与排序。",
+    "controls": {
+      "player": "",
+      "country": "",
+      "scope": "public",
+      "sortField": "totalPasses",
+      "sortOrder": "asc",
+      "minRankedScore": "",
+      "maxRankedScore": "",
+      "minGeneralScore": "",
+      "maxGeneralScore": "",
+      "minPpScore": "",
+      "maxPpScore": "",
+      "minTotalPasses": "",
+      "maxTotalPasses": "",
+      "minAverageXacc": "",
+      "maxAverageXacc": ""
+    },
+    "rows": {
+      "rowCount": 50,
+      "sha256": "d25dc8a92f89d26931474b544c3e21acc5c621a908755d6620807597160c7ec6",
+      "first3": [
+        {
+          "id": 32,
+          "position": 1
+        },
+        {
+          "id": 80,
+          "position": 2
+        },
+        {
+          "id": 91,
+          "position": 3
+        }
+      ],
+      "last": {
+        "id": 367,
+        "position": 50
+      }
+    }
+  },
+  "results": [
+    {
+      "name": "real denied callback paused before old URL guard; controlled clear changed current view",
+      "pass": true
+    },
+    {
+      "name": "resumed old failure cannot reopen stale manual link or overwrite cleared result",
+      "pass": true
+    }
+  ]
+}
