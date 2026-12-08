@@ -359,10 +359,19 @@
 - 资源：Chrome26940/parent50208/创建1796717366544，server13384/parent11256/创建1796717471903，经专属profile/server路径、9637/8337 owner核实后，5剩余contexts dispose、Browser.close{}、marker HTTP200 closed。起/终登记联合22PID全退，marker进程0、两端口监听0。3后台jobs已收齐：research pwsh-2fbc260c96d941ff completed exit0，server pwsh-07a9fdc22f0242b7 completed exit0，首次core pwsh-938447b97be14570 completed exit1（独立日期UTC映射问题，纠正Asia/Shanghai后最终core前台exit0）。不是所有jobs退出0。无terminal/委派/待返回动作，Temp/profile留存不复用，不查/retry旧unknown job、不碰Harness/SearchFilterHost。短前台驱动均有工具结束回执，但未逐一捕获OS创建时间，已在审阅如实限制。
 - 失败与未验：临时selector嵌套引号、toggle真实DOM、patch literal匹配与Enter回车语法均在独立驱动守卫中定位修正，无产品兼容层；独立日期跨日映射修正后19组全跑，强化UI两界恢复/连续输入后17项全跑，失败/复跑不累计。未验系统剪贴板内容/粘贴、权限拒绝fallback、全部排序排列、手机OS实机、Pages。SDK无cognition_scan/update_entries/remove_entries/verify，未造对齐、不为此写保护记忆；无产品阻塞。
 
+## 2026-12-08 17:00 轮次（completed / delivered，详情清除全部筛选）
+
+- worker tuf-20261208-1700，固定 xingchi/gpt-6.1-sol/max 与本 cwd；独立完成，无新委派、goal、schedule。起点 main/HEAD/live=7f19aa750c4d4f6c058c7f09cb61eba875ac20b3，tracking=0/0、staged/trackedDirty 为空；STATE 由 lead 独占，本轮未写；本轮前 baseline protectedIdentities=49。
+- NEW 差异：详情页新增“清除全部筛选”，一次清除玩家、ScoreV2、速度、准度六个上下界，回第1页、清空跳页并聚焦玩家。旧“清除玩家筛选”仍只清玩家并保留数值范围。保留 records all/best、四种排序、id、returnTo、hash 和无关参数；移除清除的筛选与 page 参数；一次 history 步可由 back/forward 恢复。排名一次清除不重复计功。
+- 编码前[场景契约](evidence/2026-12-08-1700/scenario.md)先于产品改动写入。新匿名 profile 实际访问官网详情并以 credentials:omit 主动 GET API；公开 GET HTTP200，77/77 有效记录、61 位玩家、速度 1/1.1/1.2/1.3/1.5。未登录、未点击 Sign in/Connect/OAuth/SSO，未读 Cookie/token/认证响应。
+- 实际验收：[browser-checks](evidence/2026-12-08-1700/browser-checks.json)保存6条 observationRecords，分别覆盖鼠标清除、history back/forward、旧清玩家、Enter驱动失败、Space清除和分享/新 context；6不是行为断言总数，Enter 明确为 driver_failed_unverified，不计通过。非默认四排序独立 comparator 前后匹配，完整 best 61 条逐页有序集合匹配，清除后刷新、分享新 context、无条件 disabled、whitespace、390×844 CSS viewport 均有既有实跑记录。未验系统 clipboard payload/粘贴、手机 OS 实机和 Pages 部署；本次文档收尾不重跑行为、不增加计数。
+- 精简/格式：复用 passFilterInputs、renderTable、sortedPasses、bestPasses、URL/history/share/pager；hasPassFilters 最终精简为 Object.values(passFilterInputs).some(input => input.value !== "")。未增加第二过滤/排序/分页/cache/state/listener/依赖/兼容层。level.html BOM/CRLF 与 README CRLF 保留，内联脚本编译和 diff --check 已通过。
+- 真实交付：定向 paths 为 level.html、README.md、.automation/HANDOFF.md 与 .automation/evidence/2026-12-08-1700；commit exit0，功能 SHA 96aa75057d074aff85e3b288c3b726982dfdecf2，标题 feat: clear detail pass filters at once；push exit0，7f19aa7..96aa750 main -> main；live=96aa75057d074aff85e3b288c3b726982dfdecf2。文档/存证收尾将另作一次定向提交，最终 docs SHA 仅写 Temp/closing，避免自引用。
+- 保护/资源：本轮未 stage STATE、ITERATION、MODEL_PROBE、SCHEDULE_PROMPT、旧 evidence 或 .mnemon。baseline 49 个保护成员在收尾复核中48个非STATE成员长度/SHA相同，唯一差异为 lead-owned STATE；无 missing/added。marker=tuf-20261208-1700-c582；server 56576、browser 35804 经专属路径/父PID/端口核验后关闭，server shutdown HTTP200/job exit0，最终两个 PID absent、8347/9647 listeners=0；Temp/profile 保留、不复用、不删除。SDK 无 cognition_scan/update_entries/remove_entries/verify，未伪造对齐。
+- 存证边界：Temp\tuf-20261208-1700-c582\nondefault-readable.mjs 是既有 nondefault.mjs 的只格式化副本，未重跑；share-check.mjs 曾输出到 stdout，未保留完整独立 stdout 快照，share 结论仅引用既有 browser-checks 记录并明确这一限制。未核实新候选，不捏造；下一轮待办保持空。
+
 ## 后续功能/UI 待办（按预期用户价值排序，尚待核实）
 
-当前没有完成完整官网/语义核实、可直接编码的未交付候选。下一轮先历史去重、重新匿名真实交互与公开字段研究，再写差异场景，不把方向当已批准语义。
+当前没有完成完整官网/语义核实、可直接编码的未交付候选。没有核实新候选，不把方向当已批准语义。已交付项均从候选移除。
 
-1. 详情玩家与所有数值范围一次清除（本轮已交付）：新增“清除全部筛选”，一次清空玩家与ScoreV2/速度/准度六个边界，回第1页、清空跳页并聚焦玩家；保留records模式、四排序、id/returnTo/hash/无关参数，单步history可回退恢复。原“清除玩家筛选”仍只清玩家并保留范围。排名的一次清除已交付，不重复计功。
-
-16点准度范围、15点速度范围、14点NOT、06已选摘要单项移除，以及排名Universal累计通过数/ScoreV2总分区间、多标签AND/OR、排名一次清除、单标签、totalPasses通过数区间、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、姓名定位及三页URL恢复均已交付，不再列为NEW。下一轮先由lead收齐真实完整closing并维护STATE，再核enabled/占用/分支/真实远端/保护集合；避免旧scope无界调查。
+16点准度范围、15点速度范围、14点NOT、06已选摘要单项移除，以及排名Universal累计通过数/ScoreV2总分区间、多标签AND/OR、排名一次清除、单标签、totalPasses通过数区间、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、姓名定位及三页URL恢复均已交付，不再列为NEW。下一轮由lead按新轮次重新核enabled/占用/分支/真实远端/保护集合后再研究。

@@ -367,5 +367,13 @@
       }
     }
   ],
-  "assertions": 6
+  "observationRecords": 6,
+  "observationStatus": {
+    "mouse-clear-all": "observed",
+    "history-back-forward": "observed",
+    "player-only-clear": "observed",
+    "keyboard-enter-clear": "driver_failed_unverified",
+    "keyboard-space-clear": "observed",
+    "share-new-context-refresh": "observed"
+  }
 }
