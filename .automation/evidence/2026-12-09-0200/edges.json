@@ -1,0 +1,1340 @@
+{
+  "startedAt": "2026-12-08T18:14:38.458Z",
+  "checks": [
+    {
+      "label": "controlled Back restores complete20 and input80",
+      "pass": true,
+      "details": {
+        "rawSource": "core.json publicGets native button page80",
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80"
+      }
+    },
+    {
+      "label": "controlled Forward restores complete14 and input194",
+      "pass": true,
+      "details": {
+        "rawSource": "core.json publicGets native Enter last page194",
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=194"
+      }
+    },
+    {
+      "label": "controlled date draft stays draft during native jump",
+      "pass": true,
+      "details": {
+        "rawSource": "core.json publicGets native button page80",
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80"
+      }
+    },
+    {
+      "label": "controlled shrink clamps URL input hint and complete1 to page2",
+      "pass": true,
+      "details": {
+        "firstUrl": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=1780&limit=20",
+        "secondUrl": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=20&limit=20"
+      }
+    },
+    {
+      "label": "failed jump clears rows and hides pager with explicit error",
+      "pass": true,
+      "details": {
+        "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=1580&limit=20",
+        "errorReason": "Failed"
+      }
+    },
+    {
+      "label": "query recovers with real page1 and max194",
+      "pass": true,
+      "details": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore"
+      }
+    },
+    {
+      "label": "390CSS native Tab Enter and complete20 without horizontal overflow",
+      "pass": true,
+      "details": {
+        "focus": "jumpBtn",
+        "layout": {
+          "width": 390,
+          "scrollWidth": 380,
+          "button": {
+            "x": 203,
+            "y": 1808,
+            "width": 58,
+            "height": 34,
+            "top": 1808,
+            "right": 261,
+            "bottom": 1842,
+            "left": 203
+          }
+        },
+        "rawSource": "core.json publicGets native button page80"
+      }
+    },
+    {
+      "label": "edge runtime diagnostic",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "snapshots": [
+    {
+      "label": "controlled browser history back page80",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "dateDraft": "2026-12-06",
+        "jump": {
+          "value": "80",
+          "max": "194",
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "hidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      },
+      "expected": [
+        [
+          "1570",
+          "老彈屍",
+          "3183"
+        ],
+        [
+          "1571",
+          "ultfun",
+          "690"
+        ],
+        [
+          "1572",
+          "BINU",
+          "8107"
+        ],
+        [
+          "1573",
+          "밀떡을볶아",
+          "14235"
+        ],
+        [
+          "1574",
+          "센치",
+          "173"
+        ],
+        [
+          "1575",
+          "kang",
+          "260"
+        ],
+        [
+          "1576",
+          "gyeongmin_ing",
+          "9943"
+        ],
+        [
+          "1577",
+          "alice",
+          "1791"
+        ],
+        [
+          "1578",
+          "Ais_fireice",
+          "14038"
+        ],
+        [
+          "1579",
+          "가거가거가거가거가거가거가거가거",
+          "10627"
+        ],
+        [
+          "1580",
+          "栀子桂gui",
+          "12052"
+        ],
+        [
+          "1581",
+          "oneleaf",
+          "5237"
+        ],
+        [
+          "1582",
+          "YuKi77",
+          "10804"
+        ],
+        [
+          "1583",
+          "푸른한울",
+          "3479"
+        ],
+        [
+          "1584",
+          "n235",
+          "11122"
+        ],
+        [
+          "1585",
+          "Rittan103",
+          "489"
+        ],
+        [
+          "1586",
+          "real_bindglam",
+          "12257"
+        ],
+        [
+          "1587",
+          "ROHAS 로하스",
+          "1909"
+        ],
+        [
+          "1588",
+          "Requinツ",
+          "12302"
+        ],
+        [
+          "1589",
+          "초입방체",
+          "964"
+        ]
+      ]
+    },
+    {
+      "label": "controlled browser history forward page194",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=194",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=194",
+        "status": "匹配 3874 位玩家 · 第 194 / 194 页 · 按历史名次升序",
+        "dateDraft": "2026-12-06",
+        "jump": {
+          "value": "194",
+          "max": "194",
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "hidden": false
+        },
+        "rows": [
+          [
+            "3830",
+            "itzz_xavy",
+            "358"
+          ],
+          [
+            "3831",
+            "McKenzieGaming",
+            "666"
+          ],
+          [
+            "3832",
+            "ceria2139_",
+            "851"
+          ],
+          [
+            "3832",
+            "mentalrunner",
+            "1461"
+          ],
+          [
+            "3834",
+            "Darkness",
+            "702"
+          ],
+          [
+            "3835",
+            "LukasDrakon",
+            "478"
+          ],
+          [
+            "3836",
+            "LeonLee",
+            "721"
+          ],
+          [
+            "3836",
+            "teoadofai",
+            "1355"
+          ],
+          [
+            "3836",
+            "_피삼",
+            "2829"
+          ],
+          [
+            "3836",
+            "Firra3500",
+            "4706"
+          ],
+          [
+            "3836",
+            "年辞QAQ",
+            "4825"
+          ],
+          [
+            "3836",
+            "사랑해 운강아. 너의 네모난 어깨가 좋아. 너의 머리스타일이 좋아. 남자다운 너의 목소리가 좋아.",
+            "5782"
+          ],
+          [
+            "3836",
+            "zxce9t",
+            "6268"
+          ],
+          [
+            "3836",
+            "tnqj",
+            "9185"
+          ]
+        ]
+      },
+      "expected": [
+        [
+          "3830",
+          "itzz_xavy",
+          "358"
+        ],
+        [
+          "3831",
+          "McKenzieGaming",
+          "666"
+        ],
+        [
+          "3832",
+          "ceria2139_",
+          "851"
+        ],
+        [
+          "3832",
+          "mentalrunner",
+          "1461"
+        ],
+        [
+          "3834",
+          "Darkness",
+          "702"
+        ],
+        [
+          "3835",
+          "LukasDrakon",
+          "478"
+        ],
+        [
+          "3836",
+          "LeonLee",
+          "721"
+        ],
+        [
+          "3836",
+          "teoadofai",
+          "1355"
+        ],
+        [
+          "3836",
+          "_피삼",
+          "2829"
+        ],
+        [
+          "3836",
+          "Firra3500",
+          "4706"
+        ],
+        [
+          "3836",
+          "年辞QAQ",
+          "4825"
+        ],
+        [
+          "3836",
+          "사랑해 운강아. 너의 네모난 어깨가 좋아. 너의 머리스타일이 좋아. 남자다운 너의 목소리가 좋아.",
+          "5782"
+        ],
+        [
+          "3836",
+          "zxce9t",
+          "6268"
+        ],
+        [
+          "3836",
+          "tnqj",
+          "9185"
+        ]
+      ]
+    },
+    {
+      "label": "controlled date draft with native jump80",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "dateDraft": "2026-12-04",
+        "jump": {
+          "value": "80",
+          "max": "194",
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "hidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      },
+      "expected": [
+        [
+          "1570",
+          "老彈屍",
+          "3183"
+        ],
+        [
+          "1571",
+          "ultfun",
+          "690"
+        ],
+        [
+          "1572",
+          "BINU",
+          "8107"
+        ],
+        [
+          "1573",
+          "밀떡을볶아",
+          "14235"
+        ],
+        [
+          "1574",
+          "센치",
+          "173"
+        ],
+        [
+          "1575",
+          "kang",
+          "260"
+        ],
+        [
+          "1576",
+          "gyeongmin_ing",
+          "9943"
+        ],
+        [
+          "1577",
+          "alice",
+          "1791"
+        ],
+        [
+          "1578",
+          "Ais_fireice",
+          "14038"
+        ],
+        [
+          "1579",
+          "가거가거가거가거가거가거가거가거",
+          "10627"
+        ],
+        [
+          "1580",
+          "栀子桂gui",
+          "12052"
+        ],
+        [
+          "1581",
+          "oneleaf",
+          "5237"
+        ],
+        [
+          "1582",
+          "YuKi77",
+          "10804"
+        ],
+        [
+          "1583",
+          "푸른한울",
+          "3479"
+        ],
+        [
+          "1584",
+          "n235",
+          "11122"
+        ],
+        [
+          "1585",
+          "Rittan103",
+          "489"
+        ],
+        [
+          "1586",
+          "real_bindglam",
+          "12257"
+        ],
+        [
+          "1587",
+          "ROHAS 로하스",
+          "1909"
+        ],
+        [
+          "1588",
+          "Requinツ",
+          "12302"
+        ],
+        [
+          "1589",
+          "초입방체",
+          "964"
+        ]
+      ]
+    },
+    {
+      "label": "controlled count shrink 194 pages to2",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=2",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=2",
+        "status": "匹配 21 位玩家 · 第 2 / 2 页 · 按历史名次升序",
+        "dateDraft": "2026-12-04",
+        "jump": {
+          "value": "2",
+          "max": "2",
+          "hint": "共 2 页；输入范围内的整数页码，沿用已提交条件。",
+          "hidden": false
+        },
+        "rows": [
+          [
+            "20",
+            "ms",
+            "3123"
+          ]
+        ]
+      },
+      "expected": [
+        [
+          "20",
+          "ms",
+          "3123"
+        ]
+      ]
+    },
+    {
+      "label": "controlled jump network failure",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "历史查询失败（Failed to fetch），请重新查询。",
+        "dateDraft": "2026-12-06",
+        "jump": {
+          "value": "80",
+          "max": "194",
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "hidden": true
+        },
+        "rows": []
+      }
+    },
+    {
+      "label": "native query recovers after controlled network failure",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore",
+        "status": "匹配 3874 位玩家 · 第 1 / 194 页 · 按历史名次升序",
+        "dateDraft": "2026-12-06",
+        "jump": {
+          "value": "1",
+          "max": "194",
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "hidden": false
+        },
+        "rows": [
+          [
+            "1",
+            "Ghostify",
+            "85"
+          ],
+          [
+            "2",
+            "Jipper",
+            "25"
+          ],
+          [
+            "3",
+            "jate",
+            "325"
+          ],
+          [
+            "4",
+            "느슨냥",
+            "497"
+          ],
+          [
+            "5",
+            "Kekman301",
+            "69"
+          ],
+          [
+            "6",
+            "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라.",
+            "53"
+          ],
+          [
+            "6",
+            "BypassedChicken",
+            "421"
+          ],
+          [
+            "8",
+            "Tricky",
+            "314"
+          ],
+          [
+            "8",
+            "Lwsgg_",
+            "2004"
+          ],
+          [
+            "9",
+            "Apricity",
+            "196"
+          ],
+          [
+            "10",
+            "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어",
+            "469"
+          ],
+          [
+            "11",
+            "연ggyung",
+            "36"
+          ],
+          [
+            "11",
+            "Snowcove",
+            "764"
+          ],
+          [
+            "14",
+            "C-jun",
+            "42"
+          ],
+          [
+            "14",
+            "주영구이",
+            "207"
+          ],
+          [
+            "15",
+            "Kael_Veyra",
+            "3136"
+          ],
+          [
+            "16",
+            "iri1a1c",
+            "54"
+          ],
+          [
+            "18",
+            "冬のYTT",
+            "550"
+          ],
+          [
+            "19",
+            "Mint 민트",
+            "41"
+          ],
+          [
+            "19",
+            "nnuura",
+            "64"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "390CSS Tab and Enter native jump80",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "dateDraft": "2026-12-06",
+        "jump": {
+          "value": "80",
+          "max": "194",
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "hidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      },
+      "expected": [
+        [
+          "1570",
+          "老彈屍",
+          "3183"
+        ],
+        [
+          "1571",
+          "ultfun",
+          "690"
+        ],
+        [
+          "1572",
+          "BINU",
+          "8107"
+        ],
+        [
+          "1573",
+          "밀떡을볶아",
+          "14235"
+        ],
+        [
+          "1574",
+          "센치",
+          "173"
+        ],
+        [
+          "1575",
+          "kang",
+          "260"
+        ],
+        [
+          "1576",
+          "gyeongmin_ing",
+          "9943"
+        ],
+        [
+          "1577",
+          "alice",
+          "1791"
+        ],
+        [
+          "1578",
+          "Ais_fireice",
+          "14038"
+        ],
+        [
+          "1579",
+          "가거가거가거가거가거가거가거가거",
+          "10627"
+        ],
+        [
+          "1580",
+          "栀子桂gui",
+          "12052"
+        ],
+        [
+          "1581",
+          "oneleaf",
+          "5237"
+        ],
+        [
+          "1582",
+          "YuKi77",
+          "10804"
+        ],
+        [
+          "1583",
+          "푸른한울",
+          "3479"
+        ],
+        [
+          "1584",
+          "n235",
+          "11122"
+        ],
+        [
+          "1585",
+          "Rittan103",
+          "489"
+        ],
+        [
+          "1586",
+          "real_bindglam",
+          "12257"
+        ],
+        [
+          "1587",
+          "ROHAS 로하스",
+          "1909"
+        ],
+        [
+          "1588",
+          "Requinツ",
+          "12302"
+        ],
+        [
+          "1589",
+          "초입방체",
+          "964"
+        ]
+      ]
+    }
+  ],
+  "controlledResponses": [
+    {
+      "label": "real public response modified to reduced count21",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=1780&limit=20",
+      "http": 200,
+      "original": {
+        "count": 3874,
+        "results": [
+          {
+            "id": 11773,
+            "name": "mineturn_81830",
+            "historicalRankedScoreRank": 1689,
+            "historicalGeneralScoreRank": 1768
+          },
+          {
+            "id": 13789,
+            "name": "우루와시 마나미는 내 아내임",
+            "historicalRankedScoreRank": 1687,
+            "historicalGeneralScoreRank": 1769
+          },
+          {
+            "id": 7122,
+            "name": "Lyofu",
+            "historicalRankedScoreRank": 1876,
+            "historicalGeneralScoreRank": 1770
+          },
+          {
+            "id": 776,
+            "name": "TheXT_Sparkle",
+            "historicalRankedScoreRank": 1818,
+            "historicalGeneralScoreRank": 1771
+          },
+          {
+            "id": 1067,
+            "name": "サクラ",
+            "historicalRankedScoreRank": 1711,
+            "historicalGeneralScoreRank": 1772
+          },
+          {
+            "id": 14053,
+            "name": "dany0",
+            "historicalRankedScoreRank": 1695,
+            "historicalGeneralScoreRank": 1773
+          },
+          {
+            "id": 5660,
+            "name": "brava",
+            "historicalRankedScoreRank": 1697,
+            "historicalGeneralScoreRank": 1774
+          },
+          {
+            "id": 1731,
+            "name": "FloppyKH",
+            "historicalRankedScoreRank": 1863,
+            "historicalGeneralScoreRank": 1775
+          },
+          {
+            "id": 5264,
+            "name": "leejjuniis",
+            "historicalRankedScoreRank": 1760,
+            "historicalGeneralScoreRank": 1776
+          },
+          {
+            "id": 8247,
+            "name": "澜尔Layic",
+            "historicalRankedScoreRank": 1904,
+            "historicalGeneralScoreRank": 1777
+          },
+          {
+            "id": 664,
+            "name": "고등어조림",
+            "historicalRankedScoreRank": 1693,
+            "historicalGeneralScoreRank": 1778
+          },
+          {
+            "id": 1541,
+            "name": "yKoebi",
+            "historicalRankedScoreRank": 1752,
+            "historicalGeneralScoreRank": 1779
+          },
+          {
+            "id": 4959,
+            "name": "idetaro",
+            "historicalRankedScoreRank": 2264,
+            "historicalGeneralScoreRank": 1780
+          },
+          {
+            "id": 8993,
+            "name": "JiYuPolar",
+            "historicalRankedScoreRank": 1805,
+            "historicalGeneralScoreRank": 1781
+          },
+          {
+            "id": 12515,
+            "name": "인천냥이",
+            "historicalRankedScoreRank": 1959,
+            "historicalGeneralScoreRank": 1782
+          },
+          {
+            "id": 14102,
+            "name": "whale",
+            "historicalRankedScoreRank": 1722,
+            "historicalGeneralScoreRank": 1783
+          },
+          {
+            "id": 4612,
+            "name": "SieffLivia",
+            "historicalRankedScoreRank": 1744,
+            "historicalGeneralScoreRank": 1784
+          },
+          {
+            "id": 233,
+            "name": "데이브",
+            "historicalRankedScoreRank": 1732,
+            "historicalGeneralScoreRank": 1785
+          },
+          {
+            "id": 10022,
+            "name": "NuoxiChen",
+            "historicalRankedScoreRank": 1740,
+            "historicalGeneralScoreRank": 1786
+          },
+          {
+            "id": 14213,
+            "name": "⁦sihtekiltlef⁩",
+            "historicalRankedScoreRank": 1699,
+            "historicalGeneralScoreRank": 1787
+          }
+        ]
+      },
+      "fixture": {
+        "count": 21,
+        "results": []
+      },
+      "credentials": "product fetchJson explicit omit; response altered by CDP fixture"
+    },
+    {
+      "label": "real page2 public response trimmed for count21 fixture",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=20&limit=20",
+      "http": 200,
+      "original": {
+        "count": 3874,
+        "results": [
+          {
+            "id": 3123,
+            "name": "ms",
+            "historicalRankedScoreRank": 7,
+            "historicalGeneralScoreRank": 20
+          },
+          {
+            "id": 319,
+            "name": "Flowey",
+            "historicalRankedScoreRank": 58,
+            "historicalGeneralScoreRank": 21
+          },
+          {
+            "id": 778,
+            "name": "샐러드",
+            "historicalRankedScoreRank": 19,
+            "historicalGeneralScoreRank": 22
+          },
+          {
+            "id": 5,
+            "name": "TrusionSFM",
+            "historicalRankedScoreRank": 37,
+            "historicalGeneralScoreRank": 23
+          },
+          {
+            "id": 798,
+            "name": "KR_kar98",
+            "historicalRankedScoreRank": 18,
+            "historicalGeneralScoreRank": 24
+          },
+          {
+            "id": 3865,
+            "name": "twSAR",
+            "historicalRankedScoreRank": 23,
+            "historicalGeneralScoreRank": 25
+          },
+          {
+            "id": 98,
+            "name": "거울 <- 이새끼 초상권 침해로 신고해야 하는거 아님?",
+            "historicalRankedScoreRank": 20,
+            "historicalGeneralScoreRank": 26
+          },
+          {
+            "id": 801,
+            "name": "Pomegranate丶ye",
+            "historicalRankedScoreRank": 57,
+            "historicalGeneralScoreRank": 27
+          },
+          {
+            "id": 13,
+            "name": "Dehznik",
+            "historicalRankedScoreRank": 138,
+            "historicalGeneralScoreRank": 29
+          },
+          {
+            "id": 4926,
+            "name": "leesj17",
+            "historicalRankedScoreRank": 28,
+            "historicalGeneralScoreRank": 29
+          },
+          {
+            "id": 1,
+            "name": "유수찬",
+            "historicalRankedScoreRank": 16,
+            "historicalGeneralScoreRank": 31
+          },
+          {
+            "id": 1152,
+            "name": "MalibicGroply",
+            "historicalRankedScoreRank": 24,
+            "historicalGeneralScoreRank": 32
+          },
+          {
+            "id": 3377,
+            "name": "아즈",
+            "historicalRankedScoreRank": 45,
+            "historicalGeneralScoreRank": 33
+          },
+          {
+            "id": 43,
+            "name": "Doomfist",
+            "historicalRankedScoreRank": 35,
+            "historicalGeneralScoreRank": 34
+          },
+          {
+            "id": 4716,
+            "name": "VIPmakura",
+            "historicalRankedScoreRank": 17,
+            "historicalGeneralScoreRank": 34
+          },
+          {
+            "id": 1395,
+            "name": "Ggyachi",
+            "historicalRankedScoreRank": 12,
+            "historicalGeneralScoreRank": 36
+          },
+          {
+            "id": 7262,
+            "name": "이다정",
+            "historicalRankedScoreRank": 31,
+            "historicalGeneralScoreRank": 36
+          },
+          {
+            "id": 477,
+            "name": "みけ",
+            "historicalRankedScoreRank": 62,
+            "historicalGeneralScoreRank": 37
+          },
+          {
+            "id": 745,
+            "name": "뽀로로<<<< AI안경쓰고 의대간거아님?",
+            "historicalRankedScoreRank": 39,
+            "historicalGeneralScoreRank": 38
+          },
+          {
+            "id": 601,
+            "name": "[ADOFAI] Bluze",
+            "historicalRankedScoreRank": 38,
+            "historicalGeneralScoreRank": 39
+          }
+        ]
+      },
+      "fixture": {
+        "count": 21,
+        "results": [
+          {
+            "id": 3123,
+            "name": "ms",
+            "historicalRankedScoreRank": 7,
+            "historicalGeneralScoreRank": 20
+          }
+        ]
+      },
+      "credentials": "product fetchJson explicit omit; response altered by CDP fixture"
+    }
+  ],
+  "runtimeErrors": [],
+  "finishedAt": "2026-12-08T18:14:47.505Z"
+}

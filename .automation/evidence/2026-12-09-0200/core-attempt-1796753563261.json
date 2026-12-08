@@ -1,0 +1,2520 @@
+{
+  "startedAt": "2026-12-08T18:12:38.635Z",
+  "category": "native UI with separate public GET expectations",
+  "checks": [
+    {
+      "label": "initial after real reload complete ordered DOM",
+      "pass": true,
+      "details": {
+        "count": 20,
+        "expectedCount": 20
+      }
+    },
+    {
+      "label": "initial after real reload submitted URL and jump bounds",
+      "pass": true,
+      "details": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore",
+        "max": "194",
+        "count": 3874
+      }
+    },
+    {
+      "label": "native button page80 complete ordered DOM",
+      "pass": true,
+      "details": {
+        "count": 20,
+        "expectedCount": 20
+      }
+    },
+    {
+      "label": "native button page80 submitted URL and jump bounds",
+      "pass": true,
+      "details": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "max": "194",
+        "count": 3874
+      }
+    },
+    {
+      "label": "native metric and name drafts preserved while jump uses submitted query",
+      "pass": true,
+      "details": {
+        "date": "2026-12-06",
+        "metric": "rankedScore",
+        "name": "Jipper"
+      }
+    },
+    {
+      "label": "same page Enter adds no history and retains full rows",
+      "pass": true,
+      "details": {
+        "before": 2,
+        "after": 2
+      }
+    },
+    {
+      "label": "native validation blocks \"\"",
+      "pass": true,
+      "details": {
+        "input": "",
+        "requestsBefore": 4,
+        "requestsAfter": 4
+      }
+    },
+    {
+      "label": "native validation blocks \"0\"",
+      "pass": true,
+      "details": {
+        "input": "0",
+        "requestsBefore": 4,
+        "requestsAfter": 4
+      }
+    },
+    {
+      "label": "native validation blocks \"-1\"",
+      "pass": true,
+      "details": {
+        "input": "-1",
+        "requestsBefore": 4,
+        "requestsAfter": 4
+      }
+    },
+    {
+      "label": "native validation blocks \"2.5\"",
+      "pass": true,
+      "details": {
+        "input": "2.5",
+        "requestsBefore": 4,
+        "requestsAfter": 4
+      }
+    },
+    {
+      "label": "native validation blocks \"195\"",
+      "pass": true,
+      "details": {
+        "input": "195",
+        "requestsBefore": 4,
+        "requestsAfter": 4
+      }
+    },
+    {
+      "label": "native Enter last page194 complete ordered DOM",
+      "pass": false,
+      "details": {
+        "count": 20,
+        "expectedCount": 14
+      }
+    }
+  ],
+  "snapshots": [
+    {
+      "label": "initial after real reload",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore",
+        "status": "匹配 3874 位玩家 · 第 1 / 194 页 · 按历史名次升序",
+        "title": "2026-12-06 · 总分名次",
+        "historyLength": 1,
+        "timeOrigin": 1796753558665.9,
+        "drafts": {
+          "date": "2026-12-06",
+          "metric": "generalScore",
+          "name": ""
+        },
+        "jump": {
+          "value": "1",
+          "min": "1",
+          "max": "194",
+          "valid": true,
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "pagerHidden": false
+        },
+        "rows": [
+          [
+            "1",
+            "Ghostify",
+            "85"
+          ],
+          [
+            "2",
+            "Jipper",
+            "25"
+          ],
+          [
+            "3",
+            "jate",
+            "325"
+          ],
+          [
+            "4",
+            "느슨냥",
+            "497"
+          ],
+          [
+            "5",
+            "Kekman301",
+            "69"
+          ],
+          [
+            "6",
+            "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라.",
+            "53"
+          ],
+          [
+            "6",
+            "BypassedChicken",
+            "421"
+          ],
+          [
+            "8",
+            "Tricky",
+            "314"
+          ],
+          [
+            "8",
+            "Lwsgg_",
+            "2004"
+          ],
+          [
+            "9",
+            "Apricity",
+            "196"
+          ],
+          [
+            "10",
+            "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어",
+            "469"
+          ],
+          [
+            "11",
+            "연ggyung",
+            "36"
+          ],
+          [
+            "11",
+            "Snowcove",
+            "764"
+          ],
+          [
+            "14",
+            "C-jun",
+            "42"
+          ],
+          [
+            "14",
+            "주영구이",
+            "207"
+          ],
+          [
+            "15",
+            "Kael_Veyra",
+            "3136"
+          ],
+          [
+            "16",
+            "iri1a1c",
+            "54"
+          ],
+          [
+            "18",
+            "冬のYTT",
+            "550"
+          ],
+          [
+            "19",
+            "Mint 민트",
+            "41"
+          ],
+          [
+            "19",
+            "nnuura",
+            "64"
+          ]
+        ]
+      },
+      "expected": [
+        [
+          "1",
+          "Ghostify",
+          "85"
+        ],
+        [
+          "2",
+          "Jipper",
+          "25"
+        ],
+        [
+          "3",
+          "jate",
+          "325"
+        ],
+        [
+          "4",
+          "느슨냥",
+          "497"
+        ],
+        [
+          "5",
+          "Kekman301",
+          "69"
+        ],
+        [
+          "6",
+          "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라.",
+          "53"
+        ],
+        [
+          "6",
+          "BypassedChicken",
+          "421"
+        ],
+        [
+          "8",
+          "Tricky",
+          "314"
+        ],
+        [
+          "8",
+          "Lwsgg_",
+          "2004"
+        ],
+        [
+          "9",
+          "Apricity",
+          "196"
+        ],
+        [
+          "10",
+          "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어",
+          "469"
+        ],
+        [
+          "11",
+          "연ggyung",
+          "36"
+        ],
+        [
+          "11",
+          "Snowcove",
+          "764"
+        ],
+        [
+          "14",
+          "C-jun",
+          "42"
+        ],
+        [
+          "14",
+          "주영구이",
+          "207"
+        ],
+        [
+          "15",
+          "Kael_Veyra",
+          "3136"
+        ],
+        [
+          "16",
+          "iri1a1c",
+          "54"
+        ],
+        [
+          "18",
+          "冬のYTT",
+          "550"
+        ],
+        [
+          "19",
+          "Mint 민트",
+          "41"
+        ],
+        [
+          "19",
+          "nnuura",
+          "64"
+        ]
+      ],
+      "rawIndex": 0
+    },
+    {
+      "label": "native button page80",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "title": "2026-12-06 · 总分名次",
+        "historyLength": 2,
+        "timeOrigin": 1796753558665.9,
+        "drafts": {
+          "date": "2026-12-06",
+          "metric": "rankedScore",
+          "name": "Jipper"
+        },
+        "jump": {
+          "value": "80",
+          "min": "1",
+          "max": "194",
+          "valid": true,
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "pagerHidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      },
+      "expected": [
+        [
+          "1570",
+          "老彈屍",
+          "3183"
+        ],
+        [
+          "1571",
+          "ultfun",
+          "690"
+        ],
+        [
+          "1572",
+          "BINU",
+          "8107"
+        ],
+        [
+          "1573",
+          "밀떡을볶아",
+          "14235"
+        ],
+        [
+          "1574",
+          "센치",
+          "173"
+        ],
+        [
+          "1575",
+          "kang",
+          "260"
+        ],
+        [
+          "1576",
+          "gyeongmin_ing",
+          "9943"
+        ],
+        [
+          "1577",
+          "alice",
+          "1791"
+        ],
+        [
+          "1578",
+          "Ais_fireice",
+          "14038"
+        ],
+        [
+          "1579",
+          "가거가거가거가거가거가거가거가거",
+          "10627"
+        ],
+        [
+          "1580",
+          "栀子桂gui",
+          "12052"
+        ],
+        [
+          "1581",
+          "oneleaf",
+          "5237"
+        ],
+        [
+          "1582",
+          "YuKi77",
+          "10804"
+        ],
+        [
+          "1583",
+          "푸른한울",
+          "3479"
+        ],
+        [
+          "1584",
+          "n235",
+          "11122"
+        ],
+        [
+          "1585",
+          "Rittan103",
+          "489"
+        ],
+        [
+          "1586",
+          "real_bindglam",
+          "12257"
+        ],
+        [
+          "1587",
+          "ROHAS 로하스",
+          "1909"
+        ],
+        [
+          "1588",
+          "Requinツ",
+          "12302"
+        ],
+        [
+          "1589",
+          "초입방체",
+          "964"
+        ]
+      ],
+      "rawIndex": 1
+    },
+    {
+      "label": "same page native Enter",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "title": "2026-12-06 · 总分名次",
+        "historyLength": 2,
+        "timeOrigin": 1796753558665.9,
+        "drafts": {
+          "date": "2026-12-06",
+          "metric": "rankedScore",
+          "name": "Jipper"
+        },
+        "jump": {
+          "value": "80",
+          "min": "1",
+          "max": "194",
+          "valid": true,
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "pagerHidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "before invalid ",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "title": "2026-12-06 · 总分名次",
+        "historyLength": 2,
+        "timeOrigin": 1796753558665.9,
+        "drafts": {
+          "date": "2026-12-06",
+          "metric": "rankedScore",
+          "name": "Jipper"
+        },
+        "jump": {
+          "value": "80",
+          "min": "1",
+          "max": "194",
+          "valid": true,
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "pagerHidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "invalid native input ",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "title": "2026-12-06 · 总分名次",
+        "historyLength": 2,
+        "timeOrigin": 1796753558665.9,
+        "drafts": {
+          "date": "2026-12-06",
+          "metric": "rankedScore",
+          "name": "Jipper"
+        },
+        "jump": {
+          "value": "",
+          "min": "1",
+          "max": "194",
+          "valid": false,
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "pagerHidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "before invalid 0",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "title": "2026-12-06 · 总分名次",
+        "historyLength": 2,
+        "timeOrigin": 1796753558665.9,
+        "drafts": {
+          "date": "2026-12-06",
+          "metric": "rankedScore",
+          "name": "Jipper"
+        },
+        "jump": {
+          "value": "",
+          "min": "1",
+          "max": "194",
+          "valid": false,
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "pagerHidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "invalid native input 0",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "title": "2026-12-06 · 总分名次",
+        "historyLength": 2,
+        "timeOrigin": 1796753558665.9,
+        "drafts": {
+          "date": "2026-12-06",
+          "metric": "rankedScore",
+          "name": "Jipper"
+        },
+        "jump": {
+          "value": "0",
+          "min": "1",
+          "max": "194",
+          "valid": false,
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "pagerHidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "before invalid -1",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "title": "2026-12-06 · 总分名次",
+        "historyLength": 2,
+        "timeOrigin": 1796753558665.9,
+        "drafts": {
+          "date": "2026-12-06",
+          "metric": "rankedScore",
+          "name": "Jipper"
+        },
+        "jump": {
+          "value": "0",
+          "min": "1",
+          "max": "194",
+          "valid": false,
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "pagerHidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "invalid native input -1",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "title": "2026-12-06 · 总分名次",
+        "historyLength": 2,
+        "timeOrigin": 1796753558665.9,
+        "drafts": {
+          "date": "2026-12-06",
+          "metric": "rankedScore",
+          "name": "Jipper"
+        },
+        "jump": {
+          "value": "-1",
+          "min": "1",
+          "max": "194",
+          "valid": false,
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "pagerHidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "before invalid 2.5",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "title": "2026-12-06 · 总分名次",
+        "historyLength": 2,
+        "timeOrigin": 1796753558665.9,
+        "drafts": {
+          "date": "2026-12-06",
+          "metric": "rankedScore",
+          "name": "Jipper"
+        },
+        "jump": {
+          "value": "-1",
+          "min": "1",
+          "max": "194",
+          "valid": false,
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "pagerHidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "invalid native input 2.5",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "title": "2026-12-06 · 总分名次",
+        "historyLength": 2,
+        "timeOrigin": 1796753558665.9,
+        "drafts": {
+          "date": "2026-12-06",
+          "metric": "rankedScore",
+          "name": "Jipper"
+        },
+        "jump": {
+          "value": "2.5",
+          "min": "1",
+          "max": "194",
+          "valid": false,
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "pagerHidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "before invalid 195",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "title": "2026-12-06 · 总分名次",
+        "historyLength": 2,
+        "timeOrigin": 1796753558665.9,
+        "drafts": {
+          "date": "2026-12-06",
+          "metric": "rankedScore",
+          "name": "Jipper"
+        },
+        "jump": {
+          "value": "2.5",
+          "min": "1",
+          "max": "194",
+          "valid": false,
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "pagerHidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "invalid native input 195",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "title": "2026-12-06 · 总分名次",
+        "historyLength": 2,
+        "timeOrigin": 1796753558665.9,
+        "drafts": {
+          "date": "2026-12-06",
+          "metric": "rankedScore",
+          "name": "Jipper"
+        },
+        "jump": {
+          "value": "195",
+          "min": "1",
+          "max": "194",
+          "valid": false,
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "pagerHidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "native Enter last page194",
+      "actual": {
+        "url": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "link": "http://127.0.0.1:8323/history.html?date=2026-12-06&metric=generalScore&page=80",
+        "status": "匹配 3874 位玩家 · 第 80 / 194 页 · 按历史名次升序",
+        "title": "2026-12-06 · 总分名次",
+        "historyLength": 2,
+        "timeOrigin": 1796753558665.9,
+        "drafts": {
+          "date": "2026-12-06",
+          "metric": "rankedScore",
+          "name": "Jipper"
+        },
+        "jump": {
+          "value": "194",
+          "min": "1",
+          "max": "194",
+          "valid": true,
+          "hint": "共 194 页；输入范围内的整数页码，沿用已提交条件。",
+          "pagerHidden": false
+        },
+        "rows": [
+          [
+            "1570",
+            "老彈屍",
+            "3183"
+          ],
+          [
+            "1571",
+            "ultfun",
+            "690"
+          ],
+          [
+            "1572",
+            "BINU",
+            "8107"
+          ],
+          [
+            "1573",
+            "밀떡을볶아",
+            "14235"
+          ],
+          [
+            "1574",
+            "센치",
+            "173"
+          ],
+          [
+            "1575",
+            "kang",
+            "260"
+          ],
+          [
+            "1576",
+            "gyeongmin_ing",
+            "9943"
+          ],
+          [
+            "1577",
+            "alice",
+            "1791"
+          ],
+          [
+            "1578",
+            "Ais_fireice",
+            "14038"
+          ],
+          [
+            "1579",
+            "가거가거가거가거가거가거가거가거",
+            "10627"
+          ],
+          [
+            "1580",
+            "栀子桂gui",
+            "12052"
+          ],
+          [
+            "1581",
+            "oneleaf",
+            "5237"
+          ],
+          [
+            "1582",
+            "YuKi77",
+            "10804"
+          ],
+          [
+            "1583",
+            "푸른한울",
+            "3479"
+          ],
+          [
+            "1584",
+            "n235",
+            "11122"
+          ],
+          [
+            "1585",
+            "Rittan103",
+            "489"
+          ],
+          [
+            "1586",
+            "real_bindglam",
+            "12257"
+          ],
+          [
+            "1587",
+            "ROHAS 로하스",
+            "1909"
+          ],
+          [
+            "1588",
+            "Requinツ",
+            "12302"
+          ],
+          [
+            "1589",
+            "초입방체",
+            "964"
+          ]
+        ]
+      },
+      "expected": [
+        [
+          "3830",
+          "itzz_xavy",
+          "358"
+        ],
+        [
+          "3831",
+          "McKenzieGaming",
+          "666"
+        ],
+        [
+          "3832",
+          "ceria2139_",
+          "851"
+        ],
+        [
+          "3832",
+          "mentalrunner",
+          "1461"
+        ],
+        [
+          "3834",
+          "Darkness",
+          "702"
+        ],
+        [
+          "3835",
+          "LukasDrakon",
+          "478"
+        ],
+        [
+          "3836",
+          "LeonLee",
+          "721"
+        ],
+        [
+          "3836",
+          "teoadofai",
+          "1355"
+        ],
+        [
+          "3836",
+          "_피삼",
+          "2829"
+        ],
+        [
+          "3836",
+          "Firra3500",
+          "4706"
+        ],
+        [
+          "3836",
+          "年辞QAQ",
+          "4825"
+        ],
+        [
+          "3836",
+          "사랑해 운강아. 너의 네모난 어깨가 좋아. 너의 머리스타일이 좋아. 남자다운 너의 목소리가 좋아.",
+          "5782"
+        ],
+        [
+          "3836",
+          "zxce9t",
+          "6268"
+        ],
+        [
+          "3836",
+          "tnqj",
+          "9185"
+        ]
+      ],
+      "rawIndex": 2
+    }
+  ],
+  "publicGets": [
+    {
+      "label": "initial after real reload",
+      "method": "GET",
+      "credentials": "omit",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20",
+      "status": 200,
+      "count": 3874,
+      "results": [
+        {
+          "id": 85,
+          "name": "Ghostify",
+          "historicalRankedScoreRank": 6,
+          "historicalGeneralScoreRank": 1
+        },
+        {
+          "id": 25,
+          "name": "Jipper",
+          "historicalRankedScoreRank": 1,
+          "historicalGeneralScoreRank": 2
+        },
+        {
+          "id": 325,
+          "name": "jate",
+          "historicalRankedScoreRank": 3,
+          "historicalGeneralScoreRank": 3
+        },
+        {
+          "id": 497,
+          "name": "느슨냥",
+          "historicalRankedScoreRank": 3,
+          "historicalGeneralScoreRank": 4
+        },
+        {
+          "id": 69,
+          "name": "Kekman301",
+          "historicalRankedScoreRank": 4,
+          "historicalGeneralScoreRank": 5
+        },
+        {
+          "id": 53,
+          "name": "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라.",
+          "historicalRankedScoreRank": 9,
+          "historicalGeneralScoreRank": 6
+        },
+        {
+          "id": 421,
+          "name": "BypassedChicken",
+          "historicalRankedScoreRank": 2,
+          "historicalGeneralScoreRank": 6
+        },
+        {
+          "id": 314,
+          "name": "Tricky",
+          "historicalRankedScoreRank": 11,
+          "historicalGeneralScoreRank": 8
+        },
+        {
+          "id": 2004,
+          "name": "Lwsgg_",
+          "historicalRankedScoreRank": 21,
+          "historicalGeneralScoreRank": 8
+        },
+        {
+          "id": 196,
+          "name": "Apricity",
+          "historicalRankedScoreRank": 6,
+          "historicalGeneralScoreRank": 9
+        },
+        {
+          "id": 469,
+          "name": "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어",
+          "historicalRankedScoreRank": 8,
+          "historicalGeneralScoreRank": 10
+        },
+        {
+          "id": 36,
+          "name": "연ggyung",
+          "historicalRankedScoreRank": 15,
+          "historicalGeneralScoreRank": 11
+        },
+        {
+          "id": 764,
+          "name": "Snowcove",
+          "historicalRankedScoreRank": 32,
+          "historicalGeneralScoreRank": 11
+        },
+        {
+          "id": 42,
+          "name": "C-jun",
+          "historicalRankedScoreRank": 10,
+          "historicalGeneralScoreRank": 14
+        },
+        {
+          "id": 207,
+          "name": "주영구이",
+          "historicalRankedScoreRank": 14,
+          "historicalGeneralScoreRank": 14
+        },
+        {
+          "id": 3136,
+          "name": "Kael_Veyra",
+          "historicalRankedScoreRank": 13,
+          "historicalGeneralScoreRank": 15
+        },
+        {
+          "id": 54,
+          "name": "iri1a1c",
+          "historicalRankedScoreRank": 40,
+          "historicalGeneralScoreRank": 16
+        },
+        {
+          "id": 550,
+          "name": "冬のYTT",
+          "historicalRankedScoreRank": 28,
+          "historicalGeneralScoreRank": 18
+        },
+        {
+          "id": 41,
+          "name": "Mint 민트",
+          "historicalRankedScoreRank": 22,
+          "historicalGeneralScoreRank": 19
+        },
+        {
+          "id": 64,
+          "name": "nnuura",
+          "historicalRankedScoreRank": 88,
+          "historicalGeneralScoreRank": 19
+        }
+      ]
+    },
+    {
+      "label": "native button page80",
+      "method": "GET",
+      "credentials": "omit",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=1580&limit=20",
+      "status": 200,
+      "count": 3874,
+      "results": [
+        {
+          "id": 3183,
+          "name": "老彈屍",
+          "historicalRankedScoreRank": 1847,
+          "historicalGeneralScoreRank": 1570
+        },
+        {
+          "id": 690,
+          "name": "ultfun",
+          "historicalRankedScoreRank": 1475,
+          "historicalGeneralScoreRank": 1571
+        },
+        {
+          "id": 8107,
+          "name": "BINU",
+          "historicalRankedScoreRank": 1476,
+          "historicalGeneralScoreRank": 1572
+        },
+        {
+          "id": 14235,
+          "name": "밀떡을볶아",
+          "historicalRankedScoreRank": 1478,
+          "historicalGeneralScoreRank": 1573
+        },
+        {
+          "id": 173,
+          "name": "센치",
+          "historicalRankedScoreRank": 1503,
+          "historicalGeneralScoreRank": 1574
+        },
+        {
+          "id": 260,
+          "name": "kang",
+          "historicalRankedScoreRank": 1513,
+          "historicalGeneralScoreRank": 1575
+        },
+        {
+          "id": 9943,
+          "name": "gyeongmin_ing",
+          "historicalRankedScoreRank": 1480,
+          "historicalGeneralScoreRank": 1576
+        },
+        {
+          "id": 1791,
+          "name": "alice",
+          "historicalRankedScoreRank": 1524,
+          "historicalGeneralScoreRank": 1577
+        },
+        {
+          "id": 14038,
+          "name": "Ais_fireice",
+          "historicalRankedScoreRank": 1549,
+          "historicalGeneralScoreRank": 1578
+        },
+        {
+          "id": 10627,
+          "name": "가거가거가거가거가거가거가거가거",
+          "historicalRankedScoreRank": 1538,
+          "historicalGeneralScoreRank": 1579
+        },
+        {
+          "id": 12052,
+          "name": "栀子桂gui",
+          "historicalRankedScoreRank": 1582,
+          "historicalGeneralScoreRank": 1580
+        },
+        {
+          "id": 5237,
+          "name": "oneleaf",
+          "historicalRankedScoreRank": 1520,
+          "historicalGeneralScoreRank": 1581
+        },
+        {
+          "id": 10804,
+          "name": "YuKi77",
+          "historicalRankedScoreRank": 1485,
+          "historicalGeneralScoreRank": 1582
+        },
+        {
+          "id": 3479,
+          "name": "푸른한울",
+          "historicalRankedScoreRank": 1553,
+          "historicalGeneralScoreRank": 1583
+        },
+        {
+          "id": 11122,
+          "name": "n235",
+          "historicalRankedScoreRank": 1644,
+          "historicalGeneralScoreRank": 1584
+        },
+        {
+          "id": 489,
+          "name": "Rittan103",
+          "historicalRankedScoreRank": 1615,
+          "historicalGeneralScoreRank": 1585
+        },
+        {
+          "id": 12257,
+          "name": "real_bindglam",
+          "historicalRankedScoreRank": 1560,
+          "historicalGeneralScoreRank": 1586
+        },
+        {
+          "id": 1909,
+          "name": "ROHAS 로하스",
+          "historicalRankedScoreRank": 1512,
+          "historicalGeneralScoreRank": 1587
+        },
+        {
+          "id": 12302,
+          "name": "Requinツ",
+          "historicalRankedScoreRank": 1494,
+          "historicalGeneralScoreRank": 1588
+        },
+        {
+          "id": 964,
+          "name": "초입방체",
+          "historicalRankedScoreRank": 1522,
+          "historicalGeneralScoreRank": 1589
+        }
+      ]
+    },
+    {
+      "label": "native Enter last page194",
+      "method": "GET",
+      "credentials": "omit",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=3860&limit=20",
+      "status": 200,
+      "count": 3874,
+      "results": [
+        {
+          "id": 358,
+          "name": "itzz_xavy",
+          "historicalRankedScoreRank": 3830,
+          "historicalGeneralScoreRank": 3830
+        },
+        {
+          "id": 666,
+          "name": "McKenzieGaming",
+          "historicalRankedScoreRank": 3831,
+          "historicalGeneralScoreRank": 3831
+        },
+        {
+          "id": 851,
+          "name": "ceria2139_",
+          "historicalRankedScoreRank": 3832,
+          "historicalGeneralScoreRank": 3832
+        },
+        {
+          "id": 1461,
+          "name": "mentalrunner",
+          "historicalRankedScoreRank": 3832,
+          "historicalGeneralScoreRank": 3832
+        },
+        {
+          "id": 702,
+          "name": "Darkness",
+          "historicalRankedScoreRank": 3834,
+          "historicalGeneralScoreRank": 3834
+        },
+        {
+          "id": 478,
+          "name": "LukasDrakon",
+          "historicalRankedScoreRank": 3835,
+          "historicalGeneralScoreRank": 3835
+        },
+        {
+          "id": 721,
+          "name": "LeonLee",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 1355,
+          "name": "teoadofai",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 2829,
+          "name": "_피삼",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 4706,
+          "name": "Firra3500",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 4825,
+          "name": "年辞QAQ",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 5782,
+          "name": "사랑해 운강아. 너의 네모난 어깨가 좋아. 너의 머리스타일이 좋아. 남자다운 너의 목소리가 좋아.",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 6268,
+          "name": "zxce9t",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 9185,
+          "name": "tnqj",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        }
+      ]
+    }
+  ],
+  "observedUrls": [
+    "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20",
+    "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20",
+    "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=1580&limit=20",
+    "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=1580&limit=20",
+    "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=3860&limit=20"
+  ],
+  "runtimeErrors": [],
+  "error": "Error: native Enter last page194 complete ordered DOM\n    at check (file:///C:/Users/18595/AppData/Local/Temp/tuf-20261209-0200-35e27d82/core.mjs:7:92)\n    at compare (file:///C:/Users/18595/AppData/Local/Temp/tuf-20261209-0200-35e27d82/core.mjs:18:2)\n    at async file:///C:/Users/18595/AppData/Local/Temp/tuf-20261209-0200-35e27d82/core.mjs:43:2"
+}

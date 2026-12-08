@@ -58,7 +58,16 @@
           <tbody id="historyBody"></tbody>
         </table>
       </div>
-      <div id="pager" hidden><span id="pageNumbers"></span></div>
+      <div id="pager" hidden>
+        <span id="pageNumbers"></span>
+        <form id="historyJumpForm" class="jumpRow">
+          <label class="jumpLabel" for="jumpInput">跳转至</label>
+          <input id="jumpInput" type="number" min="1" step="1" required aria-describedby="historyJumpHint">
+          <span class="jumpUnit">页</span>
+          <button id="jumpBtn" type="submit">跳转</button>
+        </form>
+        <p id="historyJumpHint" class="rangeHint"></p>
+      </div>
     </section>
   </main>
   <script src="assets/common.js"></script>

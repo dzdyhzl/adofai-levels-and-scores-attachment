@@ -1,0 +1,85 @@
+{
+  "scope": "Failed attempts and diagnostics are excluded from successful behavior counts.",
+  "items": [
+    {
+      "phase": "tool setup",
+      "error": "invalid justification: expected a non-empty sentence",
+      "effect": "No nested tool executed."
+    },
+    {
+      "phase": "plan schema",
+      "error": "invalid task_plan: step 1 needs a non-empty `title` and `detail`",
+      "effect": "Plan corrected before task actions."
+    },
+    {
+      "phase": "initial Temp harness",
+      "job": "pwsh-510cfe147b924143",
+      "exit": 1,
+      "error": "SyntaxError: missing ) after argument list",
+      "effect": "No browser/server created on this syntax failure; Temp script corrected."
+    },
+    {
+      "phase": "first official interaction",
+      "job": "pwsh-af68c409716547ac",
+      "exit": 1,
+      "error": "Uncaught (in promise) Error: wait condition",
+      "cause": "Driver waited for See the past as an anchor; actual control was a button."
+    },
+    {
+      "phase": "first Temp static service",
+      "job": "pwsh-0c2a7e2277434f97",
+      "exit": 1,
+      "error": "Error: ENOENT: no such file or directory, open 'G:\\adofai\\code\\level and score attachment\\favicon.ico'",
+      "effect": "Original server/browser later absent; no normal Browser.close ack for this failed resource group. New r1 empty profile used."
+    },
+    {
+      "phase": "research interrupted by initial service exit",
+      "job": "pwsh-a6009a203dca42c3",
+      "exit": 1,
+      "error": "Error: CDP timeout Runtime.evaluate",
+      "effect": "Research rerun on new r1 resource group and completed exit0."
+    },
+    {
+      "phase": "read research via line-limited text tool",
+      "error": "Bad control character in string literal in JSON at position 42819 (line 1005 column 2035)",
+      "effect": "Read tool truncated a long raw profile field; original valid JSON retained in Temp, evidence compacted to necessary raw fields and normal lines."
+    },
+    {
+      "phase": "finish-research driver expression",
+      "exit": 1,
+      "error": "SyntaxError: Invalid or unexpected token",
+      "effect": "Temp JavaScript quoting corrected; final official 1 Total Results observation succeeded."
+    },
+    {
+      "phase": "first core driver",
+      "job": "pwsh-b6dfd0f9c5fe4990",
+      "exit": 1,
+      "error": "Error: native Enter last page194 complete ordered DOM",
+      "cause": "rawKeyDown alone did not submit. Same-page and invalid-input pass flags in this failed attempt are not counted as final acceptance.",
+      "effect": "Full Enter keyDown plus carriage-return text, request-count proof for same-page, and actual button validation used. Final core exit0."
+    },
+    {
+      "phase": "global working diff diagnostic",
+      "error": ".automation/HANDOFF.md:447: new blank line at EOF.",
+      "effect": "Inherited protected HANDOFF left unchanged; scoped product diff check exit0."
+    },
+    {
+      "phase": "OS absence probe after initial server crash",
+      "exit": 1,
+      "error": "No stdout/stderr; Get-NetTCPConnection found no listener.",
+      "effect": "Later explicit final check records numeric PID/marker/listener counts0; this probe is not a product test."
+    },
+    {
+      "phase": "unused Temp close script edit",
+      "error": "cannot edit close.mjs: binary file",
+      "effect": "No close command executed. New clean close-final.mjs used after exact OS identity guard; normal r1 close succeeded."
+    }
+  ],
+  "successfulReruns": {
+    "researchJob": "pwsh-ea3fb9ef01584871",
+    "coreJob": "pwsh-349389ead985419d",
+    "edgesJob": "pwsh-73d207f59cc54cca",
+    "serverJob": "pwsh-cba198a6e04543ab"
+  },
+  "productGuardsAddedForDriverFailures": false
+}

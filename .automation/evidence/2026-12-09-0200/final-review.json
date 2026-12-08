@@ -1,0 +1,182 @@
+{
+  "checks": [
+    {
+      "label": "compile assets/common.js",
+      "pass": true
+    },
+    {
+      "label": "compile assets/history.js",
+      "pass": true
+    },
+    {
+      "label": "unique static IDs",
+      "pass": true,
+      "details": {
+        "count": 22
+      }
+    },
+    {
+      "label": "jump form outside query form",
+      "pass": true
+    },
+    {
+      "label": "native label and constraint attributes",
+      "pass": true
+    },
+    {
+      "label": "one existing request entry and no second page state",
+      "pass": true
+    },
+    {
+      "label": "JSON lines under2000 before.json",
+      "pass": true
+    },
+    {
+      "label": "JSON lines under2000 core-attempt-1796753563261.json",
+      "pass": true
+    },
+    {
+      "label": "JSON lines under2000 core.json",
+      "pass": true
+    },
+    {
+      "label": "JSON lines under2000 edges.json",
+      "pass": true
+    },
+    {
+      "label": "JSON lines under2000 official-diagnostic.json",
+      "pass": true
+    },
+    {
+      "label": "JSON lines under2000 official-search.json",
+      "pass": true
+    },
+    {
+      "label": "JSON lines under2000 research-attempt.json",
+      "pass": true
+    },
+    {
+      "label": "JSON lines under2000 research.json",
+      "pass": true
+    }
+  ],
+  "compactions": [
+    {
+      "file": "research-attempt.json",
+      "beforeBytes": 133318,
+      "afterBytes": 14165,
+      "originalSha256": "2d708914202b7474f2db358568d1d03fcc0ea72ba57495b67f38a23e9ecc6ec0",
+      "originalTemp": "C:/Users/18595/AppData/Local/Temp/tuf-20261209-0200-35e27d82/original-research-attempt.json"
+    },
+    {
+      "file": "official-diagnostic.json",
+      "beforeBytes": 3308,
+      "afterBytes": 3308,
+      "originalSha256": "5508ef4f9990c1e4061229231e603915e6767732cb0f893a1bdbb1ff8b6e2ee9",
+      "originalTemp": "C:/Users/18595/AppData/Local/Temp/tuf-20261209-0200-35e27d82/original-official-diagnostic.json"
+    }
+  ],
+  "manifest": [
+    {
+      "path": ".automation/evidence/2026-12-09-0200/before.json",
+      "length": 1601,
+      "sha256": "c67327737ad28276b2ac3a2deb06649c34cbe77ffca71a698f7d5ae63d48195c"
+    },
+    {
+      "path": ".automation/evidence/2026-12-09-0200/core-attempt-1796753563261.json",
+      "length": 56307,
+      "sha256": "369f3c7635de1112fbb2e40df06852294f4237319e3db9109fac852f08c3caf3"
+    },
+    {
+      "path": ".automation/evidence/2026-12-09-0200/core.json",
+      "length": 92693,
+      "sha256": "d57249b3304a35015b00d1cff88a3b36efc8f3f3bffb0d1d350ef05ba7e159c0"
+    },
+    {
+      "path": ".automation/evidence/2026-12-09-0200/edges.json",
+      "length": 30445,
+      "sha256": "b11cd6c1307136dbb936710b1be2843187b92da1496fd1051590d73b9bf1a154"
+    },
+    {
+      "path": ".automation/evidence/2026-12-09-0200/local-390.png",
+      "length": 48021,
+      "sha256": "a25992ca523b0080dadc5f8e16155f7c58b92bb031228b4e5b6276ff81ed89c6"
+    },
+    {
+      "path": ".automation/evidence/2026-12-09-0200/local-before.png",
+      "length": 110366,
+      "sha256": "29d9cdb71f76d07a4926d3accacd50512b4a72ca355cde673601d5de1a507152"
+    },
+    {
+      "path": ".automation/evidence/2026-12-09-0200/local-page80.png",
+      "length": 106736,
+      "sha256": "a002f9396dea15af06c00463ac30b3d72907711ecd1345dee3383af9301d3fa0"
+    },
+    {
+      "path": ".automation/evidence/2026-12-09-0200/official-diagnostic.json",
+      "length": 3308,
+      "sha256": "5508ef4f9990c1e4061229231e603915e6767732cb0f893a1bdbb1ff8b6e2ee9"
+    },
+    {
+      "path": ".automation/evidence/2026-12-09-0200/official-diagnostic.png",
+      "length": 423359,
+      "sha256": "0217384b03746b0f630392d5b170fe523b5cb6193d3f109a99656e193ba4c04d"
+    },
+    {
+      "path": ".automation/evidence/2026-12-09-0200/official-history.png",
+      "length": 361384,
+      "sha256": "8044e1a7113e37f91fbc214955655214fbb3d7480817ecb0f0970e0dfd81fcc5"
+    },
+    {
+      "path": ".automation/evidence/2026-12-09-0200/official-search.json",
+      "length": 1456,
+      "sha256": "5af0f02f570c88188dfc9059faefda82a59bcf05f8ace69ec7697d75e1d92bab"
+    },
+    {
+      "path": ".automation/evidence/2026-12-09-0200/official-search.png",
+      "length": 372444,
+      "sha256": "053130a992fe4784442654efd748dbd8c8613cd887afe3465816116701189019"
+    },
+    {
+      "path": ".automation/evidence/2026-12-09-0200/research-attempt.json",
+      "length": 14165,
+      "sha256": "d4c7854b5b83807cd0008297e198de7589301923f1bfe3caaa77a555e9b2ce1c"
+    },
+    {
+      "path": ".automation/evidence/2026-12-09-0200/research.json",
+      "length": 19736,
+      "sha256": "8987bda60a640f4e660609dbab604267ec8f7def24a02cf4b42fe7e902d4245e"
+    },
+    {
+      "path": ".automation/evidence/2026-12-09-0200/scenario.md",
+      "length": 3746,
+      "sha256": "fd8ee59a241f8d9578774a3eab4c80d224b2ef0e6055c51810bca21bd72b26da"
+    }
+  ],
+  "redundancyReview": {
+    "productFiles": [
+      "history.html",
+      "assets/history.js",
+      "README.md"
+    ],
+    "reused": [
+      "loadHistoryPage",
+      "submittedHistory",
+      "historyRequest",
+      "syncHistoryUrl",
+      "renderPageNumbers",
+      "jumpRow styles",
+      "native form validation"
+    ],
+    "newPageState": false,
+    "newCache": false,
+    "newRequestPipeline": false,
+    "newDependencies": false,
+    "unusedImports": false,
+    "removedDuplicateLogic": "No duplicate product logic introduced; existing helpers reused. No confirmed dead product code to remove."
+  },
+  "cognition": {
+    "available": false,
+    "alignedClaimed": false
+  }
+}

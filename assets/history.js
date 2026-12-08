@@ -12,6 +12,9 @@ const historyBody = document.getElementById("historyBody");
 const historyTable = document.getElementById("historyTable");
 const historyPager = document.getElementById("pager");
 const historyNumbers = document.getElementById("pageNumbers");
+const historyJumpForm = document.getElementById("historyJumpForm");
+const historyJumpInput = document.getElementById("jumpInput");
+const historyJumpHint = document.getElementById("historyJumpHint");
 const historyStatus = document.getElementById("status");
 const HISTORY_PAGE_SIZE = 20;
 const historyMetrics = {
@@ -62,6 +65,9 @@ async function loadHistoryPage(page, historyMethod = "pushState") {
     if (request !== historyRequest) return;
     const pages = Math.max(1, Math.ceil(data.count / HISTORY_PAGE_SIZE));
     if (page > pages) return loadHistoryPage(pages, "replaceState");
+    historyJumpInput.max = String(pages);
+    historyJumpInput.value = String(page);
+    historyJumpHint.textContent = "共 " + pages + " 页；输入范围内的整数页码，沿用已提交条件。";
     for (const player of data.results) {
       const row = document.createElement("tr");
       row.dataset.playerId = String(player.id);
@@ -136,6 +142,11 @@ function restoreHistoryView() {
     ? Number(pageText) : 1;
   submitHistory(page, "replaceState");
 }
+
+historyJumpForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  loadHistoryPage(Number(historyJumpInput.value));
+});
 
 historyForm.addEventListener("submit", (event) => {
   event.preventDefault();

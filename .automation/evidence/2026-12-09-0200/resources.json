@@ -1,0 +1,225 @@
+{
+  "close": {
+    "marker": "tuf-20261209-0200-35e27d82-r1",
+    "startedAt": "2026-12-08T18:16:56.770Z",
+    "driver": {
+      "pid": 30108,
+      "parent": 45680,
+      "creationUtc": "not captured at OS level for this short foreground driver"
+    },
+    "identityGuard": {
+      "browserProcesses": [
+        {
+          "ProcessId": 57724,
+          "ParentProcessId": 39892,
+          "creationUtc": "2026-12-08T18:08:46.1625410Z",
+          "CommandLine": "\"C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe\" --headless=new --remote-debugging-port=9623 --user-data-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1 --no-first-run --no-default-browser-check --disable-background-networking about:blank"
+        },
+        {
+          "ProcessId": 53528,
+          "ParentProcessId": 57724,
+          "creationUtc": "2026-12-08T18:08:46.1864750Z",
+          "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=crashpad-handler --user-data-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1 /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=320,65568 --database=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1\\Crashpad --metrics-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1 --annotation=IsOfficialBuild=1 --annotation=channel= --annotation=chromium-version=158.0.8127.108 \"--annotation=exe=C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --annotation=plat=Win64 --annotation=prod=Edge --annotation=ver=158.0.4370.61 --initial-client-data=0x184,0x188,0x18c,0x160,0x194,0x7fff29f64670,0x7fff29f64680,0x7fff29f64690"
+        },
+        {
+          "ProcessId": 39888,
+          "ParentProcessId": 57724,
+          "creationUtc": "2026-12-08T18:08:46.2915720Z",
+          "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=gpu-process --gpu-recent-crash-count=0 --headless=new --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1\" --gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --startup-read-main-dll --field-trial-handle=2092,i,2309541590847883528,14691320147067165285,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2096,i,8929135971132191680,1956884872477017909,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2080 /prefetch:2"
+        },
+        {
+          "ProcessId": 29548,
+          "ParentProcessId": 57724,
+          "creationUtc": "2026-12-08T18:08:46.2928610Z",
+          "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=zh-CN --service-sandbox-type=none --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1\" --startup-read-main-dll --field-trial-handle=2092,i,2309541590847883528,14691320147067165285,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2096,i,8929135971132191680,1956884872477017909,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2268 /prefetch:11"
+        },
+        {
+          "ProcessId": 19464,
+          "ParentProcessId": 57724,
+          "creationUtc": "2026-12-08T18:08:46.3371350Z",
+          "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=zh-CN --service-sandbox-type=service --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1\" --startup-read-main-dll --field-trial-handle=2092,i,2309541590847883528,14691320147067165285,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2096,i,8929135971132191680,1956884872477017909,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2832 /prefetch:13"
+        },
+        {
+          "ProcessId": 50832,
+          "ParentProcessId": 57724,
+          "creationUtc": "2026-12-08T18:08:46.4442040Z",
+          "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1\" --pdf-upsell-enabled --remote-debugging-port=9623 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --skip-read-main-dll --launch-time-ticks=706171853909 --field-trial-handle=2092,i,2309541590847883528,14691320147067165285,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2096,i,8929135971132191680,1956884872477017909,4 --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=4220 /prefetch:1"
+        },
+        {
+          "ProcessId": 58180,
+          "ParentProcessId": 57724,
+          "creationUtc": "2026-12-08T18:08:46.5457030Z",
+          "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1\" --pdf-upsell-enabled --remote-debugging-port=9623 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=13 --skip-read-main-dll --launch-time-ticks=706171954782 --field-trial-handle=2092,i,2309541590847883528,14691320147067165285,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2096,i,8929135971132191680,1956884872477017909,4 --trace-process-track-uuid=3190708998493415531 --mojo-platform-channel-handle=5972 /prefetch:1"
+        },
+        {
+          "ProcessId": 33712,
+          "ParentProcessId": 57724,
+          "creationUtc": "2026-12-08T18:08:58.1426260Z",
+          "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1\" --pdf-upsell-enabled --remote-debugging-port=9623 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=24 --skip-read-main-dll --launch-time-ticks=706183551058 --field-trial-handle=2092,i,2309541590847883528,14691320147067165285,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2096,i,8929135971132191680,1956884872477017909,4 --trace-process-track-uuid=3190709008800875870 --mojo-platform-channel-handle=9344 /prefetch:1"
+        },
+        {
+          "ProcessId": 49168,
+          "ParentProcessId": 57724,
+          "creationUtc": "2026-12-08T18:09:01.3087870Z",
+          "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1\" --pdf-upsell-enabled --remote-debugging-port=9623 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=29 --skip-read-main-dll --launch-time-ticks=706186717392 --field-trial-handle=2092,i,2309541590847883528,14691320147067165285,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2096,i,8929135971132191680,1956884872477017909,4 --trace-process-track-uuid=3190709013486085115 --mojo-platform-channel-handle=9836 /prefetch:1"
+        },
+        {
+          "ProcessId": 23944,
+          "ParentProcessId": 57724,
+          "creationUtc": "2026-12-08T18:09:46.3572170Z",
+          "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=utility --utility-sub-type=edge_search_indexer.mojom.SearchIndexerInterfaceBroker --lang=zh-CN --service-sandbox-type=search_indexer --message-loop-type-ui --video-capture-use-gpu-memory-buffer --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1\" --skip-read-main-dll --field-trial-handle=2092,i,2309541590847883528,14691320147067165285,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2096,i,8929135971132191680,1956884872477017909,4 --trace-process-track-uuid=3190709019108336209 --mojo-platform-channel-handle=7112 /prefetch:14"
+        },
+        {
+          "ProcessId": 16120,
+          "ParentProcessId": 57724,
+          "creationUtc": "2026-12-08T18:12:38.6635180Z",
+          "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1\" --pdf-upsell-enabled --remote-debugging-port=9623 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=48 --skip-read-main-dll --launch-time-ticks=706404068867 --field-trial-handle=2092,i,2309541590847883528,14691320147067165285,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2096,i,8929135971132191680,1956884872477017909,4 --trace-process-track-uuid=3190709031289880246 --mojo-platform-channel-handle=7424 /prefetch:1"
+        },
+        {
+          "ProcessId": 54268,
+          "ParentProcessId": 57724,
+          "creationUtc": "2026-12-08T18:13:31.9702860Z",
+          "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1\" --pdf-upsell-enabled --remote-debugging-port=9623 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=50 --ssd-no-pressure-read-main-dll --launch-time-ticks=706457375485 --field-trial-handle=2092,i,2309541590847883528,14691320147067165285,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2096,i,8929135971132191680,1956884872477017909,4 --trace-process-track-uuid=3190709033163963944 --mojo-platform-channel-handle=6300 /prefetch:1"
+        }
+      ],
+      "checkedUtc": "2026-12-08T18:16:56.7097642Z",
+      "matches": [
+        {
+          "pid": 39892,
+          "parent": 56752,
+          "creationUtc": "2026-12-08T18:08:46.1139070Z",
+          "command": "\"C:\\Program Files\\nodejs\\node.exe\" C:/Users/18595/AppData/Local/Temp/tuf-20261209-0200-35e27d82/harness-r1.mjs"
+        },
+        {
+          "pid": 57724,
+          "parent": 39892,
+          "creationUtc": "2026-12-08T18:08:46.1625410Z",
+          "command": "\"C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe\" --headless=new --remote-debugging-port=9623 --user-data-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1 --no-first-run --no-default-browser-check --disable-background-networking about:blank"
+        }
+      ],
+      "identityMatched": true,
+      "ports": [
+        {
+          "LocalPort": 9623,
+          "OwningProcess": 57724
+        },
+        {
+          "LocalPort": 8323,
+          "OwningProcess": 39892
+        }
+      ]
+    },
+    "contextsBefore": [
+      "22FC1C7E5D51E982DF13EE0116E4E3FC"
+    ],
+    "disposeAck": {},
+    "contextsAfter": [],
+    "browserCloseAck": {},
+    "serverShutdown": {
+      "url": "http://127.0.0.1:8323/shutdown/tuf-20261209-0200-35e27d82-r1",
+      "status": 200,
+      "body": "shutdown tuf-20261209-0200-35e27d82-r1"
+    },
+    "finishedAt": "2026-12-08T18:16:56.863Z"
+  },
+  "oldAttempt": {
+    "marker": "tuf-20261209-0200-35e27d82",
+    "serverPid": 54996,
+    "browserPid": 38684,
+    "serverJob": "pwsh-0c2a7e2277434f97",
+    "serverExit": 1,
+    "cause": "Unhandled ENOENT favicon in Temp static server; original browser and port were absent at subsequent OS check; no normal Browser.close ack for this failed attempt.",
+    "normalCloseClaimed": false
+  },
+  "cognition": {
+    "available": false,
+    "alignedClaimed": false
+  },
+  "final": {
+    "markerProcesses": [],
+    "ports": [],
+    "checkedUtc": "2026-12-08T18:17:25.9466614Z",
+    "pendingActions": 0,
+    "knownNumericPids": []
+  },
+  "jobs": {
+    "total": 9,
+    "completed": 9,
+    "running": 0,
+    "terminal": 0,
+    "pendingActions": 0,
+    "allOutputsCollected": true
+  },
+  "failedGroupStart": {
+    "marker": "tuf-20261209-0200-35e27d82",
+    "cwd": "G:\\adofai\\code\\level and score attachment",
+    "temp": "C:/Users/18595/AppData/Local/Temp/tuf-20261209-0200-35e27d82",
+    "profile": "C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile",
+    "server": {
+      "pid": 54996,
+      "parent": 56204,
+      "creationRecordedAt": "2026-12-08T18:06:57.244Z",
+      "port": 8323
+    },
+    "browser": {
+      "pid": 38684,
+      "port": 9623
+    },
+    "contexts": [],
+    "osMainProcesses": [
+      {
+        "ProcessId": 54996,
+        "ParentProcessId": 56204,
+        "creationUtc": "2026-12-08T18:06:57.1605120Z",
+        "CommandLine": "\"C:\\Program Files\\nodejs\\node.exe\" C:/Users/18595/AppData/Local/Temp/tuf-20261209-0200-35e27d82/harness.mjs",
+        "ExecutablePath": "C:\\Program Files\\nodejs\\node.exe"
+      },
+      {
+        "ProcessId": 38684,
+        "ParentProcessId": 54996,
+        "creationUtc": "2026-12-08T18:06:57.2410680Z",
+        "CommandLine": "\"C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe\" --headless=new --remote-debugging-port=9623 --user-data-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile --no-first-run --no-default-browser-check --disable-background-networking about:blank",
+        "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+      }
+    ]
+  },
+  "successfulGroupStart": {
+    "marker": "tuf-20261209-0200-35e27d82-r1",
+    "cwd": "G:\\adofai\\code\\level and score attachment",
+    "temp": "C:/Users/18595/AppData/Local/Temp/tuf-20261209-0200-35e27d82",
+    "profile": "C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1",
+    "server": {
+      "pid": 39892,
+      "parent": 56752,
+      "creationRecordedAt": "2026-12-08T18:08:46.167Z",
+      "port": 8323
+    },
+    "browser": {
+      "pid": 57724,
+      "port": 9623
+    },
+    "contexts": [],
+    "osMainProcesses": [
+      {
+        "ProcessId": 39892,
+        "ParentProcessId": 56752,
+        "creationUtc": "2026-12-08T18:08:46.1139070Z",
+        "CommandLine": "\"C:\\Program Files\\nodejs\\node.exe\" C:/Users/18595/AppData/Local/Temp/tuf-20261209-0200-35e27d82/harness-r1.mjs",
+        "ExecutablePath": "C:\\Program Files\\nodejs\\node.exe"
+      },
+      {
+        "ProcessId": 57724,
+        "ParentProcessId": 39892,
+        "creationUtc": "2026-12-08T18:08:46.1625410Z",
+        "CommandLine": "\"C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe\" --headless=new --remote-debugging-port=9623 --user-data-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261209-0200-35e27d82\\anonymous-profile-r1 --no-first-run --no-default-browser-check --disable-background-networking about:blank",
+        "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+      }
+    ]
+  },
+  "historicalGap": {
+    "job": "pwsh-7ebc453d33c84070",
+    "scope": "inherited01 audit only; not queried/retried here",
+    "exit": "unknown",
+    "normalExit0Claimed": false
+  }
+}
