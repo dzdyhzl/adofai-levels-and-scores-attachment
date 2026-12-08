@@ -64,7 +64,7 @@
       "expectedLength": 52437,
       "actualLength": 52437,
       "expectedSha256": "0edaada947f1b320642ffce749511be867be571b5646d454f7fe1fac93c23db8",
-      "actualSha256": {},
+      "actualSha256": "0edaada947f1b320642ffce749511be867be571b5646d454f7fe1fac93c23db8",
       "pass": true
     },
     {
@@ -72,7 +72,7 @@
       "expectedLength": 7000,
       "actualLength": 7000,
       "expectedSha256": "1d753a3ab7d74f6c48363066ebdfe410978d3743ba469fbcb572b96726f83697",
-      "actualSha256": {},
+      "actualSha256": "1d753a3ab7d74f6c48363066ebdfe410978d3743ba469fbcb572b96726f83697",
       "pass": true
     },
     {
@@ -80,7 +80,7 @@
       "expectedLength": 3883,
       "actualLength": 3883,
       "expectedSha256": "8db4f140d0c46a294449cd326f89a4732c874ccbe900ed04b3ddb147667896c6",
-      "actualSha256": {},
+      "actualSha256": "8db4f140d0c46a294449cd326f89a4732c874ccbe900ed04b3ddb147667896c6",
       "pass": true
     },
     {
@@ -88,7 +88,7 @@
       "expectedLength": 12749,
       "actualLength": 12749,
       "expectedSha256": "8288e5c93a9864dc20edf890737d238c9059bf524c4b595cf3ead72fcc111f13",
-      "actualSha256": {},
+      "actualSha256": "8288e5c93a9864dc20edf890737d238c9059bf524c4b595cf3ead72fcc111f13",
       "pass": true
     },
     {
@@ -96,7 +96,7 @@
       "expectedLength": 2748,
       "actualLength": 2748,
       "expectedSha256": "8111655c1a27e3614e1712117e271aa6fd7790f3336066174cc0ceb05eac3654",
-      "actualSha256": {},
+      "actualSha256": "8111655c1a27e3614e1712117e271aa6fd7790f3336066174cc0ceb05eac3654",
       "pass": true
     },
     {
@@ -104,7 +104,7 @@
       "expectedLength": 99172,
       "actualLength": 99172,
       "expectedSha256": "c7bcab11c569710c9781af092a89a9a8b7670f49a594a63c5e94a8438d5d0b37",
-      "actualSha256": {},
+      "actualSha256": "c7bcab11c569710c9781af092a89a9a8b7670f49a594a63c5e94a8438d5d0b37",
       "pass": true
     },
     {
@@ -112,7 +112,7 @@
       "expectedLength": 4279344,
       "actualLength": 4279344,
       "expectedSha256": "6c3b64f3edfaeb6f7b404a44998f32560e09df7847ad091125ac58e0b9c8c1a4",
-      "actualSha256": {},
+      "actualSha256": "6c3b64f3edfaeb6f7b404a44998f32560e09df7847ad091125ac58e0b9c8c1a4",
       "pass": true
     },
     {
@@ -120,7 +120,7 @@
       "expectedLength": 708,
       "actualLength": 708,
       "expectedSha256": "8c1c5229b8589f8199d19b37a20b70772fc8c94fe30ffd8a0bc0b1b66fd32069",
-      "actualSha256": {},
+      "actualSha256": "8c1c5229b8589f8199d19b37a20b70772fc8c94fe30ffd8a0bc0b1b66fd32069",
       "pass": true
     },
     {
@@ -128,7 +128,7 @@
       "expectedLength": 1005,
       "actualLength": 1005,
       "expectedSha256": "00f1094834f9c9cfe9a127b733714af3cc0f1067947e59b7ad9db2db5ea305c8",
-      "actualSha256": {},
+      "actualSha256": "00f1094834f9c9cfe9a127b733714af3cc0f1067947e59b7ad9db2db5ea305c8",
       "pass": true
     },
     {
@@ -136,7 +136,7 @@
       "expectedLength": 3630,
       "actualLength": 3630,
       "expectedSha256": "72604ec9df1346821370d3f067430e1b23f8abc66463698354a59f3603f0f3d8",
-      "actualSha256": {},
+      "actualSha256": "72604ec9df1346821370d3f067430e1b23f8abc66463698354a59f3603f0f3d8",
       "pass": true
     },
     {
@@ -144,7 +144,7 @@
       "expectedLength": 113,
       "actualLength": 113,
       "expectedSha256": "34801063da42b18c65bf0d8b4d035d9913a17bb35835e8cedee6997114b33bf9",
-      "actualSha256": {},
+      "actualSha256": "34801063da42b18c65bf0d8b4d035d9913a17bb35835e8cedee6997114b33bf9",
       "pass": true
     },
     {
@@ -152,7 +152,7 @@
       "expectedLength": 11269,
       "actualLength": 11269,
       "expectedSha256": "49792a2eeaf1bc32f3f021b6af4f11dae04a57ec4a2fd9b99d3b2cbedcc5131a",
-      "actualSha256": {},
+      "actualSha256": "49792a2eeaf1bc32f3f021b6af4f11dae04a57ec4a2fd9b99d3b2cbedcc5131a",
       "pass": true
     },
     {
@@ -160,7 +160,7 @@
       "expectedLength": 520,
       "actualLength": 520,
       "expectedSha256": "b77f8743c1849e4b97df9a39c1cbea6aaeffabaa96422d1c1b15d782e5b94a2c",
-      "actualSha256": {},
+      "actualSha256": "b77f8743c1849e4b97df9a39c1cbea6aaeffabaa96422d1c1b15d782e5b94a2c",
       "pass": true
     },
     {
@@ -168,7 +168,7 @@
       "expectedLength": 11728,
       "actualLength": 11728,
       "expectedSha256": "182bee0f0ed1bd76c85b1ccd505bf8a7c1565a429560fd3230857fa9b4133fdc",
-      "actualSha256": {},
+      "actualSha256": "182bee0f0ed1bd76c85b1ccd505bf8a7c1565a429560fd3230857fa9b4133fdc",
       "pass": true
     }
   ],
@@ -218,5 +218,11 @@
     "ports": [],
     "historicalUnknownResources": "未访问、未杀"
   },
-  "protection": "STATE由lead独占；45原成员与04 scenario身份只读保护，未覆盖；pendingIdentities来自currentRun.baseline，全部匹配。"
+  "protection": "STATE由lead独占；45原成员与04 scenario身份只读保护，未覆盖；pendingIdentities来自currentRun.baseline，全部匹配。",
+  "hashSerializationCorrection": {
+    "correctedAt": "2026-12-08T00:53:26.049Z",
+    "priorIssue": "actualSha256 had been serialized from an un-awaited Promise as {} in the first evidence commit",
+    "method": "Node crypto SHA-256 recomputed against all 14 currentRun.baseline identity paths",
+    "all14Matched": true
+  }
 }
