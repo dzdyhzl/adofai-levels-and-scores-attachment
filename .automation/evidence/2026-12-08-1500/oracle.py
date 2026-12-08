@@ -1,4 +1,4 @@
-import json, math, functools
+import json, functools
 from decimal import Decimal
 from pathlib import Path
 p=Path(__file__).parent
