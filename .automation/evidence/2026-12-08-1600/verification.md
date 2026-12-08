@@ -16,7 +16,7 @@
 
 全新系统Temp空Chrome profile（marker=tuf-20261208-1600-e491）与独立context；真实鼠标关闭公共mod提示和Hide Reclears，点ACC排序，键盘输入iri1a1c。[官网状态](official-native.json)与[截图](official-accuracy.png)显示99.07%/97.27%，对应raw0.9907259354013431/0.9726910828025478。官网未提供详情准度范围，不声称本地范围是照搬官网。页面自动请求为浏览器默认，主动GET另显式omit；未进入/点击登录、Sign in、Connect、OAuth/SSO，未读旧profile/Cookie/token/登录资料或任何认证响应。
 
-[改前](before.json)无新控件、77条；[改前图](local-before.png)、[新增范围桌面](local-accuracy.png)、[390px操作](local-390.png)展示可见变化。桌面补拍等实际动画完成后目视核验。
+[改前DOM快照](before.json)记录无新控件、77条，旧默认完整ID及首20行完整单元格实比不变；[新增范围桌面](local-accuracy.png)、[390px操作](local-390.png)展示可见变化。原改前截图抓在入场动画初始帧，目视复核发现空白后删除该无效图，不作为前后实效证据；桌面改后补拍等待实际动画完成并目视核验。
 
 ## 精简及必要检查
 

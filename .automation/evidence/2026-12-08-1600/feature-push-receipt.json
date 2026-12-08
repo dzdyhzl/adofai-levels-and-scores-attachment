@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-08T08:31:57.4742042Z",
+  "kind": "feature",
+  "sha": "cae1be5058614671feb1a572b47f423166267e89",
+  "commitExit": 0,
+  "targetedPathCount": 17,
+  "stagedCheckExit": 0,
+  "pushExit": 0,
+  "push": [
+    "To https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git",
+    "   13ed84c..cae1be5  main -> main"
+  ],
+  "liveExit": 0,
+  "live": [
+    "cae1be5058614671feb1a572b47f423166267e89\trefs/heads/main"
+  ],
+  "tracking": [
+    "0\t0"
+  ],
+  "trackedDirty": []
+}
