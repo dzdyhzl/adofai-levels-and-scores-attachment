@@ -104,7 +104,8 @@ label {
   margin: 0 0 14px;
 }
 
-#selectedTagCount {
+#selectedTagCount,
+#selectedExcludeTagCount {
   margin: 0 0 8px;
 }
 

@@ -1,0 +1,86 @@
+{
+  "worker": "tuf-20261208-1400",
+  "route": {
+    "provider": "xingchi",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "max"
+  },
+  "newFeature": "excludeTagId NOT alongside existing include AND/OR",
+  "implementation": "Single catalog GET with optgroup clone; shared selected-summary renderer/change handler; existing URL/history/share/clear/query/scan/pager; exclude IDs included in scan key; no copied search pipeline or compatibility layer",
+  "validation": {
+    "freshPublic": {
+      "base": 189,
+      "cases": 5,
+      "requestsInFinalComparison": 8,
+      "allExact": true,
+      "counts": [
+        19,
+        149,
+        0,
+        13,
+        1
+      ],
+      "localPguCounts": [
+        18,
+        118,
+        0,
+        12,
+        1
+      ]
+    },
+    "browser": {
+      "mainBehavior": 14,
+      "additionalBehavior": 4,
+      "allPassed": true,
+      "excludeOnlyPages": 6
+    },
+    "static": [
+      "inline scripts compiled",
+      "HTML IDs unique",
+      "git diff --check passed"
+    ],
+    "protected": {
+      "members": 46,
+      "nonStateHashesUnchanged": 45,
+      "state": "lead-owned intentionally excluded from hash comparison; worker never writes/stages"
+    }
+  },
+  "priorSafety": "06 independent reconciliation complete; original closing missing remains; same worker product runtime failure stack absent unknown; explicit stopped closing accepted before sole recovery",
+  "resources": {
+    "previousProfileNotReused": true,
+    "failedGui": {
+      "marker": "tuf-20261208-1400-r1-a731",
+      "pid": 31392,
+      "creationMs": 1796711590453,
+      "exited": true
+    },
+    "browser": {
+      "marker": "tuf-20261208-1400-r1-b7e2",
+      "pid": 37484,
+      "parent": 37316,
+      "creationMs": 1796711774286,
+      "contextDisposeAcknowledged": 3,
+      "browserCloseAcknowledged": true
+    },
+    "server": {
+      "marker": "tuf-20261208-1400-r1-a731",
+      "pid": 3824,
+      "parent": 49184,
+      "creationMs": 1796711609255,
+      "job": "pwsh-4a37f4e329264273",
+      "shutdownHttp": 200,
+      "jobFinal": "completed exit code 0"
+    },
+    "finalMatchingProcesses": 0,
+    "finalListeners": [],
+    "terminals": 0,
+    "profilesRetainedNotReused": true
+  },
+  "limits": [
+    "official ALL and old runtime root cause not verified",
+    "all rendered-page traversal invokes existing goToPage; separate selections/removal/clear use native mouse/keyboard",
+    "real clipboard/manual fallback, mobile OS picker and all sort permutations not separately exercised",
+    "Pages deployment not verified",
+    "cognition SDK absent; no alignment claimed or protected .mnemon writes"
+  ]
+}

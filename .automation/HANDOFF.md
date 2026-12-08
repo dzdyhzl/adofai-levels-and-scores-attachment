@@ -320,8 +320,18 @@
 
 - 2026-12-08 06:00：NEW为谱面多标签目录外完整已选摘要与单项移除，复用 `selectedOptions`、原tag change/query/AND/OR、URL/history/share/clear/pager。06先建立 [scenario](evidence/2026-12-08-0600/scenario.md)，再审查04保留实现并完成集成；04的20主+5补充=25条行为断言、独立完整Rolling 75 IDs/4页及官网一次匿名鼠标移除作为继承证据，06新跑仅6项静态/VM/身份审计，new browser/public GET/fixture browser均为0。继承实测从目录滚轮+Ctrl点击2步降为摘要原生点击1步，少1步且不需修饰键；不把继承行为冒称06新跑。证据：[review](evidence/2026-12-08-0600/review.json)、[inherited checks](evidence/2026-12-08-0600/inherited-checks.json)、[benefit](evidence/2026-12-08-0600/inherited-public-benefit.json)、[ID audit](evidence/2026-12-08-0600/id-audit.json)。clipboard/manual fallback、手机OS picker、06官网keyboard/final count、Pages及guard均未验证，保护文件和STATE未改；04已stopped/blocked，05skip。review.json 的 14 项 actualSha256 已在收尾按实际文件重新生成并校验为字符串；功能/证据/文档提交 20ccfcf93739e42bc03f7c4a918aa9b55ee97ed0 已真实推送 origin/main；推送后 live 同 SHA、tracking 0/0、staged/tracked dirty 均为空；完整 push 回执保存在 C:/Users/18595/AppData/Local/Temp/tuf-20261208-0600-review-4e92/feature-push-receipt.json。
 
+## 2026-12-08 14:00 轮次（唯一有限恢复：标签 NOT）
+
+- worker tuf-20261208-1400，xingchi/gpt-6.1-sol/max，无后续委派。先完成独立 read_only_reconciliation_complete：06点HEAD/live 1979784、交付20ccfcf和回执一致、已知marker/PID无写者；原06 closing缺失/运行时根因unknown/未知资源限制保持。lead据此结算占用及04旧快照；本worker不写STATE。
+- 产品前段只做匿名官网鼠标键盘 Advanced include Rolling(50)/exclude Tech(52)，实际公开facet为any+excludeIds[52]；页面460未作本地预期。随后运行时failed无栈，按lead停止并完成stopped closing：旧Chrome/context/10登记进程及9617已全退。lead明确授权同一轮 recoveryAttempt=1 后才接续，不复用旧profile。
+- NEW：[编码前场景](evidence/2026-12-08-1400/scenario.md)为Rolling但排除Tech或仅排除标签；旧include AND/OR无法表达NOT，06摘要移除也不算排除。新增独立排除目录/摘要及excludeTagId URL；两组AND，exclude任一命中即排除；同ID冲突自然空集。复用一次目录请求与clone、同一摘要渲染/移除、既有URL/history/share/clear、scan/pager和缓存键，未另建查询管线或兼容抽象。
+- [独立公开比较](evidence/2026-12-08-1400/public-comparison.json)：fresh credentials:omit完整ID3000–3200原始189条，独立tag membership/BPM计算与5组fresh facet所有页逐项一致；public counts=19/149/0/13/1，普通难度本地counts=18/118/0/12/1。最初空格分隔query返回0，改为现有逗号语法后才形成验收，不把失败当通过。
+- [本地实际验收](evidence/2026-12-08-1400/browser-checks.json)：14主行为+4补充行为通过；5集合全部渲染IDs（仅exclude跨6页），重复/非法URL、刷新、历史、原生键盘变更、鼠标单项移除/清除、390px无横溢出、page2 URL、旧include URL、目录失败停止及清除。全页遍历调用应用goToPage，原生输入另列；不冒称所有翻页是鼠标。另inline JS编译、HTML唯一ID、git diff --check通过。恢复GUI浏览器先退出，换新空headless profile；首次点击列表中部改变起点的驱动断言失败，修正为点击Tech选项再键盘后通过。
+- 冗余检查：目录仅请求一次，组节点clone；原摘要函数改为两组共享循环，删除仅include的重复路径，既有URL/clear/查询/分页/失败逻辑通用复用；精简格式后重新编译并补验。产品改动仅index.html和assets/index.css；README同步。未验真实剪贴板/手动fallback、手机OS picker、所有排序排列、Pages部署；cognition SDK缺失，未伪造对齐或改.mnemon。
+- 交付：验证已通过，按deliveryPolicy定向提交推送；实际SHA、推送回执、最终保护与资源关闭证据由本轮最终closing提供。
+
 ## 后续功能/UI 待办（按用户价值排序，待核实候选）
 
-1. 标签排除（NOT）：若公开数据与原生交互都可稳定核实，可用于“Rolling但排除Tech”等选择；尚未交付，需独立验证与include组合、旧URL/非法值/空集及分享语义，不把继承API排除断言当已实现功能。
+1. 标签NOT已由14点实现并完成独立数据及本地验收，移出未交付候选。当前无已核实未交付候选；后续先重新核实公开操作与API并写差异场景，再选择新能力。
 
 排名Universal累计通过数区间、排名ScoreV2总分区间、多标签AND/OR、一次清除、单标签、totalPasses通过数区间、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、姓名定位及三页URL恢复均已交付，不重复列为NEW。下一轮先由lead收齐完整closing并维护STATE，再核enabled/占用/分支/真实远端/用户文件；从未交付候选公开研究后选择一项可验收能力，避免旧scope无界调查。

@@ -73,7 +73,16 @@
           <p id="selectedTagCount" class="hint" role="status" aria-live="polite">未选择标签</p>
           <div id="selectedTags" class="selectedTags" role="group" aria-label="已选标签，可逐项移除"></div>
         </div>
-        <p class="hint" id="tagSelectionHint">标签可多选：按住 Ctrl / Command 点击切换单项，Shift 连选；手机使用系统多选。单击“不限标签”清空选择。组合方式只作用于标签；与其他条件同时满足。标签沿用官方名称，精确谱面 ID 查询优先于全部筛选条件。</p>
+        <div class="row">
+          <label>排除标签（NOT，命中任一即排除）
+            <select id="excludeTagId" multiple size="8" aria-describedby="tagSelectionHint" disabled>
+              <option value="" selected>不排除标签（单击清空选择）</option>
+            </select>
+          </label>
+        </div>
+        <p id="selectedExcludeTagCount" class="hint" role="status" aria-live="polite">未排除标签</p>
+        <div id="selectedExcludeTags" class="selectedTags" role="group" aria-label="排除标签，可逐项移除"></div>
+        <p class="hint" id="tagSelectionHint">标签可多选：按住 Ctrl / Command 点击切换单项，Shift 连选；手机使用系统多选。单击“不限标签”清空选择。包含组沿用 AND / OR；排除组命中任一即排除，两组与其他条件同时满足。同一标签同时包含和排除会得到空集。标签沿用官方名称，精确谱面 ID 查询优先于全部筛选条件。</p>
       </div>
       <div class="searchActions">
         <button id="queryBtn" type="button">查询</button>
@@ -246,6 +255,10 @@
     const matchModeInput = document.getElementById("matchMode");
     const tagInput = document.getElementById("tagId");
     const tagOpInput = document.getElementById("tagOp");
+    const excludeTagInput = document.getElementById("excludeTagId");
+    const tagInputs = [tagInput, excludeTagInput];
+    const selectedExcludeTags = document.getElementById("selectedExcludeTags");
+    const selectedExcludeTagCount = document.getElementById("selectedExcludeTagCount");
     const selectedTags = document.getElementById("selectedTags");
     const selectedTagCount = document.getElementById("selectedTagCount");
     const queryBtn = document.getElementById("queryBtn");
@@ -338,32 +351,39 @@
           }
           groups.get(tag.group).append(new Option(tag.name, String(tag.id)));
         }
-        tagInput.disabled = false;
+        for (const group of tagInput.querySelectorAll("optgroup")) excludeTagInput.append(group.cloneNode(true));
+        for (const input of tagInputs) input.disabled = false;
       } catch {
-        tagInput.options[0].textContent = "标签目录加载失败，请刷新重试";
+        for (const input of tagInputs) input.options[0].textContent = "标签目录加载失败，请刷新重试";
       }
     }
 
     function renderSelectedTags() {
-      selectedTags.replaceChildren();
-      for (const option of tagInput.selectedOptions) {
-        if (!option.value) continue;
-        const button = document.createElement("button");
-        const group = option.parentElement.label;
-        button.type = "button";
-        button.className = "searchSecondary";
-        button.textContent = `${group} · ${option.textContent} (#${option.value}) ×`;
-        button.setAttribute("aria-label", `移除标签 ${option.textContent}（${group}，ID ${option.value}）`);
-        button.addEventListener("click", () => {
-          const index = [...selectedTags.children].indexOf(button);
-          option.selected = false;
-          tagInput.dispatchEvent(new Event("change", { bubbles: true }));
-          (selectedTags.children[Math.min(index, selectedTags.children.length - 1)] || tagInput).focus();
-        });
-        selectedTags.append(button);
+      for (const [input, container, count, prefix] of [
+        [tagInput, selectedTags, selectedTagCount, ""],
+        [excludeTagInput, selectedExcludeTags, selectedExcludeTagCount, "排除 "]
+      ]) {
+        container.replaceChildren();
+        for (const option of input.selectedOptions) {
+          if (!option.value) continue;
+          const button = document.createElement("button");
+          const group = option.parentElement.label;
+          button.type = "button";
+          button.className = "searchSecondary";
+          button.textContent = `${prefix}${group} · ${option.textContent} (#${option.value}) ×`;
+          button.setAttribute("aria-label", `移除${prefix}标签 ${option.textContent}（${group}，ID ${option.value}）`);
+          button.addEventListener("click", () => {
+            const index = [...container.children].indexOf(button);
+            option.selected = false;
+            input.dispatchEvent(new Event("change", { bubbles: true }));
+            (container.children[Math.min(index, container.children.length - 1)] || input).focus();
+          });
+          container.append(button);
+        }
+        count.textContent = container.children.length
+          ? `${prefix ? "已排除" : "已选"} ${container.children.length} 个标签（点击移除单项）`
+          : prefix ? "未排除标签" : "未选择标签";
       }
-      selectedTagCount.textContent = selectedTags.children.length
-        ? `已选 ${selectedTags.children.length} 个标签（点击移除单项）` : "未选择标签";
     }
 
     function normalizeText(value) {
@@ -647,7 +667,7 @@
 
     const numericControls = [minHourInput, minMinInput, minSecInput, maxHourInput, maxMinInput, maxSecInput,
       minTilesInput, maxTilesInput, minBpmInput, maxBpmInput, minIdInput, maxIdInput];
-    const urlControls = [idInput, songInput, artistInput, charterInput, vfxerInput, matchModeInput, tagInput, tagOpInput,
+    const urlControls = [idInput, songInput, artistInput, charterInput, vfxerInput, matchModeInput, ...tagInputs, tagOpInput,
       ...numericControls, minDiffInput, maxDiffInput, ...sortControls.map(({ input }) => input)];
     const defaultSearchValues = new Map(urlControls.map((input) => [input,
       input.tagName === "SELECT" ? (input.querySelector("option[selected]") || input.options[0]).value : input.defaultValue]));
@@ -773,10 +793,10 @@
         sort: scan.sort
       });
       if (query) params.set("query", query);
-      if (scan.tagIds.length) params.set("facetQuery", JSON.stringify({
+      if (scan.tagIds.length || scan.excludeTagIds.length) params.set("facetQuery", JSON.stringify({
         v: 1, combine: "and", tags: {
-          mode: "advanced", groups: [{ quantifier: scan.tagOp === "and" ? "all" : "any", ids: scan.tagIds }],
-          betweenGroups: "and", excludeIds: []
+          mode: "advanced", groups: scan.tagIds.length ? [{ quantifier: scan.tagOp === "and" ? "all" : "any", ids: scan.tagIds }] : [],
+          betweenGroups: "and", excludeIds: scan.excludeTagIds
         }
       }));
       const res = await fetch(`${base}/v2/database/levels?${params}`, {
@@ -973,8 +993,9 @@
       const token = ++searchToken;
       const scan = { query: buildQuery(), sort: buildSortParam(), filters: getFilterState(),
         tagIds: [...tagInput.selectedOptions].filter((option) => option.value).map((option) => Number(option.value)),
+        excludeTagIds: [...excludeTagInput.selectedOptions].filter((option) => option.value).map((option) => Number(option.value)),
         tagOp: tagOpInput.value };
-      const scanKey = JSON.stringify([scan.query, scan.sort, scan.tagIds, scan.tagOp]);
+      const scanKey = JSON.stringify([scan.query, scan.sort, scan.tagIds, scan.excludeTagIds, scan.tagOp]);
       syncSearchUrl(options.historyMethod || "pushState", true, page);
       shareSearch.disabled = true;
       if (options.fresh !== false || scanKey !== lastScanKey) {
@@ -1037,7 +1058,7 @@
       await Promise.all([difficultiesReady, tagsReady]);
       const base = API_BASE;
       const id = idInput.value.trim();
-      if (!id && tagInput.disabled && new URLSearchParams(location.search).getAll("tagId").some(Boolean)) {
+      if (!id && tagInputs.some((input) => input.disabled && new URLSearchParams(location.search).getAll(input.id).some(Boolean))) {
         resultEl.hidden = true;
         filterPanel.hidden = true;
         shareSearch.disabled = true;
@@ -1112,10 +1133,10 @@
       control.addEventListener("input", scheduleFilterSearch);
       control.addEventListener("blur", () => { editingFilter = null; });
     }
-    for (const control of [...sortControls.map(({ input }) => input), matchModeInput, tagInput, tagOpInput]) {
+    for (const control of [...sortControls.map(({ input }) => input), matchModeInput, ...tagInputs, tagOpInput]) {
       control.addEventListener("change", () => {
-        if (control === tagInput) {
-          tagInput.options[0].selected = ![...tagInput.selectedOptions].some((option) => option.value);
+        if (tagInputs.includes(control)) {
+          control.options[0].selected = ![...control.selectedOptions].some((option) => option.value);
           renderSelectedTags();
         }
         if (!filterPanel.hidden) doSearch(1);
