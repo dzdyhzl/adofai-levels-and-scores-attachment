@@ -328,7 +328,7 @@
 - [独立公开比较](evidence/2026-12-08-1400/public-comparison.json)：fresh credentials:omit完整ID3000–3200原始189条，独立tag membership/BPM计算与5组fresh facet所有页逐项一致；public counts=19/149/0/13/1，普通难度本地counts=18/118/0/12/1。最初空格分隔query返回0，改为现有逗号语法后才形成验收，不把失败当通过。
 - [本地实际验收](evidence/2026-12-08-1400/browser-checks.json)：14主行为+4补充行为通过；5集合全部渲染IDs（仅exclude跨6页），重复/非法URL、刷新、历史、原生键盘变更、鼠标单项移除/清除、390px无横溢出、page2 URL、旧include URL、目录失败停止及清除。全页遍历调用应用goToPage，原生输入另列；不冒称所有翻页是鼠标。另inline JS编译、HTML唯一ID、git diff --check通过。恢复GUI浏览器先退出，换新空headless profile；首次点击列表中部改变起点的驱动断言失败，修正为点击Tech选项再键盘后通过。
 - 冗余检查：目录仅请求一次，组节点clone；原摘要函数改为两组共享循环，删除仅include的重复路径，既有URL/clear/查询/分页/失败逻辑通用复用；精简格式后重新编译并补验。产品改动仅index.html和assets/index.css；README同步。未验真实剪贴板/手动fallback、手机OS picker、所有排序排列、Pages部署；cognition SDK缺失，未伪造对齐或改.mnemon。
-- 交付：验证已通过，按deliveryPolicy定向提交推送；实际SHA、推送回执、最终保护与资源关闭证据由本轮最终closing提供。
+- 交付：功能/证据提交 `bc6455aac20c0001e66497a1333984c075749ecd` 已真实推送 origin/main，push exit=0、live exit=0同SHA、tracking 0/0、暂存/受跟踪改动空。真实回执在 `C:/Users/18595/AppData/Local/Temp/tuf-20261208-1400-r1-a731/feature-push-receipt.json`。45个非STATE保护成员长度/SHA全未变，STATE由lead更新且本worker从未写/暂存。[最终审阅](evidence/2026-12-08-1400/review.json)记录资源身份：恢复headless Chrome37484/创建1796711774286及3 contexts均确认关闭，server3824/创建1796711609255经身份核实后HTTP200关闭，job pwsh-4a37f4e329264273已收齐completed exit0；两个恢复marker匹配进程0、9617/8317监听0，首个GUI31392也不存在。所有临时profile仅保留、不复用；本段交付文档收尾提交SHA由最终closing报告。
 
 ## 后续功能/UI 待办（按用户价值排序，待核实候选）
 
