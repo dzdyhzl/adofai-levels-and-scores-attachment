@@ -1,0 +1,67 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-08T16:05:48Z",
+      "kind": "driver failure",
+      "error": "Object reference chain is too long",
+      "cause": "wait condition returned a DOM element with returnByValue; normalized wait result to Boolean in Temp CDP driver.",
+      "researchCompleted": false,
+      "contextDisposed": true,
+      "productChanged": false
+    },
+    {
+      "kind": "driver navigation readiness",
+      "error": "Cannot read properties of null (reading 'getAttribute')",
+      "cause": "Initial baseline sampled before document elements existed; optional element wait added.",
+      "productChanged": false,
+      "contextDisposed": true
+    },
+    {
+      "kind": "snapshot shell parse",
+      "error": "EmptyPipeElement",
+      "cause": "PowerShell foreach output piped without assignment; corrected by assigning result array before pipeline.",
+      "productChanged": false
+    },
+    {
+      "kind": "PTC syntax before execution",
+      "error": "Expected ',', got '}'",
+      "cause": "Two scenario+message programs had an extra closing brace on send_message; neither ran. Scenario and lead message then executed separately.",
+      "productChanged": false
+    },
+    {
+      "kind": "native date segment input",
+      "error": "native date keyboard chose 2025-12-07",
+      "cause": "zh-CN date middle segment was month; ArrowLeft selected year. Changed Temp driver to ArrowRight for day.",
+      "productChanged": false,
+      "contextDisposed": true
+    },
+    {
+      "kind": "browser accelerator input",
+      "error": "Alt+Left location wait failed",
+      "cause": "CDP keyDown needed rawKeyDown + isSystemKey. After anchor opened another target, original tab also needed Page.bringToFront.",
+      "productChanged": false,
+      "failedCoreAttempts": 2,
+      "failedEdgesAttempts": 1,
+      "finalNativeBackForwardPassed": true
+    },
+    {
+      "kind": "history key diagnostic overshoot",
+      "error": "Inspected target navigated or closed",
+      "cause": "System-key diagnostic succeeded then experimental history.back navigated to about:blank while evaluation was pending; finally disposed context. Not a product failure.",
+      "productChanged": false
+    },
+    {
+      "kind": "screenshot capture timing",
+      "cause": "First narrow screenshot was taken while re-query pending. Captured completed named result in a fresh anonymous context; no added behavior count.",
+      "productChanged": false
+    },
+    {
+      "kind": "resource-close guard diagnostic",
+      "error": "Resource identity mismatch; will not close",
+      "cause": "PowerShell single-object Count expression did not yield expected one. No close ran. Explicit array counting plus independent PID/parent/exact creation milliseconds/command/port diagnostic matched original identities, then normal close succeeded.",
+      "productChanged": false,
+      "identityMismatchWasDriverExpression": true,
+      "forcedTerminationUsed": false
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+﻿{
+    "at":  "2026-12-08T16:19:19.9911983Z",
+    "knownPidCandidates":  [
+
+                           ],
+    "matchingMarkerResources":  [
+
+                                ],
+    "listeningPorts":  [
+
+                       ],
+    "allKnownResourceIdsAbsent":  true,
+    "markerCount":  0,
+    "portCount":  0,
+    "shortForegroundProcessCreation":  "not individually recorded; tool exit receipts only",
+    "unknownOldJobsTouched":  false,
+    "profileRetained":  true
+}

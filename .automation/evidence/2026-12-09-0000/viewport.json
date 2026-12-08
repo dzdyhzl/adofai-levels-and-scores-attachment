@@ -1,0 +1,14 @@
+{
+  "kind": "completed screenshot diagnostic; not added to behavior count",
+  "url": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+  "width": 390,
+  "scrollWidth": 390,
+  "busy": "false",
+  "rows": [
+    [
+      "2",
+      "Jipper",
+      "25"
+    ]
+  ]
+}

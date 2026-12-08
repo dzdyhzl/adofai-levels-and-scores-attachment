@@ -3,6 +3,7 @@ const historyDate = document.getElementById("historyDate");
 const historyMetric = document.getElementById("historyMetric");
 const historyQuery = document.getElementById("historyQuery");
 const historySubmit = document.getElementById("historySubmit");
+const historyLink = document.getElementById("historyLink");
 const retryBounds = document.getElementById("retryBounds");
 const historyResults = document.getElementById("historyResults");
 const historyTitle = document.getElementById("historyTitle");
@@ -26,7 +27,20 @@ function clearHistoryResults() {
   historyStatus.classList.remove("error");
 }
 
-async function loadHistoryPage(page) {
+function syncHistoryUrl(page, method) {
+  const url = new URL(location.href);
+  for (const key of ["date", "metric", "query", "page"]) url.searchParams.delete(key);
+  url.searchParams.set("date", submittedHistory.date);
+  if (submittedHistory.metric !== "rankedScore") url.searchParams.set("metric", submittedHistory.metric);
+  if (submittedHistory.name) url.searchParams.set("query", submittedHistory.name);
+  if (page > 1) url.searchParams.set("page", String(page));
+  if (url.href !== location.href) history[method](null, "", url);
+  historyLink.href = url.href;
+  historyLink.hidden = false;
+}
+
+async function loadHistoryPage(page, historyMethod = "pushState") {
+  syncHistoryUrl(page, historyMethod);
   const query = submittedHistory;
   const request = ++historyRequest;
   const metric = historyMetrics[query.metric];
@@ -45,6 +59,8 @@ async function loadHistoryPage(page) {
   try {
     const data = await fetchJson(API_BASE + "/v3/players/leaderboard-history?" + params);
     if (request !== historyRequest) return;
+    const pages = Math.max(1, Math.ceil(data.count / HISTORY_PAGE_SIZE));
+    if (page > pages) return loadHistoryPage(pages, "replaceState");
     for (const player of data.results) {
       const row = document.createElement("tr");
       row.dataset.playerId = String(player.id);
@@ -55,7 +71,6 @@ async function loadHistoryPage(page) {
       }
       historyBody.append(row);
     }
-    const pages = Math.max(1, Math.ceil(data.count / HISTORY_PAGE_SIZE));
     historyStatus.textContent = data.count
       ? "匹配 " + data.count + " 位玩家 · 第 " + page + " / " + pages + " 页 · 按历史名次升序"
       : "该日期及查询条件下没有匹配玩家。";
@@ -71,11 +86,11 @@ async function loadHistoryPage(page) {
   }
 }
 
-historyForm.addEventListener("submit", (event) => {
-  event.preventDefault();
+function submitHistory(page = 1, historyMethod = "pushState") {
   if (!historyDate.checkValidity()) {
     ++historyRequest;
     submittedHistory = null;
+    historyLink.hidden = true;
     clearHistoryResults();
     historyResults.setAttribute("aria-busy", "false");
     historyTitle.textContent = "历史名次";
@@ -85,7 +100,26 @@ historyForm.addEventListener("submit", (event) => {
     return;
   }
   submittedHistory = { date: historyDate.value, metric: historyMetric.value, name: historyQuery.value.trim() };
-  loadHistoryPage(1);
+  loadHistoryPage(page, historyMethod);
+}
+
+function restoreHistoryView() {
+  const params = new URLSearchParams(location.search);
+  historyDate.value = params.has("date") ? params.get("date") : historyDate.max;
+  historyMetric.value = params.get("metric") === "generalScore" ? "generalScore" : "rankedScore";
+  historyQuery.value = (params.get("query") || "").trim();
+  const pageText = params.get("page") || "";
+  const page = /^[1-9]\d*$/.test(pageText) && Number.isSafeInteger(Number(pageText) * HISTORY_PAGE_SIZE)
+    ? Number(pageText) : 1;
+  submitHistory(page, "replaceState");
+}
+
+historyForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  submitHistory();
+});
+addEventListener("popstate", () => {
+  if (!historySubmit.disabled) restoreHistoryView();
 });
 
 async function loadHistoryBounds() {
@@ -98,10 +132,9 @@ async function loadHistoryBounds() {
     const bounds = await fetchJson(API_BASE + "/v3/players/leaderboard-history/bounds");
     historyDate.min = bounds.minDate;
     historyDate.max = bounds.maxDate;
-    historyDate.value = bounds.maxDate;
     document.getElementById("boundsHint").textContent = "可用日期：" + bounds.minDate + " 至 " + bounds.maxDate + "；接口日期快照，不表示采集时刻。";
     historySubmit.disabled = false;
-    historyForm.requestSubmit();
+    restoreHistoryView();
   } catch (error) {
     historyResults.setAttribute("aria-busy", "false");
     historyStatus.classList.add("error");

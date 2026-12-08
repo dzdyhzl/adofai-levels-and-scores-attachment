@@ -1,0 +1,705 @@
+{
+  "at": "2026-12-08T16:22:08.347Z",
+  "checks": [
+    {
+      "name": "assets/history.js keeps no BOM and CRLF",
+      "pass": true
+    },
+    {
+      "name": "history.html keeps no BOM and CRLF",
+      "pass": true
+    },
+    {
+      "name": "README.md keeps no BOM and CRLF",
+      "pass": true
+    },
+    {
+      "name": "assets/history.js VM compiles",
+      "pass": true
+    },
+    {
+      "name": "assets/common.js VM compiles",
+      "pass": true
+    },
+    {
+      "name": "history static ids unique",
+      "pass": true,
+      "detail": {
+        "ids": 16
+      }
+    },
+    {
+      "name": "no new cache or duplicate result state",
+      "pass": true
+    },
+    {
+      "name": "old request guard remains success and catch/finally",
+      "pass": true
+    },
+    {
+      "name": "single bounds restore path replaces old latest-value/requestSubmit path",
+      "pass": true
+    },
+    {
+      "name": "core.mjs syntax valid",
+      "pass": true,
+      "detail": {
+        "exit": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "core.mjs imports used",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "edges.mjs syntax valid",
+      "pass": true,
+      "detail": {
+        "exit": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "edges.mjs imports used",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "before.mjs syntax valid",
+      "pass": true,
+      "detail": {
+        "exit": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "before.mjs imports used",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "research.mjs syntax valid",
+      "pass": true,
+      "detail": {
+        "exit": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "research.mjs imports used",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "date-probe.mjs syntax valid",
+      "pass": true,
+      "detail": {
+        "exit": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "date-probe.mjs imports used",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "history-key-probe.mjs syntax valid",
+      "pass": true,
+      "detail": {
+        "exit": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "history-key-probe.mjs imports used",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "capture.mjs syntax valid",
+      "pass": true,
+      "detail": {
+        "exit": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "capture.mjs imports used",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "close.mjs syntax valid",
+      "pass": true,
+      "detail": {
+        "exit": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "close.mjs imports used",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "service.mjs syntax valid",
+      "pass": true,
+      "detail": {
+        "exit": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "service.mjs imports used",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "cdp.mjs syntax valid",
+      "pass": true,
+      "detail": {
+        "exit": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "cdp.mjs imports used",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "all protected baseline metadata/hash unchanged except lead STATE",
+      "pass": true,
+      "detail": {
+        "checked": 52,
+        "mnemonBodyRead": false
+      }
+    },
+    {
+      "name": "HANDOFF full original prefix intact",
+      "pass": true,
+      "detail": {
+        "prefixLength": 145081
+      }
+    },
+    {
+      "name": "git diff --check",
+      "pass": true,
+      "detail": {
+        "exit": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    }
+  ],
+  "format": [
+    {
+      "file": "assets/history.js",
+      "beforeBytes": 4954,
+      "afterBytes": 6510,
+      "beforeSHA": "16d1eb2da7c0917704ef1c78d2cc96d6ffd4cb53c9ce1450269797007befeb10",
+      "afterSHA": "712f6e984a610ea09bd42b9d8a4d216ea1843b1efadb4155b611aa2bc614f95b",
+      "beforeBOM": [
+        99,
+        111,
+        110
+      ],
+      "afterBOM": [
+        99,
+        111,
+        110
+      ],
+      "beforeCRLF": 114,
+      "afterCRLF": 147,
+      "afterBareLF": 0
+    },
+    {
+      "file": "history.html",
+      "beforeBytes": 2860,
+      "afterBytes": 3076,
+      "beforeSHA": "78e727436f964dddf35a0fb9a53800e318931ab1d083b7c123617c6dcc6dc455",
+      "afterSHA": "c83f41f89e7e022f94144e0ff97940103a2fdf3f2237cd9efd3d794ecb1e82e8",
+      "beforeBOM": [
+        60,
+        33,
+        68
+      ],
+      "afterBOM": [
+        60,
+        33,
+        68
+      ],
+      "beforeCRLF": 59,
+      "afterCRLF": 60,
+      "afterBareLF": 0
+    },
+    {
+      "file": "README.md",
+      "beforeBytes": 15799,
+      "afterBytes": 16427,
+      "beforeSHA": "c28df482d6eabdc4c499e6a88eb9d970b76e52a60cf197a31f653b4cd48cb3ec",
+      "afterSHA": "0af3196a9795112f9955534cfe0ce758e8790d25b850679541f8b06d84ea62bc",
+      "beforeBOM": [
+        35,
+        32,
+        84
+      ],
+      "afterBOM": [
+        35,
+        32,
+        84
+      ],
+      "beforeCRLF": 144,
+      "afterCRLF": 145,
+      "afterBareLF": 0
+    }
+  ],
+  "scriptImports": [
+    {
+      "name": "core.mjs",
+      "imports": [
+        "connect",
+        "tab",
+        "ev",
+        "until",
+        "click",
+        "type",
+        "key",
+        "shot",
+        "dispose",
+        "save"
+      ],
+      "unused": []
+    },
+    {
+      "name": "edges.mjs",
+      "imports": [
+        "connect",
+        "tab",
+        "ev",
+        "until",
+        "click",
+        "type",
+        "key",
+        "dispose",
+        "save"
+      ],
+      "unused": []
+    },
+    {
+      "name": "before.mjs",
+      "imports": [
+        "connect",
+        "tab",
+        "ev",
+        "until",
+        "click",
+        "type",
+        "key",
+        "shot",
+        "dispose",
+        "save"
+      ],
+      "unused": []
+    },
+    {
+      "name": "research.mjs",
+      "imports": [
+        "connect",
+        "tab",
+        "ev",
+        "until",
+        "click",
+        "type",
+        "shot",
+        "dispose",
+        "save"
+      ],
+      "unused": []
+    },
+    {
+      "name": "date-probe.mjs",
+      "imports": [
+        "connect",
+        "tab",
+        "ev",
+        "until",
+        "dispose"
+      ],
+      "unused": []
+    },
+    {
+      "name": "history-key-probe.mjs",
+      "imports": [
+        "connect",
+        "tab",
+        "ev",
+        "until",
+        "click",
+        "dispose"
+      ],
+      "unused": []
+    },
+    {
+      "name": "capture.mjs",
+      "imports": [
+        "connect",
+        "tab",
+        "ev",
+        "until",
+        "shot",
+        "dispose",
+        "save"
+      ],
+      "unused": []
+    },
+    {
+      "name": "close.mjs",
+      "imports": [
+        "connect",
+        "save"
+      ],
+      "unused": []
+    },
+    {
+      "name": "service.mjs",
+      "imports": [
+        "spawn"
+      ],
+      "unused": []
+    },
+    {
+      "name": "cdp.mjs",
+      "imports": [],
+      "unused": []
+    }
+  ],
+  "protection": [
+    {
+      "path": ".automation/ITERATION.md",
+      "length": 7794,
+      "sha256": "2b6ae3c9c620275b50b3628b9a779641df69be2f19c63012c8ac222defd601f6",
+      "match": true
+    },
+    {
+      "path": ".automation/MODEL_PROBE.json",
+      "length": 1622,
+      "sha256": "f6ee0e81f7a443d1fa7d2f1adf9faf7bf2639eaad5e8591db10f93204a302d62",
+      "match": true
+    },
+    {
+      "path": ".automation/SCHEDULE_PROMPT.md",
+      "length": 5258,
+      "sha256": "83c2b1dc9b797474d7a8180ab584763320669f8bef561c84d7d071a8b868eb7a",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/local-initial.json",
+      "length": 2183525,
+      "sha256": "724092e1b430e088ef280e8aefc58b5d9fd787ede9ef240b663333aef4e6afa8",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/local-region-desktop.png",
+      "length": 287633,
+      "sha256": "bd93ad75d52c16e58be119e93dcb004e8945337ca21d0b58d51c5a118d2875fb",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/local-region-mobile.png",
+      "length": 70360,
+      "sha256": "81b074de20d713f4e83cf4a1b85a9b358e6c02a5b01c59da6ba29a83f7f933de",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/network-and-retry.json",
+      "length": 8368,
+      "sha256": "8010fcd028b78b470712955e3a96bd6602736cf50baac7f77a5f4a34756be866",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-after-retry.png",
+      "length": 567516,
+      "sha256": "013106a6460367afb5ab1514fb20000b5fbb53dfc46ae02fd041d7daf42ce2e5",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-before.json",
+      "length": 180,
+      "sha256": "93edacbc75a99d8df48ed209552e5f7d252b0335f5b7597b3407184a4fb326f0",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-before.png",
+      "length": 54143,
+      "sha256": "897a8e396b919ba8b7c8b8c43c7a55bd2b07b16cbe54b7c626dd2a68ef82fc04",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-board-before-filter.png",
+      "length": 609762,
+      "sha256": "286ffe31d4e697c5c0fc9c372fdc48a42f57624bf4b9153424621fcd74190d72",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-china-result.json",
+      "length": 3677,
+      "sha256": "e436aca1ee97638a955389940f752e54236df76256c2001729747314c6cb3e2d",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-china-result.png",
+      "length": 576647,
+      "sha256": "55f5e73beeba822ffcad0897899d01d70f77941d3495c98e9b54e60a0a32f047",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-china-selected.png",
+      "length": 541282,
+      "sha256": "ce53c0f8e7d48ce0b6eaf1d2ae5cd217ba565117054e1c17032e79a437f834d0",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-controls.json",
+      "length": 8797,
+      "sha256": "6ff9efc8acf03088e0f29fd28d9005f45828db613ef147a6217c5962ef717b4d",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-country-options.json",
+      "length": 44288,
+      "sha256": "272d1e9f7240612e3ec6736ca83105ec6777251518cf70619e69d1bc6f250233",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-country-options.png",
+      "length": 533371,
+      "sha256": "113494465a55a53e398b064ae20fbb4d28a99361249ff669c33c3f2c1ec5eab2",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-filter-open.json",
+      "length": 8431,
+      "sha256": "c412c597db41731397602e85a1cc3dcde3597d69dd306aeeb9592c36214fca7b",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-filter-open.png",
+      "length": 615225,
+      "sha256": "9f6b425b71f97125a58f2c0dd7f0ddbb5ebd008761e76f93da6d7c61bc96d75b",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-hit-test.json",
+      "length": 11709,
+      "sha256": "8e1399243daa930ff3bbd230fc9211a4bf18cd67a480ee2dd3bcfed755d0b03f",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/official-region-interaction.json",
+      "length": 5909,
+      "sha256": "7eae9de20bd9ee4a131024c3499d68dbd4223cb8f27a77fafdf4589b4977a2fe",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1000/public-api.json",
+      "length": 1791589,
+      "sha256": "9f3d5fa78db077b160a0c92fb216a9c6e2df3ff890564e23268d18840b2b0e59",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/core-attempt.json",
+      "length": 748,
+      "sha256": "b521384676192b1c9577366a90869d045ff74d08b3bf49bb60fe27e439a8e89b",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/official-before.png",
+      "length": 566860,
+      "sha256": "6ee009d8fb3320b7473424b56c2e25c223e14ddb7e843a4452e4e6172a28b427",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/official-current.png",
+      "length": 178842,
+      "sha256": "3ffca4a1a35b185537b9af0e3c60dea667fe7bc6548ef2ad2987990eaf90f0ad",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/official-filter.png",
+      "length": 639260,
+      "sha256": "adf77c0d7ab9c68a574a2f7eaab8be1a244f4e63d183f73c1a499c26f8692dfc",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-07-1300/race-attempt.json",
+      "length": 8809,
+      "sha256": "d3420aaa83b2f0f486773440348f783984fe8318cb9cac1880edb6aad3cac119",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-0400/scenario.md",
+      "length": 3883,
+      "sha256": "8db4f140d0c46a294449cd326f89a4732c874ccbe900ed04b3ddb147667896c6",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-1900/public-history-api.json",
+      "length": 1862,
+      "sha256": "c2c20c2d5b440d7005a883c0c3a77ffc9a8abb6d4c315e41152f8a868f82a8bc",
+      "match": true
+    },
+    {
+      "path": ".automation/evidence/2026-12-08-1900/scenario.md",
+      "length": 2647,
+      "sha256": "045590eff6ae3febc7d3fd57cd0cbf0c34dd8b08210c6f938ffba19530e7a3f1",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-61fa2a87.md",
+      "length": 5511,
+      "sha256": "87630480a366ede6e1d7ecac97f799c41f8a446c78a6c4fceff1fd237b5d2215",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-6bccf18f.md",
+      "length": 3585,
+      "sha256": "7e636da3a3709e1841e22b532c1afda37d4b68a13bd2a0273d7a691cd9faf153",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-8abbb1e9.md",
+      "length": 5698,
+      "sha256": "b5f66309686053e064a9dd68488cc1f8b18535e5d269c976df9985aa65dd3e6b",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-93240030.md",
+      "length": 3945,
+      "sha256": "44b3a835a78ca6ad98e75d0eb94f345746d5b1ecb7b9271cfb80caa587103dec",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-api-4fda18f8.md",
+      "length": 8166,
+      "sha256": "4bcb2bfda29d97d03a17140cfdde71a12c53ff1291a34c00ab436283351c2d85",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-c2503f7a.md",
+      "length": 5715,
+      "sha256": "f81972060dd4ba635db55ee313b4db34580c87d73e8b94bdcced5e3fb6bfb9ec",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-c8c86642.md",
+      "length": 7570,
+      "sha256": "d8b3f3f95c71c95c4064588edcec9618f90cd55869b84a9b3ca13fc891f1d2d0",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-e560d714.md",
+      "length": 7728,
+      "sha256": "e210a14c4659edf705a54c9a14ecfaf844e26d0678b5178b48d87297d0b318c2",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-f24b97fb.md",
+      "length": 8339,
+      "sha256": "968a5399295205204faf450c37dbf2f8c872873e12d6128224da7ddaa2ccab3c",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-f6e3177f.md",
+      "length": 5480,
+      "sha256": "35f7963ebd5f1f31041a6f045556fdc0dab5950f2ef376049dc518ced3a8878c",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-fd10cbd5.md",
+      "length": 6166,
+      "sha256": "e13b4ea1ad8f5ed2abba8fa94759002c0d47c17cf6aad2b8ab3bbf5eecb9f46f",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-ff39919d.md",
+      "length": 8666,
+      "sha256": "5afd43041d274d1804cf6d2202b422e4c04e82c9df41d6a6b1e8beac23f90f2e",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-not-eb752f27.md",
+      "length": 5293,
+      "sha256": "c520a0558b8e17466dc44c704c57b9ffbcd419d8c136d271be3abdd3142eac8d",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-scorev2-4e052251.md",
+      "length": 4548,
+      "sha256": "550327241435c4613b0a27c901be3c58fadec12b1ab30b7455375564aeddd4e6",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-scorev2-5738c2f9.md",
+      "length": 5489,
+      "sha256": "8410ae08ac4ba6667bd57e8cb34bf8c73a632e08b2550de026688dfabdf5c272",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-url-79e12025.md",
+      "length": 8014,
+      "sha256": "52bd266d5a734adfec9ef25115d4edd029c9743acf9b34ee47462e320901cffe",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-url-7ffe96ec.md",
+      "length": 5371,
+      "sha256": "eecbb93c0c7c8652d71d3da3815818b115a98928dc85de16f7965bf19e6c06d2",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/active/tuf-url-9eb9f8fc.md",
+      "length": 8351,
+      "sha256": "3b998ed172fb93b15b0d414e6fd035d3f01bffd35b08d01512652b21639c7ba9",
+      "match": true
+    },
+    {
+      "path": ".mnemon/documents/index.json",
+      "length": 21076,
+      "sha256": "400769cd37db48394e75592096b7f7cabc9c6d77f568b63d0ceeee3dde1a25e0",
+      "match": true
+    },
+    {
+      "path": ".mnemon/runtime/MEMORY.md",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "path": ".mnemon/runtime/USER.md",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "path": ".mnemon/runtime/memories.json",
+      "length": 36,
+      "sha256": "7c1051f6e2bc3943b7c1dbe4da229694455681b8875a346c99279e555edb733f",
+      "match": true
+    }
+  ],
+  "cognition": {
+    "available": false,
+    "alignedClaimed": false
+  },
+  "redundancyReview": [
+    "Reuse single submittedHistory and historyRequest; no page-state copy, cache, second fetch pipeline or clipboard implementation.",
+    "Reuse existing fetchJson(omit), renderPageNumbers, metric field map and validity/error handling.",
+    "Moved existing submit handler body into submitHistory for form and restore; removed redundant latest-date assignment/requestSubmit initialization.",
+    "One serializer owns own URL keys + anchor; one parser used by initial bounds and popstate; push only for explicit submission/page, replace on restore/clamp.",
+    "No confirmed unrelated dead code; do not delete existing useful retry behavior to inflate changes."
+  ]
+}

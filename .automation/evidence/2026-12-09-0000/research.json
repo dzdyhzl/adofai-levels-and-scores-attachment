@@ -1,0 +1,387 @@
+{
+  "startedAt": "2026-12-08T16:07:21.568Z",
+  "anonymous": "fresh profile + new browser context",
+  "steps": [
+    {
+      "step": "home",
+      "url": "https://tuforums.com/",
+      "links": [
+        {
+          "text": "Leaderboard",
+          "href": "/leaderboard"
+        }
+      ]
+    },
+    {
+      "step": "leaderboard mouse click",
+      "url": "https://tuforums.com/leaderboard"
+    },
+    {
+      "step": "See the past mouse click",
+      "url": "https://tuforums.com/leaderboard",
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "Levels",
+          "value": ""
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "Rankings",
+          "value": ""
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "Creators",
+          "value": ""
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "Tools",
+          "value": ""
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "Help",
+          "value": ""
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "",
+          "value": ""
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "Levels",
+          "value": ""
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "Rankings",
+          "value": ""
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "Creators",
+          "value": ""
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "Tools",
+          "value": ""
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "Help",
+          "value": ""
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "English",
+          "value": ""
+        },
+        {
+          "tag": "BUTTON",
+          "type": "submit",
+          "text": "",
+          "value": ""
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "Back to present",
+          "value": ""
+        },
+        {
+          "tag": "INPUT",
+          "type": "text",
+          "text": "",
+          "placeholder": "Search by player name...",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "step": "Jipper real keyboard",
+      "url": "https://tuforums.com/leaderboard",
+      "body": "Levels\nRankings\nCreators\nTools\nHelp\nSubmit\nBack to present\nLeaderboard history\nYEAR\n2026\nMONTH\nDecember\nDAY\n07\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\n\n2026-12-07\n\n1 Total Results\n#1\n\nPLAYER | ID: 25\n\nJipper\n\n@jipper1214\n#1\n\nYou've reached the end!\n\n0"
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://api.tuforums.com/v2/utils/languages",
+      "method": "OPTIONS",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/utils/languages",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/utils/languages",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties/hash",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/utils/languages",
+      "method": "OPTIONS",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties/hash",
+      "method": "OPTIONS",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/admin/curations/schedules",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/statistics",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/admin/curations/schedules",
+      "method": "OPTIONS",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/statistics",
+      "method": "OPTIONS",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties",
+      "method": "OPTIONS",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/admin/curations/types",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties/tags",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/admin/curations/types",
+      "method": "OPTIONS",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties/tags",
+      "method": "OPTIONS",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/CURATION_ICON/03b696b8-2c60-43ab-97a6-4c254c32b7c6/small",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/CURATION_ICON/a7c05e0a-943a-4f3f-88cb-e796871f98d8/small",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v2/media/bilibili-cover?bvid=BV19J3w64E98",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/CURATION_ICON/9b658b80-d074-4681-a679-e016d2d9bda5/small",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/CURATION_ICON/5d80b0a7-4628-4bcd-a8e9-1502696eb057/small",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/CURATION_ICON/e7a71e65-7e80-4a7c-983a-277502066300/small",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/curation_icon/d7c34e6a-ada1-4e50-8029-62da4b2a60cb/small",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/CURATION_ICON/f81b768c-f3c1-474d-9368-0f0685bf7ce5/small",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/difficulty_icon/5ab1c0b6-eba3-4a85-b72e-5cf90e574801/medium",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/difficulty_icon/85c6adcf-cd35-42fb-b9ff-3993e71c5cae/medium",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/difficulty_icon/99f2dce3-f2ec-474f-8714-73f46821f747/medium",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/difficulty_icon/d084e41f-3437-4c4a-b2c3-2588b4a98c8e/medium",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/difficulty_icon/7283e819-10a2-4375-8fdf-6d3191ef14eb/medium",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/difficulty_icon/7d5ad88f-7b7f-4e40-8b1d-c2eb6238c679/medium",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/difficulty_icon/4452a1f3-c6ba-46b9-b8ee-1b2c5ce3b648/medium",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/difficulty_icon/67c700d5-00e0-48d5-87c9-e2cd169c3f85/medium",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/difficulty_icon/1ed95087-6e50-40f9-89ca-6c6926d8f9e0/medium",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/difficulty_icon/55975744-0686-4ac3-9dec-3854759c980b/medium",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/difficulty_icon/9c996072-9db6-4334-af8a-5c6b8645c08f/medium",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/difficulty_icon/c2011b26-956a-459e-8961-918a07ff12eb/medium",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/cdn/images/difficulty_icon/a3bf956b-546c-419b-ba22-304b20796b7d/medium",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "OPTIONS",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard?query=&sortBy=rankedScore&order=desc&offset=0&limit=30&flagField=isBanned&flagMode=hide",
+      "method": "OPTIONS",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=rankedScore&order=asc&offset=0&limit=30&query=Jipper",
+      "method": "GET",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=rankedScore&order=asc&offset=0&limit=30&query=Jipper",
+      "method": "OPTIONS",
+      "credentials": "official automatic/default"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET",
+      "credentials": "explicit public GET / omit"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "explicit public GET / omit"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "OPTIONS",
+      "credentials": "explicit public GET / omit"
+    }
+  ],
+  "searchInputs": [
+    {
+      "placeholder": "Search by player name...",
+      "outer": "<input autocomplete=\"off\" type=\"text\" placeholder=\"Search by player name...\" class=\"\" value=\"\">"
+    }
+  ],
+  "bounds": {
+    "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+    "method": "GET",
+    "credentials": "omit",
+    "status": 200,
+    "body": {
+      "minDate": "2019-11-01",
+      "maxDate": "2026-12-07",
+      "scoringVersion": "2026-01-es-parity-v1"
+    }
+  },
+  "publicHistory": {
+    "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+    "method": "GET",
+    "credentials": "omit",
+    "status": 200,
+    "count": 1,
+    "results": [
+      {
+        "id": 25,
+        "name": "Jipper",
+        "historicalRankedScoreRank": 1,
+        "historicalGeneralScoreRank": 2
+      }
+    ]
+  },
+  "contextDisposed": true
+}

@@ -1,0 +1,753 @@
+{
+  "kind": "URL boundaries + controlled network failures/timing",
+  "startedAt": "2026-12-08T16:14:39.456Z",
+  "checks": [
+    {
+      "label": "invalid metric/page normalize to rankedScore page1 and query trim",
+      "pass": true,
+      "category": "URL behavior"
+    },
+    {
+      "label": "out of range page clamps URL and fixed link to page1",
+      "pass": true,
+      "category": "URL behavior"
+    },
+    {
+      "label": "empty results remove invalid page and retain query",
+      "pass": true,
+      "category": "URL behavior"
+    },
+    {
+      "label": "explicit date \"\" never silently becomes latest",
+      "pass": true,
+      "category": "URL invalid date",
+      "details": {
+        "listRequests": []
+      }
+    },
+    {
+      "label": "explicit date \"2026-02-31\" never silently becomes latest",
+      "pass": true,
+      "category": "URL invalid date",
+      "details": {
+        "listRequests": []
+      }
+    },
+    {
+      "label": "explicit date \"2019-10-31\" never silently becomes latest",
+      "pass": true,
+      "category": "URL invalid date",
+      "details": {
+        "listRequests": []
+      }
+    },
+    {
+      "label": "explicit date \"2026-12-08\" never silently becomes latest",
+      "pass": true,
+      "category": "URL invalid date",
+      "details": {
+        "listRequests": []
+      }
+    },
+    {
+      "label": "bounds failure retains fixed query URL and exposes retry",
+      "pass": true,
+      "category": "controlled network failure"
+    },
+    {
+      "label": "native bounds retry restores requested fixed query",
+      "pass": true,
+      "category": "controlled network failure"
+    },
+    {
+      "label": "native Back restores page1 while old real page2 remains pending",
+      "pass": true,
+      "category": "controlled response timing"
+    },
+    {
+      "label": "late real response cannot overwrite URL restored view",
+      "pass": true,
+      "category": "controlled response timing",
+      "details": {
+        "oldResponseStatus": 200
+      }
+    },
+    {
+      "label": "list failure keeps attempted URL and fixed query anchor",
+      "pass": true,
+      "category": "controlled network failure"
+    },
+    {
+      "label": "native list retry succeeds without duplicate history",
+      "pass": true,
+      "category": "controlled network failure"
+    }
+  ],
+  "views": [
+    {
+      "label": "invalid metric/page and trim",
+      "url": "http://127.0.0.1:8329/history.html?ref=edge&date=2026-12-06&query=Jipper#historyResults",
+      "date": "2026-12-06",
+      "metric": "rankedScore",
+      "name": "Jipper",
+      "title": "2026-12-06 · 排位分名次 · 查询：Jipper",
+      "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+      "link": "http://127.0.0.1:8329/history.html?ref=edge&date=2026-12-06&query=Jipper#historyResults",
+      "linkHidden": false,
+      "historyLength": 2,
+      "rows": [
+        [
+          "1",
+          "Jipper",
+          "25"
+        ]
+      ],
+      "retryVisible": false,
+      "disabled": false
+    },
+    {
+      "label": "out of range page clamps",
+      "url": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+      "date": "2026-12-06",
+      "metric": "generalScore",
+      "name": "Jipper",
+      "title": "2026-12-06 · 总分名次 · 查询：Jipper",
+      "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+      "link": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+      "linkHidden": false,
+      "historyLength": 2,
+      "rows": [
+        [
+          "2",
+          "Jipper",
+          "25"
+        ]
+      ],
+      "retryVisible": false,
+      "disabled": false
+    },
+    {
+      "label": "empty query results clamp",
+      "url": "http://127.0.0.1:8329/history.html?date=2026-12-06&query=0000_no_such_player_name",
+      "date": "2026-12-06",
+      "metric": "rankedScore",
+      "name": "0000_no_such_player_name",
+      "title": "2026-12-06 · 排位分名次 · 查询：0000_no_such_player_name",
+      "status": "该日期及查询条件下没有匹配玩家。",
+      "link": "http://127.0.0.1:8329/history.html?date=2026-12-06&query=0000_no_such_player_name",
+      "linkHidden": false,
+      "historyLength": 2,
+      "rows": [],
+      "retryVisible": false,
+      "disabled": false
+    },
+    {
+      "label": "invalid explicit date \"\"",
+      "url": "http://127.0.0.1:8329/history.html?date=&metric=generalScore&query=Jipper",
+      "date": "",
+      "metric": "generalScore",
+      "name": "Jipper",
+      "title": "历史名次",
+      "status": "请选择可用范围内的有效日期。",
+      "link": "",
+      "linkHidden": true,
+      "historyLength": 2,
+      "rows": [],
+      "retryVisible": false,
+      "disabled": false
+    },
+    {
+      "label": "invalid explicit date \"2026-02-31\"",
+      "url": "http://127.0.0.1:8329/history.html?date=2026-02-31&metric=generalScore&query=Jipper",
+      "date": "",
+      "metric": "generalScore",
+      "name": "Jipper",
+      "title": "历史名次",
+      "status": "请选择可用范围内的有效日期。",
+      "link": "",
+      "linkHidden": true,
+      "historyLength": 2,
+      "rows": [],
+      "retryVisible": false,
+      "disabled": false
+    },
+    {
+      "label": "invalid explicit date \"2019-10-31\"",
+      "url": "http://127.0.0.1:8329/history.html?date=2019-10-31&metric=generalScore&query=Jipper",
+      "date": "2019-10-31",
+      "metric": "generalScore",
+      "name": "Jipper",
+      "title": "历史名次",
+      "status": "请选择可用范围内的有效日期。",
+      "link": "",
+      "linkHidden": true,
+      "historyLength": 2,
+      "rows": [],
+      "retryVisible": false,
+      "disabled": false
+    },
+    {
+      "label": "invalid explicit date \"2026-12-08\"",
+      "url": "http://127.0.0.1:8329/history.html?date=2026-12-08&metric=generalScore&query=Jipper",
+      "date": "2026-12-08",
+      "metric": "generalScore",
+      "name": "Jipper",
+      "title": "历史名次",
+      "status": "请选择可用范围内的有效日期。",
+      "link": "",
+      "linkHidden": true,
+      "historyLength": 2,
+      "rows": [],
+      "retryVisible": false,
+      "disabled": false
+    },
+    {
+      "label": "bounds controlled failure",
+      "url": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+      "date": "",
+      "metric": "rankedScore",
+      "name": "",
+      "title": "历史名次",
+      "status": "可用日期读取失败（Failed to fetch）。",
+      "link": "",
+      "linkHidden": true,
+      "historyLength": 2,
+      "rows": [],
+      "retryVisible": true,
+      "disabled": true
+    },
+    {
+      "label": "bounds native retry",
+      "url": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+      "date": "2026-12-06",
+      "metric": "generalScore",
+      "name": "Jipper",
+      "title": "2026-12-06 · 总分名次 · 查询：Jipper",
+      "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+      "link": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+      "linkHidden": false,
+      "historyLength": 2,
+      "rows": [
+        [
+          "2",
+          "Jipper",
+          "25"
+        ]
+      ],
+      "retryVisible": false,
+      "disabled": false
+    },
+    {
+      "label": "before delayed page2",
+      "url": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore",
+      "date": "2026-12-06",
+      "metric": "generalScore",
+      "name": "",
+      "title": "2026-12-06 · 总分名次",
+      "status": "匹配 3874 位玩家 · 第 1 / 194 页 · 按历史名次升序",
+      "link": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore",
+      "linkHidden": false,
+      "historyLength": 2,
+      "rows": [
+        [
+          "1",
+          "Ghostify",
+          "85"
+        ],
+        [
+          "2",
+          "Jipper",
+          "25"
+        ],
+        [
+          "3",
+          "jate",
+          "325"
+        ],
+        [
+          "4",
+          "느슨냥",
+          "497"
+        ],
+        [
+          "5",
+          "Kekman301",
+          "69"
+        ],
+        [
+          "6",
+          "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라.",
+          "53"
+        ],
+        [
+          "6",
+          "BypassedChicken",
+          "421"
+        ],
+        [
+          "8",
+          "Tricky",
+          "314"
+        ],
+        [
+          "8",
+          "Lwsgg_",
+          "2004"
+        ],
+        [
+          "9",
+          "Apricity",
+          "196"
+        ],
+        [
+          "10",
+          "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어",
+          "469"
+        ],
+        [
+          "11",
+          "연ggyung",
+          "36"
+        ],
+        [
+          "11",
+          "Snowcove",
+          "764"
+        ],
+        [
+          "14",
+          "C-jun",
+          "42"
+        ],
+        [
+          "14",
+          "주영구이",
+          "207"
+        ],
+        [
+          "15",
+          "Kael_Veyra",
+          "3136"
+        ],
+        [
+          "16",
+          "iri1a1c",
+          "54"
+        ],
+        [
+          "18",
+          "冬のYTT",
+          "550"
+        ],
+        [
+          "19",
+          "Mint 민트",
+          "41"
+        ],
+        [
+          "19",
+          "nnuura",
+          "64"
+        ]
+      ],
+      "retryVisible": false,
+      "disabled": false
+    },
+    {
+      "label": "back restored while old page2 paused",
+      "url": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore",
+      "date": "2026-12-06",
+      "metric": "generalScore",
+      "name": "",
+      "title": "2026-12-06 · 总分名次",
+      "status": "匹配 3874 位玩家 · 第 1 / 194 页 · 按历史名次升序",
+      "link": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore",
+      "linkHidden": false,
+      "historyLength": 3,
+      "rows": [
+        [
+          "1",
+          "Ghostify",
+          "85"
+        ],
+        [
+          "2",
+          "Jipper",
+          "25"
+        ],
+        [
+          "3",
+          "jate",
+          "325"
+        ],
+        [
+          "4",
+          "느슨냥",
+          "497"
+        ],
+        [
+          "5",
+          "Kekman301",
+          "69"
+        ],
+        [
+          "6",
+          "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라.",
+          "53"
+        ],
+        [
+          "6",
+          "BypassedChicken",
+          "421"
+        ],
+        [
+          "8",
+          "Tricky",
+          "314"
+        ],
+        [
+          "8",
+          "Lwsgg_",
+          "2004"
+        ],
+        [
+          "9",
+          "Apricity",
+          "196"
+        ],
+        [
+          "10",
+          "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어",
+          "469"
+        ],
+        [
+          "11",
+          "연ggyung",
+          "36"
+        ],
+        [
+          "11",
+          "Snowcove",
+          "764"
+        ],
+        [
+          "14",
+          "C-jun",
+          "42"
+        ],
+        [
+          "14",
+          "주영구이",
+          "207"
+        ],
+        [
+          "15",
+          "Kael_Veyra",
+          "3136"
+        ],
+        [
+          "16",
+          "iri1a1c",
+          "54"
+        ],
+        [
+          "18",
+          "冬のYTT",
+          "550"
+        ],
+        [
+          "19",
+          "Mint 민트",
+          "41"
+        ],
+        [
+          "19",
+          "nnuura",
+          "64"
+        ]
+      ],
+      "retryVisible": false,
+      "disabled": false
+    },
+    {
+      "label": "after late HTTP200 page2 release",
+      "url": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore",
+      "date": "2026-12-06",
+      "metric": "generalScore",
+      "name": "",
+      "title": "2026-12-06 · 总分名次",
+      "status": "匹配 3874 位玩家 · 第 1 / 194 页 · 按历史名次升序",
+      "link": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore",
+      "linkHidden": false,
+      "historyLength": 3,
+      "rows": [
+        [
+          "1",
+          "Ghostify",
+          "85"
+        ],
+        [
+          "2",
+          "Jipper",
+          "25"
+        ],
+        [
+          "3",
+          "jate",
+          "325"
+        ],
+        [
+          "4",
+          "느슨냥",
+          "497"
+        ],
+        [
+          "5",
+          "Kekman301",
+          "69"
+        ],
+        [
+          "6",
+          "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라.",
+          "53"
+        ],
+        [
+          "6",
+          "BypassedChicken",
+          "421"
+        ],
+        [
+          "8",
+          "Tricky",
+          "314"
+        ],
+        [
+          "8",
+          "Lwsgg_",
+          "2004"
+        ],
+        [
+          "9",
+          "Apricity",
+          "196"
+        ],
+        [
+          "10",
+          "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어",
+          "469"
+        ],
+        [
+          "11",
+          "연ggyung",
+          "36"
+        ],
+        [
+          "11",
+          "Snowcove",
+          "764"
+        ],
+        [
+          "14",
+          "C-jun",
+          "42"
+        ],
+        [
+          "14",
+          "주영구이",
+          "207"
+        ],
+        [
+          "15",
+          "Kael_Veyra",
+          "3136"
+        ],
+        [
+          "16",
+          "iri1a1c",
+          "54"
+        ],
+        [
+          "18",
+          "冬のYTT",
+          "550"
+        ],
+        [
+          "19",
+          "Mint 민트",
+          "41"
+        ],
+        [
+          "19",
+          "nnuura",
+          "64"
+        ]
+      ],
+      "retryVisible": false,
+      "disabled": false
+    },
+    {
+      "label": "submitted list failure",
+      "url": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+      "date": "2026-12-06",
+      "metric": "generalScore",
+      "name": "Jipper",
+      "title": "2026-12-06 · 总分名次 · 查询：Jipper",
+      "status": "历史查询失败（Failed to fetch），请重新查询。",
+      "link": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+      "linkHidden": false,
+      "historyLength": 3,
+      "rows": [],
+      "retryVisible": false,
+      "disabled": false
+    },
+    {
+      "label": "native list retry",
+      "url": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+      "date": "2026-12-06",
+      "metric": "generalScore",
+      "name": "Jipper",
+      "title": "2026-12-06 · 总分名次 · 查询：Jipper",
+      "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+      "link": "http://127.0.0.1:8329/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+      "linkHidden": false,
+      "historyLength": 3,
+      "rows": [
+        [
+          "2",
+          "Jipper",
+          "25"
+        ]
+      ],
+      "retryVisible": false,
+      "disabled": false
+    }
+  ],
+  "requests": [
+    {
+      "sessionId": "875BCFC7AC86D22E5E6E55F2E7FBA7E8",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET"
+    },
+    {
+      "sessionId": "875BCFC7AC86D22E5E6E55F2E7FBA7E8",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=rankedScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET"
+    },
+    {
+      "sessionId": "9ADD22FF68C86AF031029CB2B70367EC",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET"
+    },
+    {
+      "sessionId": "9ADD22FF68C86AF031029CB2B70367EC",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=1960&limit=20&query=Jipper",
+      "method": "GET"
+    },
+    {
+      "sessionId": "9ADD22FF68C86AF031029CB2B70367EC",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET"
+    },
+    {
+      "sessionId": "81A73D70EC1E087142E304EDA06FDD96",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET"
+    },
+    {
+      "sessionId": "81A73D70EC1E087142E304EDA06FDD96",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=rankedScore&order=asc&offset=80&limit=20&query=0000_no_such_player_name",
+      "method": "GET"
+    },
+    {
+      "sessionId": "81A73D70EC1E087142E304EDA06FDD96",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=rankedScore&order=asc&offset=0&limit=20&query=0000_no_such_player_name",
+      "method": "GET"
+    },
+    {
+      "sessionId": "E4377D1C9F5EE7494282AF0D4FA14F8F",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET"
+    },
+    {
+      "sessionId": "9FBE47C63AE27761577F7BE76BAEECDA",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET"
+    },
+    {
+      "sessionId": "66A999AF28D53A4B3C3F46B9F8B523D6",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET"
+    },
+    {
+      "sessionId": "7CB6EDDB892AA78F351CDF012CF5D14E",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET"
+    },
+    {
+      "sessionId": "5F66C39B8A4CFF0688D81AAEDDA68D46",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET"
+    },
+    {
+      "sessionId": "5F66C39B8A4CFF0688D81AAEDDA68D46",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET"
+    },
+    {
+      "sessionId": "5F66C39B8A4CFF0688D81AAEDDA68D46",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET"
+    },
+    {
+      "sessionId": "3580A2261FF3FD3B8AEBB8053716EF5D",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET"
+    },
+    {
+      "sessionId": "3580A2261FF3FD3B8AEBB8053716EF5D",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20",
+      "method": "GET"
+    },
+    {
+      "sessionId": "3580A2261FF3FD3B8AEBB8053716EF5D",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=20&limit=20",
+      "method": "GET"
+    },
+    {
+      "sessionId": "3580A2261FF3FD3B8AEBB8053716EF5D",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20",
+      "method": "GET"
+    },
+    {
+      "sessionId": "3580A2261FF3FD3B8AEBB8053716EF5D",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET"
+    },
+    {
+      "sessionId": "3580A2261FF3FD3B8AEBB8053716EF5D",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET"
+    }
+  ],
+  "controlled": [
+    {
+      "action": "fail bounds once",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "errorReason": "Failed"
+    },
+    {
+      "action": "pause genuine HTTP response",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=20&limit=20",
+      "responseStatusCode": 200
+    },
+    {
+      "action": "fail submitted list once",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "errorReason": "Failed"
+    }
+  ],
+  "diagnostics": [],
+  "contextsCreated": 9,
+  "contextsDisposed": 9,
+  "finishedAt": "2026-12-08T16:14:59.055Z"
+}

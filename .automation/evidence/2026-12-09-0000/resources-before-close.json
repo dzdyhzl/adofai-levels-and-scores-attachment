@@ -1,0 +1,91 @@
+﻿{
+    "marker":  "tuf-20261209-0000",
+    "checkedAt":  "2026-12-08T16:18:49.9550588Z",
+    "identityMatched":  true,
+    "serverPid":  26992,
+    "serverParent":  32320,
+    "serverCreationMs":  1796745911326,
+    "serverCreationUtc":  "2026-12-08T16:05:11.3262050Z",
+    "browserPid":  34968,
+    "browserParent":  26992,
+    "browserCreationMs":  1796745911425,
+    "browserCreationUtc":  "2026-12-08T16:05:11.4256360Z",
+    "profile":  "C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/profile-new-0000",
+    "script":  "C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/service.mjs",
+    "ports":  [
+                  {
+                      "LocalPort":  9629,
+                      "OwningProcess":  34968
+                  },
+                  {
+                      "LocalPort":  8329,
+                      "OwningProcess":  26992
+                  }
+              ],
+    "owned":  [
+                  {
+                      "pid":  26992,
+                      "parentPid":  32320,
+                      "creationUtc":  "2026-12-08T16:05:11.3262050Z",
+                      "creationMs":  1796745911326,
+                      "exe":  "C:\\Program Files\\nodejs\\node.exe",
+                      "markerMatch":  true
+                  },
+                  {
+                      "pid":  34968,
+                      "parentPid":  26992,
+                      "creationUtc":  "2026-12-08T16:05:11.4256360Z",
+                      "creationMs":  1796745911425,
+                      "exe":  "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+                      "markerMatch":  true
+                  },
+                  {
+                      "pid":  52044,
+                      "parentPid":  34968,
+                      "creationUtc":  "2026-12-08T16:05:11.4595790Z",
+                      "creationMs":  1796745911459,
+                      "exe":  "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+                      "markerMatch":  true
+                  },
+                  {
+                      "pid":  39884,
+                      "parentPid":  34968,
+                      "creationUtc":  "2026-12-08T16:05:11.6603920Z",
+                      "creationMs":  1796745911660,
+                      "exe":  "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+                      "markerMatch":  true
+                  },
+                  {
+                      "pid":  9888,
+                      "parentPid":  34968,
+                      "creationUtc":  "2026-12-08T16:05:11.6635330Z",
+                      "creationMs":  1796745911663,
+                      "exe":  "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+                      "markerMatch":  true
+                  },
+                  {
+                      "pid":  7760,
+                      "parentPid":  34968,
+                      "creationUtc":  "2026-12-08T16:05:11.6816600Z",
+                      "creationMs":  1796745911681,
+                      "exe":  "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+                      "markerMatch":  true
+                  },
+                  {
+                      "pid":  50652,
+                      "parentPid":  34968,
+                      "creationUtc":  "2026-12-08T16:05:11.7321130Z",
+                      "creationMs":  1796745911732,
+                      "exe":  "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+                      "markerMatch":  true
+                  },
+                  {
+                      "pid":  34028,
+                      "parentPid":  34968,
+                      "creationUtc":  "2026-12-08T16:05:11.7623860Z",
+                      "creationMs":  1796745911762,
+                      "exe":  "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+                      "markerMatch":  true
+                  }
+              ]
+}

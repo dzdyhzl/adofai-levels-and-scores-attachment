@@ -1,0 +1,249 @@
+{
+  "at": "2026-12-08T16:23:36.437Z",
+  "state": {
+    "completeRead": true,
+    "totalLines": 4088,
+    "segments": [
+      [
+        1,
+        200
+      ],
+      [
+        201,
+        400
+      ],
+      [
+        401,
+        600
+      ],
+      [
+        601,
+        800
+      ],
+      [
+        801,
+        1000
+      ],
+      [
+        1001,
+        1200
+      ],
+      [
+        1201,
+        1400
+      ],
+      [
+        1401,
+        1600
+      ],
+      [
+        1601,
+        1800
+      ],
+      [
+        1801,
+        2000
+      ],
+      [
+        2001,
+        2200
+      ],
+      [
+        2201,
+        2400
+      ],
+      [
+        2401,
+        2600
+      ],
+      [
+        2601,
+        2800
+      ],
+      [
+        2801,
+        3000
+      ],
+      [
+        3001,
+        3200
+      ],
+      [
+        3201,
+        3400
+      ],
+      [
+        3401,
+        3600
+      ],
+      [
+        3601,
+        3800
+      ],
+      [
+        3801,
+        4000
+      ],
+      [
+        4001,
+        4088
+      ]
+    ],
+    "enabled": true,
+    "status": "running",
+    "activeWorker": "tuf-20261209-0000",
+    "currentRun": "tuf-20261209-0000",
+    "productWorkAuthorized": true,
+    "route": {
+      "tool": "subagent",
+      "provider": "xingchi",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "max",
+      "cwd": "G:/adofai/code/level and score attachment",
+      "requestedName": "tuf-20261209-0000",
+      "returnedName": "tuf-20261209-0000"
+    },
+    "deliveryPolicy": {
+      "mode": "commit_and_push",
+      "remote": "origin",
+      "branch": "main",
+      "requireRelevantChecks": true,
+      "authorization": "用户已在结构化问题中选择自动提交并推送 main",
+      "authorizedAt": "2026-12-06T17:17:15.386Z"
+    },
+    "stopRequested": false
+  },
+  "git": {
+    "branch": {
+      "label": "branch",
+      "command": "git branch --show-current",
+      "result": {
+        "cwd": "G:\\adofai\\code\\level and score attachment",
+        "kind": "foreground",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "aborted": false,
+        "timeoutMs": 10000,
+        "stdout": {
+          "text": "main\n",
+          "truncated": false
+        },
+        "stderr": {
+          "text": "",
+          "truncated": false
+        },
+        "sandbox": {
+          "mode": "danger-full-access",
+          "denied": false
+        }
+      }
+    },
+    "head": {
+      "label": "head",
+      "command": "git rev-parse HEAD",
+      "result": {
+        "cwd": "G:\\adofai\\code\\level and score attachment",
+        "kind": "foreground",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "aborted": false,
+        "timeoutMs": 10000,
+        "stdout": {
+          "text": "b23a8d2f8b913b493a4c9d98b5eeb9dfe92a17f0\n",
+          "truncated": false
+        },
+        "stderr": {
+          "text": "",
+          "truncated": false
+        },
+        "sandbox": {
+          "mode": "danger-full-access",
+          "denied": false
+        }
+      }
+    },
+    "live": {
+      "label": "live",
+      "command": "git ls-remote origin refs/heads/main",
+      "result": {
+        "cwd": "G:\\adofai\\code\\level and score attachment",
+        "kind": "foreground",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "aborted": false,
+        "timeoutMs": 10000,
+        "stdout": {
+          "text": "b23a8d2f8b913b493a4c9d98b5eeb9dfe92a17f0\trefs/heads/main\n",
+          "truncated": false
+        },
+        "stderr": {
+          "text": "",
+          "truncated": false
+        },
+        "sandbox": {
+          "mode": "danger-full-access",
+          "denied": false
+        }
+      }
+    },
+    "staged": {
+      "label": "staged",
+      "command": "git diff --cached --name-only",
+      "result": {
+        "cwd": "G:\\adofai\\code\\level and score attachment",
+        "kind": "foreground",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "aborted": false,
+        "timeoutMs": 10000,
+        "stdout": {
+          "text": "",
+          "truncated": false
+        },
+        "stderr": {
+          "text": "",
+          "truncated": false
+        },
+        "sandbox": {
+          "mode": "danger-full-access",
+          "denied": false
+        }
+      }
+    },
+    "tracking": {
+      "label": "tracking",
+      "command": "git rev-list --left-right --count HEAD...origin/main",
+      "result": {
+        "cwd": "G:\\adofai\\code\\level and score attachment",
+        "kind": "foreground",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "aborted": false,
+        "timeoutMs": 10000,
+        "stdout": {
+          "text": "0\t0\n",
+          "truncated": false
+        },
+        "stderr": {
+          "text": "",
+          "truncated": false
+        },
+        "sandbox": {
+          "mode": "danger-full-access",
+          "denied": false
+        }
+      }
+    }
+  },
+  "checksPassed": true,
+  "scope": "Only README, assets/history.js, history.html, and this round evidence. STATE/HANDOFF/.mnemon/old evidence excluded.",
+  "cognition": {
+    "available": false,
+    "alignedClaimed": false
+  }
+}

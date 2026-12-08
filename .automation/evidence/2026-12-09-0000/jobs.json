@@ -1,0 +1,135 @@
+{
+  "at": "2026-12-08T16:22:07.244Z",
+  "jobs": [
+    {
+      "id": "pwsh-fc412c91934c4b96",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/service.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796745911038,
+      "finishedAt": 1796746731233
+    },
+    {
+      "id": "pwsh-42af9bf970a64cad",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/research.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796745934991,
+      "finishedAt": 1796745948081
+    },
+    {
+      "id": "pwsh-00b8aca787f046b8",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/research.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796745971546,
+      "finishedAt": 1796745987859
+    },
+    {
+      "id": "pwsh-e01eed3457fe438a",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/before.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796746024229,
+      "finishedAt": 1796746025983
+    },
+    {
+      "id": "pwsh-8ebf70353f764378",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/before.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796746040102,
+      "finishedAt": 1796746044854
+    },
+    {
+      "id": "pwsh-8cf79fa9bffa4a02",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/research.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796746041126,
+      "finishedAt": 1796746058290
+    },
+    {
+      "id": "pwsh-f263b2457b7e4da2",
+      "kind": "pwsh",
+      "label": "node --check 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/core.mjs'; if ($LASTEXITCODE -eq 0) { node 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/core.mjs' }",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796746274630,
+      "finishedAt": 1796746277747
+    },
+    {
+      "id": "pwsh-ffbf68c175e64497",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/core.mjs'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796746333835,
+      "finishedAt": 1796746372882
+    },
+    {
+      "id": "pwsh-72890af617bf48d2",
+      "kind": "pwsh",
+      "label": "node --check 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/edges.mjs'; if ($LASTEXITCODE -eq 0) { node 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/edges.mjs' }",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796746376460,
+      "finishedAt": 1796746427261
+    },
+    {
+      "id": "pwsh-6e6f107959bb47f4",
+      "kind": "pwsh",
+      "label": "Copy-Item -LiteralPath '.automation/evidence/2026-12-09-0000/core.json' -Destination 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/core-attempt2.json'; node 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/history-key-probe.mjs'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796746429141,
+      "finishedAt": 1796746434222
+    },
+    {
+      "id": "pwsh-03c806b956f34ab8",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/history-key-probe.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796746451531,
+      "finishedAt": 1796746456851
+    },
+    {
+      "id": "pwsh-8f659f57bfda4af4",
+      "kind": "pwsh",
+      "label": "Copy-Item -LiteralPath '.automation/evidence/2026-12-09-0000/edges.json' -Destination 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/edges-attempt1.json'; node 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/core.mjs'",
+      "status": "completed",
+      "detail": "exit code: 1",
+      "startedAt": 1796746478040,
+      "finishedAt": 1796746520138
+    },
+    {
+      "id": "pwsh-4a889156faf54397",
+      "kind": "pwsh",
+      "label": "node 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/edges.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796746479080,
+      "finishedAt": 1796746499125
+    },
+    {
+      "id": "pwsh-9512e93e950f4de9",
+      "kind": "pwsh",
+      "label": "Copy-Item -LiteralPath '.automation/evidence/2026-12-09-0000/core.json' -Destination 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/core-attempt3.json'; node 'C:/Users/18595/AppData/Local/Temp/tuf-20261209-0000/core.mjs'",
+      "status": "completed",
+      "detail": "exit code: 0",
+      "startedAt": 1796746565748,
+      "finishedAt": 1796746579846
+    }
+  ],
+  "pending": 0,
+  "allResultsCollected": true,
+  "terminals": 0,
+  "scope": "only this worker jobs; unknown old handles untouched"
+}
