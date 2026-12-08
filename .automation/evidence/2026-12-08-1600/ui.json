@@ -1,0 +1,175 @@
+{
+  "pass": true,
+  "scenarioCount": 17,
+  "assertionCount": 17,
+  "errors": [],
+  "skipped": [],
+  "methods": {
+    "input": "CDP Input mouse/key/text actual controls",
+    "history": "Page.navigateToHistoryEntry controlled browser history",
+    "share": "native button then captured current URL/manual fallback; system clipboard contents not read or pasted",
+    "viewport": "desktop Chrome CSS viewport; not mobile OS"
+  },
+  "results": [
+    {
+      "name": "native minimum percent 99 gives42 and URL saves percent",
+      "pass": true
+    },
+    {
+      "name": "native inclusive upper100 retains42",
+      "pass": true
+    },
+    {
+      "name": "native player combines with accuracy",
+      "pass": true,
+      "actual": [
+        [
+          "iri1a1c",
+          "823.538",
+          "99.0726%",
+          "1",
+          "3042",
+          "19",
+          "45",
+          "11",
+          "8",
+          "2",
+          "2023-08-15"
+        ]
+      ]
+    },
+    {
+      "name": "native upper beyond displayed precision excludes rounded99.0726",
+      "pass": true
+    },
+    {
+      "name": "native lower change restores only low record",
+      "pass": true,
+      "actual": [
+        [
+          "iri1a1c",
+          "253.981",
+          "97.2691%",
+          "1.5",
+          "2942",
+          "70",
+          "33",
+          "64",
+          "16",
+          "15",
+          "2024-08-18"
+        ]
+      ]
+    },
+    {
+      "name": "native all three numeric ranges AND player",
+      "pass": true,
+      "actual": [
+        [
+          "iri1a1c",
+          "253.981",
+          "97.2691%",
+          "1.5",
+          "2942",
+          "70",
+          "33",
+          "64",
+          "16",
+          "15",
+          "2024-08-18"
+        ]
+      ]
+    },
+    {
+      "name": "native clear player retains all ranges and focuses player",
+      "pass": true
+    },
+    {
+      "name": "native best keeps selected representative before ranges",
+      "pass": true
+    },
+    {
+      "name": "native ascending selects low representative then ranges",
+      "pass": true,
+      "actual": [
+        [
+          "iri1a1c",
+          "253.981",
+          "97.2691%",
+          "1.5",
+          "2942",
+          "70",
+          "33",
+          "64",
+          "16",
+          "15",
+          "2024-08-18"
+        ]
+      ]
+    },
+    {
+      "name": "native Enter page2 respects accuracy filtered pagination",
+      "pass": true,
+      "actual": [
+        [
+          "Imdaps",
+          "794.579",
+          "99.0035%",
+          "1",
+          "3053",
+          "42",
+          "6",
+          "21",
+          "3",
+          "6",
+          "2025-12-14"
+        ]
+      ]
+    },
+    {
+      "name": "native share action refers to accuracy percent and page2",
+      "pass": true,
+      "actual": {
+        "url": "http://127.0.0.1:8337/level.html?id=2059&minAccuracy=99&maxAccuracy=100&player=a&ref=accuracy-test&page=2#passesPanel",
+        "manual": false,
+        "status": "已复制，打开链接即可恢复当前模式、筛选、排序和页码。"
+      }
+    },
+    {
+      "name": "shared URL in fresh document restores both controls and full current page",
+      "pass": true
+    },
+    {
+      "name": "real reload restores accuracy and same page cells",
+      "pass": true
+    },
+    {
+      "name": "continuous native range edit creates one history entry",
+      "pass": true,
+      "actual": {
+        "before": 16,
+        "after": 17
+      }
+    },
+    {
+      "name": "browser history back restores percent and page cells",
+      "pass": true
+    },
+    {
+      "name": "browser history forward restores new percent and page reset",
+      "pass": true
+    },
+    {
+      "name": "390px native keyboard both bounds usable without page overflow",
+      "pass": true,
+      "actual": {
+        "width": 390,
+        "scrollWidth": 380,
+        "min": "99",
+        "max": "100",
+        "count": "匹配 42 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "active": "sortScoreV2"
+      }
+    }
+  ]
+}

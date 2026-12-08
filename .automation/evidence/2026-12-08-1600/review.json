@@ -1,0 +1,844 @@
+{
+  "worker": "tuf-20261208-1600",
+  "route": {
+    "provider": "xingchi",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "max",
+    "cwd": "G:/adofai/code/level and score attachment"
+  },
+  "reviewedAt": "2026-12-08T08:30:35.485Z",
+  "pass": true,
+  "static": {
+    "inlineScriptsCompiled": 1,
+    "commonScriptCompiled": true,
+    "uniqueIds": 41
+  },
+  "artifacts": [
+    {
+      "path": "level.html",
+      "bytes": 30232,
+      "sha256": "cec44758729812ae3189815fcccbca01ae5ee746124f986de89e486c88fd4d76",
+      "bom": true,
+      "crlf": 698,
+      "bareLf": 0
+    },
+    {
+      "path": "README.md",
+      "bytes": 14847,
+      "sha256": "cba2bc79bd67b55759b66e2eb9a4173b0fa96baa5215f613ffc0a652d7a97e6d",
+      "bom": false,
+      "crlf": 138,
+      "bareLf": 0
+    }
+  ],
+  "validation": {
+    "coreScenarios": 19,
+    "coreBehaviors": 41,
+    "nativeBehaviors": 17,
+    "fixtureScenarios": 6,
+    "fixtureBehaviors": 6,
+    "totalBehaviors": 64,
+    "globalCardDiagnostics": 19,
+    "skipped": [],
+    "runtimeErrors": [],
+    "newOrAffectedBehaviors": 61,
+    "oldDefaultRegressionBehaviors": 3,
+    "newCapabilities": 1
+  },
+  "redundancy": {
+    "reused": [
+      "passFilterInputs URL codec and existing shared input events",
+      "passSortValue finite/missing conversion",
+      "existing range loop now with actual percent scale",
+      "unique sortedPasses/bestPasses then filters and pager",
+      "existing scoreRange CSS",
+      "share/history/restore/reset path"
+    ],
+    "newProductionFunctions": 0,
+    "newListeners": 0,
+    "newRequests": 0,
+    "newDependencies": 0,
+    "parallelPipelines": 0,
+    "removed": "No new duplicate path was introduced; score/speed comparison unified with accuracy via scale in original loop",
+    "reviewed": "Full production and README diff plus oracle/UI/fixture driver imports and branches; no unused imports in persisted oracle; duplicate stats and expected IDs removed from core evidence"
+  },
+  "protection": {
+    "initialObservedMetadata": [
+      {
+        "path": ".automation/ITERATION.md",
+        "length": 7794,
+        "sha256": "2b6ae3c9c620275b50b3628b9a779641df69be2f19c63012c8ac222defd601f6",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/MODEL_PROBE.json",
+        "length": 1622,
+        "sha256": "f6ee0e81f7a443d1fa7d2f1adf9faf7bf2639eaad5e8591db10f93204a302d62",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/SCHEDULE_PROMPT.md",
+        "length": 5258,
+        "sha256": "83c2b1dc9b797474d7a8180ab584763320669f8bef561c84d7d071a8b868eb7a",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/STATE.json",
+        "length": 97117,
+        "sha256": "51347f0542d3b93f311127afa3f83baa97da92e2a5c806c39eab34b6bdb88d75",
+        "same": false,
+        "leadOwnedState": true
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/local-initial.json",
+        "length": 2183525,
+        "sha256": "724092e1b430e088ef280e8aefc58b5d9fd787ede9ef240b663333aef4e6afa8",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/local-region-desktop.png",
+        "length": 287633,
+        "sha256": "bd93ad75d52c16e58be119e93dcb004e8945337ca21d0b58d51c5a118d2875fb",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/local-region-mobile.png",
+        "length": 70360,
+        "sha256": "81b074de20d713f4e83cf4a1b85a9b358e6c02a5b01c59da6ba29a83f7f933de",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/network-and-retry.json",
+        "length": 8368,
+        "sha256": "8010fcd028b78b470712955e3a96bd6602736cf50baac7f77a5f4a34756be866",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/official-after-retry.png",
+        "length": 567516,
+        "sha256": "013106a6460367afb5ab1514fb20000b5fbb53dfc46ae02fd041d7daf42ce2e5",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/official-before.json",
+        "length": 180,
+        "sha256": "93edacbc75a99d8df48ed209552e5f7d252b0335f5b7597b3407184a4fb326f0",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/official-before.png",
+        "length": 54143,
+        "sha256": "897a8e396b919ba8b7c8b8c43c7a55bd2b07b16cbe54b7c626dd2a68ef82fc04",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/official-board-before-filter.png",
+        "length": 609762,
+        "sha256": "286ffe31d4e697c5c0fc9c372fdc48a42f57624bf4b9153424621fcd74190d72",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/official-china-result.json",
+        "length": 3677,
+        "sha256": "e436aca1ee97638a955389940f752e54236df76256c2001729747314c6cb3e2d",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/official-china-result.png",
+        "length": 576647,
+        "sha256": "55f5e73beeba822ffcad0897899d01d70f77941d3495c98e9b54e60a0a32f047",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/official-china-selected.png",
+        "length": 541282,
+        "sha256": "ce53c0f8e7d48ce0b6eaf1d2ae5cd217ba565117054e1c17032e79a437f834d0",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/official-controls.json",
+        "length": 8797,
+        "sha256": "6ff9efc8acf03088e0f29fd28d9005f45828db613ef147a6217c5962ef717b4d",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/official-country-options.json",
+        "length": 44288,
+        "sha256": "272d1e9f7240612e3ec6736ca83105ec6777251518cf70619e69d1bc6f250233",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/official-country-options.png",
+        "length": 533371,
+        "sha256": "113494465a55a53e398b064ae20fbb4d28a99361249ff669c33c3f2c1ec5eab2",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/official-filter-open.json",
+        "length": 8431,
+        "sha256": "c412c597db41731397602e85a1cc3dcde3597d69dd306aeeb9592c36214fca7b",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/official-filter-open.png",
+        "length": 615225,
+        "sha256": "9f6b425b71f97125a58f2c0dd7f0ddbb5ebd008761e76f93da6d7c61bc96d75b",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/official-hit-test.json",
+        "length": 11709,
+        "sha256": "8e1399243daa930ff3bbd230fc9211a4bf18cd67a480ee2dd3bcfed755d0b03f",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/official-region-interaction.json",
+        "length": 5909,
+        "sha256": "7eae9de20bd9ee4a131024c3499d68dbd4223cb8f27a77fafdf4589b4977a2fe",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1000/public-api.json",
+        "length": 1791589,
+        "sha256": "9f3d5fa78db077b160a0c92fb216a9c6e2df3ff890564e23268d18840b2b0e59",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1300/core-attempt.json",
+        "length": 748,
+        "sha256": "b521384676192b1c9577366a90869d045ff74d08b3bf49bb60fe27e439a8e89b",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1300/official-before.png",
+        "length": 566860,
+        "sha256": "6ee009d8fb3320b7473424b56c2e25c223e14ddb7e843a4452e4e6172a28b427",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1300/official-current.png",
+        "length": 178842,
+        "sha256": "3ffca4a1a35b185537b9af0e3c60dea667fe7bc6548ef2ad2987990eaf90f0ad",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1300/official-filter.png",
+        "length": 639260,
+        "sha256": "adf77c0d7ab9c68a574a2f7eaab8be1a244f4e63d183f73c1a499c26f8692dfc",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-07-1300/race-attempt.json",
+        "length": 8809,
+        "sha256": "d3420aaa83b2f0f486773440348f783984fe8318cb9cac1880edb6aad3cac119",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".automation/evidence/2026-12-08-0400/scenario.md",
+        "length": 3883,
+        "sha256": "8db4f140d0c46a294449cd326f89a4732c874ccbe900ed04b3ddb147667896c6",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-61fa2a87.md",
+        "length": 5511,
+        "sha256": "87630480a366ede6e1d7ecac97f799c41f8a446c78a6c4fceff1fd237b5d2215",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-6bccf18f.md",
+        "length": 3585,
+        "sha256": "7e636da3a3709e1841e22b532c1afda37d4b68a13bd2a0273d7a691cd9faf153",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-8abbb1e9.md",
+        "length": 5698,
+        "sha256": "b5f66309686053e064a9dd68488cc1f8b18535e5d269c976df9985aa65dd3e6b",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-93240030.md",
+        "length": 3945,
+        "sha256": "44b3a835a78ca6ad98e75d0eb94f345746d5b1ecb7b9271cfb80caa587103dec",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-c8c86642.md",
+        "length": 7570,
+        "sha256": "d8b3f3f95c71c95c4064588edcec9618f90cd55869b84a9b3ca13fc891f1d2d0",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-e560d714.md",
+        "length": 7728,
+        "sha256": "e210a14c4659edf705a54c9a14ecfaf844e26d0678b5178b48d87297d0b318c2",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-f24b97fb.md",
+        "length": 8339,
+        "sha256": "968a5399295205204faf450c37dbf2f8c872873e12d6128224da7ddaa2ccab3c",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-f6e3177f.md",
+        "length": 5480,
+        "sha256": "35f7963ebd5f1f31041a6f045556fdc0dab5950f2ef376049dc518ced3a8878c",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-ff39919d.md",
+        "length": 8666,
+        "sha256": "5afd43041d274d1804cf6d2202b422e4c04e82c9df41d6a6b1e8beac23f90f2e",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-not-eb752f27.md",
+        "length": 5293,
+        "sha256": "c520a0558b8e17466dc44c704c57b9ffbcd419d8c136d271be3abdd3142eac8d",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-scorev2-4e052251.md",
+        "length": 4548,
+        "sha256": "550327241435c4613b0a27c901be3c58fadec12b1ab30b7455375564aeddd4e6",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-scorev2-5738c2f9.md",
+        "length": 5489,
+        "sha256": "8410ae08ac4ba6667bd57e8cb34bf8c73a632e08b2550de026688dfabdf5c272",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-url-79e12025.md",
+        "length": 8014,
+        "sha256": "52bd266d5a734adfec9ef25115d4edd029c9743acf9b34ee47462e320901cffe",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-url-7ffe96ec.md",
+        "length": 5371,
+        "sha256": "eecbb93c0c7c8652d71d3da3815818b115a98928dc85de16f7965bf19e6c06d2",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/active/tuf-url-9eb9f8fc.md",
+        "length": 8351,
+        "sha256": "3b998ed172fb93b15b0d414e6fd035d3f01bffd35b08d01512652b21639c7ba9",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/documents/index.json",
+        "length": 17667,
+        "sha256": "efae64f124ba4450454d7cc789554be42ed629db726724cb461a702ae5796b90",
+        "same": false,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/runtime/MEMORY.md",
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/runtime/USER.md",
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "same": true,
+        "leadOwnedState": false
+      },
+      {
+        "path": ".mnemon/runtime/memories.json",
+        "length": 36,
+        "sha256": "7c1051f6e2bc3943b7c1dbe4da229694455681b8875a346c99279e555edb733f",
+        "same": true,
+        "leadOwnedState": false
+      }
+    ],
+    "finalAudit": {
+      "checkedAt": "2026-12-08T08:22:44.1207863Z",
+      "baselineCount": 48,
+      "members": [
+        {
+          "path": ".automation/ITERATION.md",
+          "length": 7794,
+          "sha256": "2b6ae3c9c620275b50b3628b9a779641df69be2f19c63012c8ac222defd601f6",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/MODEL_PROBE.json",
+          "length": 1622,
+          "sha256": "f6ee0e81f7a443d1fa7d2f1adf9faf7bf2639eaad5e8591db10f93204a302d62",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/SCHEDULE_PROMPT.md",
+          "length": 5258,
+          "sha256": "83c2b1dc9b797474d7a8180ab584763320669f8bef561c84d7d071a8b868eb7a",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/STATE.json",
+          "length": 99468,
+          "sha256": "da0831e914ce1b8e11ada0b299abd11f576282e6852e6168de6ab93dd4b33822",
+          "same": false,
+          "leadOwnedState": true
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/local-initial.json",
+          "length": 2183525,
+          "sha256": "724092e1b430e088ef280e8aefc58b5d9fd787ede9ef240b663333aef4e6afa8",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/local-region-desktop.png",
+          "length": 287633,
+          "sha256": "bd93ad75d52c16e58be119e93dcb004e8945337ca21d0b58d51c5a118d2875fb",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/local-region-mobile.png",
+          "length": 70360,
+          "sha256": "81b074de20d713f4e83cf4a1b85a9b358e6c02a5b01c59da6ba29a83f7f933de",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/network-and-retry.json",
+          "length": 8368,
+          "sha256": "8010fcd028b78b470712955e3a96bd6602736cf50baac7f77a5f4a34756be866",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/official-after-retry.png",
+          "length": 567516,
+          "sha256": "013106a6460367afb5ab1514fb20000b5fbb53dfc46ae02fd041d7daf42ce2e5",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/official-before.json",
+          "length": 180,
+          "sha256": "93edacbc75a99d8df48ed209552e5f7d252b0335f5b7597b3407184a4fb326f0",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/official-before.png",
+          "length": 54143,
+          "sha256": "897a8e396b919ba8b7c8b8c43c7a55bd2b07b16cbe54b7c626dd2a68ef82fc04",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/official-board-before-filter.png",
+          "length": 609762,
+          "sha256": "286ffe31d4e697c5c0fc9c372fdc48a42f57624bf4b9153424621fcd74190d72",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/official-china-result.json",
+          "length": 3677,
+          "sha256": "e436aca1ee97638a955389940f752e54236df76256c2001729747314c6cb3e2d",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/official-china-result.png",
+          "length": 576647,
+          "sha256": "55f5e73beeba822ffcad0897899d01d70f77941d3495c98e9b54e60a0a32f047",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/official-china-selected.png",
+          "length": 541282,
+          "sha256": "ce53c0f8e7d48ce0b6eaf1d2ae5cd217ba565117054e1c17032e79a437f834d0",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/official-controls.json",
+          "length": 8797,
+          "sha256": "6ff9efc8acf03088e0f29fd28d9005f45828db613ef147a6217c5962ef717b4d",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/official-country-options.json",
+          "length": 44288,
+          "sha256": "272d1e9f7240612e3ec6736ca83105ec6777251518cf70619e69d1bc6f250233",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/official-country-options.png",
+          "length": 533371,
+          "sha256": "113494465a55a53e398b064ae20fbb4d28a99361249ff669c33c3f2c1ec5eab2",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/official-filter-open.json",
+          "length": 8431,
+          "sha256": "c412c597db41731397602e85a1cc3dcde3597d69dd306aeeb9592c36214fca7b",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/official-filter-open.png",
+          "length": 615225,
+          "sha256": "9f6b425b71f97125a58f2c0dd7f0ddbb5ebd008761e76f93da6d7c61bc96d75b",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/official-hit-test.json",
+          "length": 11709,
+          "sha256": "8e1399243daa930ff3bbd230fc9211a4bf18cd67a480ee2dd3bcfed755d0b03f",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/official-region-interaction.json",
+          "length": 5909,
+          "sha256": "7eae9de20bd9ee4a131024c3499d68dbd4223cb8f27a77fafdf4589b4977a2fe",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1000/public-api.json",
+          "length": 1791589,
+          "sha256": "9f3d5fa78db077b160a0c92fb216a9c6e2df3ff890564e23268d18840b2b0e59",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1300/core-attempt.json",
+          "length": 748,
+          "sha256": "b521384676192b1c9577366a90869d045ff74d08b3bf49bb60fe27e439a8e89b",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1300/official-before.png",
+          "length": 566860,
+          "sha256": "6ee009d8fb3320b7473424b56c2e25c223e14ddb7e843a4452e4e6172a28b427",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1300/official-current.png",
+          "length": 178842,
+          "sha256": "3ffca4a1a35b185537b9af0e3c60dea667fe7bc6548ef2ad2987990eaf90f0ad",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1300/official-filter.png",
+          "length": 639260,
+          "sha256": "adf77c0d7ab9c68a574a2f7eaab8be1a244f4e63d183f73c1a499c26f8692dfc",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-07-1300/race-attempt.json",
+          "length": 8809,
+          "sha256": "d3420aaa83b2f0f486773440348f783984fe8318cb9cac1880edb6aad3cac119",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".automation/evidence/2026-12-08-0400/scenario.md",
+          "length": 3883,
+          "sha256": "8db4f140d0c46a294449cd326f89a4732c874ccbe900ed04b3ddb147667896c6",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-61fa2a87.md",
+          "length": 5511,
+          "sha256": "87630480a366ede6e1d7ecac97f799c41f8a446c78a6c4fceff1fd237b5d2215",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-6bccf18f.md",
+          "length": 3585,
+          "sha256": "7e636da3a3709e1841e22b532c1afda37d4b68a13bd2a0273d7a691cd9faf153",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-8abbb1e9.md",
+          "length": 5698,
+          "sha256": "b5f66309686053e064a9dd68488cc1f8b18535e5d269c976df9985aa65dd3e6b",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-93240030.md",
+          "length": 3945,
+          "sha256": "44b3a835a78ca6ad98e75d0eb94f345746d5b1ecb7b9271cfb80caa587103dec",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-c8c86642.md",
+          "length": 7570,
+          "sha256": "d8b3f3f95c71c95c4064588edcec9618f90cd55869b84a9b3ca13fc891f1d2d0",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-e560d714.md",
+          "length": 7728,
+          "sha256": "e210a14c4659edf705a54c9a14ecfaf844e26d0678b5178b48d87297d0b318c2",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-f24b97fb.md",
+          "length": 8339,
+          "sha256": "968a5399295205204faf450c37dbf2f8c872873e12d6128224da7ddaa2ccab3c",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-f6e3177f.md",
+          "length": 5480,
+          "sha256": "35f7963ebd5f1f31041a6f045556fdc0dab5950f2ef376049dc518ced3a8878c",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-ff39919d.md",
+          "length": 8666,
+          "sha256": "5afd43041d274d1804cf6d2202b422e4c04e82c9df41d6a6b1e8beac23f90f2e",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-not-eb752f27.md",
+          "length": 5293,
+          "sha256": "c520a0558b8e17466dc44c704c57b9ffbcd419d8c136d271be3abdd3142eac8d",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-scorev2-4e052251.md",
+          "length": 4548,
+          "sha256": "550327241435c4613b0a27c901be3c58fadec12b1ab30b7455375564aeddd4e6",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-scorev2-5738c2f9.md",
+          "length": 5489,
+          "sha256": "8410ae08ac4ba6667bd57e8cb34bf8c73a632e08b2550de026688dfabdf5c272",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-url-79e12025.md",
+          "length": 8014,
+          "sha256": "52bd266d5a734adfec9ef25115d4edd029c9743acf9b34ee47462e320901cffe",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-url-7ffe96ec.md",
+          "length": 5371,
+          "sha256": "eecbb93c0c7c8652d71d3da3815818b115a98928dc85de16f7965bf19e6c06d2",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/active/tuf-url-9eb9f8fc.md",
+          "length": 8351,
+          "sha256": "3b998ed172fb93b15b0d414e6fd035d3f01bffd35b08d01512652b21639c7ba9",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/documents/index.json",
+          "length": 17667,
+          "sha256": "efae64f124ba4450454d7cc789554be42ed629db726724cb461a702ae5796b90",
+          "same": false,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/runtime/MEMORY.md",
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/runtime/USER.md",
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "same": true,
+          "leadOwnedState": false
+        },
+        {
+          "path": ".mnemon/runtime/memories.json",
+          "length": 36,
+          "sha256": "7c1051f6e2bc3943b7c1dbe4da229694455681b8875a346c99279e555edb733f",
+          "same": true,
+          "leadOwnedState": false
+        }
+      ],
+      "externalNewUntracked": [],
+      "policy": "Only metadata/hash; no .mnemon content read/write/edit/stage; STATE lead-owned"
+    },
+    "unchangedBaselineMembers": 46,
+    "unknownDrift": ".mnemon/documents/index.json metadata/hash changed; retained, no body read or write; matches first worker observation at final audit",
+    "mnemonMemberCount": 19
+  },
+  "resources": {
+    "checkedAt": "2026-12-08T08:22:43.8934408Z",
+    "marker": "tuf-20261208-1600-e491",
+    "registeredPids": [
+      708,
+      2636,
+      3396,
+      7972,
+      11628,
+      13384,
+      21936,
+      26940,
+      31512,
+      31792,
+      32448,
+      34140,
+      39880,
+      39980,
+      42312,
+      45932,
+      48228,
+      50772,
+      51108,
+      51352,
+      51708,
+      53972
+    ],
+    "alive": [],
+    "markerProcesses": [],
+    "listeners": [],
+    "allExited": true,
+    "browserIdentity": {
+      "ProcessId": 26940,
+      "ParentProcessId": 50208,
+      "CreationDate": "/Date(1796717366544)/",
+      "CommandLine": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --headless=new --remote-debugging-port=9637 --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-1600-e491/profile --no-first-run --no-default-browser-check --disable-extensions --disable-background-networking about:blank "
+    },
+    "serverIdentity": {
+      "ProcessId": 13384,
+      "ParentProcessId": 11256,
+      "CreationDate": "/Date(1796717471903)/",
+      "CommandLine": "\"C:\\Program Files\\nodejs\\node.exe\" C:/Users/18595/AppData/Local/Temp/tuf-20261208-1600-e491/server.mjs"
+    },
+    "browserClose": {
+      "at": "2026-12-08T08:22:11.043Z",
+      "contextsDisposed": [
+        "0A67007687EB06B9776D4746F799C895",
+        "336E7A7D91727C0FF52CCE229DC87827",
+        "34AF4C33F2898CE97D4229B214331BAE",
+        "5A9CEE96BC6D36A6186EA01D738A2192",
+        "9276719894CC6230C378473B7F528B0D"
+      ],
+      "reply": {}
+    },
+    "serverClose": {
+      "status": 200,
+      "body": "closed",
+      "at": "2026-12-08T08:22:11.054Z"
+    },
+    "beforeCloseProcessCount": 21,
+    "jobs": [
+      {
+        "id": "pwsh-2fbc260c96d941ff",
+        "status": "completed",
+        "exitCode": 0,
+        "collected": true
+      },
+      {
+        "id": "pwsh-07a9fdc22f0242b7",
+        "status": "completed",
+        "exitCode": 0,
+        "collected": true
+      },
+      {
+        "id": "pwsh-938447b97be14570",
+        "status": "completed",
+        "exitCode": 1,
+        "collected": true,
+        "note": "Initial independent date mapping failure; corrected final core reran foreground exit0"
+      }
+    ],
+    "terminals": 0,
+    "pendingActions": 0,
+    "limit": "Short foreground driver OS creation timestamps were not individually captured; all bounded tool calls returned. No old unknown job queried/retried; no Harness/SearchFilterHost touched. Temp/profile retained without reuse."
+  },
+  "schedule": {
+    "source": "lead actual schedule_view, subagent schedule tool denied visibility",
+    "status": "active",
+    "checkedAt": "2026-12-08T08:06:06.443Z",
+    "next": "2026-12-08T17:00:00+08:00"
+  },
+  "cognition": "SDK has no cognition_scan/update_entries/remove_entries/verify; alignment not claimed; protected memory not modified"
+}

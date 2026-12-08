@@ -1,0 +1,109 @@
+{
+  "pass": true,
+  "scenarioCount": 6,
+  "assertionCount": 6,
+  "skipped": [],
+  "restoredRealCount": 77,
+  "results": [
+    {
+      "name": "zero is retained and missing is excluded",
+      "min": "0",
+      "max": "0",
+      "ids": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "pass": true,
+      "method": "controlled temporary in-memory records, no intercepted/mock API"
+    },
+    {
+      "name": "negative percentage literal threshold",
+      "min": "-0.001",
+      "max": "-0.001",
+      "ids": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "pass": true,
+      "method": "controlled temporary in-memory records, no intercepted/mock API"
+    },
+    {
+      "name": "precision beyond four display decimals",
+      "min": "99.07259",
+      "max": "99.0726",
+      "ids": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "pass": true,
+      "method": "controlled temporary in-memory records, no intercepted/mock API"
+    },
+    {
+      "name": "finite outside100 retained without unsupported clamp",
+      "min": "101",
+      "max": "101",
+      "ids": [
+        10
+      ],
+      "actual": [
+        10
+      ],
+      "pass": true,
+      "method": "controlled temporary in-memory records, no intercepted/mock API"
+    },
+    {
+      "name": "bounded excludes null undefined empty whitespace NaN Infinity",
+      "min": "0",
+      "max": "101",
+      "ids": [
+        10,
+        3,
+        1
+      ],
+      "actual": [
+        10,
+        3,
+        1
+      ],
+      "pass": true,
+      "method": "controlled temporary in-memory records, no intercepted/mock API"
+    },
+    {
+      "name": "both empty restore all original fixture records",
+      "min": "",
+      "max": "",
+      "ids": [
+        10,
+        3,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "actual": [
+        10,
+        3,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "pass": true,
+      "method": "controlled temporary in-memory records, no intercepted/mock API"
+    }
+  ]
+}

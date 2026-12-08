@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-08T08:13:21.550Z",
+  "url": "https://tuforums.com/levels/2059",
+  "actions": [
+    "mouse dismiss public mod hint",
+    "mouse focus public player search + keyboard iri1a1c",
+    "mouse Hide Reclears state track to show both",
+    "mouse ACC sort icon (Sort by accuracy)"
+  ],
+  "state": {
+    "text": "Levels\nRankings\nCreators\nTools\nHelp\nSubmit\nSign in\n350PP\nID #2059\nBIKE\nV0W4N\n-\nTanger\n01:37\n3125\n180\n▼\n15\n1174\n\nFirst Clear\n\nDehznik\n | 27 July 2023\n\nHighest Score\n\njate\n | 4070.00\n\nHighest Speed\n\niri1a1c\n | 1.5x\n\nHighest Accuracy\n\njate\n | 100%\n\nTotal Clears\n\n77 (61)\n\nLowest Keycount\n\nxiaoyuY\n | 12K\nFull Info\nLeaderboard\nHide Reclears\n#38\niri1a1c\n823.54\n99.07%\n1×\n2\n11\n19\n3042\n45\n8\n0\nv2\nFeeling:\n20.9\nExpected:\n(None)\n15 August 2023\n#75\niri1a1c\n253.98\n97.27%\n1.5×\n15\n64\n70\n2942\n33\n16\n0\nv2\nFeeling:\nU3\nExpected:\n(None)\n18 August 2024\nWeb ADOFAI\nSort by accuracy",
+    "heads": [],
+    "labels": []
+  },
+  "automaticRequests": "Browser defaults; not asserted credentials:omit; no session/auth response read"
+}

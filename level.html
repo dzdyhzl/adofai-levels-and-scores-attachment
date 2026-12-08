@@ -75,6 +75,12 @@
         <label class="scoreRange">速度上限（倍，含）
           <input id="maxSpeed" type="number" step="any" placeholder="如 1.5" aria-describedby="speedRangeHint">
         </label>
+        <label class="scoreRange">准度下限（%，含）
+          <input id="minAccuracy" type="number" step="any" placeholder="如 99" aria-describedby="accuracyRangeHint">
+        </label>
+        <label class="scoreRange">准度上限（%，含）
+          <input id="maxAccuracy" type="number" step="any" placeholder="如 100" aria-describedby="accuracyRangeHint">
+        </label>
         <label>按 ScoreV2
           <select id="sortScoreV2">
             <option value="" selected>不排序</option>
@@ -105,10 +111,11 @@
         </label>
         <span id="passMeta" role="status" aria-live="polite"></span>
       </div>
-      <p id="recordModeHint" class="filterHint">最佳模式按已启用的 ScoreV2 → 准度 → 速度 → 时间排序依次取每位玩家第一条（升序较小优先，降序较大优先），再按玩家、分数与速度区间筛选、分页；同序或均不排序时按通关 ID 升序。缺失排序值置后，无玩家 ID 的记录分别保留。切回全部通关可查看不同速度、准度的记录。</p>
+      <p id="recordModeHint" class="filterHint">最佳模式按已启用的 ScoreV2 → 准度 → 速度 → 时间排序依次取每位玩家第一条（升序较小优先，降序较大优先），再按玩家、分数、速度与准度区间筛选、分页；同序或均不排序时按通关 ID 升序。缺失排序值置后，无玩家 ID 的记录分别保留。切回全部通关可查看不同速度、准度的记录。</p>
       <p class="filterHint">ScoreV2 显示接口原始分数精度，不另行计算；“—”表示缺失，0 表示零分。启用 ScoreV2 排序时优先比较分数，同分再比较其他已启用排序。</p>
       <p id="scoreRangeHint" class="filterHint">分数区间与玩家条件同时生效，两端包含，留空不限；最佳模式先按当前排序选代表，再检查其是否在区间内，不另挑达标通关。下限大于上限时无匹配；有边界时排除缺失分数。上方四项关键记录始终来自全部有效通关。</p>
       <p id="speedRangeHint" class="filterHint">速度以播放倍数填写，1 表示原速；上下限相同可只看该倍速。两端包含、留空不限，与玩家和分数区间同时生效；最佳模式先选代表再筛速度，不另挑区间内通关。有边界时排除缺失速度，下限大于上限时无匹配。</p>
+      <p id="accuracyRangeHint" class="filterHint">准度按百分数填写，99 表示 99%；以接口 accuracy × 100 的原始数值比较，不按表格显示位数取整。两端包含、留空不限，与玩家、ScoreV2 和速度同时生效；最佳模式先选代表再筛准度。有边界时排除缺失准度，下限大于上限时无匹配。</p>
       <p id="playerFilterHint" class="filterHint">玩家名支持部分匹配，不区分大小写；输入 #54 可按玩家 ID 精确查找。</p>
       <div class="passShare">
         <button id="sharePassView" class="secondary" type="button">复制当前记录链接</button>
@@ -174,7 +181,9 @@
       minScoreV2: document.getElementById("minScoreV2"),
       maxScoreV2: document.getElementById("maxScoreV2"),
       minSpeed: document.getElementById("minSpeed"),
-      maxSpeed: document.getElementById("maxSpeed")
+      maxSpeed: document.getElementById("maxSpeed"),
+      minAccuracy: document.getElementById("minAccuracy"),
+      maxAccuracy: document.getElementById("maxAccuracy")
     };
     const recordMode = document.getElementById("recordMode");
     const clearPlayerFilter = document.getElementById("clearPlayerFilter");
@@ -499,18 +508,19 @@
       const pool = recordMode.value === "best" ? bestPasses(ordered) : ordered;
       const ranges = [
         { field: "scoreV2", label: "ScoreV2", min: passFilterInputs.minScoreV2.valueAsNumber, max: passFilterInputs.maxScoreV2.valueAsNumber },
-        { field: "speed", label: "速度", min: passFilterInputs.minSpeed.valueAsNumber, max: passFilterInputs.maxSpeed.valueAsNumber }
+        { field: "speed", label: "速度", min: passFilterInputs.minSpeed.valueAsNumber, max: passFilterInputs.maxSpeed.valueAsNumber },
+        { field: "accuracy", label: "准度", min: passFilterInputs.minAccuracy.valueAsNumber, max: passFilterInputs.maxAccuracy.valueAsNumber, scale: 100 }
       ];
       const hasRange = ranges.some(({ min, max }) => Number.isFinite(min) || Number.isFinite(max));
       const list = pool.filter((pass) =>
         (!query || (idMatch
           ? Number(pass.playerId) === Number(idMatch[1])
           : playerName(pass).toLowerCase().includes(query)))
-          && ranges.every(({ field, min, max }) => {
+          && ranges.every(({ field, min, max, scale = 1 }) => {
             if (!Number.isFinite(min) && !Number.isFinite(max)) return true;
             const value = passSortValue(pass, field);
-            return value != null && (!Number.isFinite(min) || value >= min)
-              && (!Number.isFinite(max) || value <= max);
+            return value != null && (!Number.isFinite(min) || value * scale >= min)
+              && (!Number.isFinite(max) || value * scale <= max);
           }));
       clearPlayerFilter.disabled = playerFilter.value.length === 0;
       const summary = recordMode.value === "best"
@@ -521,7 +531,7 @@
       passEmpty.hidden = list.length !== 0;
       const invalidRange = ranges.find(({ min, max }) => min > max);
       passEmpty.textContent = invalidRange ? `${invalidRange.label} 下限大于上限，请修改区间。`
-        : query || hasRange ? "没有匹配的通关记录，请修改玩家、ScoreV2 或速度区间。" : "暂无公开有效通关记录。";
+        : query || hasRange ? "没有匹配的通关记录，请修改玩家、ScoreV2、速度或准度区间。" : "暂无公开有效通关记录。";
       const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
       page = Math.min(page, pages);
       const start = (page - 1) * PAGE_SIZE;

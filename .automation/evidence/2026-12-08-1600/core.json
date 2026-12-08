@@ -1,0 +1,1015 @@
+{
+  "pass": true,
+  "scenarioCount": 19,
+  "behaviorAssertionCount": 41,
+  "globalCardDiagnostics": 19,
+  "errors": [],
+  "skipped": [],
+  "results": [
+    {
+      "name": "old-default",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": null,
+        "url": "http://127.0.0.1:8337/level.html?id=2059#passesPanel",
+        "values": {
+          "player": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "",
+          "maxAccuracy": ""
+        }
+      },
+      "renderedIds": [
+        14570,
+        59090,
+        41394,
+        59076,
+        33095,
+        34807,
+        9178,
+        25390,
+        58988,
+        66013,
+        66859,
+        71637,
+        40258,
+        64384,
+        71887,
+        48405,
+        44265,
+        10878,
+        67947,
+        40153,
+        52859,
+        71889,
+        39907,
+        38445,
+        21323,
+        19587,
+        30869,
+        23585,
+        18225,
+        4981,
+        5570,
+        24672,
+        32437,
+        24694,
+        35473,
+        8860,
+        42694,
+        3930,
+        4922,
+        10951,
+        21373,
+        35193,
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        10546,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        4426,
+        37707,
+        41345,
+        3683,
+        10995,
+        18353,
+        25047
+      ],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "old default first 20 complete cells unchanged",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "at-least-99",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 42 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": null,
+        "url": "http://127.0.0.1:8337/level.html?id=2059&minAccuracy=99#passesPanel",
+        "values": {
+          "player": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "99",
+          "maxAccuracy": ""
+        }
+      },
+      "renderedIds": [
+        14570,
+        59090,
+        41394,
+        59076,
+        33095,
+        34807,
+        9178,
+        25390,
+        58988,
+        66013,
+        66859,
+        71637,
+        40258,
+        64384,
+        71887,
+        48405,
+        44265,
+        10878,
+        67947,
+        40153,
+        52859,
+        71889,
+        39907,
+        38445,
+        21323,
+        19587,
+        30869,
+        23585,
+        18225,
+        4981,
+        5570,
+        24672,
+        32437,
+        24694,
+        35473,
+        8860,
+        42694,
+        3930,
+        4922,
+        10951,
+        21373,
+        35193
+      ],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "at-most-98",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 10 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": null,
+        "url": "http://127.0.0.1:8337/level.html?id=2059&maxAccuracy=98#passesPanel",
+        "values": {
+          "player": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "",
+          "maxAccuracy": "98"
+        }
+      },
+      "renderedIds": [
+        5859,
+        69599,
+        15318,
+        4426,
+        37707,
+        41345,
+        3683,
+        10995,
+        18353,
+        25047
+      ],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "97-to-99",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 34 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": null,
+        "url": "http://127.0.0.1:8337/level.html?id=2059&minAccuracy=97&maxAccuracy=99#passesPanel",
+        "values": {
+          "player": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "97",
+          "maxAccuracy": "99"
+        }
+      },
+      "renderedIds": [
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        10546,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        4426,
+        37707,
+        41345,
+        3683,
+        10995,
+        18353
+      ],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "exact-100",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 2 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": null,
+        "url": "http://127.0.0.1:8337/level.html?id=2059&minAccuracy=100&maxAccuracy=100#passesPanel",
+        "values": {
+          "player": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "100",
+          "maxAccuracy": "100"
+        }
+      },
+      "renderedIds": [
+        14570,
+        59090
+      ],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "raw-endpoint",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 1 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": null,
+        "url": "http://127.0.0.1:8337/level.html?id=2059&player=%2354&minAccuracy=99.0725935401343&maxAccuracy=99.0725935401343#passesPanel",
+        "values": {
+          "player": "#54",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "99.0725935401343",
+          "maxAccuracy": "99.0725935401343"
+        }
+      },
+      "renderedIds": [
+        3930
+      ],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "beyond-local-display",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 0 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": "没有匹配的通关记录，请修改玩家、ScoreV2、速度或准度区间。",
+        "url": "http://127.0.0.1:8337/level.html?id=2059&player=%2354&minAccuracy=99.0726#passesPanel",
+        "values": {
+          "player": "#54",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "99.0726",
+          "maxAccuracy": ""
+        }
+      },
+      "renderedIds": [],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "beyond-official-display",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 1 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": null,
+        "url": "http://127.0.0.1:8337/level.html?id=2059&player=%2354&maxAccuracy=99.07#passesPanel",
+        "values": {
+          "player": "#54",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "",
+          "maxAccuracy": "99.07"
+        }
+      },
+      "renderedIds": [
+        10995
+      ],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "precise-upper",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 1 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": null,
+        "url": "http://127.0.0.1:8337/level.html?id=2059&player=%2354&maxAccuracy=99.07259#passesPanel",
+        "values": {
+          "player": "#54",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "",
+          "maxAccuracy": "99.07259"
+        }
+      },
+      "renderedIds": [
+        10995
+      ],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "best-before-range",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 0 / 61 条；每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "empty": "没有匹配的通关记录，请修改玩家、ScoreV2、速度或准度区间。",
+        "url": "http://127.0.0.1:8337/level.html?id=2059&records=best&player=%2354&maxAccuracy=98#passesPanel",
+        "values": {
+          "player": "#54",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "",
+          "maxAccuracy": "98"
+        }
+      },
+      "renderedIds": [],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "best-ascending",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 1 / 61 条；每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "empty": null,
+        "url": "http://127.0.0.1:8337/level.html?id=2059&records=best&player=%2354&accuracy=asc&maxAccuracy=98#passesPanel",
+        "values": {
+          "player": "#54",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "",
+          "maxAccuracy": "98"
+        }
+      },
+      "renderedIds": [
+        10995
+      ],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "combined",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 3 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": null,
+        "url": "http://127.0.0.1:8337/level.html?id=2059&minScoreV2=250&maxScoreV2=900&minSpeed=1.1&minAccuracy=97&maxAccuracy=99#passesPanel",
+        "values": {
+          "player": "",
+          "minScoreV2": "250",
+          "maxScoreV2": "900",
+          "minSpeed": "1.1",
+          "maxSpeed": "",
+          "minAccuracy": "97",
+          "maxAccuracy": "99"
+        }
+      },
+      "renderedIds": [
+        10546,
+        4426,
+        10995
+      ],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "name-and-page",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 2,
+        "meta": "匹配 21 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": null,
+        "url": "http://127.0.0.1:8337/level.html?id=2059&player=a&minAccuracy=99&page=2#passesPanel",
+        "values": {
+          "player": "a",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "99",
+          "maxAccuracy": ""
+        }
+      },
+      "renderedIds": [
+        14570,
+        34807,
+        58988,
+        71637,
+        40258,
+        64384,
+        48405,
+        44265,
+        10878,
+        40153,
+        52859,
+        71889,
+        19587,
+        30869,
+        23585,
+        24672,
+        24694,
+        8860,
+        42694,
+        3930,
+        35193
+      ],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "zero",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 0 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": "没有匹配的通关记录，请修改玩家、ScoreV2、速度或准度区间。",
+        "url": "http://127.0.0.1:8337/level.html?id=2059&minAccuracy=0&maxAccuracy=0#passesPanel",
+        "values": {
+          "player": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "0",
+          "maxAccuracy": "0"
+        }
+      },
+      "renderedIds": [],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "negative",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 0 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": "没有匹配的通关记录，请修改玩家、ScoreV2、速度或准度区间。",
+        "url": "http://127.0.0.1:8337/level.html?id=2059&minAccuracy=-1&maxAccuracy=-0.1#passesPanel",
+        "values": {
+          "player": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "-1",
+          "maxAccuracy": "-0.1"
+        }
+      },
+      "renderedIds": [],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "contradictory",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 0 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": "准度 下限大于上限，请修改区间。",
+        "url": "http://127.0.0.1:8337/level.html?id=2059&minAccuracy=100&maxAccuracy=99#passesPanel",
+        "values": {
+          "player": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "100",
+          "maxAccuracy": "99"
+        }
+      },
+      "renderedIds": [],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "contradictory bounds preserved and explicit hint",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "invalid-url",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": null,
+        "url": "http://127.0.0.1:8337/level.html?id=2059#passesPanel",
+        "values": {
+          "player": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "",
+          "maxAccuracy": ""
+        }
+      },
+      "renderedIds": [
+        14570,
+        59090,
+        41394,
+        59076,
+        33095,
+        34807,
+        9178,
+        25390,
+        58988,
+        66013,
+        66859,
+        71637,
+        40258,
+        64384,
+        71887,
+        48405,
+        44265,
+        10878,
+        67947,
+        40153,
+        52859,
+        71889,
+        39907,
+        38445,
+        21323,
+        19587,
+        30869,
+        23585,
+        18225,
+        4981,
+        5570,
+        24672,
+        32437,
+        24694,
+        35473,
+        8860,
+        42694,
+        3930,
+        4922,
+        10951,
+        21373,
+        35193,
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        10546,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        4426,
+        37707,
+        41345,
+        3683,
+        10995,
+        18353,
+        25047
+      ],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "illegal and nonfinite values normalize empty in controls and URL",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "clamped-page",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 2,
+        "meta": "匹配 35 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "empty": null,
+        "url": "http://127.0.0.1:8337/level.html?id=2059&maxAccuracy=99&page=2#passesPanel",
+        "values": {
+          "player": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "",
+          "maxAccuracy": "99"
+        }
+      },
+      "renderedIds": [
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        10546,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        4426,
+        37707,
+        41345,
+        3683,
+        10995,
+        18353,
+        25047
+      ],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "score-best",
+      "method": "controlled history.pushState + actual restorePassView, complete DOM pages via goToPage",
+      "initial": {
+        "page": 1,
+        "meta": "匹配 28 / 61 条；每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "empty": null,
+        "url": "http://127.0.0.1:8337/level.html?id=2059&records=best&scoreV2=asc&minAccuracy=99&maxSpeed=1#passesPanel",
+        "values": {
+          "player": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "1",
+          "minAccuracy": "99",
+          "maxAccuracy": ""
+        }
+      },
+      "renderedIds": [
+        35193,
+        21373,
+        10951,
+        4922,
+        42694,
+        35473,
+        24694,
+        18225,
+        24672,
+        19587,
+        71889,
+        52859,
+        23585,
+        30869,
+        40153,
+        38445,
+        67947,
+        44265,
+        71887,
+        64384,
+        10878,
+        66859,
+        66013,
+        25390,
+        9178,
+        59076,
+        14570,
+        59090
+      ],
+      "assertions": [
+        {
+          "name": "complete rendered IDs equal independent Decimal ordered set",
+          "pass": true
+        },
+        {
+          "name": "global cards retain prechange full collection",
+          "pass": true
+        },
+        {
+          "name": "requested page is clamped to filtered set",
+          "pass": true
+        }
+      ]
+    }
+  ]
+}
