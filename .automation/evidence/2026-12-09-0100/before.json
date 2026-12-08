@@ -1,0 +1,19 @@
+{
+  "url": "http://127.0.0.1:8263/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+  "title": "2026-12-06 · 总分名次 · 查询：Jipper",
+  "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+  "date": "2026-12-06",
+  "metric": "generalScore",
+  "query": "Jipper",
+  "link": "http://127.0.0.1:8263/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+  "rows": [
+    [
+      "2",
+      "Jipper",
+      "25"
+    ]
+  ],
+  "buttons": [],
+  "timeOrigin": 1796750012803,
+  "historyLength": 2
+}

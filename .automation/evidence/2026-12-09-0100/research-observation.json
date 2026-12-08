@@ -1,0 +1,19 @@
+{
+  "obs": {
+    "url": "https://tuforums.com/leaderboard",
+    "query": "Jipper",
+    "active": "INPUT",
+    "text": "Levels\nRankings\nCreators\nTools\nHelp\nSubmit\nSign in\nBack to present\nLeaderboard history\nYEAR\n2026\nMONTH\nDecember\nDAY\n07\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\n\n2026-12-07\n\n1 Total Results\n\nYou've reached the end!\n\n0"
+  },
+  "bounds": {
+    "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+    "method": "GET",
+    "credentials": "omit",
+    "status": 200,
+    "body": {
+      "minDate": "2019-11-01",
+      "maxDate": "2026-12-07",
+      "scoringVersion": "2026-01-es-parity-v1"
+    }
+  }
+}

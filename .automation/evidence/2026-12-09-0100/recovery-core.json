@@ -1,0 +1,842 @@
+{
+  "kind": "native activation; controlled focus preparation noted",
+  "checks": [
+    {
+      "label": "initial ordered DOM",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+        "title": "2026-12-06 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-12-06",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751715407.6,
+        "historyLength": 4
+      }
+    },
+    {
+      "label": "initial URL/link",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+        "title": "2026-12-06 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-12-06",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751715407.6,
+        "historyLength": 4
+      }
+    },
+    {
+      "label": "mouse next ordered DOM",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "title": "2026-12-07 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-12-07",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": true
+          }
+        ],
+        "timeOrigin": 1796751715407.6,
+        "historyLength": 5
+      }
+    },
+    {
+      "label": "mouse next URL/link",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "title": "2026-12-07 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-12-07",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": true
+          }
+        ],
+        "timeOrigin": 1796751715407.6,
+        "historyLength": 5
+      }
+    },
+    {
+      "label": "max boundary",
+      "ok": true,
+      "detail": [
+        {
+          "id": "",
+          "text": "最早日期",
+          "disabled": false
+        },
+        {
+          "id": "",
+          "text": "前一天",
+          "disabled": false
+        },
+        {
+          "id": "",
+          "text": "后一天",
+          "disabled": true
+        },
+        {
+          "id": "",
+          "text": "最新日期",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "label": "disabled next adds no request",
+      "ok": true,
+      "detail": {
+        "atMax": 6,
+        "after": 6
+      }
+    },
+    {
+      "label": "mouse previous ordered DOM",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+        "title": "2026-12-06 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-12-06",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751715407.6,
+        "historyLength": 6
+      }
+    },
+    {
+      "label": "mouse previous URL/link",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+        "title": "2026-12-06 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-12-06",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-06&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751715407.6,
+        "historyLength": 6
+      }
+    },
+    {
+      "label": "mouse earliest ordered DOM",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2019-11-01&metric=generalScore&query=Jipper",
+        "title": "2019-11-01 · 总分名次 · 查询：Jipper",
+        "status": "该日期及查询条件下没有匹配玩家。",
+        "date": "2019-11-01",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2019-11-01&metric=generalScore&query=Jipper",
+        "rows": [],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751715407.6,
+        "historyLength": 7
+      }
+    },
+    {
+      "label": "mouse earliest URL/link",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2019-11-01&metric=generalScore&query=Jipper",
+        "title": "2019-11-01 · 总分名次 · 查询：Jipper",
+        "status": "该日期及查询条件下没有匹配玩家。",
+        "date": "2019-11-01",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2019-11-01&metric=generalScore&query=Jipper",
+        "rows": [],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751715407.6,
+        "historyLength": 7
+      }
+    },
+    {
+      "label": "min boundary",
+      "ok": true,
+      "detail": [
+        {
+          "id": "",
+          "text": "最早日期",
+          "disabled": true
+        },
+        {
+          "id": "",
+          "text": "前一天",
+          "disabled": true
+        },
+        {
+          "id": "",
+          "text": "后一天",
+          "disabled": false
+        },
+        {
+          "id": "",
+          "text": "最新日期",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "label": "disabled previous adds no request",
+      "ok": true,
+      "detail": {
+        "atMin": 8,
+        "after": 8
+      }
+    },
+    {
+      "label": "native Space latest (controlled focus) ordered DOM",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "title": "2026-12-07 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-12-07",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": true
+          }
+        ],
+        "timeOrigin": 1796751715407.6,
+        "historyLength": 8
+      }
+    },
+    {
+      "label": "native Space latest (controlled focus) URL/link",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "title": "2026-12-07 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-12-07",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": true
+          }
+        ],
+        "timeOrigin": 1796751715407.6,
+        "historyLength": 8
+      }
+    },
+    {
+      "label": "reload ordered DOM",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "title": "2026-12-07 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-12-07",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": true
+          }
+        ],
+        "timeOrigin": 1796751718995.5,
+        "historyLength": 8
+      }
+    },
+    {
+      "label": "reload URL/link",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "title": "2026-12-07 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-12-07",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": true
+          }
+        ],
+        "timeOrigin": 1796751718995.5,
+        "historyLength": 8
+      }
+    },
+    {
+      "label": "reload creates new document",
+      "ok": true,
+      "detail": {
+        "before": 1796751715407.6,
+        "after": 1796751718995.5
+      }
+    },
+    {
+      "label": "native Alt Left ordered DOM",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2019-11-01&metric=generalScore&query=Jipper",
+        "title": "2019-11-01 · 总分名次 · 查询：Jipper",
+        "status": "该日期及查询条件下没有匹配玩家。",
+        "date": "2019-11-01",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2019-11-01&metric=generalScore&query=Jipper",
+        "rows": [],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751718995.5,
+        "historyLength": 8
+      }
+    },
+    {
+      "label": "native Alt Left URL/link",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2019-11-01&metric=generalScore&query=Jipper",
+        "title": "2019-11-01 · 总分名次 · 查询：Jipper",
+        "status": "该日期及查询条件下没有匹配玩家。",
+        "date": "2019-11-01",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2019-11-01&metric=generalScore&query=Jipper",
+        "rows": [],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751718995.5,
+        "historyLength": 8
+      }
+    },
+    {
+      "label": "native Alt Right ordered DOM",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "title": "2026-12-07 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-12-07",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": true
+          }
+        ],
+        "timeOrigin": 1796751718995.5,
+        "historyLength": 8
+      }
+    },
+    {
+      "label": "native Alt Right URL/link",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "title": "2026-12-07 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-12-07",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": true
+          }
+        ],
+        "timeOrigin": 1796751718995.5,
+        "historyLength": 8
+      }
+    }
+  ],
+  "automaticRequests": [
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2019-11-01&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2019-11-01&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    }
+  ],
+  "diagnostics": []
+}

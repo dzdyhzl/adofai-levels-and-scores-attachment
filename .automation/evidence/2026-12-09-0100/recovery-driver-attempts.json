@@ -1,0 +1,26 @@
+{
+  "initialMouse": "not delivered; no input events or product exception",
+  "correction": "Page.bringToFront and focus emulation on dedicated context only",
+  "events": [
+    {
+      "type": "mousedown",
+      "x": 333,
+      "y": 299,
+      "target": "后一天",
+      "trusted": true
+    },
+    {
+      "type": "click",
+      "x": 333,
+      "y": 299,
+      "target": "后一天",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "key": "Tab",
+      "target": "后一天",
+      "trusted": true
+    }
+  ]
+}

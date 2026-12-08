@@ -4,6 +4,7 @@ const historyMetric = document.getElementById("historyMetric");
 const historyQuery = document.getElementById("historyQuery");
 const historySubmit = document.getElementById("historySubmit");
 const historyLink = document.getElementById("historyLink");
+const historyDateButtons = document.querySelectorAll("#historyDateNav button");
 const retryBounds = document.getElementById("retryBounds");
 const historyResults = document.getElementById("historyResults");
 const historyTitle = document.getElementById("historyTitle");
@@ -86,10 +87,31 @@ async function loadHistoryPage(page, historyMethod = "pushState") {
   }
 }
 
+function updateHistoryDateButtons() {
+  const date = submittedHistory?.date;
+  for (const button of historyDateButtons) {
+    const atStart = button.dataset.date === "min" || button.dataset.date === "-1";
+    button.disabled = historySubmit.disabled || !date || (atStart ? date <= historyDate.min : date >= historyDate.max);
+  }
+}
+
+for (const button of historyDateButtons) {
+  button.addEventListener("click", () => {
+    historyDate.value = submittedHistory.date;
+    historyMetric.value = submittedHistory.metric;
+    historyQuery.value = submittedHistory.name;
+    const target = button.dataset.date;
+    if (target === "min" || target === "max") historyDate.value = historyDate[target];
+    else historyDate.stepUp(Number(target));
+    submitHistory();
+  });
+}
+
 function submitHistory(page = 1, historyMethod = "pushState") {
   if (!historyDate.checkValidity()) {
     ++historyRequest;
     submittedHistory = null;
+    updateHistoryDateButtons();
     historyLink.hidden = true;
     clearHistoryResults();
     historyResults.setAttribute("aria-busy", "false");
@@ -100,6 +122,7 @@ function submitHistory(page = 1, historyMethod = "pushState") {
     return;
   }
   submittedHistory = { date: historyDate.value, metric: historyMetric.value, name: historyQuery.value.trim() };
+  updateHistoryDateButtons();
   loadHistoryPage(page, historyMethod);
 }
 
@@ -124,6 +147,7 @@ addEventListener("popstate", () => {
 
 async function loadHistoryBounds() {
   historySubmit.disabled = true;
+  updateHistoryDateButtons();
   retryBounds.hidden = true;
   historyResults.setAttribute("aria-busy", "true");
   historyStatus.classList.remove("error");

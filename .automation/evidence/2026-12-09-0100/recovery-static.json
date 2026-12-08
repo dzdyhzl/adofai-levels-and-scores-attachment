@@ -1,0 +1,27 @@
+{
+  "ids": [
+    "historyForm",
+    "historyDate",
+    "historyMetric",
+    "historyQuery",
+    "historySubmit",
+    "historyDateNav",
+    "dateNavHint",
+    "boundsHint",
+    "historyHint",
+    "historyLink",
+    "historyResults",
+    "historyTitle",
+    "status",
+    "retryBounds",
+    "historyTable",
+    "historyBody",
+    "pager",
+    "pageNumbers"
+  ],
+  "duplicates": [],
+  "productJs": "node --check exit0",
+  "redundancyReview": "32 added lines only. Reuses submittedHistory, submitHistory, loadHistoryPage, native date.stepUp and existing toolbar. No duplicated request, filter, pager, URL state, cache or compatibility branch. No production changes needed after review.",
+  "nativeCore": 21,
+  "edgeAssertions": 13
+}

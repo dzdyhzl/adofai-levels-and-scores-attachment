@@ -36,6 +36,13 @@
         <label>查找玩家<input id="historyQuery" type="search" placeholder="公开姓名查询" autocomplete="off" aria-describedby="historyHint"></label>
         <button id="historySubmit" type="submit" disabled>查询历史</button>
       </form>
+      <div id="historyDateNav" class="toolbar" role="group" aria-label="切换已提交查询日期" aria-describedby="dateNavHint">
+        <button type="button" data-date="min" disabled>最早日期</button>
+        <button type="button" data-date="-1" disabled>前一天</button>
+        <button type="button" data-date="1" disabled>后一天</button>
+        <button type="button" data-date="max" disabled>最新日期</button>
+      </div>
+      <p id="dateNavHint" class="rangeHint">日期快捷导航立即查询第1页，沿用已提交的指标和姓名，覆盖尚未提交的编辑。</p>
       <p id="boundsHint" class="rangeHint">正在读取可用日期…</p>
       <p id="historyHint" class="rangeHint">姓名按公开接口查询，留空查看全部。修改条件后请重新查询；翻页沿用已提交条件。</p>
       <p class="rangeHint"><a id="historyLink" target="_blank" rel="noopener" hidden>打开固定查询链接</a> · 可用浏览器复制链接地址；只包含已提交条件，刷新和前后退可恢复。</p>

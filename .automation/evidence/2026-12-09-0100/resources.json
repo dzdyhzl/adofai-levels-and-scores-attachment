@@ -1,0 +1,55 @@
+{
+  "marker": "tuf-20261209-0100-r1-7d24",
+  "cwd": "G:/adofai/code/level and score attachment",
+  "temp": "C:/Users/18595/AppData/Local/Temp/tuf-20261209-0100-r1-7d24",
+  "server": {
+    "pid": 20348,
+    "parent": 20004,
+    "creationUTC": "2026-12-08T17:39:58.6244950Z",
+    "port": 8264
+  },
+  "browser": {
+    "pid": 53652,
+    "parent": 20348,
+    "creationUTC": "2026-12-08T17:39:58.7225640Z",
+    "port": 9614,
+    "profile": "anonymous-profile",
+    "emptyNew": true
+  },
+  "identityVerifiedBeforeClose": [
+    "PID",
+    "parentPID",
+    "creationUTC",
+    "exactCommandLine",
+    "marker/profile/script",
+    "cwd",
+    "portOwner"
+  ],
+  "contextsBefore": [
+    "80BB32340BC0EE73CBCF4F6C4805EFF7"
+  ],
+  "contextsAfter": [],
+  "browserCloseAck": {},
+  "serverShutdownHTTP": 200,
+  "job": {
+    "id": "pwsh-e18518ec1b9f42ec",
+    "status": "completed",
+    "exit": 0
+  },
+  "finalCheck": {
+    "at": "2026-12-09T01:44:36.4609200+08:00",
+    "markerCount": 0,
+    "knownPIDCount": 0,
+    "listenerCount": 0,
+    "terminalsStarted": 0
+  },
+  "oldAuditGap": {
+    "marker": "tuf-20261209-0100-a83e",
+    "job": "pwsh-7ebc453d33c84070",
+    "status": "unknown job after runtime interruption",
+    "normalCloseReceipt": false,
+    "exitCode": null,
+    "priorSafetyCheck": "original PID/marker/ports absent; no normal-close claim"
+  },
+  "profilesPreservedNotReused": true
+}

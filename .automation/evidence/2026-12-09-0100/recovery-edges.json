@@ -1,0 +1,1371 @@
+{
+  "kind": "native draft + controlled date setup and network failure; no product helpers imported",
+  "checks": [
+    {
+      "label": "initial page2 independent ordered20",
+      "ok": true,
+      "detail": {
+        "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=20&limit=20",
+        "credentials": "omit",
+        "status": 200,
+        "expected": [
+          {
+            "id": 3123,
+            "name": "ms",
+            "historicalRankedScoreRank": 7,
+            "historicalGeneralScoreRank": 20
+          },
+          {
+            "id": 319,
+            "name": "Flowey",
+            "historicalRankedScoreRank": 58,
+            "historicalGeneralScoreRank": 21
+          },
+          {
+            "id": 778,
+            "name": "샐러드",
+            "historicalRankedScoreRank": 19,
+            "historicalGeneralScoreRank": 22
+          },
+          {
+            "id": 5,
+            "name": "TrusionSFM",
+            "historicalRankedScoreRank": 37,
+            "historicalGeneralScoreRank": 23
+          },
+          {
+            "id": 798,
+            "name": "KR_kar98",
+            "historicalRankedScoreRank": 18,
+            "historicalGeneralScoreRank": 24
+          },
+          {
+            "id": 3865,
+            "name": "twSAR",
+            "historicalRankedScoreRank": 23,
+            "historicalGeneralScoreRank": 25
+          },
+          {
+            "id": 98,
+            "name": "거울 <- 이새끼 초상권 침해로 신고해야 하는거 아님?",
+            "historicalRankedScoreRank": 20,
+            "historicalGeneralScoreRank": 26
+          },
+          {
+            "id": 801,
+            "name": "Pomegranate丶ye",
+            "historicalRankedScoreRank": 57,
+            "historicalGeneralScoreRank": 27
+          },
+          {
+            "id": 13,
+            "name": "Dehznik",
+            "historicalRankedScoreRank": 138,
+            "historicalGeneralScoreRank": 29
+          },
+          {
+            "id": 4926,
+            "name": "leesj17",
+            "historicalRankedScoreRank": 28,
+            "historicalGeneralScoreRank": 29
+          },
+          {
+            "id": 1,
+            "name": "유수찬",
+            "historicalRankedScoreRank": 16,
+            "historicalGeneralScoreRank": 31
+          },
+          {
+            "id": 1152,
+            "name": "MalibicGroply",
+            "historicalRankedScoreRank": 24,
+            "historicalGeneralScoreRank": 32
+          },
+          {
+            "id": 3377,
+            "name": "아즈",
+            "historicalRankedScoreRank": 45,
+            "historicalGeneralScoreRank": 33
+          },
+          {
+            "id": 43,
+            "name": "Doomfist",
+            "historicalRankedScoreRank": 35,
+            "historicalGeneralScoreRank": 34
+          },
+          {
+            "id": 4716,
+            "name": "VIPmakura",
+            "historicalRankedScoreRank": 17,
+            "historicalGeneralScoreRank": 34
+          },
+          {
+            "id": 1395,
+            "name": "Ggyachi",
+            "historicalRankedScoreRank": 12,
+            "historicalGeneralScoreRank": 36
+          },
+          {
+            "id": 7262,
+            "name": "이다정",
+            "historicalRankedScoreRank": 31,
+            "historicalGeneralScoreRank": 36
+          },
+          {
+            "id": 477,
+            "name": "みけ",
+            "historicalRankedScoreRank": 62,
+            "historicalGeneralScoreRank": 37
+          },
+          {
+            "id": 745,
+            "name": "뽀로로<<<< AI안경쓰고 의대간거아님?",
+            "historicalRankedScoreRank": 39,
+            "historicalGeneralScoreRank": 38
+          },
+          {
+            "id": 601,
+            "name": "[ADOFAI] Bluze",
+            "historicalRankedScoreRank": 38,
+            "historicalGeneralScoreRank": 39
+          }
+        ],
+        "actual": {
+          "url": "http://127.0.0.1:8264/history.html?date=2026-12-06&metric=generalScore&page=2",
+          "title": "2026-12-06 · 总分名次",
+          "status": "匹配 3874 位玩家 · 第 2 / 194 页 · 按历史名次升序",
+          "date": "2026-12-06",
+          "metric": "generalScore",
+          "query": "",
+          "link": "http://127.0.0.1:8264/history.html?date=2026-12-06&metric=generalScore&page=2",
+          "rows": [
+            [
+              "20",
+              "ms",
+              "3123"
+            ],
+            [
+              "21",
+              "Flowey",
+              "319"
+            ],
+            [
+              "22",
+              "샐러드",
+              "778"
+            ],
+            [
+              "23",
+              "TrusionSFM",
+              "5"
+            ],
+            [
+              "24",
+              "KR_kar98",
+              "798"
+            ],
+            [
+              "25",
+              "twSAR",
+              "3865"
+            ],
+            [
+              "26",
+              "거울 <- 이새끼 초상권 침해로 신고해야 하는거 아님?",
+              "98"
+            ],
+            [
+              "27",
+              "Pomegranate丶ye",
+              "801"
+            ],
+            [
+              "29",
+              "Dehznik",
+              "13"
+            ],
+            [
+              "29",
+              "leesj17",
+              "4926"
+            ],
+            [
+              "31",
+              "유수찬",
+              "1"
+            ],
+            [
+              "32",
+              "MalibicGroply",
+              "1152"
+            ],
+            [
+              "33",
+              "아즈",
+              "3377"
+            ],
+            [
+              "34",
+              "Doomfist",
+              "43"
+            ],
+            [
+              "34",
+              "VIPmakura",
+              "4716"
+            ],
+            [
+              "36",
+              "Ggyachi",
+              "1395"
+            ],
+            [
+              "36",
+              "이다정",
+              "7262"
+            ],
+            [
+              "37",
+              "みけ",
+              "477"
+            ],
+            [
+              "38",
+              "뽀로로<<<< AI안경쓰고 의대간거아님?",
+              "745"
+            ],
+            [
+              "39",
+              "[ADOFAI] Bluze",
+              "601"
+            ]
+          ],
+          "buttons": [
+            {
+              "id": "",
+              "text": "最早日期",
+              "disabled": false
+            },
+            {
+              "id": "",
+              "text": "前一天",
+              "disabled": false
+            },
+            {
+              "id": "",
+              "text": "后一天",
+              "disabled": false
+            },
+            {
+              "id": "",
+              "text": "最新日期",
+              "disabled": false
+            }
+          ],
+          "timeOrigin": 1796751754906.6,
+          "historyLength": 9
+        }
+      }
+    },
+    {
+      "label": "native unsent name and metric draft",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-06&metric=generalScore&page=2",
+        "title": "2026-12-06 · 总分名次",
+        "status": "匹配 3874 位玩家 · 第 2 / 194 页 · 按历史名次升序",
+        "date": "2026-12-06",
+        "metric": "rankedScore",
+        "query": "UNSUBMITTED",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-06&metric=generalScore&page=2",
+        "rows": [
+          [
+            "20",
+            "ms",
+            "3123"
+          ],
+          [
+            "21",
+            "Flowey",
+            "319"
+          ],
+          [
+            "22",
+            "샐러드",
+            "778"
+          ],
+          [
+            "23",
+            "TrusionSFM",
+            "5"
+          ],
+          [
+            "24",
+            "KR_kar98",
+            "798"
+          ],
+          [
+            "25",
+            "twSAR",
+            "3865"
+          ],
+          [
+            "26",
+            "거울 <- 이새끼 초상권 침해로 신고해야 하는거 아님?",
+            "98"
+          ],
+          [
+            "27",
+            "Pomegranate丶ye",
+            "801"
+          ],
+          [
+            "29",
+            "Dehznik",
+            "13"
+          ],
+          [
+            "29",
+            "leesj17",
+            "4926"
+          ],
+          [
+            "31",
+            "유수찬",
+            "1"
+          ],
+          [
+            "32",
+            "MalibicGroply",
+            "1152"
+          ],
+          [
+            "33",
+            "아즈",
+            "3377"
+          ],
+          [
+            "34",
+            "Doomfist",
+            "43"
+          ],
+          [
+            "34",
+            "VIPmakura",
+            "4716"
+          ],
+          [
+            "36",
+            "Ggyachi",
+            "1395"
+          ],
+          [
+            "36",
+            "이다정",
+            "7262"
+          ],
+          [
+            "37",
+            "みけ",
+            "477"
+          ],
+          [
+            "38",
+            "뽀로로<<<< AI안경쓰고 의대간거아님?",
+            "745"
+          ],
+          [
+            "39",
+            "[ADOFAI] Bluze",
+            "601"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751754906.6,
+        "historyLength": 9
+      }
+    },
+    {
+      "label": "navigation returns page1 independent ordered20",
+      "ok": true,
+      "detail": {
+        "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-05&metric=generalScore&order=asc&offset=0&limit=20",
+        "credentials": "omit",
+        "status": 200,
+        "expected": [
+          {
+            "id": 85,
+            "name": "Ghostify",
+            "historicalRankedScoreRank": 6,
+            "historicalGeneralScoreRank": 1
+          },
+          {
+            "id": 25,
+            "name": "Jipper",
+            "historicalRankedScoreRank": 1,
+            "historicalGeneralScoreRank": 2
+          },
+          {
+            "id": 325,
+            "name": "jate",
+            "historicalRankedScoreRank": 3,
+            "historicalGeneralScoreRank": 3
+          },
+          {
+            "id": 497,
+            "name": "느슨냥",
+            "historicalRankedScoreRank": 3,
+            "historicalGeneralScoreRank": 4
+          },
+          {
+            "id": 69,
+            "name": "Kekman301",
+            "historicalRankedScoreRank": 4,
+            "historicalGeneralScoreRank": 5
+          },
+          {
+            "id": 53,
+            "name": "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라.",
+            "historicalRankedScoreRank": 9,
+            "historicalGeneralScoreRank": 6
+          },
+          {
+            "id": 421,
+            "name": "BypassedChicken",
+            "historicalRankedScoreRank": 2,
+            "historicalGeneralScoreRank": 6
+          },
+          {
+            "id": 314,
+            "name": "Tricky",
+            "historicalRankedScoreRank": 11,
+            "historicalGeneralScoreRank": 8
+          },
+          {
+            "id": 2004,
+            "name": "Lwsgg_",
+            "historicalRankedScoreRank": 21,
+            "historicalGeneralScoreRank": 8
+          },
+          {
+            "id": 196,
+            "name": "Apricity",
+            "historicalRankedScoreRank": 6,
+            "historicalGeneralScoreRank": 9
+          },
+          {
+            "id": 469,
+            "name": "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어",
+            "historicalRankedScoreRank": 8,
+            "historicalGeneralScoreRank": 10
+          },
+          {
+            "id": 36,
+            "name": "연ggyung",
+            "historicalRankedScoreRank": 15,
+            "historicalGeneralScoreRank": 11
+          },
+          {
+            "id": 764,
+            "name": "Snowcove",
+            "historicalRankedScoreRank": 32,
+            "historicalGeneralScoreRank": 11
+          },
+          {
+            "id": 42,
+            "name": "C-jun",
+            "historicalRankedScoreRank": 10,
+            "historicalGeneralScoreRank": 14
+          },
+          {
+            "id": 207,
+            "name": "주영구이",
+            "historicalRankedScoreRank": 14,
+            "historicalGeneralScoreRank": 14
+          },
+          {
+            "id": 3136,
+            "name": "Kael_Veyra",
+            "historicalRankedScoreRank": 13,
+            "historicalGeneralScoreRank": 15
+          },
+          {
+            "id": 54,
+            "name": "iri1a1c",
+            "historicalRankedScoreRank": 40,
+            "historicalGeneralScoreRank": 16
+          },
+          {
+            "id": 550,
+            "name": "冬のYTT",
+            "historicalRankedScoreRank": 28,
+            "historicalGeneralScoreRank": 18
+          },
+          {
+            "id": 41,
+            "name": "Mint 민트",
+            "historicalRankedScoreRank": 22,
+            "historicalGeneralScoreRank": 19
+          },
+          {
+            "id": 64,
+            "name": "nnuura",
+            "historicalRankedScoreRank": 88,
+            "historicalGeneralScoreRank": 19
+          }
+        ],
+        "actual": {
+          "url": "http://127.0.0.1:8264/history.html?date=2026-12-05&metric=generalScore",
+          "title": "2026-12-05 · 总分名次",
+          "status": "匹配 3863 位玩家 · 第 1 / 194 页 · 按历史名次升序",
+          "date": "2026-12-05",
+          "metric": "generalScore",
+          "query": "",
+          "link": "http://127.0.0.1:8264/history.html?date=2026-12-05&metric=generalScore",
+          "rows": [
+            [
+              "1",
+              "Ghostify",
+              "85"
+            ],
+            [
+              "2",
+              "Jipper",
+              "25"
+            ],
+            [
+              "3",
+              "jate",
+              "325"
+            ],
+            [
+              "4",
+              "느슨냥",
+              "497"
+            ],
+            [
+              "5",
+              "Kekman301",
+              "69"
+            ],
+            [
+              "6",
+              "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라.",
+              "53"
+            ],
+            [
+              "6",
+              "BypassedChicken",
+              "421"
+            ],
+            [
+              "8",
+              "Tricky",
+              "314"
+            ],
+            [
+              "8",
+              "Lwsgg_",
+              "2004"
+            ],
+            [
+              "9",
+              "Apricity",
+              "196"
+            ],
+            [
+              "10",
+              "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어",
+              "469"
+            ],
+            [
+              "11",
+              "연ggyung",
+              "36"
+            ],
+            [
+              "11",
+              "Snowcove",
+              "764"
+            ],
+            [
+              "14",
+              "C-jun",
+              "42"
+            ],
+            [
+              "14",
+              "주영구이",
+              "207"
+            ],
+            [
+              "15",
+              "Kael_Veyra",
+              "3136"
+            ],
+            [
+              "16",
+              "iri1a1c",
+              "54"
+            ],
+            [
+              "18",
+              "冬のYTT",
+              "550"
+            ],
+            [
+              "19",
+              "Mint 민트",
+              "41"
+            ],
+            [
+              "19",
+              "nnuura",
+              "64"
+            ]
+          ],
+          "buttons": [
+            {
+              "id": "",
+              "text": "最早日期",
+              "disabled": false
+            },
+            {
+              "id": "",
+              "text": "前一天",
+              "disabled": false
+            },
+            {
+              "id": "",
+              "text": "后一天",
+              "disabled": false
+            },
+            {
+              "id": "",
+              "text": "最新日期",
+              "disabled": false
+            }
+          ],
+          "timeOrigin": 1796751754906.6,
+          "historyLength": 10
+        }
+      }
+    },
+    {
+      "label": "navigation overwrites draft using committed state",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-05&metric=generalScore",
+        "title": "2026-12-05 · 总分名次",
+        "status": "匹配 3863 位玩家 · 第 1 / 194 页 · 按历史名次升序",
+        "date": "2026-12-05",
+        "metric": "generalScore",
+        "query": "",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-05&metric=generalScore",
+        "rows": [
+          [
+            "1",
+            "Ghostify",
+            "85"
+          ],
+          [
+            "2",
+            "Jipper",
+            "25"
+          ],
+          [
+            "3",
+            "jate",
+            "325"
+          ],
+          [
+            "4",
+            "느슨냥",
+            "497"
+          ],
+          [
+            "5",
+            "Kekman301",
+            "69"
+          ],
+          [
+            "6",
+            "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라.",
+            "53"
+          ],
+          [
+            "6",
+            "BypassedChicken",
+            "421"
+          ],
+          [
+            "8",
+            "Tricky",
+            "314"
+          ],
+          [
+            "8",
+            "Lwsgg_",
+            "2004"
+          ],
+          [
+            "9",
+            "Apricity",
+            "196"
+          ],
+          [
+            "10",
+            "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어",
+            "469"
+          ],
+          [
+            "11",
+            "연ggyung",
+            "36"
+          ],
+          [
+            "11",
+            "Snowcove",
+            "764"
+          ],
+          [
+            "14",
+            "C-jun",
+            "42"
+          ],
+          [
+            "14",
+            "주영구이",
+            "207"
+          ],
+          [
+            "15",
+            "Kael_Veyra",
+            "3136"
+          ],
+          [
+            "16",
+            "iri1a1c",
+            "54"
+          ],
+          [
+            "18",
+            "冬のYTT",
+            "550"
+          ],
+          [
+            "19",
+            "Mint 민트",
+            "41"
+          ],
+          [
+            "19",
+            "nnuura",
+            "64"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751754906.6,
+        "historyLength": 10
+      }
+    },
+    {
+      "label": "controlled date literal 2024-02-28 1 -> 2024-02-29",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2024-02-29&metric=generalScore&query=Jipper",
+        "title": "2024-02-29 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2024-02-29",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2024-02-29&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "1",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751754906.6,
+        "historyLength": 12
+      }
+    },
+    {
+      "label": "controlled date literal 2024-02-29 1 -> 2024-03-01",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2024-03-01&metric=generalScore&query=Jipper",
+        "title": "2024-03-01 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2024-03-01",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2024-03-01&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "1",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751754906.6,
+        "historyLength": 13
+      }
+    },
+    {
+      "label": "controlled date literal 2025-02-28 1 -> 2025-03-01",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2025-03-01&metric=generalScore&query=Jipper",
+        "title": "2025-03-01 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2025-03-01",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2025-03-01&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "1",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751754906.6,
+        "historyLength": 15
+      }
+    },
+    {
+      "label": "controlled date literal 2025-12-31 1 -> 2026-01-01",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-01-01&metric=generalScore&query=Jipper",
+        "title": "2026-01-01 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-01-01",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-01-01&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "1",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751754906.6,
+        "historyLength": 17
+      }
+    },
+    {
+      "label": "controlled date literal 2026-03-01 -1 -> 2026-02-28",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-02-28&metric=generalScore&query=Jipper",
+        "title": "2026-02-28 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-02-28",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-02-28&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751754906.6,
+        "historyLength": 19
+      }
+    },
+    {
+      "label": "controlled one list network failure keeps navigation and clears rows",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-02-27&metric=generalScore&query=Jipper",
+        "title": "2026-02-27 · 总分名次 · 查询：Jipper",
+        "status": "历史查询失败（Failed to fetch），请重新查询。",
+        "date": "2026-02-27",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-02-27&metric=generalScore&query=Jipper",
+        "rows": [],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": false
+          }
+        ],
+        "timeOrigin": 1796751754906.6,
+        "historyLength": 20
+      }
+    },
+    {
+      "label": "mouse latest recovers after network failure",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "title": "2026-12-07 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-12-07",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": true
+          }
+        ],
+        "timeOrigin": 1796751754906.6,
+        "historyLength": 21
+      }
+    },
+    {
+      "label": "390CSS native Tab skips disabled boundary and layout",
+      "ok": true,
+      "detail": {
+        "text": "后一天",
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 390,
+        "scroll": 390,
+        "outline": "solid"
+      }
+    },
+    {
+      "label": "390CSS Space latest",
+      "ok": true,
+      "detail": {
+        "url": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "title": "2026-12-07 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "date": "2026-12-07",
+        "metric": "generalScore",
+        "query": "Jipper",
+        "link": "http://127.0.0.1:8264/history.html?date=2026-12-07&metric=generalScore&query=Jipper",
+        "rows": [
+          [
+            "2",
+            "Jipper",
+            "25"
+          ]
+        ],
+        "buttons": [
+          {
+            "id": "",
+            "text": "最早日期",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "前一天",
+            "disabled": false
+          },
+          {
+            "id": "",
+            "text": "后一天",
+            "disabled": true
+          },
+          {
+            "id": "",
+            "text": "最新日期",
+            "disabled": true
+          }
+        ],
+        "timeOrigin": 1796751754906.6,
+        "historyLength": 23
+      }
+    }
+  ],
+  "automaticRequests": [
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2019-11-01&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2019-11-01&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=20&limit=20",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=20&limit=20",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-05&metric=generalScore&order=asc&offset=0&limit=20",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-05&metric=generalScore&order=asc&offset=0&limit=20",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2024-02-28&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2024-02-29&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2024-02-29&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2024-03-01&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2025-02-28&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2025-03-01&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2025-12-31&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-01-01&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-03-01&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-02-28&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-02-27&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2019-11-01&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    },
+    {
+      "session": "EC41737F8E686B27EE588A1355AE0B27",
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "credentials": "page default; not claimed omit"
+    }
+  ],
+  "diagnostics": [],
+  "driverFailedUnverified": [
+    "390CSS raw Enter did not activate earliest; not passed; Space and Tab verified separately"
+  ]
+}
