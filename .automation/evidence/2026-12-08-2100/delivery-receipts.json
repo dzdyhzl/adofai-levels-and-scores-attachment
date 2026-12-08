@@ -1,0 +1,148 @@
+{
+  "at": "2026-12-08T13:35:16.574Z",
+  "productCommit": "655271e8fd56b81a1c6e0bf51f82b914f8a66e50",
+  "purpose": "real product commit/push receipts; split lines preserve stdout/stderr including trailing empty string",
+  "receipts": [
+    {
+      "at": "2026-12-08T13:33:23.313Z",
+      "args": [
+        "ls-remote",
+        "origin",
+        "refs/heads/main"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdoutLines": [
+        "3d11c2d2037cd4a144c1b28471b2ab582ae5275d\trefs/heads/main",
+        ""
+      ],
+      "stderrLines": [
+        ""
+      ]
+    },
+    {
+      "at": "2026-12-08T13:33:42.892Z",
+      "args": [
+        "ls-remote",
+        "origin",
+        "refs/heads/main"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdoutLines": [
+        "3d11c2d2037cd4a144c1b28471b2ab582ae5275d\trefs/heads/main",
+        ""
+      ],
+      "stderrLines": [
+        ""
+      ]
+    },
+    {
+      "at": "2026-12-08T13:33:43.430Z",
+      "args": [
+        "commit",
+        "-m",
+        "feat: query historical player ranks by date"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdoutLines": [
+        "[main 655271e] feat: query historical player ranks by date",
+        " 20 files changed, 3257 insertions(+)",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/attempts.json",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/core.json",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/edges.json",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/initial-review.json",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/local-390.png",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/local-jipper.png",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/official-past.png",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/official.json",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/precommit-audit.json",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/public-comparison.json",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/public-probe.json",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/resources.json",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/scenario.md",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/verification.md",
+        " create mode 100644 .automation/evidence/2026-12-08-2100/visibility.json",
+        " create mode 100644 assets/history.css",
+        " create mode 100644 assets/history.js",
+        " create mode 100644 history.html",
+        ""
+      ],
+      "stderrLines": [
+        ""
+      ]
+    },
+    {
+      "at": "2026-12-08T13:33:45.376Z",
+      "args": [
+        "ls-remote",
+        "origin",
+        "refs/heads/main"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdoutLines": [
+        "3d11c2d2037cd4a144c1b28471b2ab582ae5275d\trefs/heads/main",
+        ""
+      ],
+      "stderrLines": [
+        ""
+      ]
+    },
+    {
+      "at": "2026-12-08T13:33:51.995Z",
+      "args": [
+        "push",
+        "origin",
+        "main"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdoutLines": [
+        ""
+      ],
+      "stderrLines": [
+        "To https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git",
+        "   3d11c2d..655271e  main -> main",
+        ""
+      ]
+    },
+    {
+      "at": "2026-12-08T13:33:53.542Z",
+      "args": [
+        "ls-remote",
+        "origin",
+        "refs/heads/main"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdoutLines": [
+        "655271e8fd56b81a1c6e0bf51f82b914f8a66e50\trefs/heads/main",
+        ""
+      ],
+      "stderrLines": [
+        ""
+      ]
+    },
+    {
+      "at": "2026-12-08T13:33:53.575Z",
+      "args": [
+        "rev-list",
+        "--left-right",
+        "--count",
+        "HEAD...origin/main"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdoutLines": [
+        "0\t0",
+        ""
+      ],
+      "stderrLines": [
+        ""
+      ]
+    }
+  ],
+  "finalClosingSha": "stored only in Temp closing and HANDOFF, not this tracked file, to avoid self-reference"
+}
