@@ -1,0 +1,71 @@
+{
+  "round": "2026-12-08-1700",
+  "newCapability": "detail clear all player and six numeric range filters in one action",
+  "productPaths": [
+    "level.html",
+    "README.md"
+  ],
+  "evidencePaths": [
+    ".automation/evidence/2026-12-08-1700/scenario.md",
+    ".automation/evidence/2026-12-08-1700/public-data.json",
+    ".automation/evidence/2026-12-08-1700/official-interaction.json",
+    ".automation/evidence/2026-12-08-1700/nondefault-sort.json",
+    ".automation/evidence/2026-12-08-1700/browser-checks.json"
+  ],
+  "checks": {
+    "public": {
+      "httpStatus": 200,
+      "rawCount": 77,
+      "validCount": 77,
+      "uniquePlayers": 61
+    },
+    "mouseClear": {
+      "passed": true,
+      "historyDelta": 1,
+      "rowsAfter": 20,
+      "focusAfter": "playerFilter",
+      "width": 380
+    },
+    "history": {
+      "backForward": true
+    },
+    "playerOnlyClear": {
+      "passed": true,
+      "rangePreserved": true
+    },
+    "nondefaultSort": {
+      "beforeMatches": true,
+      "afterMatches": true
+    },
+    "shareNewContext": {
+      "passed": true,
+      "sortsPreserved": true
+    },
+    "syntax": {
+      "passed": true
+    },
+    "diffCheck": {
+      "passed": true
+    },
+    "enter": {
+      "status": "driver_failed_unverified"
+    },
+    "space": {
+      "passed": true
+    }
+  },
+  "limitations": [
+    "Enter CDP activation unverified",
+    "clipboard payload/manual fallback not separately verified",
+    "mobile OS and Pages deployment not verified"
+  ],
+  "resources": {
+    "browserPid": 35804,
+    "browserParentPid": 9732,
+    "browserCreatedUtc": "2026-12-08T09:04:57.4050830Z",
+    "browserPort": 9647,
+    "serverPort": 8347,
+    "serverJob": "pwsh-d3642927c99c42fc"
+  },
+  "cognitionSdkMissing": true
+}

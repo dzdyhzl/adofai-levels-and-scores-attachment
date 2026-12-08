@@ -1,0 +1,73 @@
+{
+  "source": "fresh public-data.json independent comparator; full DOM pages use existing goToPage",
+  "before": {
+    "url": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&player=a&records=best&minScoreV2=0&maxScoreV2=5000&minSpeed=1&maxSpeed=1.5&minAccuracy=0&maxAccuracy=100&scoreV2=asc&accuracy=asc&speed=desc&time=desc&page=2#passesPanel",
+    "sorts": {
+      "recordMode": "best",
+      "sortScoreV2": "asc",
+      "sortAccuracy": "asc",
+      "sortSpeed": "desc",
+      "sortTime": "desc"
+    },
+    "rows": [
+      "isazhangge|1018.07|99.4130%|1",
+      "AzureSoulQwQ|1018.35|99.2736%|1",
+      "Cinomiya|1018.35|99.4134%|1",
+      "VIPmakura|1021.47|99.2784%|1",
+      "Rascko|1067.21|99.4754%|1",
+      "雨姐Kate120|1096.13|99.5090%|1",
+      "terminal_lingbai|1129.07|99.5447%|1",
+      "tairud|1205.59|99.5088%|1",
+      "jate|4070|100.0000%|1"
+    ],
+    "current": [
+      "2"
+    ],
+    "meta": "匹配 29 / 61 条；每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）"
+  },
+  "after": {
+    "url": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&records=best&scoreV2=asc&accuracy=asc&speed=desc&time=desc#passesPanel",
+    "sorts": {
+      "recordMode": "best",
+      "sortScoreV2": "asc",
+      "sortAccuracy": "asc",
+      "sortSpeed": "desc",
+      "sortTime": "desc"
+    },
+    "rows": [
+      "TrietFake|209.822|96.6450%|1.5",
+      "iri1a1c|253.981|97.2691%|1.5",
+      "Kekman301|277.987|97.5375%|1.1",
+      "Dehznik|356.859|97.3842%|1",
+      "DawnWind_|377.514|97.3999%|1",
+      "이 모드는 아이스 유자 차인데 변사체야|379.677|97.0468%|1",
+      "Magsulmer|406.69|97.4164%|1",
+      "Snowcove|413.047|97.6432%|1",
+      "Roland_00|444.12|97.9051%|1",
+      "yue|449.293|98.6932%|1.2",
+      "김김김만식|493.702|98.1692%|1",
+      "Corner|500.947|98.2186%|1",
+      "Aimmm_|509.037|98.0925%|1",
+      "みけ|538.524|98.2839%|1",
+      "crabbynike|542.269|97.9352%|1",
+      "xiaoyuY|557.476|98.0399%|1",
+      "zsry|576.291|99.2035%|1.3",
+      "LT38|578.958|98.5024%|1",
+      "민타 |580.076|98.1809%|1",
+      "DGames|590.409|98.6209%|1"
+    ],
+    "current": [
+      "1"
+    ],
+    "meta": "每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+    "overflow": 380
+  },
+  "beforeMatches": true,
+  "afterMatches": true,
+  "fullCount": 61,
+  "fullMatches": true,
+  "refreshMatches": true,
+  "noConditionUnchanged": true,
+  "whitespaceEnabled": true,
+  "whitespaceCleared": true
+}

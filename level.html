@@ -63,6 +63,7 @@
           <input id="playerFilter" type="search" placeholder="玩家名或 #玩家ID" aria-describedby="playerFilterHint" autocomplete="off">
         </label>
         <button id="clearPlayerFilter" class="secondary" type="button" disabled>清除玩家筛选</button>
+        <button id="clearPassFilters" class="secondary" type="button" disabled>清除全部筛选</button>
         <label class="scoreRange">ScoreV2 下限（含）
           <input id="minScoreV2" type="number" step="any" placeholder="不限" aria-describedby="scoreRangeHint">
         </label>
@@ -187,6 +188,7 @@
     };
     const recordMode = document.getElementById("recordMode");
     const clearPlayerFilter = document.getElementById("clearPlayerFilter");
+    const clearPassFilters = document.getElementById("clearPassFilters");
     const passEmpty = document.getElementById("passEmpty");
     const sharePassView = document.getElementById("sharePassView");
     const sharePassStatus = document.getElementById("sharePassStatus");
@@ -522,7 +524,10 @@
             return value != null && (!Number.isFinite(min) || value * scale >= min)
               && (!Number.isFinite(max) || value * scale <= max);
           }));
+      const hasPassFilters = Object.values(passFilterInputs)
+        .some((input) => input.value !== "");
       clearPlayerFilter.disabled = playerFilter.value.length === 0;
+      clearPassFilters.disabled = !hasPassFilters;
       const summary = recordMode.value === "best"
         ? `每位玩家最佳 ${pool.length} 条 / 全部有效 ${passes.length} 条`
         : `共 ${passes.length} 条有效记录`;
@@ -642,6 +647,13 @@
     }
     clearPlayerFilter.addEventListener("click", () => {
       playerFilter.value = "";
+      resetPassPage();
+      playerFilter.focus();
+    });
+
+    clearPassFilters.addEventListener("click", () => {
+      for (const input of Object.values(passFilterInputs)) input.value = "";
+      jumpInput.value = "";
       resetPassPage();
       playerFilter.focus();
     });

@@ -1,0 +1,371 @@
+{
+  "compositeUrl": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&player=a&records=best&minScoreV2=0&maxScoreV2=5000&minSpeed=1&maxSpeed=1.5&minAccuracy=0&maxAccuracy=100&accuracy=desc&speed=asc&time=asc&page=2#passesPanel",
+  "results": [
+    {
+      "name": "mouse-clear-all",
+      "initial": {
+        "url": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&player=a&records=best&minScoreV2=0&maxScoreV2=5000&minSpeed=1&maxSpeed=1.5&minAccuracy=0&maxAccuracy=100&page=2#passesPanel",
+        "historyLength": 2,
+        "values": {
+          "playerFilter": "a",
+          "minScoreV2": "0",
+          "maxScoreV2": "5000",
+          "minSpeed": "1",
+          "maxSpeed": "1.5",
+          "minAccuracy": "0",
+          "maxAccuracy": "100"
+        },
+        "sorts": {
+          "recordMode": "best",
+          "sortScoreV2": "",
+          "sortAccuracy": "desc",
+          "sortSpeed": "asc",
+          "sortTime": "asc"
+        },
+        "clearPlayerDisabled": false,
+        "clearAllDisabled": false,
+        "jump": "",
+        "focus": "",
+        "rows": 9,
+        "meta": "匹配 29 / 61 条；每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "current": [
+          "2"
+        ],
+        "overflow": 380,
+        "bodyWidth": 380
+      },
+      "beforeClear": {
+        "url": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&player=a&records=best&minScoreV2=0&maxScoreV2=5000&minSpeed=1&maxSpeed=1.5&minAccuracy=0&maxAccuracy=100&page=2#passesPanel",
+        "historyLength": 2,
+        "values": {
+          "playerFilter": "a",
+          "minScoreV2": "0",
+          "maxScoreV2": "5000",
+          "minSpeed": "1",
+          "maxSpeed": "1.5",
+          "minAccuracy": "0",
+          "maxAccuracy": "100"
+        },
+        "sorts": {
+          "recordMode": "best",
+          "sortScoreV2": "",
+          "sortAccuracy": "desc",
+          "sortSpeed": "asc",
+          "sortTime": "asc"
+        },
+        "clearPlayerDisabled": false,
+        "clearAllDisabled": false,
+        "jump": "2",
+        "focus": "jumpInput",
+        "rows": 9,
+        "meta": "匹配 29 / 61 条；每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "current": [
+          "2"
+        ],
+        "overflow": 380,
+        "bodyWidth": 380
+      },
+      "afterClear": {
+        "url": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&records=best#passesPanel",
+        "historyLength": 3,
+        "values": {
+          "playerFilter": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "",
+          "maxAccuracy": ""
+        },
+        "sorts": {
+          "recordMode": "best",
+          "sortScoreV2": "",
+          "sortAccuracy": "desc",
+          "sortSpeed": "asc",
+          "sortTime": "asc"
+        },
+        "clearPlayerDisabled": true,
+        "clearAllDisabled": true,
+        "jump": "",
+        "focus": "playerFilter",
+        "rows": 20,
+        "meta": "每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "current": [
+          "1"
+        ],
+        "overflow": 380,
+        "bodyWidth": 380
+      },
+      "historyDelta": 1
+    },
+    {
+      "name": "history-back-forward",
+      "afterBack": {
+        "url": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&player=a&records=best&minScoreV2=0&maxScoreV2=5000&minSpeed=1&maxSpeed=1.5&minAccuracy=0&maxAccuracy=100&page=2#passesPanel",
+        "historyLength": 3,
+        "values": {
+          "playerFilter": "a",
+          "minScoreV2": "0",
+          "maxScoreV2": "5000",
+          "minSpeed": "1",
+          "maxSpeed": "1.5",
+          "minAccuracy": "0",
+          "maxAccuracy": "100"
+        },
+        "sorts": {
+          "recordMode": "best",
+          "sortScoreV2": "",
+          "sortAccuracy": "desc",
+          "sortSpeed": "asc",
+          "sortTime": "asc"
+        },
+        "clearPlayerDisabled": false,
+        "clearAllDisabled": false,
+        "jump": "",
+        "focus": "",
+        "rows": 9,
+        "meta": "匹配 29 / 61 条；每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "current": [
+          "2"
+        ],
+        "overflow": 380,
+        "bodyWidth": 380
+      },
+      "afterForward": {
+        "url": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&records=best#passesPanel",
+        "historyLength": 3,
+        "values": {
+          "playerFilter": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "",
+          "maxAccuracy": ""
+        },
+        "sorts": {
+          "recordMode": "best",
+          "sortScoreV2": "",
+          "sortAccuracy": "desc",
+          "sortSpeed": "asc",
+          "sortTime": "asc"
+        },
+        "clearPlayerDisabled": true,
+        "clearAllDisabled": true,
+        "jump": "",
+        "focus": "",
+        "rows": 20,
+        "meta": "每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "current": [
+          "1"
+        ],
+        "overflow": 380,
+        "bodyWidth": 380
+      }
+    },
+    {
+      "name": "player-only-clear",
+      "before": {
+        "url": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&records=best&player=a&minAccuracy=99#passesPanel",
+        "historyLength": 5,
+        "values": {
+          "playerFilter": "a",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "99",
+          "maxAccuracy": ""
+        },
+        "sorts": {
+          "recordMode": "best",
+          "sortScoreV2": "",
+          "sortAccuracy": "desc",
+          "sortSpeed": "asc",
+          "sortTime": "asc"
+        },
+        "clearPlayerDisabled": false,
+        "clearAllDisabled": false,
+        "jump": "",
+        "focus": "minAccuracy",
+        "rows": 20,
+        "meta": "匹配 20 / 61 条；每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "current": [
+          "1"
+        ],
+        "overflow": 380,
+        "bodyWidth": 380
+      },
+      "after": {
+        "url": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&records=best&minAccuracy=99#passesPanel",
+        "historyLength": 6,
+        "values": {
+          "playerFilter": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "99",
+          "maxAccuracy": ""
+        },
+        "sorts": {
+          "recordMode": "best",
+          "sortScoreV2": "",
+          "sortAccuracy": "desc",
+          "sortSpeed": "asc",
+          "sortTime": "asc"
+        },
+        "clearPlayerDisabled": true,
+        "clearAllDisabled": false,
+        "jump": "",
+        "focus": "playerFilter",
+        "rows": 20,
+        "meta": "匹配 41 / 61 条；每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "current": [
+          "1"
+        ],
+        "overflow": 380,
+        "bodyWidth": 380
+      }
+    },
+    {
+      "name": "keyboard-enter-clear",
+      "afterEnter": {
+        "url": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&records=best&minAccuracy=9999#passesPanel",
+        "historyLength": 7,
+        "values": {
+          "playerFilter": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "9999",
+          "maxAccuracy": ""
+        },
+        "sorts": {
+          "recordMode": "best",
+          "sortScoreV2": "",
+          "sortAccuracy": "desc",
+          "sortSpeed": "asc",
+          "sortTime": "asc"
+        },
+        "clearPlayerDisabled": true,
+        "clearAllDisabled": false,
+        "jump": "",
+        "focus": "clearPassFilters",
+        "rows": 0,
+        "meta": "匹配 0 / 61 条；每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "current": [
+          "1"
+        ],
+        "overflow": 380,
+        "bodyWidth": 380
+      }
+    },
+    {
+      "name": "keyboard-space-clear",
+      "afterSpace": {
+        "url": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&records=best#passesPanel",
+        "historyLength": 9,
+        "values": {
+          "playerFilter": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "",
+          "maxAccuracy": ""
+        },
+        "sorts": {
+          "recordMode": "best",
+          "sortScoreV2": "",
+          "sortAccuracy": "desc",
+          "sortSpeed": "asc",
+          "sortTime": "asc"
+        },
+        "clearPlayerDisabled": true,
+        "clearAllDisabled": true,
+        "jump": "",
+        "focus": "playerFilter",
+        "rows": 20,
+        "meta": "每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "current": [
+          "1"
+        ],
+        "overflow": 380,
+        "bodyWidth": 380
+      }
+    },
+    {
+      "name": "share-new-context-refresh",
+      "beforeShare": {
+        "url": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&records=best#passesPanel",
+        "historyLength": 9,
+        "values": {
+          "playerFilter": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "",
+          "maxAccuracy": ""
+        },
+        "sorts": {
+          "recordMode": "best",
+          "sortScoreV2": "",
+          "sortAccuracy": "desc",
+          "sortSpeed": "asc",
+          "sortTime": "asc"
+        },
+        "clearPlayerDisabled": true,
+        "clearAllDisabled": true,
+        "jump": "",
+        "focus": "playerFilter",
+        "rows": 20,
+        "meta": "每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "current": [
+          "1"
+        ],
+        "overflow": 380,
+        "bodyWidth": 380
+      },
+      "share": {
+        "url": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&records=best#passesPanel",
+        "manualHidden": true,
+        "manualUrl": ""
+      },
+      "restored": {
+        "url": "http://127.0.0.1:8347/level.html?id=2059&other=keep&returnTo=index.html%3Ffoo%3Dbar&records=best#passesPanel",
+        "historyLength": 2,
+        "values": {
+          "playerFilter": "",
+          "minScoreV2": "",
+          "maxScoreV2": "",
+          "minSpeed": "",
+          "maxSpeed": "",
+          "minAccuracy": "",
+          "maxAccuracy": ""
+        },
+        "sorts": {
+          "recordMode": "best",
+          "sortScoreV2": "",
+          "sortAccuracy": "desc",
+          "sortSpeed": "asc",
+          "sortTime": "asc"
+        },
+        "clearPlayerDisabled": true,
+        "clearAllDisabled": true,
+        "jump": "",
+        "focus": "",
+        "rows": 20,
+        "meta": "每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "current": [
+          "1"
+        ],
+        "overflow": 380,
+        "bodyWidth": 380
+      }
+    }
+  ],
+  "assertions": 6
+}
