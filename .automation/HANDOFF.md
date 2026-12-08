@@ -330,8 +330,25 @@
 - 冗余检查：目录仅请求一次，组节点clone；原摘要函数改为两组共享循环，删除仅include的重复路径，既有URL/clear/查询/分页/失败逻辑通用复用；精简格式后重新编译并补验。产品改动仅index.html和assets/index.css；README同步。未验真实剪贴板/手动fallback、手机OS picker、所有排序排列、Pages部署；cognition SDK缺失，未伪造对齐或改.mnemon。
 - 交付：功能/证据提交 `bc6455aac20c0001e66497a1333984c075749ecd` 已真实推送 origin/main，push exit=0、live exit=0同SHA、tracking 0/0、暂存/受跟踪改动空。真实回执在 `C:/Users/18595/AppData/Local/Temp/tuf-20261208-1400-r1-a731/feature-push-receipt.json`。45个非STATE保护成员长度/SHA全未变，STATE由lead更新且本worker从未写/暂存。[最终审阅](evidence/2026-12-08-1400/review.json)记录资源身份：恢复headless Chrome37484/创建1796711774286及3 contexts均确认关闭，server3824/创建1796711609255经身份核实后HTTP200关闭，job pwsh-4a37f4e329264273已收齐completed exit0；两个恢复marker匹配进程0、9617/8317监听0，首个GUI31392也不存在。所有临时profile仅保留、不复用；本段交付文档收尾提交SHA由最终closing报告。
 
-## 后续功能/UI 待办（按用户价值排序，待核实候选）
+## 2026-12-08 15:00 轮次（completed / delivered，详情通关速度区间）
 
-1. 标签NOT已由14点实现并完成独立数据及本地验收，移出未交付候选。当前无已核实未交付候选；后续先重新核实公开操作与API并写差异场景，再选择新能力。
+- worker tuf-20261208-1500，实际15:01启动，固定xingchi/gpt-6.1-sol/max及本cwd；独立完成，无新委派/goal/调度。先完整按200行分段读取STATE，核enabled/self/currentRun及productWorkAuthorized。起点main/HEAD/live为0aed2187f5e9114703bb445c0f7774e1f0f040b9，索引/受跟踪改动空；未重开06安全调查，14点NOT保持已交付。STATE仅lead更新，本worker未写/暂存。
+- NEW：[编码前场景](evidence/2026-12-08-1500/scenario.md)是只看原速或指定加速范围通关。新增速度上下限，以播放倍数为单位，1为原速；原功能仅排序，不能排除其他倍速。闭区间、任一边可空、相同两端可精确选速，0/负阈值及有限小数保留，不按显示精度舍入。有边界时排除缺失/空白/非有限速度；双空保留旧集合；矛盾保留输入并明确无匹配。
+- 契约：完整有效记录→当前四字段排序→可选每位玩家最佳→玩家 AND ScoreV2 AND 速度→20行分页。best始终先选当前排序代表再检查范围，不另挑区间内通关；清除玩家保留两组数值范围，四张全局关键记录不变。minSpeed/maxSpeed复用URL/连续输入历史合并/分享/刷新/前进后退/页码夹取，不碰返回查询与无关参数。
+- 本轮新空Chrome profile及4独立匿名context，官网2059实际鼠标关闭Hide Reclears、点速度排序并键盘检索iri1a1c，观察#3930/1倍和#10995/1.5倍。[官网交互](evidence/2026-12-08-1500/official-interaction.json)及[图](evidence/2026-12-08-1500/official-speed.png)。只研究公开页面，未进入登录/Connect/OAuth/SSO，未读既有profile/Cookie/token/认证响应；自动站点请求是浏览器默认，主动GET另外显式credentials:omit。官网原有排序不被冒称为官网已有范围。
+- [主动公开快照](evidence/2026-12-08-1500/public-data.json)：1次GET level2059，HTTP200，77条有效通关，1/1.1/1.2/1.3/1.5五种倍速。独立[Python Decimal预期](evidence/2026-12-08-1500/oracle.py)不调用产品算法；持久化版本实际在Temp/repro复算与原预期完全相等。原速1–1为72条；至少1.1为5条；1.1–1.2为#10546/yue/1.2及#4426/Kekman301/1.1，包含两端；1.1–1.3为3条，1.1000000001–1.3为2条。
+- [实际验收](evidence/2026-12-08-1500/browser-checks.json)与[方法/边界](evidence/2026-12-08-1500/verification.md)：19个URL场景24行为断言、13项原生及恢复断言、5个构造边界5行为，总42全true，无skip；全局卡片19次不变复核另列诊断，不加数，运行异常0。原生范围端点/玩家/ScoreV2/清玩家焦点/best与排序/复制动作/新文档/真实刷新/Enter第2页/390px Tab输入均实跑。历史用Page.navigateToHistoryEntry；完整多页DOM按唯一公开签名映射ID并与独立有序集合比较，遍历调用既有goToPage，不称全部为鼠标翻页。
+- 改前/后默认77个ID和顺序保持一致，首20行所有单元格与[改前快照](evidence/2026-12-08-1500/before.json)一致；旧ScoreV2/#54两行所有单元格相等，未夸大其余57行全单元格复验。ScoreV2 250–900 AND至少1.1有4条。#54默认准度best为#3930/1倍，范围内无匹配；禁用准度、速度降序best为#10995/1.5倍。构造10条临时内存记录核0/负/高精度与缺失值，5场景后finally恢复真实77条，不冒充公开样例。
+- 冗余/格式：[最终审阅](evidence/2026-12-08-1500/review.json)。产品仅level.html +27/-13、README +4/-3；两范围条目替换ScoreV2专用分支，删return-only回调包装；复用原有限值函数、唯一sort/best/filter/render/pager、URL编码、事件及scoreRange CSS。新函数/监听器/请求/缓存/状态副本/依赖均0，无无据兼容层。精简后42行为全实跑；1内联脚本与common.js编译、38静态ID唯一，工作区及staged diff --check通过。level原UTF8 BOM、688CRLF/0裸LF，README无BOM/137CRLF/0裸LF保留。
+- 真实交付：13明确paths定向add，功能/证据提交9b273867437a76bd97762cd4bccd3a59f1470698；commit及push exit0，真实回执0aed218..9b27386 main -> main，随后live同完整SHA、tracking0/0、staged/trackedDirty均空。[完整回执](evidence/2026-12-08-1500/feature-push-receipt.json)。本交接与真实回执另作docs提交，最后docs SHA/回执仅存本轮Temp和最终closing，避免自引用提交。Git push不代表Pages部署。
+- 保护/资源：47基线成员均保留；46非STATE长度/SHA全相等，STATE lead预期更新只记录元数据不声称字节不变；18个.mnemon仅metadata/hash，无正文读取/写/stage。Chrome52900/parent35132/创建1796713403946，server34564/parent35020/创建1796713539339，经专属profile/server路径和9627/8327 owner核实后正常Browser.close及marker shutdown HTTP200。4 contexts关闭；起点/结束登记进程联合21 PID全退、marker进程0、两端口监听0。server及core/boundary/UI四jobs均completed exit0且输出已收，无terminal/委派，Temp/profile留存不复用、不清理。旧unknown job未查/retry，Harness/SearchFilterHost未动。
+- 失败与边界：临时工具/脚本转义及路径检查在实跑前修正；资源ticks与毫秒初次比较不等导致守卫停止，未执行关闭，按原毫秒/父PID/路径/端口核实后关闭；首次即时退出核查两进程仍排空，未重发，独立做文档后再核21 PID全退。未验系统clipboard内容/粘贴、权限拒绝fallback、所有排序排列、真实手机OS、Pages；390×844只是桌面Chrome CSS视口（scrollWidth380），不称手机实机。SDK缺cognition_scan/update_entries/remove_entries/verify，未伪造对齐或为此改.mnemon。
 
-排名Universal累计通过数区间、排名ScoreV2总分区间、多标签AND/OR、一次清除、单标签、totalPasses通过数区间、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、姓名定位及三页URL恢复均已交付，不重复列为NEW。下一轮先由lead收齐完整closing并维护STATE，再核enabled/占用/分支/真实远端/用户文件；从未交付候选公开研究后选择一项可验收能力，避免旧scope无界调查。
+## 后续功能/UI 待办（按预期用户价值排序，尚待核实）
+
+当前没有已经完成完整官网/语义核实、可直接编码的未交付候选。以下是下一轮重新研究的方向，先查历史、真实匿名交互和公开字段，再立差异场景；不将方向写成已验证需求。
+
+1. 详情通关准度上下界：可评估练习者查看达到指定准度的通关，并与速度/ScoreV2组合；需重新核官网准度字段、单位、边界和代表选择语义，不能把普通accuracy先验等同XAcc。
+2. 详情玩家与数值范围一次清除：本轮确认现有按钮仅清玩家并保留范围；可评估复合练习查询返回完整记录的操作收益，先用真实交互比较清除前后步数及URL/history/focus，再选择是否实现。排名一次清除已交付，不重复宣称为排名NEW。
+
+详情速度区间（本轮）、14点NOT、06已选摘要单项移除，以及排名Universal累计通过数/ScoreV2总分区间、多标签AND/OR、排名一次清除、单标签、totalPasses通过数区间、公开范围切换、地区、ScoreV2显示/排序/详情区间、通关最佳/全部、姓名定位及三页URL恢复均已交付，不重复列为NEW。下一轮先由lead收齐真实完整closing并维护STATE，再核enabled/占用/分支/真实远端/保护集合；避免旧scope无界调查。

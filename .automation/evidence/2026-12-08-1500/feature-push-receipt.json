@@ -1,0 +1,51 @@
+{
+  "commitReceipt": {
+    "at": "2026-12-08T07:20:15.622Z",
+    "result": {
+      "cwd": "G:\\adofai\\code\\level and score attachment",
+      "kind": "foreground",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "aborted": false,
+      "timeoutMs": 20000,
+      "stdout": {
+        "text": "{\r\n    \"checkedAt\":  \"2026-12-08T07:20:15.2575383Z\",\r\n    \"enabled\":  true,\r\n    \"worker\":  \"tuf-20261208-1500\",\r\n    \"current\":  \"tuf-20261208-1500\",\r\n    \"branch\":  \"main\",\r\n    \"head\":  \"0aed2187f5e9114703bb445c0f7774e1f0f040b9\",\r\n    \"origin\":  \"https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git\",\r\n    \"live\":  \"0aed2187f5e9114703bb445c0f7774e1f0f040b9\\trefs/heads/main\",\r\n    \"policy\":  \"commit_and_push\"\r\n}\r\n[main 9b27386] feat: filter level passes by speed range\n 13 files changed, 4428 insertions(+), 16 deletions(-)\n create mode 100644 .automation/evidence/2026-12-08-1500/before.json\n create mode 100644 .automation/evidence/2026-12-08-1500/browser-checks.json\n create mode 100644 .automation/evidence/2026-12-08-1500/local-390.png\n create mode 100644 .automation/evidence/2026-12-08-1500/local-speed.png\n create mode 100644 .automation/evidence/2026-12-08-1500/official-interaction.json\n create mode 100644 .automation/evidence/2026-12-08-1500/official-speed.png\n create mode 100644 .automation/evidence/2026-12-08-1500/oracle.py\n create mode 100644 .automation/evidence/2026-12-08-1500/public-data.json\n create mode 100644 .automation/evidence/2026-12-08-1500/review.json\n create mode 100644 .automation/evidence/2026-12-08-1500/scenario.md\n create mode 100644 .automation/evidence/2026-12-08-1500/verification.md\n9b273867437a76bd97762cd4bccd3a59f1470698\n",
+        "truncated": false
+      },
+      "stderr": {
+        "text": "warning: in the working copy of '.automation/evidence/2026-12-08-1500/review.json', LF will be replaced by CRLF the next time Git touches it\n",
+        "truncated": false
+      },
+      "sandbox": {
+        "mode": "danger-full-access",
+        "denied": false
+      }
+    }
+  },
+  "pushReceipt": {
+    "at": "2026-12-08T07:20:41.238Z",
+    "commit": "9b273867437a76bd97762cd4bccd3a59f1470698",
+    "result": {
+      "cwd": "G:\\adofai\\code\\level and score attachment",
+      "kind": "foreground",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "aborted": false,
+      "timeoutMs": 20000,
+      "stdout": {
+        "text": "{\r\n    \"checkedAt\":  \"2026-12-08T07:20:32.9996020Z\",\r\n    \"enabled\":  true,\r\n    \"worker\":  \"tuf-20261208-1500\",\r\n    \"current\":  \"tuf-20261208-1500\",\r\n    \"branch\":  \"main\",\r\n    \"head\":  \"9b273867437a76bd97762cd4bccd3a59f1470698\",\r\n    \"origin\":  \"https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git\",\r\n    \"live\":  \"0aed2187f5e9114703bb445c0f7774e1f0f040b9\\trefs/heads/main\",\r\n    \"policy\":  \"commit_and_push\"\r\n}\r\n{\r\n    \"head\":  \"9b273867437a76bd97762cd4bccd3a59f1470698\",\r\n    \"live\":  \"9b273867437a76bd97762cd4bccd3a59f1470698\\trefs/heads/main\",\r\n    \"tracking\":  \"0\\t0\",\r\n    \"staged\":  [\r\n\r\n               ],\r\n    \"trackedDirty\":  [\r\n\r\n                     ]\r\n}\r\n",
+        "truncated": false
+      },
+      "stderr": {
+        "text": "To https://github.com/dzdyhzl/adofai-levels-and-scores-attachment.git\n   0aed218..9b27386  main -> main\n",
+        "truncated": false
+      },
+      "sandbox": {
+        "mode": "danger-full-access",
+        "denied": false
+      }
+    }
+  }
+}
