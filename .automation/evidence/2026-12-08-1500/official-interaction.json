@@ -1,0 +1,24 @@
+{
+  "url": "https://tuforums.com/levels/2059",
+  "freshEmptyProfile": true,
+  "independentContext": "F904200BD9AFEFE4E41F32266FB7D529",
+  "actions": [
+    "Dismiss TUFHelperLite with its dismiss button",
+    "Mouse focus player search; keyboard insert iri1a1c",
+    "Mouse click Hide Reclears track to off",
+    "Mouse click Speed sort icon"
+  ],
+  "before": "Leaderboard\nHide Reclears\n#37\niri1a1c\n823.54\n99.07%\n1×\n2\n11\n19\n3042\n45\n8\n0\nv2\nFeeling:\n20.9\nExpected:\n(None)\n15 August 2023\nWeb ADOFAI",
+  "all": "Leaderboard\nHide Reclears\n#37\niri1a1c\n823.54\n99.07%\n1×\n2\n11\n19\n3042\n45\n8\n0\nv2\nFeeling:\n20.9\nExpected:\n(None)\n15 August 2023\n#76\niri1a1c\n253.98\n97.27%\n1.5×\n15\n64\n70\n2942\n33\n16\n0\nv2\nFeeling:\nU3\nExpected:\n(None)\n18 August 2024\nWeb ADOFAI",
+  "speed": "Leaderboard\nHide Reclears\n#1\niri1a1c\n253.98\n97.27%\n1.5×\n15\n64\n70\n2942\n33\n16\n0\nv2\nFeeling:\nU3\nExpected:\n(None)\n18 August 2024\n#7\niri1a1c\n823.54\n99.07%\n1×\n2\n11\n19\n3042\n45\n8\n0\nv2\nFeeling:\n20.9\nExpected:\n(None)\n15 August 2023\nWeb ADOFAI\nSort by speed",
+  "observed": {
+    "beforeHas1x": true,
+    "allHas1xAnd1point5x": true,
+    "speedSortSelected": true
+  },
+  "limits": [
+    "No claim that the official page has a speed range filter; range is the local new operation",
+    "Automatic site requests use browser defaults; explicit public GET below separately uses credentials omit",
+    "No login, credential, cookie or authentication-response access"
+  ]
+}

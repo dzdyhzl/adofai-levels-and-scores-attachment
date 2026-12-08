@@ -1,0 +1,1611 @@
+{
+  "worker": "tuf-20261208-1500",
+  "pass": true,
+  "counts": {
+    "publicUrlScenarios": 19,
+    "publicUrlBehaviorAssertions": 24,
+    "nativeAndRestoreAssertions": 13,
+    "constructedBoundaryScenarios": 5,
+    "constructedBoundaryAssertions": 5,
+    "totalDistinctBehaviorAssertions": 42,
+    "globalCardComparisonsDiagnosticOnly": 19,
+    "runtimeExceptions": 0
+  },
+  "methods": {
+    "core": "Real local browser pages navigate to each URL; rendered DOM records mapped unambiguously to fresh public records by name, original scoreV2, speed and local date; all pages traversed by existing goToPage call, expected ordered IDs from separate Python Decimal calculation",
+    "ui": "Native CDP mouse/key/text events; history uses controlled Page.navigateToHistoryEntry; clipboard bytes are not read",
+    "boundary": "Separate context, constructed in-memory records, controlled field values and existing rendering; real passes restored in finally"
+  },
+  "core": [
+    {
+      "name": "default",
+      "params": {},
+      "count": 77,
+      "pageCount": 4,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059#passesPanel",
+      "initialPage": 1,
+      "actualIds": [
+        14570,
+        59090,
+        41394,
+        59076,
+        33095,
+        34807,
+        9178,
+        25390,
+        58988,
+        66013,
+        66859,
+        71637,
+        40258,
+        64384,
+        71887,
+        48405,
+        44265,
+        10878,
+        67947,
+        40153,
+        52859,
+        71889,
+        39907,
+        38445,
+        21323,
+        19587,
+        30869,
+        23585,
+        18225,
+        4981,
+        5570,
+        24672,
+        32437,
+        24694,
+        35473,
+        8860,
+        42694,
+        3930,
+        4922,
+        10951,
+        21373,
+        35193,
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        10546,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        4426,
+        37707,
+        41345,
+        3683,
+        10995,
+        18353,
+        25047
+      ],
+      "expectedIds": [
+        14570,
+        59090,
+        41394,
+        59076,
+        33095,
+        34807,
+        9178,
+        25390,
+        58988,
+        66013,
+        66859,
+        71637,
+        40258,
+        64384,
+        71887,
+        48405,
+        44265,
+        10878,
+        67947,
+        40153,
+        52859,
+        71889,
+        39907,
+        38445,
+        21323,
+        19587,
+        30869,
+        23585,
+        18225,
+        4981,
+        5570,
+        24672,
+        32437,
+        24694,
+        35473,
+        8860,
+        42694,
+        3930,
+        4922,
+        10951,
+        21373,
+        35193,
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        10546,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        4426,
+        37707,
+        41345,
+        3683,
+        10995,
+        18353,
+        25047
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        },
+        {
+          "name": "old-default-all-rendered-cells-unchanged",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "exact-original",
+      "params": {
+        "minSpeed": "1",
+        "maxSpeed": "1"
+      },
+      "count": 72,
+      "pageCount": 4,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&minSpeed=1&maxSpeed=1#passesPanel",
+      "initialPage": 1,
+      "actualIds": [
+        14570,
+        59090,
+        41394,
+        59076,
+        33095,
+        34807,
+        9178,
+        25390,
+        58988,
+        66013,
+        66859,
+        71637,
+        40258,
+        64384,
+        71887,
+        48405,
+        44265,
+        10878,
+        67947,
+        40153,
+        52859,
+        71889,
+        39907,
+        38445,
+        21323,
+        19587,
+        30869,
+        23585,
+        18225,
+        5570,
+        24672,
+        32437,
+        24694,
+        35473,
+        8860,
+        42694,
+        3930,
+        4922,
+        10951,
+        21373,
+        35193,
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        37707,
+        41345,
+        3683,
+        18353
+      ],
+      "expectedIds": [
+        14570,
+        59090,
+        41394,
+        59076,
+        33095,
+        34807,
+        9178,
+        25390,
+        58988,
+        66013,
+        66859,
+        71637,
+        40258,
+        64384,
+        71887,
+        48405,
+        44265,
+        10878,
+        67947,
+        40153,
+        52859,
+        71889,
+        39907,
+        38445,
+        21323,
+        19587,
+        30869,
+        23585,
+        18225,
+        5570,
+        24672,
+        32437,
+        24694,
+        35473,
+        8860,
+        42694,
+        3930,
+        4922,
+        10951,
+        21373,
+        35193,
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        37707,
+        41345,
+        3683,
+        18353
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "accelerated",
+      "params": {
+        "minSpeed": "1.1"
+      },
+      "count": 5,
+      "pageCount": 1,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&minSpeed=1.1#passesPanel",
+      "initialPage": 1,
+      "actualIds": [
+        4981,
+        10546,
+        4426,
+        10995,
+        25047
+      ],
+      "expectedIds": [
+        4981,
+        10546,
+        4426,
+        10995,
+        25047
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "middle-inclusive",
+      "params": {
+        "minSpeed": "1.1",
+        "maxSpeed": "1.3"
+      },
+      "count": 3,
+      "pageCount": 1,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&minSpeed=1.1&maxSpeed=1.3#passesPanel",
+      "initialPage": 1,
+      "actualIds": [
+        4981,
+        10546,
+        4426
+      ],
+      "expectedIds": [
+        4981,
+        10546,
+        4426
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "upper-only",
+      "params": {
+        "maxSpeed": "1.1"
+      },
+      "count": 73,
+      "pageCount": 4,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&maxSpeed=1.1#passesPanel",
+      "initialPage": 1,
+      "actualIds": [
+        14570,
+        59090,
+        41394,
+        59076,
+        33095,
+        34807,
+        9178,
+        25390,
+        58988,
+        66013,
+        66859,
+        71637,
+        40258,
+        64384,
+        71887,
+        48405,
+        44265,
+        10878,
+        67947,
+        40153,
+        52859,
+        71889,
+        39907,
+        38445,
+        21323,
+        19587,
+        30869,
+        23585,
+        18225,
+        5570,
+        24672,
+        32437,
+        24694,
+        35473,
+        8860,
+        42694,
+        3930,
+        4922,
+        10951,
+        21373,
+        35193,
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        4426,
+        37707,
+        41345,
+        3683,
+        18353
+      ],
+      "expectedIds": [
+        14570,
+        59090,
+        41394,
+        59076,
+        33095,
+        34807,
+        9178,
+        25390,
+        58988,
+        66013,
+        66859,
+        71637,
+        40258,
+        64384,
+        71887,
+        48405,
+        44265,
+        10878,
+        67947,
+        40153,
+        52859,
+        71889,
+        39907,
+        38445,
+        21323,
+        19587,
+        30869,
+        23585,
+        18225,
+        5570,
+        24672,
+        32437,
+        24694,
+        35473,
+        8860,
+        42694,
+        3930,
+        4922,
+        10951,
+        21373,
+        35193,
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        4426,
+        37707,
+        41345,
+        3683,
+        18353
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "precision",
+      "params": {
+        "minSpeed": "1.1000000001",
+        "maxSpeed": "1.3"
+      },
+      "count": 2,
+      "pageCount": 1,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&minSpeed=1.1000000001&maxSpeed=1.3#passesPanel",
+      "initialPage": 1,
+      "actualIds": [
+        4981,
+        10546
+      ],
+      "expectedIds": [
+        4981,
+        10546
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "exact-fastest",
+      "params": {
+        "minSpeed": "1.5",
+        "maxSpeed": "1.5"
+      },
+      "count": 2,
+      "pageCount": 1,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&minSpeed=1.5&maxSpeed=1.5#passesPanel",
+      "initialPage": 1,
+      "actualIds": [
+        10995,
+        25047
+      ],
+      "expectedIds": [
+        10995,
+        25047
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "contradiction",
+      "params": {
+        "minSpeed": "1.5",
+        "maxSpeed": "1"
+      },
+      "count": 0,
+      "pageCount": 1,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&minSpeed=1.5&maxSpeed=1#passesPanel",
+      "initialPage": 1,
+      "actualIds": [],
+      "expectedIds": [],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        },
+        {
+          "name": "explicit-speed-contradiction-message",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "zero",
+      "params": {
+        "minSpeed": "0",
+        "maxSpeed": "0"
+      },
+      "count": 0,
+      "pageCount": 1,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&minSpeed=0&maxSpeed=0#passesPanel",
+      "initialPage": 1,
+      "actualIds": [],
+      "expectedIds": [],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "negative",
+      "params": {
+        "minSpeed": "-2",
+        "maxSpeed": "0"
+      },
+      "count": 0,
+      "pageCount": 1,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&minSpeed=-2&maxSpeed=0#passesPanel",
+      "initialPage": 1,
+      "actualIds": [],
+      "expectedIds": [],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "player-all",
+      "params": {
+        "player": "#54",
+        "minSpeed": "1.1"
+      },
+      "count": 1,
+      "pageCount": 1,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&player=%2354&minSpeed=1.1#passesPanel",
+      "initialPage": 1,
+      "actualIds": [
+        10995
+      ],
+      "expectedIds": [
+        10995
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "score-and-speed",
+      "params": {
+        "minScoreV2": "250",
+        "maxScoreV2": "900",
+        "minSpeed": "1.1"
+      },
+      "count": 4,
+      "pageCount": 1,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&minScoreV2=250&maxScoreV2=900&minSpeed=1.1#passesPanel",
+      "initialPage": 1,
+      "actualIds": [
+        4981,
+        10546,
+        4426,
+        10995
+      ],
+      "expectedIds": [
+        4981,
+        10546,
+        4426,
+        10995
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "best-before-range",
+      "params": {
+        "records": "best",
+        "player": "#54",
+        "minSpeed": "1.1"
+      },
+      "count": 0,
+      "pageCount": 1,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&records=best&player=%2354&minSpeed=1.1#passesPanel",
+      "initialPage": 1,
+      "actualIds": [],
+      "expectedIds": [],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "speed-best",
+      "params": {
+        "records": "best",
+        "player": "#54",
+        "accuracy": "",
+        "speed": "desc",
+        "minSpeed": "1.1"
+      },
+      "count": 1,
+      "pageCount": 1,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&records=best&player=%2354&accuracy=&speed=desc&minSpeed=1.1#passesPanel",
+      "initialPage": 1,
+      "actualIds": [
+        10995
+      ],
+      "expectedIds": [
+        10995
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "all-best",
+      "params": {
+        "records": "best",
+        "minSpeed": "1.1"
+      },
+      "count": 3,
+      "pageCount": 1,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&records=best&minSpeed=1.1#passesPanel",
+      "initialPage": 1,
+      "actualIds": [
+        4981,
+        10546,
+        25047
+      ],
+      "expectedIds": [
+        4981,
+        10546,
+        25047
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "no-sorts",
+      "params": {
+        "scoreV2": "",
+        "accuracy": "",
+        "speed": "",
+        "time": "",
+        "minSpeed": "1.1"
+      },
+      "count": 5,
+      "pageCount": 1,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&accuracy=&speed=&time=&minSpeed=1.1#passesPanel",
+      "initialPage": 1,
+      "actualIds": [
+        4426,
+        4981,
+        10546,
+        10995,
+        25047
+      ],
+      "expectedIds": [
+        4426,
+        4981,
+        10546,
+        10995,
+        25047
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "old-score",
+      "params": {
+        "player": "#54",
+        "scoreV2": "desc",
+        "minScoreV2": "250",
+        "maxScoreV2": "900",
+        "accuracy": "",
+        "speed": "desc",
+        "time": "",
+        "ref": "tuf1500"
+      },
+      "count": 2,
+      "pageCount": 1,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&player=%2354&scoreV2=desc&minScoreV2=250&maxScoreV2=900&accuracy=&speed=desc&time=&ref=tuf1500#passesPanel",
+      "initialPage": 1,
+      "actualIds": [
+        3930,
+        10995
+      ],
+      "expectedIds": [
+        3930,
+        10995
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        },
+        {
+          "name": "old-score-url-all-cells-unchanged",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "invalid-url",
+      "params": {
+        "minSpeed": "abc",
+        "maxSpeed": "Infinity"
+      },
+      "count": 77,
+      "pageCount": 4,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059#passesPanel",
+      "initialPage": 1,
+      "actualIds": [
+        14570,
+        59090,
+        41394,
+        59076,
+        33095,
+        34807,
+        9178,
+        25390,
+        58988,
+        66013,
+        66859,
+        71637,
+        40258,
+        64384,
+        71887,
+        48405,
+        44265,
+        10878,
+        67947,
+        40153,
+        52859,
+        71889,
+        39907,
+        38445,
+        21323,
+        19587,
+        30869,
+        23585,
+        18225,
+        4981,
+        5570,
+        24672,
+        32437,
+        24694,
+        35473,
+        8860,
+        42694,
+        3930,
+        4922,
+        10951,
+        21373,
+        35193,
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        10546,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        4426,
+        37707,
+        41345,
+        3683,
+        10995,
+        18353,
+        25047
+      ],
+      "expectedIds": [
+        14570,
+        59090,
+        41394,
+        59076,
+        33095,
+        34807,
+        9178,
+        25390,
+        58988,
+        66013,
+        66859,
+        71637,
+        40258,
+        64384,
+        71887,
+        48405,
+        44265,
+        10878,
+        67947,
+        40153,
+        52859,
+        71889,
+        39907,
+        38445,
+        21323,
+        19587,
+        30869,
+        23585,
+        18225,
+        4981,
+        5570,
+        24672,
+        32437,
+        24694,
+        35473,
+        8860,
+        42694,
+        3930,
+        4922,
+        10951,
+        21373,
+        35193,
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        10546,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        4426,
+        37707,
+        41345,
+        3683,
+        10995,
+        18353,
+        25047
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        },
+        {
+          "name": "invalid-numeric-url-normalized-empty",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "page-clamp",
+      "params": {
+        "minSpeed": "1",
+        "maxSpeed": "1",
+        "page": "999"
+      },
+      "count": 72,
+      "pageCount": 4,
+      "initialUrl": "http://127.0.0.1:8327/level.html?id=2059&minSpeed=1&maxSpeed=1&page=4#passesPanel",
+      "initialPage": 4,
+      "actualIds": [
+        14570,
+        59090,
+        41394,
+        59076,
+        33095,
+        34807,
+        9178,
+        25390,
+        58988,
+        66013,
+        66859,
+        71637,
+        40258,
+        64384,
+        71887,
+        48405,
+        44265,
+        10878,
+        67947,
+        40153,
+        52859,
+        71889,
+        39907,
+        38445,
+        21323,
+        19587,
+        30869,
+        23585,
+        18225,
+        5570,
+        24672,
+        32437,
+        24694,
+        35473,
+        8860,
+        42694,
+        3930,
+        4922,
+        10951,
+        21373,
+        35193,
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        37707,
+        41345,
+        3683,
+        18353
+      ],
+      "expectedIds": [
+        14570,
+        59090,
+        41394,
+        59076,
+        33095,
+        34807,
+        9178,
+        25390,
+        58988,
+        66013,
+        66859,
+        71637,
+        40258,
+        64384,
+        71887,
+        48405,
+        44265,
+        10878,
+        67947,
+        40153,
+        52859,
+        71889,
+        39907,
+        38445,
+        21323,
+        19587,
+        30869,
+        23585,
+        18225,
+        5570,
+        24672,
+        32437,
+        24694,
+        35473,
+        8860,
+        42694,
+        3930,
+        4922,
+        10951,
+        21373,
+        35193,
+        61231,
+        23484,
+        24382,
+        41891,
+        54206,
+        7839,
+        37471,
+        10741,
+        52900,
+        4615,
+        32359,
+        30671,
+        19538,
+        24298,
+        7311,
+        41744,
+        10950,
+        18343,
+        32226,
+        32409,
+        39841,
+        4706,
+        23335,
+        50542,
+        5859,
+        69599,
+        15318,
+        37707,
+        41345,
+        3683,
+        18353
+      ],
+      "assertions": [
+        {
+          "name": "independent-public-ordered-ids-all-pages",
+          "pass": true
+        },
+        {
+          "name": "out-of-range-page-clamped",
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "ui": [
+    {
+      "name": "native-closed-1point1-to-1point2",
+      "pass": true,
+      "detail": {
+        "actual": [
+          10546,
+          4426
+        ],
+        "expected": [
+          10546,
+          4426
+        ]
+      }
+    },
+    {
+      "name": "native-speed-url-and-query-preserved",
+      "pass": true,
+      "detail": "http://127.0.0.1:8327/level.html?id=2059&ref=tuf1500&minSpeed=1.1&maxSpeed=1.2#passesPanel"
+    },
+    {
+      "name": "native-player-and-speed",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8327/level.html?id=2059&ref=tuf1500&minSpeed=1.1&maxSpeed=1.5&player=%2354#passesPanel",
+        "min": "1.1",
+        "max": "1.5",
+        "player": "#54",
+        "scoreMin": "",
+        "scoreMax": "",
+        "mode": "all",
+        "rows": [
+          [
+            "iri1a1c",
+            "253.981",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ]
+        ],
+        "empty": false,
+        "meta": "匹配 1 / 77 条；共 77 条有效记录（已过滤 0 条隐藏/删除/重复）",
+        "page": 1,
+        "focus": "playerFilter",
+        "cards": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+      }
+    },
+    {
+      "name": "clear-player-preserves-speed-and-focus",
+      "pass": true,
+      "detail": {
+        "actual": [
+          4981,
+          10546,
+          4426,
+          10995,
+          25047
+        ],
+        "expected": [
+          4981,
+          10546,
+          4426,
+          10995,
+          25047
+        ],
+        "min": "1.1",
+        "max": "1.5",
+        "focus": "playerFilter"
+      }
+    },
+    {
+      "name": "native-score-and-speed-and",
+      "pass": true,
+      "detail": {
+        "actual": [
+          4981,
+          10546,
+          4426,
+          10995
+        ],
+        "expected": [
+          4981,
+          10546,
+          4426,
+          10995
+        ]
+      }
+    },
+    {
+      "name": "native-best-representative-before-speed",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8327/level.html?id=2059&ref=tuf1500&minSpeed=1.1&maxSpeed=1.5&minScoreV2=250&maxScoreV2=900&player=%2354&records=best#passesPanel",
+        "min": "1.1",
+        "max": "1.5",
+        "player": "#54",
+        "scoreMin": "250",
+        "scoreMax": "900",
+        "mode": "best",
+        "rows": [],
+        "empty": true,
+        "meta": "匹配 0 / 61 条；每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "page": 1,
+        "focus": "recordMode",
+        "cards": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+      }
+    },
+    {
+      "name": "native-changing-sort-changes-best-representative",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8327/level.html?id=2059&ref=tuf1500&minSpeed=1.1&maxSpeed=1.5&minScoreV2=250&maxScoreV2=900&player=%2354&records=best&accuracy=&speed=desc#passesPanel",
+        "min": "1.1",
+        "max": "1.5",
+        "player": "#54",
+        "scoreMin": "250",
+        "scoreMax": "900",
+        "mode": "best",
+        "rows": [
+          [
+            "iri1a1c",
+            "253.981",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ]
+        ],
+        "empty": false,
+        "meta": "匹配 1 / 61 条；每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "page": 1,
+        "focus": "sortSpeed",
+        "cards": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+      }
+    },
+    {
+      "name": "native-share-action-executed",
+      "pass": true,
+      "detail": {
+        "status": "已复制，打开链接即可恢复当前模式、筛选、排序和页码。",
+        "manual": false,
+        "url": "http://127.0.0.1:8327/level.html?id=2059&ref=tuf1500&minSpeed=1.1&maxSpeed=1.5&minScoreV2=250&maxScoreV2=900&player=%2354&records=best&accuracy=&speed=desc#passesPanel"
+      }
+    },
+    {
+      "name": "shared-new-document-restores-both-speed-and-view",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8327/level.html?id=2059&ref=tuf1500&minSpeed=1.1&maxSpeed=1.5&minScoreV2=250&maxScoreV2=900&player=%2354&records=best&accuracy=&speed=desc#passesPanel",
+        "min": "1.1",
+        "max": "1.5",
+        "player": "#54",
+        "scoreMin": "250",
+        "scoreMax": "900",
+        "mode": "best",
+        "rows": [
+          [
+            "iri1a1c",
+            "253.981",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ]
+        ],
+        "empty": false,
+        "meta": "匹配 1 / 61 条；每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "page": 1,
+        "focus": "",
+        "cards": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+      }
+    },
+    {
+      "name": "real-reload-restores-speed-view",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8327/level.html?id=2059&ref=tuf1500&minSpeed=1.1&maxSpeed=1.5&minScoreV2=250&maxScoreV2=900&player=%2354&records=best&accuracy=&speed=desc#passesPanel",
+        "min": "1.1",
+        "max": "1.5",
+        "player": "#54",
+        "scoreMin": "250",
+        "scoreMax": "900",
+        "mode": "best",
+        "rows": [
+          [
+            "iri1a1c",
+            "253.981",
+            "97.2691%",
+            "1.5",
+            "2942",
+            "70",
+            "33",
+            "64",
+            "16",
+            "15",
+            "2024-08-18"
+          ]
+        ],
+        "empty": false,
+        "meta": "匹配 1 / 61 条；每位玩家最佳 61 条 / 全部有效 77 条（已过滤 0 条隐藏/删除/重复）",
+        "page": 1,
+        "focus": "",
+        "cards": "首通\nDehznik\nWorld's First\n2023-07-27\n最高得分\njate\n4,070.00\n2025-01-09\n最高准度\njate\n100.0000%\n2025-01-09\n最高速度\niri1a1c\n1.5\n2024-08-18"
+      }
+    },
+    {
+      "name": "controlled-browser-back-forward-speed-and-rows",
+      "pass": true,
+      "detail": {
+        "back": "1.5",
+        "forward": "1.2",
+        "methods": "Page.navigateToHistoryEntry; controlled browser history"
+      }
+    },
+    {
+      "name": "native-enter-page2-speed-filter",
+      "pass": true,
+      "detail": {
+        "page": 2,
+        "count": 20,
+        "url": "http://127.0.0.1:8327/level.html?id=2059&minSpeed=1&maxSpeed=1&page=2#passesPanel"
+      }
+    },
+    {
+      "name": "390px-native-tab-range-and-no-overflow",
+      "pass": true,
+      "detail": {
+        "actual": [
+          10546,
+          4426
+        ],
+        "expected": [
+          10546,
+          4426
+        ],
+        "dimensions": {
+          "width": 390,
+          "scroll": 380,
+          "focus": "maxSpeed"
+        }
+      }
+    }
+  ],
+  "boundary": [
+    {
+      "name": "double-empty-keeps-missing",
+      "method": "Constructed in-memory records; controlled native control values and actual registered rendering, no public-data claim",
+      "min": "",
+      "max": "",
+      "expectedIds": [
+        90009,
+        90001,
+        90002,
+        90003,
+        90004,
+        90005,
+        90006,
+        90007,
+        90008,
+        90010
+      ],
+      "actualIds": [
+        90009,
+        90001,
+        90002,
+        90003,
+        90004,
+        90005,
+        90006,
+        90007,
+        90008,
+        90010
+      ],
+      "pass": true
+    },
+    {
+      "name": "zero-included-missing-excluded",
+      "method": "Constructed in-memory records; controlled native control values and actual registered rendering, no public-data claim",
+      "min": "0",
+      "max": "0",
+      "expectedIds": [
+        90001
+      ],
+      "actualIds": [
+        90001
+      ],
+      "pass": true
+    },
+    {
+      "name": "negative-finite-boundary",
+      "method": "Constructed in-memory records; controlled native control values and actual registered rendering, no public-data claim",
+      "min": "-0.5",
+      "max": "0",
+      "expectedIds": [
+        90009,
+        90001
+      ],
+      "actualIds": [
+        90009,
+        90001
+      ],
+      "pass": true
+    },
+    {
+      "name": "precision-endpoint",
+      "method": "Constructed in-memory records; controlled native control values and actual registered rendering, no public-data claim",
+      "min": "1.0000002",
+      "max": "1.0000002",
+      "expectedIds": [
+        90003
+      ],
+      "actualIds": [
+        90003
+      ],
+      "pass": true
+    },
+    {
+      "name": "upper-only-excludes-null-empty-and-nonfinite",
+      "method": "Constructed in-memory records; controlled native control values and actual registered rendering, no public-data claim",
+      "min": "",
+      "max": "0",
+      "expectedIds": [
+        90009,
+        90001
+      ],
+      "actualIds": [
+        90009,
+        90001
+      ],
+      "pass": true
+    }
+  ],
+  "diagnostics": {
+    "globalCardsUnchangedInAllCoreViews": true,
+    "runtimeExceptions": [],
+    "uiPublicDatabaseRequests": [
+      "https://api.tuforums.com/v2/database/levels/byId/2059",
+      "https://api.tuforums.com/v2/database/difficulties",
+      "https://api.tuforums.com/v2/database/passes/level/2059",
+      "https://api.tuforums.com/v2/database/levels/byId/2059",
+      "https://api.tuforums.com/v2/database/difficulties",
+      "https://api.tuforums.com/v2/database/passes/level/2059"
+    ]
+  },
+  "limits": [
+    "Fresh desktop Chrome context; 390px is not a phone OS",
+    "Native clipboard write status observed; no OS paste/read, permission denial fallback not exercised",
+    "Shared URL loaded in a new browser document; actual clipboard bytes not read",
+    "History uses controlled Page.navigateToHistoryEntry, not physical browser shortcut",
+    "19 URL cases are local page views, not 19 official-site native interactions",
+    "Only one active credentials:omit public snapshot GET; no fake filtered-API comparison",
+    "No exhaustive sort permutations, Pages deployment, system paste or clipboard-denied fallback verification",
+    "390x844 is desktop Chrome CSS viewport; no phone OS test",
+    "Cognition SDK is unavailable; no protected .mnemon content read or written"
+  ]
+}
