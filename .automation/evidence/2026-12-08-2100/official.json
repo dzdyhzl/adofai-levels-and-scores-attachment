@@ -1,0 +1,64 @@
+{
+  "kind": "observation",
+  "at": "2026-12-08T13:15:34.044Z",
+  "profile": "new empty dedicated profile",
+  "context": "5CE0C3373BE34A8CF3DAD6F4C85CB1E6",
+  "steps": [
+    "native mouse homepage Leaderboard link",
+    "native mouse See the past",
+    "attempted native mouse date tick 2026-12-06; selected date remained 2026-12-07",
+    "native mouse focus + Ctrl+A/Input.insertText Jipper"
+  ],
+  "before": {
+    "url": "https://tuforums.com/leaderboard",
+    "text": "Levels\nRankings\nCreators\nTools\nHelp\nSubmit\nSign in\nBack to present\nLeaderboard history\nYEAR\n2026\nMONTH\nDecember\nDAY\n07\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\n\n2026-12-07\n\n3874 Total Results\n#1\n\nPLAYER | ID: 25\n\nJipper\n\n@jipper1214\n#1\n#2\n\nPLAYER | ID: 421\n\nBypassedChicken\n\n@bypassedchicken\n#2\n#3\n\nPLAYER | ID: 325\n\njate\n\n@jate_valery\n#3\n0",
+    "inputs": [
+      {
+        "type": "text",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "type": "text",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "type": "text",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "type": "text",
+        "value": "",
+        "placeholder": "Search by player name..."
+      }
+    ],
+    "selected": [
+      "2026-12-07"
+    ]
+  },
+  "after": {
+    "url": "https://tuforums.com/leaderboard",
+    "text": "Levels\nRankings\nCreators\nTools\nHelp\nSubmit\nSign in\nBack to present\nLeaderboard history\nYEAR\n2026\nMONTH\nDecember\nDAY\n07\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\n\n2026-12-07\n\n1 Total Results\n#1\n\nPLAYER | ID: 25\n\nJipper\n\n@jipper1214\n#1\n\nYou've reached the end!\n\n0",
+    "query": "Jipper",
+    "selected": [
+      "2026-12-07"
+    ]
+  },
+  "requests": [
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=rankedScore&order=asc&offset=0&limit=30&query=Jipper",
+      "method": "GET",
+      "credentials": "browser default; auth/session URLs blocked separately"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=rankedScore&order=asc&offset=0&limit=30&query=Jipper",
+      "method": "OPTIONS",
+      "credentials": "browser default; auth/session URLs blocked separately"
+    }
+  ],
+  "forbiddenActionsPerformed": false,
+  "dateSwitchSucceeded": false,
+  "nameInputSucceeded": true
+}

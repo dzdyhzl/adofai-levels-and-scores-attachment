@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>历史玩家名次 · TUF</title>
+  <link rel="stylesheet" href="assets/common.css">
+  <link rel="stylesheet" href="assets/ranking.css">
+  <link rel="stylesheet" href="assets/history.css">
+</head>
+<body class="historyPage">
+  <nav class="topNav">
+    <div class="topNavInner">
+      <a class="topNavLink" href="index.html">谱面搜索</a>
+      <a class="topNavLink" href="ranking.html">玩家排名</a>
+      <a class="topNavLink active" href="history.html" aria-current="page">历史名次</a>
+    </div>
+  </nav>
+  <header>
+    <div class="brand">
+      <div class="brandMark">TUF</div>
+      <div><h1>历史玩家名次</h1><p class="subtitle">按接口日期快照复盘公开名次</p></div>
+    </div>
+  </header>
+  <main>
+    <section class="panel">
+      <h2 class="panelTitle">选择日期与指标</h2>
+      <form id="historyForm" class="toolbar" novalidate>
+        <label>快照日期<input id="historyDate" type="date" required aria-describedby="boundsHint"></label>
+        <label>历史名次指标
+          <select id="historyMetric">
+            <option value="rankedScore">排位分名次</option>
+            <option value="generalScore">总分名次</option>
+          </select>
+        </label>
+        <label>查找玩家<input id="historyQuery" type="search" placeholder="公开姓名查询" autocomplete="off" aria-describedby="historyHint"></label>
+        <button id="historySubmit" type="submit" disabled>查询历史</button>
+      </form>
+      <p id="boundsHint" class="rangeHint">正在读取可用日期…</p>
+      <p id="historyHint" class="rangeHint">姓名按公开接口查询，留空查看全部。修改条件后请重新查询；翻页沿用已提交条件。</p>
+      <p class="rangeHint">只展示历史名次，名称是当前公开名称，不保证为当时名称。范围为历史接口的完整公开集合；同名次并列，不另算本地位置。</p>
+    </section>
+    <section class="panel" id="historyResults" aria-busy="true">
+      <h2 id="historyTitle" class="panelTitle">历史名次</h2>
+      <p id="status" role="status" aria-live="polite">加载中…</p>
+      <button id="retryBounds" type="button" hidden>重试读取日期</button>
+      <div id="historyTable" class="tableWrap" hidden>
+        <table>
+          <thead><tr><th>历史名次</th><th>玩家（当前名称）</th><th>玩家 ID</th></tr></thead>
+          <tbody id="historyBody"></tbody>
+        </table>
+      </div>
+      <div id="pager" hidden><span id="pageNumbers"></span></div>
+    </section>
+  </main>
+  <script src="assets/common.js"></script>
+  <script src="assets/history.js"></script>
+</body>
+</html>

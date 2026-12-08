@@ -1,0 +1,114 @@
+const historyForm = document.getElementById("historyForm");
+const historyDate = document.getElementById("historyDate");
+const historyMetric = document.getElementById("historyMetric");
+const historyQuery = document.getElementById("historyQuery");
+const historySubmit = document.getElementById("historySubmit");
+const retryBounds = document.getElementById("retryBounds");
+const historyResults = document.getElementById("historyResults");
+const historyTitle = document.getElementById("historyTitle");
+const historyBody = document.getElementById("historyBody");
+const historyTable = document.getElementById("historyTable");
+const historyPager = document.getElementById("pager");
+const historyNumbers = document.getElementById("pageNumbers");
+const historyStatus = document.getElementById("status");
+const HISTORY_PAGE_SIZE = 20;
+const historyMetrics = {
+  rankedScore: { label: "排位分名次", field: "historicalRankedScoreRank" },
+  generalScore: { label: "总分名次", field: "historicalGeneralScoreRank" }
+};
+let historyRequest = 0;
+let submittedHistory = null;
+
+function clearHistoryResults() {
+  historyBody.replaceChildren();
+  historyTable.hidden = true;
+  historyPager.hidden = true;
+  historyStatus.classList.remove("error");
+}
+
+async function loadHistoryPage(page) {
+  const query = submittedHistory;
+  const request = ++historyRequest;
+  const metric = historyMetrics[query.metric];
+  clearHistoryResults();
+  historyResults.setAttribute("aria-busy", "true");
+  historyTitle.textContent = query.date + " · " + metric.label + (query.name ? " · 查询：" + query.name : "");
+  historyStatus.textContent = "正在查询历史名次…";
+  const params = new URLSearchParams({
+    date: query.date,
+    metric: query.metric,
+    order: "asc",
+    offset: String((page - 1) * HISTORY_PAGE_SIZE),
+    limit: String(HISTORY_PAGE_SIZE)
+  });
+  if (query.name) params.set("query", query.name);
+  try {
+    const data = await fetchJson(API_BASE + "/v3/players/leaderboard-history?" + params);
+    if (request !== historyRequest) return;
+    for (const player of data.results) {
+      const row = document.createElement("tr");
+      row.dataset.playerId = String(player.id);
+      for (const value of [player[metric.field] ?? "—", player.name ?? "—", player.id]) {
+        const cell = document.createElement("td");
+        cell.textContent = String(value);
+        row.append(cell);
+      }
+      historyBody.append(row);
+    }
+    const pages = Math.max(1, Math.ceil(data.count / HISTORY_PAGE_SIZE));
+    historyStatus.textContent = data.count
+      ? "匹配 " + data.count + " 位玩家 · 第 " + page + " / " + pages + " 页 · 按历史名次升序"
+      : "该日期及查询条件下没有匹配玩家。";
+    historyTable.hidden = data.results.length === 0;
+    renderPageNumbers(historyNumbers, page, pages, loadHistoryPage);
+    historyPager.hidden = pages <= 1;
+  } catch (error) {
+    if (request !== historyRequest) return;
+    historyStatus.classList.add("error");
+    historyStatus.textContent = "历史查询失败（" + error.message + "），请重新查询。";
+  } finally {
+    if (request === historyRequest) historyResults.setAttribute("aria-busy", "false");
+  }
+}
+
+historyForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  if (!historyDate.checkValidity()) {
+    ++historyRequest;
+    submittedHistory = null;
+    clearHistoryResults();
+    historyResults.setAttribute("aria-busy", "false");
+    historyTitle.textContent = "历史名次";
+    historyStatus.classList.add("error");
+    historyStatus.textContent = "请选择可用范围内的有效日期。";
+    historyDate.reportValidity();
+    return;
+  }
+  submittedHistory = { date: historyDate.value, metric: historyMetric.value, name: historyQuery.value.trim() };
+  loadHistoryPage(1);
+});
+
+async function loadHistoryBounds() {
+  historySubmit.disabled = true;
+  retryBounds.hidden = true;
+  historyResults.setAttribute("aria-busy", "true");
+  historyStatus.classList.remove("error");
+  historyStatus.textContent = "正在读取可用日期…";
+  try {
+    const bounds = await fetchJson(API_BASE + "/v3/players/leaderboard-history/bounds");
+    historyDate.min = bounds.minDate;
+    historyDate.max = bounds.maxDate;
+    historyDate.value = bounds.maxDate;
+    document.getElementById("boundsHint").textContent = "可用日期：" + bounds.minDate + " 至 " + bounds.maxDate + "；接口日期快照，不表示采集时刻。";
+    historySubmit.disabled = false;
+    historyForm.requestSubmit();
+  } catch (error) {
+    historyResults.setAttribute("aria-busy", "false");
+    historyStatus.classList.add("error");
+    historyStatus.textContent = "可用日期读取失败（" + error.message + "）。";
+    retryBounds.hidden = false;
+  }
+}
+
+retryBounds.addEventListener("click", loadHistoryBounds);
+loadHistoryBounds();

@@ -1,0 +1,83 @@
+{
+  "at": "2026-12-08T13:24:04.026Z",
+  "pass": true,
+  "checks": [
+    {
+      "name": "latest general response uses historical general field",
+      "kind": "behavior assertion",
+      "pass": true,
+      "before": {
+        "title": "2026-12-07 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "rows": [
+          {
+            "id": 25,
+            "rank": "2"
+          }
+        ],
+        "busy": "false"
+      },
+      "oldUrl": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=rankedScore&order=asc&offset=0&limit=20&query=Jipper",
+      "newUrl": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "oldStatus": 200,
+      "newStatus": 200
+    },
+    {
+      "name": "late ranked HTTP200 cannot overwrite latest general rows or title",
+      "kind": "behavior assertion",
+      "pass": true,
+      "after": {
+        "title": "2026-12-07 · 总分名次 · 查询：Jipper",
+        "status": "匹配 1 位玩家 · 第 1 / 1 页 · 按历史名次升序",
+        "rows": [
+          {
+            "id": 25,
+            "rank": "2"
+          }
+        ],
+        "busy": "false"
+      }
+    },
+    {
+      "name": "bounds failure leaves query disabled and exposes retry",
+      "kind": "behavior assertion",
+      "pass": true
+    },
+    {
+      "name": "native bounds retry loads latest date and first page",
+      "kind": "behavior assertion",
+      "pass": true
+    },
+    {
+      "name": "old scope country player and range entry still shows Jipper",
+      "kind": "behavior assertion",
+      "pass": true,
+      "oldView": {
+        "scope": "public",
+        "country": "KR",
+        "player": "#25",
+        "min": "100",
+        "rows": [
+          "1\t\nJ\nJipper\n\t韩国（KR）\t475,719.31\t870,094.77\t99.71%\t253\t82"
+        ]
+      }
+    },
+    {
+      "name": "old clear all retains scope and clears filters",
+      "kind": "behavior assertion",
+      "pass": true
+    },
+    {
+      "name": "native ranking to history entry loads functional page",
+      "kind": "behavior assertion",
+      "pass": true
+    },
+    {
+      "name": "native return to realtime ranking loads normal rows",
+      "kind": "behavior assertion",
+      "pass": true
+    }
+  ],
+  "failure": null,
+  "method": "native mouse/keyboard except real HTTP200 held and released by Fetch for controlled async ordering; no payload mocks"
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "failed driver attempt, not accepted product pass",
+  "at": "2026-12-08T13:21:57.979Z",
+  "failure": {
+    "message": "assertion native retry restores Jipper rank1",
+    "stack": "Error: assertion native retry restores Jipper rank1\n    at record (file:///C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/core.mjs:5:114)\n    at file:///C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/core.mjs:41:1"
+  },
+  "actualAfter": {
+    "query": "Jipper__tuf2Jipper100_no_player_c48a__",
+    "rows": [],
+    "status": "该日期及查询条件下没有匹配玩家。"
+  },
+  "cause": "Ctrl+A driver omitted Windows virtual key 65; input text appended rather than replaced",
+  "correction": "fixed test helper virtualKeyCode 65, restarted clean independent context and reran core.json; no product branch added",
+  "officialAttempts": [
+    {
+      "failure": "wait timeout location.pathname==='/leaderboard'&&document.body.innerText.includes('Ranked Score')",
+      "cause": "actual official heading is uppercase RANKED SCORE; navigation had succeeded"
+    },
+    {
+      "failure": "wait timeout document.querySelector('input[type=date]')",
+      "cause": "official historical UI has a custom timeline; See the past had succeeded"
+    },
+    {
+      "failure": "native timeline tick attempt 2026-12-06 did not change selected 2026-12-07",
+      "classification": "not counted as date-switch success; real name input succeeded on default snapshot"
+    }
+  ],
+  "toolPreparationFailures": "one grep regex unclosed group aborted entire run before any product file writes; retried without unnecessary search"
+}

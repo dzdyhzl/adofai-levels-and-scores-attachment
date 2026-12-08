@@ -1,0 +1,25 @@
+.historyPage table {
+  min-width: 0;
+  width: 100%;
+}
+.historyPage th,
+.historyPage td {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.historyPage th:nth-child(3),
+.historyPage td:nth-child(3) {
+  padding-left: 12px;
+}
+.historyPage .rangeHint + .rangeHint {
+  margin-top: 8px;
+}
+.historyPage #historyTitle {
+  overflow-wrap: anywhere;
+}
+.historyPage #historyTable {
+  margin-top: 14px;
+}
+.historyPage #pager[hidden] {
+  display: none;
+}

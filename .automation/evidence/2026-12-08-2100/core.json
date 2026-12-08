@@ -1,0 +1,812 @@
+{
+  "at": "2026-12-08T13:22:48.616Z",
+  "checks": [
+    {
+      "name": "native date keyboard changed to 2026-12-06",
+      "kind": "behavior assertion",
+      "pass": true
+    },
+    {
+      "name": "ranked first page all 20 IDs and historical ranks",
+      "kind": "behavior assertion",
+      "pass": true,
+      "actual": [
+        {
+          "id": 25,
+          "rank": "1",
+          "name": "Jipper"
+        },
+        {
+          "id": 421,
+          "rank": "2",
+          "name": "BypassedChicken"
+        },
+        {
+          "id": 325,
+          "rank": "3",
+          "name": "jate"
+        },
+        {
+          "id": 497,
+          "rank": "3",
+          "name": "느슨냥"
+        },
+        {
+          "id": 69,
+          "rank": "4",
+          "name": "Kekman301"
+        },
+        {
+          "id": 85,
+          "rank": "6",
+          "name": "Ghostify"
+        },
+        {
+          "id": 196,
+          "rank": "6",
+          "name": "Apricity"
+        },
+        {
+          "id": 3123,
+          "rank": "7",
+          "name": "ms"
+        },
+        {
+          "id": 469,
+          "rank": "8",
+          "name": "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어"
+        },
+        {
+          "id": 53,
+          "rank": "9",
+          "name": "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라."
+        },
+        {
+          "id": 42,
+          "rank": "10",
+          "name": "C-jun"
+        },
+        {
+          "id": 314,
+          "rank": "11",
+          "name": "Tricky"
+        },
+        {
+          "id": 1395,
+          "rank": "12",
+          "name": "Ggyachi"
+        },
+        {
+          "id": 3136,
+          "rank": "13",
+          "name": "Kael_Veyra"
+        },
+        {
+          "id": 207,
+          "rank": "14",
+          "name": "주영구이"
+        },
+        {
+          "id": 36,
+          "rank": "15",
+          "name": "연ggyung"
+        },
+        {
+          "id": 1,
+          "rank": "16",
+          "name": "유수찬"
+        },
+        {
+          "id": 4716,
+          "rank": "17",
+          "name": "VIPmakura"
+        },
+        {
+          "id": 798,
+          "rank": "18",
+          "name": "KR_kar98"
+        },
+        {
+          "id": 778,
+          "rank": "19",
+          "name": "샐러드"
+        }
+      ],
+      "expected": [
+        {
+          "id": 25,
+          "rank": "1",
+          "name": "Jipper"
+        },
+        {
+          "id": 421,
+          "rank": "2",
+          "name": "BypassedChicken"
+        },
+        {
+          "id": 325,
+          "rank": "3",
+          "name": "jate"
+        },
+        {
+          "id": 497,
+          "rank": "3",
+          "name": "느슨냥"
+        },
+        {
+          "id": 69,
+          "rank": "4",
+          "name": "Kekman301"
+        },
+        {
+          "id": 85,
+          "rank": "6",
+          "name": "Ghostify"
+        },
+        {
+          "id": 196,
+          "rank": "6",
+          "name": "Apricity"
+        },
+        {
+          "id": 3123,
+          "rank": "7",
+          "name": "ms"
+        },
+        {
+          "id": 469,
+          "rank": "8",
+          "name": "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어"
+        },
+        {
+          "id": 53,
+          "rank": "9",
+          "name": "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라."
+        },
+        {
+          "id": 42,
+          "rank": "10",
+          "name": "C-jun"
+        },
+        {
+          "id": 314,
+          "rank": "11",
+          "name": "Tricky"
+        },
+        {
+          "id": 1395,
+          "rank": "12",
+          "name": "Ggyachi"
+        },
+        {
+          "id": 3136,
+          "rank": "13",
+          "name": "Kael_Veyra"
+        },
+        {
+          "id": 207,
+          "rank": "14",
+          "name": "주영구이"
+        },
+        {
+          "id": 36,
+          "rank": "15",
+          "name": "연ggyung"
+        },
+        {
+          "id": 1,
+          "rank": "16",
+          "name": "유수찬"
+        },
+        {
+          "id": 4716,
+          "rank": "17",
+          "name": "VIPmakura"
+        },
+        {
+          "id": 798,
+          "rank": "18",
+          "name": "KR_kar98"
+        },
+        {
+          "id": 778,
+          "rank": "19",
+          "name": "샐러드"
+        }
+      ],
+      "requestIndex": 0
+    },
+    {
+      "name": "native metric input changed before submission",
+      "kind": "behavior assertion",
+      "pass": true
+    },
+    {
+      "name": "native next page uses submitted ranked metric despite edited input",
+      "kind": "behavior assertion",
+      "pass": true,
+      "actual": [
+        {
+          "id": 98,
+          "rank": "20",
+          "name": "거울 <- 이새끼 초상권 침해로 신고해야 하는거 아님?"
+        },
+        {
+          "id": 2004,
+          "rank": "21",
+          "name": "Lwsgg_"
+        },
+        {
+          "id": 41,
+          "rank": "22",
+          "name": "Mint 민트"
+        },
+        {
+          "id": 3865,
+          "rank": "23",
+          "name": "twSAR"
+        },
+        {
+          "id": 1152,
+          "rank": "24",
+          "name": "MalibicGroply"
+        },
+        {
+          "id": 1941,
+          "rank": "25",
+          "name": "Yfang_O"
+        },
+        {
+          "id": 2395,
+          "rank": "26",
+          "name": "miaomiao"
+        },
+        {
+          "id": 8898,
+          "rank": "27",
+          "name": "xnGD"
+        },
+        {
+          "id": 550,
+          "rank": "28",
+          "name": "冬のYTT"
+        },
+        {
+          "id": 4926,
+          "rank": "28",
+          "name": "leesj17"
+        },
+        {
+          "id": 578,
+          "rank": "31",
+          "name": "목탁탁목"
+        },
+        {
+          "id": 7262,
+          "rank": "31",
+          "name": "이다정"
+        },
+        {
+          "id": 764,
+          "rank": "32",
+          "name": "Snowcove"
+        },
+        {
+          "id": 791,
+          "rank": "33",
+          "name": "반지름구센치"
+        },
+        {
+          "id": 5266,
+          "rank": "34",
+          "name": "NOJU"
+        },
+        {
+          "id": 43,
+          "rank": "35",
+          "name": "Doomfist"
+        },
+        {
+          "id": 574,
+          "rank": "36",
+          "name": "노플"
+        },
+        {
+          "id": 5,
+          "rank": "37",
+          "name": "TrusionSFM"
+        },
+        {
+          "id": 601,
+          "rank": "38",
+          "name": "[ADOFAI] Bluze"
+        },
+        {
+          "id": 745,
+          "rank": "39",
+          "name": "뽀로로<<<< AI안경쓰고 의대간거아님?"
+        }
+      ],
+      "expected": [
+        {
+          "id": 98,
+          "rank": "20",
+          "name": "거울 <- 이새끼 초상권 침해로 신고해야 하는거 아님?"
+        },
+        {
+          "id": 2004,
+          "rank": "21",
+          "name": "Lwsgg_"
+        },
+        {
+          "id": 41,
+          "rank": "22",
+          "name": "Mint 민트"
+        },
+        {
+          "id": 3865,
+          "rank": "23",
+          "name": "twSAR"
+        },
+        {
+          "id": 1152,
+          "rank": "24",
+          "name": "MalibicGroply"
+        },
+        {
+          "id": 1941,
+          "rank": "25",
+          "name": "Yfang_O"
+        },
+        {
+          "id": 2395,
+          "rank": "26",
+          "name": "miaomiao"
+        },
+        {
+          "id": 8898,
+          "rank": "27",
+          "name": "xnGD"
+        },
+        {
+          "id": 550,
+          "rank": "28",
+          "name": "冬のYTT"
+        },
+        {
+          "id": 4926,
+          "rank": "28",
+          "name": "leesj17"
+        },
+        {
+          "id": 578,
+          "rank": "31",
+          "name": "목탁탁목"
+        },
+        {
+          "id": 7262,
+          "rank": "31",
+          "name": "이다정"
+        },
+        {
+          "id": 764,
+          "rank": "32",
+          "name": "Snowcove"
+        },
+        {
+          "id": 791,
+          "rank": "33",
+          "name": "반지름구센치"
+        },
+        {
+          "id": 5266,
+          "rank": "34",
+          "name": "NOJU"
+        },
+        {
+          "id": 43,
+          "rank": "35",
+          "name": "Doomfist"
+        },
+        {
+          "id": 574,
+          "rank": "36",
+          "name": "노플"
+        },
+        {
+          "id": 5,
+          "rank": "37",
+          "name": "TrusionSFM"
+        },
+        {
+          "id": 601,
+          "rank": "38",
+          "name": "[ADOFAI] Bluze"
+        },
+        {
+          "id": 745,
+          "rank": "39",
+          "name": "뽀로로<<<< AI안경쓰고 의대간거아님?"
+        }
+      ],
+      "requestIndex": 1
+    },
+    {
+      "name": "page two title retains submitted ranked metric",
+      "kind": "behavior assertion",
+      "pass": true
+    },
+    {
+      "name": "submitted general metric first page all 20 IDs and ranks",
+      "kind": "behavior assertion",
+      "pass": true,
+      "actual": [
+        {
+          "id": 85,
+          "rank": "1",
+          "name": "Ghostify"
+        },
+        {
+          "id": 25,
+          "rank": "2",
+          "name": "Jipper"
+        },
+        {
+          "id": 325,
+          "rank": "3",
+          "name": "jate"
+        },
+        {
+          "id": 497,
+          "rank": "4",
+          "name": "느슨냥"
+        },
+        {
+          "id": 69,
+          "rank": "5",
+          "name": "Kekman301"
+        },
+        {
+          "id": 53,
+          "rank": "6",
+          "name": "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라."
+        },
+        {
+          "id": 421,
+          "rank": "6",
+          "name": "BypassedChicken"
+        },
+        {
+          "id": 314,
+          "rank": "8",
+          "name": "Tricky"
+        },
+        {
+          "id": 2004,
+          "rank": "8",
+          "name": "Lwsgg_"
+        },
+        {
+          "id": 196,
+          "rank": "9",
+          "name": "Apricity"
+        },
+        {
+          "id": 469,
+          "rank": "10",
+          "name": "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어"
+        },
+        {
+          "id": 36,
+          "rank": "11",
+          "name": "연ggyung"
+        },
+        {
+          "id": 764,
+          "rank": "11",
+          "name": "Snowcove"
+        },
+        {
+          "id": 42,
+          "rank": "14",
+          "name": "C-jun"
+        },
+        {
+          "id": 207,
+          "rank": "14",
+          "name": "주영구이"
+        },
+        {
+          "id": 3136,
+          "rank": "15",
+          "name": "Kael_Veyra"
+        },
+        {
+          "id": 54,
+          "rank": "16",
+          "name": "iri1a1c"
+        },
+        {
+          "id": 550,
+          "rank": "18",
+          "name": "冬のYTT"
+        },
+        {
+          "id": 41,
+          "rank": "19",
+          "name": "Mint 민트"
+        },
+        {
+          "id": 64,
+          "rank": "19",
+          "name": "nnuura"
+        }
+      ],
+      "expected": [
+        {
+          "id": 85,
+          "rank": "1",
+          "name": "Ghostify"
+        },
+        {
+          "id": 25,
+          "rank": "2",
+          "name": "Jipper"
+        },
+        {
+          "id": 325,
+          "rank": "3",
+          "name": "jate"
+        },
+        {
+          "id": 497,
+          "rank": "4",
+          "name": "느슨냥"
+        },
+        {
+          "id": 69,
+          "rank": "5",
+          "name": "Kekman301"
+        },
+        {
+          "id": 53,
+          "rank": "6",
+          "name": "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라."
+        },
+        {
+          "id": 421,
+          "rank": "6",
+          "name": "BypassedChicken"
+        },
+        {
+          "id": 314,
+          "rank": "8",
+          "name": "Tricky"
+        },
+        {
+          "id": 2004,
+          "rank": "8",
+          "name": "Lwsgg_"
+        },
+        {
+          "id": 196,
+          "rank": "9",
+          "name": "Apricity"
+        },
+        {
+          "id": 469,
+          "rank": "10",
+          "name": "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어"
+        },
+        {
+          "id": 36,
+          "rank": "11",
+          "name": "연ggyung"
+        },
+        {
+          "id": 764,
+          "rank": "11",
+          "name": "Snowcove"
+        },
+        {
+          "id": 42,
+          "rank": "14",
+          "name": "C-jun"
+        },
+        {
+          "id": 207,
+          "rank": "14",
+          "name": "주영구이"
+        },
+        {
+          "id": 3136,
+          "rank": "15",
+          "name": "Kael_Veyra"
+        },
+        {
+          "id": 54,
+          "rank": "16",
+          "name": "iri1a1c"
+        },
+        {
+          "id": 550,
+          "rank": "18",
+          "name": "冬のYTT"
+        },
+        {
+          "id": 41,
+          "rank": "19",
+          "name": "Mint 민트"
+        },
+        {
+          "id": 64,
+          "rank": "19",
+          "name": "nnuura"
+        }
+      ],
+      "requestIndex": 2
+    },
+    {
+      "name": "native name and Enter general Jipper",
+      "kind": "behavior assertion",
+      "pass": true,
+      "actual": [
+        {
+          "id": 25,
+          "rank": "2",
+          "name": "Jipper"
+        }
+      ],
+      "expected": [
+        {
+          "id": 25,
+          "rank": "2",
+          "name": "Jipper"
+        }
+      ],
+      "requestIndex": 3
+    },
+    {
+      "name": "Jipper historical general rank literal 2",
+      "kind": "behavior assertion",
+      "pass": true
+    },
+    {
+      "name": "Jipper historical ranked rank literal 1",
+      "kind": "behavior assertion",
+      "pass": true
+    },
+    {
+      "name": "native unmatched public name yields empty sequence",
+      "kind": "behavior assertion",
+      "pass": true,
+      "actual": [],
+      "expected": [],
+      "requestIndex": 4
+    },
+    {
+      "name": "empty message and no pager",
+      "kind": "behavior assertion",
+      "pass": true
+    },
+    {
+      "name": "controlled empty date rejected without history request",
+      "kind": "behavior assertion",
+      "pass": true,
+      "method": "controlled DOM value then native submit"
+    },
+    {
+      "name": "controlled out of bounds date rejected without history request",
+      "kind": "behavior assertion",
+      "pass": true,
+      "method": "controlled DOM value then native submit"
+    },
+    {
+      "name": "controlled invalid calendar date rejected without history request",
+      "kind": "behavior assertion",
+      "pass": true,
+      "method": "controlled DOM value then native submit"
+    },
+    {
+      "name": "network failure clears rows and shows retryable message",
+      "kind": "behavior assertion",
+      "pass": true
+    },
+    {
+      "name": "native retry restores Jipper rank1",
+      "kind": "behavior assertion",
+      "pass": true
+    },
+    {
+      "name": "390px Tab Enter query remains usable",
+      "kind": "behavior assertion",
+      "pass": true,
+      "focus": "historySubmit"
+    },
+    {
+      "name": "390px has no page horizontal overflow",
+      "kind": "behavior assertion",
+      "pass": true,
+      "size": {
+        "viewport": 390,
+        "width": 390,
+        "controls": [
+          {
+            "id": "historyDate",
+            "left": 37,
+            "right": 165
+          },
+          {
+            "id": "historyMetric",
+            "left": 177,
+            "right": 293
+          },
+          {
+            "id": "historyQuery",
+            "left": 37,
+            "right": 218
+          },
+          {
+            "id": "historySubmit",
+            "left": 230,
+            "right": 330
+          }
+        ]
+      }
+    }
+  ],
+  "pass": true,
+  "failure": null,
+  "requests": [
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=rankedScore&order=asc&offset=0&limit=20",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=rankedScore&order=asc&offset=0&limit=20",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=rankedScore&order=asc&offset=20&limit=20",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=generalScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=rankedScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=rankedScore&order=asc&offset=0&limit=20&query=__tuf2100_no_player_c48a__",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=rankedScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=rankedScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET"
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-06&metric=rankedScore&order=asc&offset=0&limit=20&query=Jipper",
+      "method": "GET"
+    }
+  ],
+  "method": "native CDP mouse/keyboard except explicitly controlled invalid values; direct GET independent expected",
+  "unverified": [
+    "mobile OS",
+    "clipboard",
+    "Pages deployment"
+  ]
+}

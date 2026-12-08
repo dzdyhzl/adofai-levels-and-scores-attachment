@@ -1,0 +1,383 @@
+{
+  "kind": "owned resources observations",
+  "marker": "tuf-20261208-2100-c48a",
+  "start": {
+    "marker": "tuf-20261208-2100-c48a",
+    "browser": {
+      "port": 9618,
+      "profile": "C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile",
+      "pid": 31672,
+      "creationMs": 1796735477932,
+      "parent": 17812,
+      "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --headless=new --remote-debugging-port=9618 --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-first-run --no-default-browser-check --disable-background-networking about:blank ",
+      "creationUtc": "2026-12-08T13:11:17.9324920Z"
+    },
+    "startedAt": "2026-12-08T13:11:18.3799898Z"
+  },
+  "initial": {
+    "processes": [
+      {
+        "creationUtc": "2026-12-08T13:11:17.9324920Z",
+        "parent": 17812,
+        "pid": 31672,
+        "creationMs": 1796735477932,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --headless=new --remote-debugging-port=9618 --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-first-run --no-default-browser-check --disable-background-networking about:blank "
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:17.9631260Z",
+        "parent": 31672,
+        "pid": 56124,
+        "creationMs": 1796735477963,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=crashpad-handler --user-data-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261208-2100-c48a\\profile /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=244,65568 --database=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261208-2100-c48a\\profile\\Crashpad --metrics-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261208-2100-c48a\\profile --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=plat=Win64 --annotation=prod=Chrome --annotation=ver=158.0.8127.108 --initial-client-data=0x12c,0x130,0x134,0x114,0x138,0x7fff3a9de540,0x7fff3a9de550,0x7fff3a9de560"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:18.1676750Z",
+        "parent": 31672,
+        "pid": 26796,
+        "creationMs": 1796735478167,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=gpu-process --gpu-recent-crash-count=0 --headless=new --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2028 /prefetch:2"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:18.1719720Z",
+        "parent": 31672,
+        "pid": 36816,
+        "creationMs": 1796735478171,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=zh-CN --service-sandbox-type=none --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2252 /prefetch:11"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:18.1865010Z",
+        "parent": 31672,
+        "pid": 12336,
+        "creationMs": 1796735478186,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=zh-CN --service-sandbox-type=service --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2480 /prefetch:13"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:18.2438430Z",
+        "parent": 31672,
+        "pid": 43944,
+        "creationMs": 1796735478243,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --top-chrome-webui --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --launch-time-ticks=688323724571 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=3968 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:18.2800390Z",
+        "parent": 31672,
+        "pid": 13572,
+        "creationMs": 1796735478280,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=6 --launch-time-ticks=688323761209 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190708991934122588 --mojo-platform-channel-handle=4320 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:19.1089420Z",
+        "parent": 31672,
+        "pid": 44380,
+        "creationMs": 1796735479108,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --top-chrome-webui --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=11 --launch-time-ticks=688324589860 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190708996619331833 --mojo-platform-channel-handle=6024 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:19.1206650Z",
+        "parent": 31672,
+        "pid": 50288,
+        "creationMs": 1796735479120,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=12 --launch-time-ticks=688324601748 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190708997556373682 --mojo-platform-channel-handle=5300 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:22.3421370Z",
+        "parent": 31672,
+        "pid": 52168,
+        "creationMs": 1796735482342,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=28 --launch-time-ticks=688327822897 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190709012549043266 --mojo-platform-channel-handle=5260 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:20:18.6967120Z",
+        "parent": 13228,
+        "pid": 42952,
+        "creationMs": 1796736018696,
+        "command": "\"C:\\Program Files\\nodejs\\node.exe\" C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/server.mjs"
+      }
+    ],
+    "ports": [
+      {
+        "LocalPort": 9618,
+        "OwningProcess": 31672
+      },
+      {
+        "LocalPort": 8318,
+        "OwningProcess": 42952
+      }
+    ],
+    "at": "2026-12-08T13:20:19.7225294Z"
+  },
+  "beforeClose": {
+    "processes": [
+      {
+        "creationUtc": "2026-12-08T13:11:17.9324920Z",
+        "parent": 17812,
+        "pid": 31672,
+        "creationMs": 1796735477932,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --headless=new --remote-debugging-port=9618 --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-first-run --no-default-browser-check --disable-background-networking about:blank "
+      },
+      {
+        "creationUtc": "2026-12-08T13:20:18.6967120Z",
+        "parent": 13228,
+        "pid": 42952,
+        "creationMs": 1796736018696,
+        "command": "\"C:\\Program Files\\nodejs\\node.exe\" C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/server.mjs"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:17.9631260Z",
+        "parent": 31672,
+        "pid": 56124,
+        "creationMs": 1796735477963,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=crashpad-handler --user-data-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261208-2100-c48a\\profile /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=244,65568 --database=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261208-2100-c48a\\profile\\Crashpad --metrics-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-20261208-2100-c48a\\profile --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=plat=Win64 --annotation=prod=Chrome --annotation=ver=158.0.8127.108 --initial-client-data=0x12c,0x130,0x134,0x114,0x138,0x7fff3a9de540,0x7fff3a9de550,0x7fff3a9de560"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:18.1676750Z",
+        "parent": 31672,
+        "pid": 26796,
+        "creationMs": 1796735478167,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=gpu-process --gpu-recent-crash-count=0 --headless=new --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2028 /prefetch:2"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:18.1719720Z",
+        "parent": 31672,
+        "pid": 36816,
+        "creationMs": 1796735478171,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=zh-CN --service-sandbox-type=none --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2252 /prefetch:11"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:18.1865010Z",
+        "parent": 31672,
+        "pid": 12336,
+        "creationMs": 1796735478186,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=zh-CN --service-sandbox-type=service --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2480 /prefetch:13"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:18.2438430Z",
+        "parent": 31672,
+        "pid": 43944,
+        "creationMs": 1796735478243,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --top-chrome-webui --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --launch-time-ticks=688323724571 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=3968 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:18.2800390Z",
+        "parent": 31672,
+        "pid": 13572,
+        "creationMs": 1796735478280,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=6 --launch-time-ticks=688323761209 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190708991934122588 --mojo-platform-channel-handle=4320 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:19.1089420Z",
+        "parent": 31672,
+        "pid": 44380,
+        "creationMs": 1796735479108,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --top-chrome-webui --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=11 --launch-time-ticks=688324589860 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190708996619331833 --mojo-platform-channel-handle=6024 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:11:19.1206650Z",
+        "parent": 31672,
+        "pid": 50288,
+        "creationMs": 1796735479120,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=12 --launch-time-ticks=688324601748 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190708997556373682 --mojo-platform-channel-handle=5300 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:20:43.8573170Z",
+        "parent": 31672,
+        "pid": 55952,
+        "creationMs": 1796736043857,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --top-chrome-webui --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=47 --launch-time-ticks=688889332791 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190709030352838397 --mojo-platform-channel-handle=8668 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:20:43.9357020Z",
+        "parent": 31672,
+        "pid": 50804,
+        "creationMs": 1796736043935,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=48 --launch-time-ticks=688889414721 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190709031289880246 --mojo-platform-channel-handle=7532 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:22:37.7502300Z",
+        "parent": 31672,
+        "pid": 50104,
+        "creationMs": 1796736157750,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --top-chrome-webui --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=51 --launch-time-ticks=689003228367 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190709034101005793 --mojo-platform-channel-handle=7580 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:22:37.7711260Z",
+        "parent": 31672,
+        "pid": 8680,
+        "creationMs": 1796736157771,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=52 --launch-time-ticks=689003245072 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190709035038047642 --mojo-platform-channel-handle=8548 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:23:43.6406590Z",
+        "parent": 31672,
+        "pid": 7256,
+        "creationMs": 1796736223640,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --top-chrome-webui --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=55 --launch-time-ticks=689069118799 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190709037849173189 --mojo-platform-channel-handle=7576 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:23:43.6531960Z",
+        "parent": 31672,
+        "pid": 7076,
+        "creationMs": 1796736223653,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=56 --launch-time-ticks=689069131419 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190709038786215038 --mojo-platform-channel-handle=7424 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:23:48.3619050Z",
+        "parent": 31672,
+        "pid": 31808,
+        "creationMs": 1796736228361,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --top-chrome-webui --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=59 --launch-time-ticks=689073839975 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190709041597340585 --mojo-platform-channel-handle=5676 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:23:48.3752090Z",
+        "parent": 31672,
+        "pid": 15756,
+        "creationMs": 1796736228375,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=60 --launch-time-ticks=689073853342 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190709042534382434 --mojo-platform-channel-handle=9208 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:23:50.3906970Z",
+        "parent": 31672,
+        "pid": 29312,
+        "creationMs": 1796736230390,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --top-chrome-webui --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=63 --launch-time-ticks=689075868836 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190709045345507981 --mojo-platform-channel-handle=9020 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:23:50.4062780Z",
+        "parent": 31672,
+        "pid": 31008,
+        "creationMs": 1796736230406,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=64 --launch-time-ticks=689075884595 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190709046282549830 --mojo-platform-channel-handle=7444 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:29:28.3263850Z",
+        "parent": 31672,
+        "pid": 52552,
+        "creationMs": 1796736568326,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --top-chrome-webui --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=67 --launch-time-ticks=689413800679 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190709049093675377 --mojo-platform-channel-handle=4848 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:29:28.3621620Z",
+        "parent": 31672,
+        "pid": 54740,
+        "creationMs": 1796736568362,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=69 --launch-time-ticks=689413838873 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190709050967759075 --mojo-platform-channel-handle=7428 /prefetch:1"
+      },
+      {
+        "creationUtc": "2026-12-08T13:29:28.3625340Z",
+        "parent": 31672,
+        "pid": 16520,
+        "creationMs": 1796736568362,
+        "command": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=C:/Users/18595/AppData/Local/Temp/tuf-20261208-2100-c48a/profile --no-pre-read-main-dll --remote-debugging-port=9618 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=68 --launch-time-ticks=689413839282 --field-trial-handle=2040,i,2625849490044586832,15893383970453936425,262144 --disable-features=PaintHolding --variations-seed-version --pseudonymization-salt-handle=2036,i,3475825823789584289,10005416539027714704,4 --trace-process-track-uuid=3190709050030717226 --mojo-platform-channel-handle=9196 /prefetch:1"
+      }
+    ],
+    "ports": [
+      {
+        "LocalPort": 9618,
+        "OwningProcess": 31672
+      },
+      {
+        "LocalPort": 8318,
+        "OwningProcess": 42952
+      }
+    ],
+    "at": "2026-12-08T13:31:19.1952700Z"
+  },
+  "close": {
+    "at": "2026-12-08T13:31:21.034Z",
+    "marker": "tuf-20261208-2100-c48a",
+    "contextsCreated": 7,
+    "disposed": [
+      {
+        "context": "5CE0C3373BE34A8CF3DAD6F4C85CB1E6",
+        "target": "E67DB64A2198B970ECF4A4227BAF9206",
+        "createdAt": "2026-12-08T13:11:20.100Z",
+        "disposedAt": "2026-12-08T13:31:20.744Z"
+      },
+      {
+        "context": "9CC501A9D0E5A8034CB76E586F32D60F",
+        "target": "4CFEF4C29791BEA636AB6E0DAF0D4ED7",
+        "createdAt": "2026-12-08T13:20:44.073Z",
+        "disposedAt": "2026-12-08T13:31:20.839Z"
+      },
+      {
+        "context": "E8E640661E0D9966357FEBC5AA1C19E5",
+        "target": "B825E0930AB9CE8A437FA790E6F732DE",
+        "createdAt": "2026-12-08T13:22:37.830Z",
+        "disposedAt": "2026-12-08T13:31:20.874Z"
+      },
+      {
+        "context": "47981F2664E2A4701C5F9F4582949ACC",
+        "target": "29458EA74C23C67E38C3C2EEBD5AD4B9",
+        "createdAt": "2026-12-08T13:23:43.716Z",
+        "disposedAt": "2026-12-08T13:31:20.911Z"
+      },
+      {
+        "context": "EFDDD0DED978AE5A9B2D4E57B9C7BF75",
+        "target": "6C35BDEDCB5620E0F897C8DE16A7E7FD",
+        "createdAt": "2026-12-08T13:23:48.435Z",
+        "disposedAt": "2026-12-08T13:31:20.948Z"
+      },
+      {
+        "context": "F383F7D92DC6AD42C13281BF95A15FDB",
+        "target": "F0F2E702F4A9188AE17E20F38B341372",
+        "createdAt": "2026-12-08T13:23:50.463Z",
+        "disposedAt": "2026-12-08T13:31:20.980Z"
+      },
+      {
+        "context": "B2615298D8EE9AF8F0DC158D2A20C897",
+        "target": "BD1CCC58A5435D58BD08B582FFA58B26",
+        "createdAt": "2026-12-08T13:29:28.527Z",
+        "disposedAt": "2026-12-08T13:31:21.007Z"
+      }
+    ],
+    "remaining": [],
+    "browserClose": {
+      "acknowledged": true
+    },
+    "serverClose": {
+      "url": "http://127.0.0.1:8318/shutdown-tuf-20261208-2100-c48a",
+      "status": 200,
+      "text": "closed"
+    },
+    "tempProfileRetained": true,
+    "shortForegroundBoundary": "short frontend driver and git commands have tool exit receipts, not individually sampled OS creation metadata"
+  },
+  "final": {
+    "markerProcesses": [],
+    "ports": [],
+    "pendingActions": 0,
+    "knownPidMatches": [],
+    "at": "2026-12-08T13:31:24.4901493Z"
+  },
+  "serverJob": {
+    "id": "pwsh-6171cdd28f7149fd",
+    "exit": 0,
+    "stdout": "marker=tuf-20261208-2100-c48a,pid=42952,parent=13228,root=G:/adofai/code/level and score attachment,port=8318,at=2026-12-08T13:20:18.756Z",
+    "stderr": ""
+  },
+  "otherJobs": [
+    {
+      "id": "pwsh-f439bfbf2d9d40ea",
+      "exit": 1,
+      "reason": "case-sensitive driver wait condition"
+    },
+    {
+      "id": "pwsh-12ef47e512ec4786",
+      "exit": 1,
+      "reason": "driver assumed native input date; official uses custom timeline"
+    },
+    {
+      "id": "pwsh-f8ebf1dcf5744af1",
+      "exit": 0
+    },
+    {
+      "id": "pwsh-6c349ba4044347fd",
+      "exit": 0
+    }
+  ],
+  "terminalsOpened": 0,
+  "delegations": 0,
+  "scheduleGoalCalls": 0,
+  "unknownResourcesTouched": false,
+  "shortCommandBoundary": "short foreground drivers and git commands use tool exit receipts; individual OS creation timestamps not recorded"
+}

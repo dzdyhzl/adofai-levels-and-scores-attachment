@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-08T13:29:31.968Z",
+  "pass": true,
+  "checks": [
+    {
+      "name": "multiple-page controls actually visible",
+      "kind": "behavior assertion after CSS refinement",
+      "pass": true
+    },
+    {
+      "name": "single-page pager computed display none and rank1",
+      "kind": "behavior assertion after CSS refinement",
+      "pass": true
+    },
+    {
+      "name": "390px final CSS native query no overflow and no single pager",
+      "kind": "behavior assertion after CSS refinement",
+      "pass": true,
+      "size": {
+        "viewport": 390,
+        "width": 390,
+        "rows": 1,
+        "pager": "none"
+      }
+    },
+    {
+      "name": "invalid date hides real pagination and rows",
+      "kind": "behavior assertion after CSS refinement",
+      "pass": true
+    }
+  ],
+  "failure": null
+}
