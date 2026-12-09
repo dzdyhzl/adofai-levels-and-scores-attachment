@@ -1,0 +1,66 @@
+{
+  "runId": "tuf-manual-20261210-0116",
+  "checkedAt": "2026-12-09T18:04:50.4960654Z",
+  "checks": [
+    {
+      "command": "node --check assets/history.js",
+      "exitCode": 0
+    },
+    {
+      "command": "git diff --check -- history.html assets/history.js README.md",
+      "exitCode": 0
+    }
+  ],
+  "branch": "main",
+  "head": "b37dfa403649a37b0e2b0023b41a4fe76860fe79",
+  "liveMain": "b37dfa403649a37b0e2b0023b41a4fe76860fe79",
+  "remoteExit": 0,
+  "staged": [],
+  "productSha256": {
+    "history.html": "B28046589DC90AFE2C89583CEF8C5CAD83E5CEA1943FE4C9FA1BA928DB26C781",
+    "assets/history.js": "6D99F4D3FBCB48F3F7B15F0368D0D37EFB78E5779DCE1027DDD78BA5B888F3B3",
+    "README.md": "ECB977EAFB736BCB964E1018C635C5C950EDB924E70016C7EECDAFB6E6B1F98E"
+  },
+  "redundancyReview": "Reuse the existing submitted query, response sequence, clear-results and single page loader. DOM and CSV share values. No extra API request, dependency or second data pipeline.",
+  "stageWhitelist": [
+    "history.html",
+    "assets/history.js",
+    "README.md",
+    ".automation/evidence/2026-12-10-manual-0116/scenario.md",
+    ".automation/evidence/2026-12-10-manual-0116/delivery.md",
+    ".automation/evidence/2026-12-10-manual-0116/research.json",
+    ".automation/evidence/2026-12-10-manual-0116/official-interaction.json",
+    ".automation/evidence/2026-12-10-manual-0116/official-history.png",
+    ".automation/evidence/2026-12-10-manual-0116/before.png",
+    ".automation/evidence/2026-12-10-manual-0116/browser-verification.json",
+    ".automation/evidence/2026-12-10-manual-0116/backforward-verification.json",
+    ".automation/evidence/2026-12-10-manual-0116/race-verification.json",
+    ".automation/evidence/2026-12-10-manual-0116/after-desktop-stable.png",
+    ".automation/evidence/2026-12-10-manual-0116/after-mobile-stable.png",
+    ".automation/evidence/2026-12-10-manual-0116/real-ranked-asc-page1.csv",
+    ".automation/evidence/2026-12-10-manual-0116/real-ranked-asc-page2.csv",
+    ".automation/evidence/2026-12-10-manual-0116/real-general-desc-page1.csv",
+    ".automation/evidence/2026-12-10-manual-0116/real-name-single-page.csv",
+    ".automation/evidence/2026-12-10-manual-0116/real-previous-date.csv",
+    ".automation/evidence/2026-12-10-manual-0116/unsubmitted-draft.csv",
+    ".automation/evidence/2026-12-10-manual-0116/fixture-csv-boundaries.csv",
+    ".automation/evidence/2026-12-10-manual-0116/supplement-desc.csv",
+    ".automation/evidence/2026-12-10-manual-0116/supplement-asc.csv",
+    ".automation/evidence/2026-12-10-manual-0116/history-back-desc.csv",
+    ".automation/evidence/2026-12-10-manual-0116/history-forward-asc.csv",
+    ".automation/evidence/2026-12-10-manual-0116/resources.json",
+    ".automation/evidence/2026-12-10-manual-0116/resources-before-close.json",
+    ".automation/evidence/2026-12-10-manual-0116/resources-close.json",
+    ".automation/evidence/2026-12-10-manual-0116/protection-review.json",
+    ".automation/evidence/2026-12-10-manual-0116/static-review.json"
+  ],
+  "gate": "No staging, commit or push until lead explicitly releases this exact final diff after native task ownership review.",
+  "excluded": [
+    ".automation/HANDOFF.md",
+    ".automation/STATE.json",
+    ".automation/COORDINATOR.md",
+    ".mnemon/",
+    "other evidence rounds",
+    "diagnostic screenshots and test-attempt.json"
+  ]
+}

@@ -1,0 +1,799 @@
+{
+  "time": "2026-12-09T17:26:56.451Z",
+  "checks": [
+    {
+      "name": "nonempty success enables download",
+      "pass": true,
+      "detail": "匹配 3874 位玩家 · 第 1 / 194 页 · 按历史名次升序"
+    },
+    {
+      "name": "real-ranked-asc-page1 independent HTTP200",
+      "pass": true
+    },
+    {
+      "name": "real-ranked-asc-page1 UTF-8 BOM",
+      "pass": true
+    },
+    {
+      "name": "real-ranked-asc-page1 no extra API request",
+      "pass": true,
+      "detail": {
+        "before": 3,
+        "after": 3
+      }
+    },
+    {
+      "name": "real-ranked-asc-page1 entire CSV matches independent API and DOM",
+      "pass": true,
+      "detail": {
+        "count": 3874,
+        "rows": 20
+      }
+    },
+    {
+      "name": "real-ranked-asc-page1 filename",
+      "pass": true,
+      "detail": "tuf-history-2026-12-08-rankedScore-asc-page-1.csv"
+    },
+    {
+      "name": "public Unicode quote and tied ranks preserved",
+      "pass": true
+    },
+    {
+      "name": "unsubmitted-draft UTF-8 BOM",
+      "pass": true
+    },
+    {
+      "name": "unsubmitted-draft no extra API request",
+      "pass": true,
+      "detail": {
+        "before": 3,
+        "after": 3
+      }
+    },
+    {
+      "name": "unsubmitted form keeps identical displayed CSV",
+      "pass": true
+    },
+    {
+      "name": "real-ranked-asc-page2 independent HTTP200",
+      "pass": true
+    },
+    {
+      "name": "real-ranked-asc-page2 UTF-8 BOM",
+      "pass": true
+    },
+    {
+      "name": "real-ranked-asc-page2 no extra API request",
+      "pass": true,
+      "detail": {
+        "before": 5,
+        "after": 5
+      }
+    },
+    {
+      "name": "real-ranked-asc-page2 entire CSV matches independent API and DOM",
+      "pass": true,
+      "detail": {
+        "count": 3874,
+        "rows": 20
+      }
+    },
+    {
+      "name": "real-ranked-asc-page2 filename",
+      "pass": true,
+      "detail": "tuf-history-2026-12-08-rankedScore-asc-page-2.csv"
+    },
+    {
+      "name": "page jump preserves unsent draft",
+      "pass": true
+    },
+    {
+      "name": "real-general-desc-page1 independent HTTP200",
+      "pass": true
+    },
+    {
+      "name": "real-general-desc-page1 UTF-8 BOM",
+      "pass": true
+    },
+    {
+      "name": "real-general-desc-page1 no extra API request",
+      "pass": true,
+      "detail": {
+        "before": 7,
+        "after": 7
+      }
+    },
+    {
+      "name": "real-general-desc-page1 entire CSV matches independent API and DOM",
+      "pass": true,
+      "detail": {
+        "count": 3874,
+        "rows": 20
+      }
+    },
+    {
+      "name": "real-general-desc-page1 filename",
+      "pass": true,
+      "detail": "tuf-history-2026-12-08-generalScore-desc-page-1.csv"
+    },
+    {
+      "name": "reload restores descending committed query",
+      "pass": true
+    },
+    {
+      "name": "real-name-single-page independent HTTP200",
+      "pass": true
+    },
+    {
+      "name": "real-name-single-page UTF-8 BOM",
+      "pass": true
+    },
+    {
+      "name": "real-name-single-page no extra API request",
+      "pass": true,
+      "detail": {
+        "before": 11,
+        "after": 11
+      }
+    },
+    {
+      "name": "real-name-single-page entire CSV matches independent API and DOM",
+      "pass": true,
+      "detail": {
+        "count": 1,
+        "rows": 1
+      }
+    },
+    {
+      "name": "real-name-single-page filename",
+      "pass": true,
+      "detail": "tuf-history-2026-12-08-generalScore-desc-page-1.csv"
+    },
+    {
+      "name": "date navigation preserves descending metric and name",
+      "pass": true
+    },
+    {
+      "name": "real-previous-date independent HTTP200",
+      "pass": true
+    },
+    {
+      "name": "real-previous-date UTF-8 BOM",
+      "pass": true
+    },
+    {
+      "name": "real-previous-date no extra API request",
+      "pass": true,
+      "detail": {
+        "before": 13,
+        "after": 13
+      }
+    },
+    {
+      "name": "real-previous-date entire CSV matches independent API and DOM",
+      "pass": true,
+      "detail": {
+        "count": 1,
+        "rows": 1
+      }
+    },
+    {
+      "name": "real-previous-date filename",
+      "pass": true,
+      "detail": "tuf-history-2026-12-07-generalScore-desc-page-1.csv"
+    },
+    {
+      "name": "real empty result disables and clears download",
+      "pass": true,
+      "detail": "该日期及查询条件下没有匹配玩家。"
+    },
+    {
+      "name": "invalid date disables download",
+      "pass": true,
+      "detail": "请选择可用范围内的有效日期。"
+    },
+    {
+      "name": "controlled network failure disables old download",
+      "pass": true,
+      "detail": "历史查询失败（Failed to fetch），请重新查询。"
+    },
+    {
+      "name": "retry after controlled failure re-enables",
+      "pass": true
+    },
+    {
+      "name": "in-flight query disables and clears stale export",
+      "pass": true
+    },
+    {
+      "name": "late old real response cannot restore export",
+      "pass": true
+    },
+    {
+      "name": "fixture-csv-boundaries UTF-8 BOM",
+      "pass": true
+    },
+    {
+      "name": "fixture-csv-boundaries no extra API request",
+      "pass": true,
+      "detail": {
+        "before": 15,
+        "after": 15
+      }
+    },
+    {
+      "name": "fixture comma quotes CRLF round-trip",
+      "pass": true
+    },
+    {
+      "name": "fixture formula-like name and query neutralized",
+      "pass": true
+    },
+    {
+      "name": "fixture zero tied and missing ranks preserved",
+      "pass": true
+    },
+    {
+      "name": "390 CSS viewport no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "no page runtime exceptions",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=rankedScore&order=asc&offset=0&limit=20",
+      "status": 200,
+      "count": 3874,
+      "rows": [
+        {
+          "id": 25,
+          "name": "Jipper",
+          "historicalRankedScoreRank": 1,
+          "historicalGeneralScoreRank": 2
+        },
+        {
+          "id": 421,
+          "name": "BypassedChicken",
+          "historicalRankedScoreRank": 2,
+          "historicalGeneralScoreRank": 6
+        },
+        {
+          "id": 325,
+          "name": "jate",
+          "historicalRankedScoreRank": 3,
+          "historicalGeneralScoreRank": 3
+        },
+        {
+          "id": 497,
+          "name": "느슨냥",
+          "historicalRankedScoreRank": 3,
+          "historicalGeneralScoreRank": 4
+        },
+        {
+          "id": 69,
+          "name": "Kekman301",
+          "historicalRankedScoreRank": 4,
+          "historicalGeneralScoreRank": 5
+        },
+        {
+          "id": 85,
+          "name": "Ghostify",
+          "historicalRankedScoreRank": 6,
+          "historicalGeneralScoreRank": 1
+        },
+        {
+          "id": 196,
+          "name": "Apricity",
+          "historicalRankedScoreRank": 6,
+          "historicalGeneralScoreRank": 9
+        },
+        {
+          "id": 3123,
+          "name": "ms",
+          "historicalRankedScoreRank": 7,
+          "historicalGeneralScoreRank": 20
+        },
+        {
+          "id": 469,
+          "name": "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어",
+          "historicalRankedScoreRank": 8,
+          "historicalGeneralScoreRank": 11
+        },
+        {
+          "id": 53,
+          "name": "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라.",
+          "historicalRankedScoreRank": 9,
+          "historicalGeneralScoreRank": 6
+        },
+        {
+          "id": 42,
+          "name": "C-jun",
+          "historicalRankedScoreRank": 10,
+          "historicalGeneralScoreRank": 14
+        },
+        {
+          "id": 314,
+          "name": "Tricky",
+          "historicalRankedScoreRank": 11,
+          "historicalGeneralScoreRank": 8
+        },
+        {
+          "id": 1395,
+          "name": "Ggyachi",
+          "historicalRankedScoreRank": 12,
+          "historicalGeneralScoreRank": 36
+        },
+        {
+          "id": 3136,
+          "name": "Kael_Veyra",
+          "historicalRankedScoreRank": 13,
+          "historicalGeneralScoreRank": 15
+        },
+        {
+          "id": 207,
+          "name": "주영구이",
+          "historicalRankedScoreRank": 14,
+          "historicalGeneralScoreRank": 14
+        },
+        {
+          "id": 36,
+          "name": "연ggyung",
+          "historicalRankedScoreRank": 15,
+          "historicalGeneralScoreRank": 11
+        },
+        {
+          "id": 1,
+          "name": "유수찬",
+          "historicalRankedScoreRank": 16,
+          "historicalGeneralScoreRank": 31
+        },
+        {
+          "id": 4716,
+          "name": "VIPmakura",
+          "historicalRankedScoreRank": 17,
+          "historicalGeneralScoreRank": 34
+        },
+        {
+          "id": 798,
+          "name": "KR_kar98",
+          "historicalRankedScoreRank": 18,
+          "historicalGeneralScoreRank": 24
+        },
+        {
+          "id": 778,
+          "name": "샐러드",
+          "historicalRankedScoreRank": 19,
+          "historicalGeneralScoreRank": 22
+        }
+      ]
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=rankedScore&order=asc&offset=20&limit=20",
+      "status": 200,
+      "count": 3874,
+      "rows": [
+        {
+          "id": 98,
+          "name": "거울 <- 이새끼 초상권 침해로 신고해야 하는거 아님?",
+          "historicalRankedScoreRank": 20,
+          "historicalGeneralScoreRank": 26
+        },
+        {
+          "id": 2004,
+          "name": "Lwsgg_",
+          "historicalRankedScoreRank": 21,
+          "historicalGeneralScoreRank": 8
+        },
+        {
+          "id": 41,
+          "name": "Mint 민트",
+          "historicalRankedScoreRank": 22,
+          "historicalGeneralScoreRank": 19
+        },
+        {
+          "id": 3865,
+          "name": "twSAR",
+          "historicalRankedScoreRank": 23,
+          "historicalGeneralScoreRank": 25
+        },
+        {
+          "id": 1152,
+          "name": "MalibicGroply",
+          "historicalRankedScoreRank": 24,
+          "historicalGeneralScoreRank": 32
+        },
+        {
+          "id": 1941,
+          "name": "Yfang_O",
+          "historicalRankedScoreRank": 25,
+          "historicalGeneralScoreRank": 42
+        },
+        {
+          "id": 2395,
+          "name": "miaomiao",
+          "historicalRankedScoreRank": 26,
+          "historicalGeneralScoreRank": 65
+        },
+        {
+          "id": 8898,
+          "name": "xnGD",
+          "historicalRankedScoreRank": 27,
+          "historicalGeneralScoreRank": 48
+        },
+        {
+          "id": 550,
+          "name": "冬のYTT",
+          "historicalRankedScoreRank": 28,
+          "historicalGeneralScoreRank": 18
+        },
+        {
+          "id": 4926,
+          "name": "leesj17",
+          "historicalRankedScoreRank": 28,
+          "historicalGeneralScoreRank": 29
+        },
+        {
+          "id": 578,
+          "name": "목탁탁목",
+          "historicalRankedScoreRank": 31,
+          "historicalGeneralScoreRank": 47
+        },
+        {
+          "id": 7262,
+          "name": "이다정",
+          "historicalRankedScoreRank": 31,
+          "historicalGeneralScoreRank": 36
+        },
+        {
+          "id": 764,
+          "name": "Snowcove",
+          "historicalRankedScoreRank": 32,
+          "historicalGeneralScoreRank": 10
+        },
+        {
+          "id": 791,
+          "name": "반지름구센치",
+          "historicalRankedScoreRank": 33,
+          "historicalGeneralScoreRank": 91
+        },
+        {
+          "id": 5266,
+          "name": "NOJU",
+          "historicalRankedScoreRank": 34,
+          "historicalGeneralScoreRank": 40
+        },
+        {
+          "id": 43,
+          "name": "Doomfist",
+          "historicalRankedScoreRank": 35,
+          "historicalGeneralScoreRank": 34
+        },
+        {
+          "id": 574,
+          "name": "노플",
+          "historicalRankedScoreRank": 36,
+          "historicalGeneralScoreRank": 41
+        },
+        {
+          "id": 5,
+          "name": "TrusionSFM",
+          "historicalRankedScoreRank": 37,
+          "historicalGeneralScoreRank": 23
+        },
+        {
+          "id": 601,
+          "name": "[ADOFAI] Bluze",
+          "historicalRankedScoreRank": 38,
+          "historicalGeneralScoreRank": 39
+        },
+        {
+          "id": 745,
+          "name": "뽀로로<<<< AI안경쓰고 의대간거아님?",
+          "historicalRankedScoreRank": 39,
+          "historicalGeneralScoreRank": 38
+        }
+      ]
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=generalScore&order=desc&offset=0&limit=20",
+      "status": 200,
+      "count": 3874,
+      "rows": [
+        {
+          "id": 721,
+          "name": "LeonLee",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 1355,
+          "name": "teoadofai",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 2829,
+          "name": "_피삼",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 4706,
+          "name": "Firra3500",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 4825,
+          "name": "年辞QAQ",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 5782,
+          "name": "사랑해 운강아. 너의 네모난 어깨가 좋아. 너의 머리스타일이 좋아. 남자다운 너의 목소리가 좋아.",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 6268,
+          "name": "zxce9t",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 9185,
+          "name": "tnqj",
+          "historicalRankedScoreRank": 3836,
+          "historicalGeneralScoreRank": 3836
+        },
+        {
+          "id": 478,
+          "name": "LukasDrakon",
+          "historicalRankedScoreRank": 3835,
+          "historicalGeneralScoreRank": 3835
+        },
+        {
+          "id": 702,
+          "name": "Darkness",
+          "historicalRankedScoreRank": 3834,
+          "historicalGeneralScoreRank": 3834
+        },
+        {
+          "id": 851,
+          "name": "ceria2139_",
+          "historicalRankedScoreRank": 3832,
+          "historicalGeneralScoreRank": 3832
+        },
+        {
+          "id": 1461,
+          "name": "mentalrunner",
+          "historicalRankedScoreRank": 3832,
+          "historicalGeneralScoreRank": 3832
+        },
+        {
+          "id": 666,
+          "name": "McKenzieGaming",
+          "historicalRankedScoreRank": 3831,
+          "historicalGeneralScoreRank": 3831
+        },
+        {
+          "id": 358,
+          "name": "itzz_xavy",
+          "historicalRankedScoreRank": 3830,
+          "historicalGeneralScoreRank": 3830
+        },
+        {
+          "id": 1300,
+          "name": "김빡이",
+          "historicalRankedScoreRank": 3829,
+          "historicalGeneralScoreRank": 3829
+        },
+        {
+          "id": 12216,
+          "name": "chenyuan3",
+          "historicalRankedScoreRank": 3828,
+          "historicalGeneralScoreRank": 3828
+        },
+        {
+          "id": 635,
+          "name": "Qbsut",
+          "historicalRankedScoreRank": 3814,
+          "historicalGeneralScoreRank": 3814
+        },
+        {
+          "id": 746,
+          "name": "Gabi",
+          "historicalRankedScoreRank": 3814,
+          "historicalGeneralScoreRank": 3814
+        },
+        {
+          "id": 772,
+          "name": "Fj_비행기가아니다",
+          "historicalRankedScoreRank": 3814,
+          "historicalGeneralScoreRank": 3814
+        },
+        {
+          "id": 835,
+          "name": "\\",
+          "historicalRankedScoreRank": 3814,
+          "historicalGeneralScoreRank": 3814
+        }
+      ]
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=generalScore&order=desc&offset=0&limit=20&query=Jipper",
+      "status": 200,
+      "count": 1,
+      "rows": [
+        {
+          "id": 25,
+          "name": "Jipper",
+          "historicalRankedScoreRank": 1,
+          "historicalGeneralScoreRank": 2
+        }
+      ]
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=desc&offset=0&limit=20&query=Jipper",
+      "status": 200,
+      "count": 1,
+      "rows": [
+        {
+          "id": 25,
+          "name": "Jipper",
+          "historicalRankedScoreRank": 1,
+          "historicalGeneralScoreRank": 2
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "label": "real-ranked-asc-page1",
+      "guid": "3c926d0c-b933-4920-a3b7-5308e1358150",
+      "filename": "tuf-history-2026-12-08-rankedScore-asc-page-1.csv",
+      "state": "completed",
+      "bytes": 1627,
+      "file": "real-ranked-asc-page1.csv",
+      "rows": 20
+    },
+    {
+      "label": "unsubmitted-draft",
+      "guid": "b8be76eb-370a-415d-8068-b8cca13029d6",
+      "filename": "tuf-history-2026-12-08-rankedScore-asc-page-1.csv",
+      "state": "completed",
+      "bytes": 1627,
+      "file": "unsubmitted-draft.csv",
+      "rows": 20
+    },
+    {
+      "label": "real-ranked-asc-page2",
+      "guid": "ee7963ca-097c-4d60-8752-bae85f4cfb9f",
+      "filename": "tuf-history-2026-12-08-rankedScore-asc-page-2.csv",
+      "state": "completed",
+      "bytes": 1514,
+      "file": "real-ranked-asc-page2.csv",
+      "rows": 20
+    },
+    {
+      "label": "real-general-desc-page1",
+      "guid": "79a5d82b-59b1-4333-b7df-604840ac5b77",
+      "filename": "tuf-history-2026-12-08-generalScore-desc-page-1.csv",
+      "state": "completed",
+      "bytes": 1621,
+      "file": "real-general-desc-page1.csv",
+      "rows": 20
+    },
+    {
+      "label": "real-name-single-page",
+      "guid": "b07e345c-be18-4d0a-a1a0-089bbc40ee97",
+      "filename": "tuf-history-2026-12-08-generalScore-desc-page-1.csv",
+      "state": "completed",
+      "bytes": 200,
+      "file": "real-name-single-page.csv",
+      "rows": 1
+    },
+    {
+      "label": "real-previous-date",
+      "guid": "89cf3b7a-d9e4-4f24-8a7e-ebaf95024288",
+      "filename": "tuf-history-2026-12-07-generalScore-desc-page-1.csv",
+      "state": "completed",
+      "bytes": 200,
+      "file": "real-previous-date.csv",
+      "rows": 1
+    },
+    {
+      "label": "fixture-csv-boundaries",
+      "guid": "fd7a240a-fc5f-4ad1-9c29-bf7134f251f7",
+      "filename": "tuf-history-2026-12-08-rankedScore-asc-page-1.csv",
+      "state": "completed",
+      "bytes": 698,
+      "file": "fixture-csv-boundaries.csv",
+      "rows": 8
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=rankedScore&order=asc&offset=0&limit=20",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=rankedScore&order=asc&offset=0&limit=20",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=rankedScore&order=asc&offset=20&limit=20",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=rankedScore&order=asc&offset=20&limit=20",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=generalScore&order=desc&offset=0&limit=20",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=generalScore&order=desc&offset=0&limit=20",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=generalScore&order=desc&offset=0&limit=20",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=generalScore&order=desc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=generalScore&order=desc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=desc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=desc&offset=0&limit=20&query=Jipper",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-07&metric=generalScore&order=desc&offset=0&limit=20&query=tuf-manual-no-match-0116",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=rankedScore&order=asc&offset=0&limit=20",
+      "method": "GET",
+      "allowed": true
+    }
+  ]
+}

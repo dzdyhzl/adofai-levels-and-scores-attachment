@@ -1,0 +1,74 @@
+{
+  "runId": "tuf-manual-20261210-0116",
+  "owner": "tuf-manual-20261210-product",
+  "route": {
+    "provider": "xingchi",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "max"
+  },
+  "jobs": [
+    {
+      "id": "pwsh-4f427155fe574185",
+      "purpose": "initial runtime attempt",
+      "status": "completed",
+      "exitCode": 1,
+      "collected": true,
+      "resourceStarted": false,
+      "reason": "Temporary script regex syntax error before execution",
+      "detail": "exit code: 1"
+    },
+    {
+      "id": "pwsh-a1e3dab08a314af0",
+      "purpose": "own fresh anonymous Chrome and static server",
+      "status": "completed",
+      "serverPid": 18548,
+      "browserPid": 30100,
+      "serverPort": 61849,
+      "cdpPort": 61850,
+      "marker": "tuf-manual-20261210-0116-bf90dfbd-c741-43bd-9024-d45dcb9a26c4",
+      "profile": "C:/Users/18595/AppData/Local/Temp/tuf-manual-20261210-0116-bf90dfbd-c741-43bd-9024-d45dcb9a26c4/fresh-anonymous-profile",
+      "startedAt": "2026-12-09T17:19:51.992Z",
+      "collected": true,
+      "detail": "exit code: 1",
+      "exitCode": 1,
+      "shutdownHttp": 200,
+      "cleanup": "marker server shutdown, followed by force-stop of exact owned tree; resource exit verification recorded separately"
+    },
+    {
+      "id": "pwsh-1d80e32c8b184f1e",
+      "purpose": "supplemental first navigation driver",
+      "status": "killed",
+      "collected": true,
+      "exitCode": null,
+      "reason": "Unsupported CDP Page.goBack method; explicit stop receipt collected."
+    }
+  ],
+  "protection": {
+    "path": "C:/Users/18595/AppData/Local/Temp/tuf-manual-20261210-0116-protection.json",
+    "members": 473,
+    "noContentRead": 26
+  },
+  "pending": 0,
+  "cleanupMethod": "forced process-tree cleanup after marker shutdown; no Browser.close acknowledgment",
+  "foregroundAcceptance": [
+    {
+      "name": "CSV browser verification",
+      "exitCode": 0,
+      "checks": 46,
+      "downloads": 7,
+      "independentPublicComparisons": 5,
+      "runtimeExceptions": 0
+    },
+    {
+      "name": "history entry restoration",
+      "exitCode": 0,
+      "checks": 6,
+      "downloads": 4
+    },
+    {
+      "name": "response-stage race and bounds",
+      "exitCode": 0,
+      "checks": 6
+    }
+  ]
+}

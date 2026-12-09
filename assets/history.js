@@ -2,8 +2,10 @@ const historyForm = document.getElementById("historyForm");
 const historyDate = document.getElementById("historyDate");
 const historyMetric = document.getElementById("historyMetric");
 const historyQuery = document.getElementById("historyQuery");
+const historyOrder = document.getElementById("historyOrder");
 const historySubmit = document.getElementById("historySubmit");
 const historyLink = document.getElementById("historyLink");
+const historyDownload = document.getElementById("historyDownload");
 const historyDateButtons = document.querySelectorAll("#historyDateNav button");
 const retryBounds = document.getElementById("retryBounds");
 const historyResults = document.getElementById("historyResults");
@@ -23,8 +25,11 @@ const historyMetrics = {
 };
 let historyRequest = 0;
 let submittedHistory = null;
+let historyCsv = null;
 
 function clearHistoryResults() {
+  historyCsv = null;
+  historyDownload.disabled = true;
   historyBody.replaceChildren();
   historyTable.hidden = true;
   historyPager.hidden = true;
@@ -33,10 +38,11 @@ function clearHistoryResults() {
 
 function syncHistoryUrl(page, method) {
   const url = new URL(location.href);
-  for (const key of ["date", "metric", "query", "page"]) url.searchParams.delete(key);
+  for (const key of ["date", "metric", "query", "order", "page"]) url.searchParams.delete(key);
   url.searchParams.set("date", submittedHistory.date);
   if (submittedHistory.metric !== "rankedScore") url.searchParams.set("metric", submittedHistory.metric);
   if (submittedHistory.name) url.searchParams.set("query", submittedHistory.name);
+  if (submittedHistory.order === "desc") url.searchParams.set("order", "desc");
   if (page > 1) url.searchParams.set("page", String(page));
   if (url.href !== location.href) history[method](null, "", url);
   historyLink.href = url.href;
@@ -55,7 +61,7 @@ async function loadHistoryPage(page, historyMethod = "pushState") {
   const params = new URLSearchParams({
     date: query.date,
     metric: query.metric,
-    order: "asc",
+    order: query.order,
     offset: String((page - 1) * HISTORY_PAGE_SIZE),
     limit: String(HISTORY_PAGE_SIZE)
   });
@@ -68,10 +74,13 @@ async function loadHistoryPage(page, historyMethod = "pushState") {
     historyJumpInput.max = String(pages);
     historyJumpInput.value = String(page);
     historyJumpHint.textContent = "共 " + pages + " 页；输入范围内的整数页码，沿用已提交条件。";
+    const csvRows = [["快照日期", "名次指标", "名次顺序", "姓名查询", "页码", "历史名次", "玩家（当前公开名称）", "玩家 ID"]];
     for (const player of data.results) {
+      const values = [player[metric.field] ?? "—", player.name ?? "—", player.id];
+      csvRows.push([query.date, query.metric, query.order, query.name, page, ...values]);
       const row = document.createElement("tr");
       row.dataset.playerId = String(player.id);
-      for (const value of [player[metric.field] ?? "—", player.name ?? "—", player.id]) {
+      for (const value of values) {
         const cell = document.createElement("td");
         cell.textContent = String(value);
         row.append(cell);
@@ -79,8 +88,15 @@ async function loadHistoryPage(page, historyMethod = "pushState") {
       historyBody.append(row);
     }
     historyStatus.textContent = data.count
-      ? "匹配 " + data.count + " 位玩家 · 第 " + page + " / " + pages + " 页 · 按历史名次升序"
+      ? "匹配 " + data.count + " 位玩家 · 第 " + page + " / " + pages + " 页 · 按历史名次" + (query.order === "desc" ? "降序" : "升序")
       : "该日期及查询条件下没有匹配玩家。";
+    if (data.results.length) {
+      historyCsv = {
+        text: "\uFEFF" + csvRows.map(row => row.map(historyCsvCell).join(",")).join("\r\n") + "\r\n",
+        filename: "tuf-history-" + query.date + "-" + query.metric + "-" + query.order + "-page-" + page + ".csv"
+      };
+      historyDownload.disabled = false;
+    }
     historyTable.hidden = data.results.length === 0;
     renderPageNumbers(historyNumbers, page, pages, loadHistoryPage);
     historyPager.hidden = pages <= 1;
@@ -92,6 +108,20 @@ async function loadHistoryPage(page, historyMethod = "pushState") {
     if (request === historyRequest) historyResults.setAttribute("aria-busy", "false");
   }
 }
+
+function historyCsvCell(value) {
+  const text = String(value);
+  const prefix = /^\s*[=+\-@]|^[\t\r\n]/.test(text) ? "'" : "";
+  return '"' + prefix + text.replaceAll('"', '""') + '"';
+}
+
+historyDownload.addEventListener("click", () => {
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([historyCsv.text], { type: "text/csv;charset=utf-8" }));
+  link.download = historyCsv.filename;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+});
 
 function updateHistoryDateButtons() {
   const date = submittedHistory?.date;
@@ -105,6 +135,7 @@ for (const button of historyDateButtons) {
   button.addEventListener("click", () => {
     historyDate.value = submittedHistory.date;
     historyMetric.value = submittedHistory.metric;
+    historyOrder.value = submittedHistory.order;
     historyQuery.value = submittedHistory.name;
     const target = button.dataset.date;
     if (target === "min" || target === "max") historyDate.value = historyDate[target];
@@ -127,7 +158,7 @@ function submitHistory(page = 1, historyMethod = "pushState") {
     historyDate.reportValidity();
     return;
   }
-  submittedHistory = { date: historyDate.value, metric: historyMetric.value, name: historyQuery.value.trim() };
+  submittedHistory = { date: historyDate.value, metric: historyMetric.value, name: historyQuery.value.trim(), order: historyOrder.value };
   updateHistoryDateButtons();
   loadHistoryPage(page, historyMethod);
 }
@@ -137,6 +168,7 @@ function restoreHistoryView() {
   historyDate.value = params.has("date") ? params.get("date") : historyDate.max;
   historyMetric.value = params.get("metric") === "generalScore" ? "generalScore" : "rankedScore";
   historyQuery.value = (params.get("query") || "").trim();
+  historyOrder.value = params.get("order") === "desc" ? "desc" : "asc";
   const pageText = params.get("page") || "";
   const page = /^[1-9]\d*$/.test(pageText) && Number.isSafeInteger(Number(pageText) * HISTORY_PAGE_SIZE)
     ? Number(pageText) : 1;

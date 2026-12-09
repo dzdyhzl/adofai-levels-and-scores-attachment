@@ -1,0 +1,28 @@
+﻿{
+    "verifiedAt":  "2026-12-09T17:48:31.9856685Z",
+    "knownPids":  [
+                      3752,
+                      9912,
+                      10744,
+                      12852,
+                      18548,
+                      23972,
+                      28356,
+                      30100,
+                      32624,
+                      35080,
+                      36364
+                  ],
+    "remainingPids":  [
+
+                      ],
+    "listeners":  [
+
+                  ],
+    "serverShutdownHttp":  200,
+    "serverCloseEvent":  true,
+    "browserCloseAck":  false,
+    "method":  "Exact owned process tree forced closed after marker shutdown",
+    "runtimeJobExitCode":  1,
+    "pending":  0
+}

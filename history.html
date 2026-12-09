@@ -33,6 +33,12 @@
             <option value="generalScore">总分名次</option>
           </select>
         </label>
+        <label>名次顺序
+          <select id="historyOrder">
+            <option value="asc">升序（从前往后）</option>
+            <option value="desc">降序（从后往前）</option>
+          </select>
+        </label>
         <label>查找玩家<input id="historyQuery" type="search" placeholder="公开姓名查询" autocomplete="off" aria-describedby="historyHint"></label>
         <button id="historySubmit" type="submit" disabled>查询历史</button>
       </form>
@@ -42,7 +48,7 @@
         <button type="button" data-date="1" disabled>后一天</button>
         <button type="button" data-date="max" disabled>最新日期</button>
       </div>
-      <p id="dateNavHint" class="rangeHint">日期快捷导航立即查询第1页，沿用已提交的指标和姓名，覆盖尚未提交的编辑。</p>
+      <p id="dateNavHint" class="rangeHint">日期快捷导航立即查询第1页，沿用已提交的指标、顺序和姓名，覆盖尚未提交的编辑。</p>
       <p id="boundsHint" class="rangeHint">正在读取可用日期…</p>
       <p id="historyHint" class="rangeHint">姓名按公开接口查询，留空查看全部。修改条件后请重新查询；翻页沿用已提交条件。</p>
       <p class="rangeHint"><a id="historyLink" target="_blank" rel="noopener" hidden>打开固定查询链接</a> · 可用浏览器复制链接地址；只包含已提交条件，刷新和前后退可恢复。</p>
@@ -52,6 +58,8 @@
       <h2 id="historyTitle" class="panelTitle">历史名次</h2>
       <p id="status" role="status" aria-live="polite">加载中…</p>
       <button id="retryBounds" type="button" hidden>重试读取日期</button>
+      <button id="historyDownload" type="button" disabled aria-describedby="historyDownloadHint">下载当前页 CSV</button>
+      <p id="historyDownloadHint" class="rangeHint">只下载当前成功展示页，包含已提交查询条件；名称为当前公开名称，不含历史分数。可能被表格识别为公式的文本会前置单引号。</p>
       <div id="historyTable" class="tableWrap" hidden>
         <table>
           <thead><tr><th>历史名次</th><th>玩家（当前名称）</th><th>玩家 ID</th></tr></thead>

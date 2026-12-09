@@ -1,0 +1,10 @@
+﻿"快照日期","名次指标","名次顺序","姓名查询","页码","历史名次","玩家（当前公开名称）","玩家 ID"
+"2026-12-08","rankedScore","asc","'=fixture","1","1","comma, quote"" and
+newline","1"
+"2026-12-08","rankedScore","asc","'=fixture","1","0","'=1+2","2"
+"2026-12-08","rankedScore","asc","'=fixture","1","3","'  +SUM(1,2)","3"
+"2026-12-08","rankedScore","asc","'=fixture","1","3","'-1","4"
+"2026-12-08","rankedScore","asc","'=fixture","1","4","'@name","5"
+"2026-12-08","rankedScore","asc","'=fixture","1","—","'	text","6"
+"2026-12-08","rankedScore","asc","'=fixture","1","5","—","7"
+"2026-12-08","rankedScore","asc","'=fixture","1","6","한국 中文","8"

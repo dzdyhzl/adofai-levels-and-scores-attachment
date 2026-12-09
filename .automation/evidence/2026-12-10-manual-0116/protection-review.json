@@ -1,0 +1,98 @@
+{
+  "time": "2026-12-09T17:54:15.270Z",
+  "baselineMembers": 473,
+  "present": 473,
+  "sameHashed": 441,
+  "noContentRead": 26,
+  "missing": [],
+  "changed": [
+    {
+      "path": ".automation/COORDINATOR.md",
+      "beforeBytes": 4514,
+      "bytes": 4557,
+      "beforeSha256": "7C0EF5F0F81BC6CC749E2C5D99FDB0A6C951D4D6B895DBC3B64A0A200B458F4E",
+      "sha256": "8184C0A3BFDEF1BA57802D4A67B45631E116FD99ED91B7FAB4B4F6CFD87A03A5"
+    },
+    {
+      "path": ".automation/STATE.json",
+      "beforeBytes": 287398,
+      "bytes": 290225,
+      "beforeSha256": "788F30F998E1FA4735C3ED5E0AE833DC7628BD8E3E4D391DF89DF370F22018E2",
+      "sha256": "130786641FD3C6A3F59C67AA4465F0454B669E59E06C948F2AF00993A5F7505A"
+    },
+    {
+      "path": ".automation/HANDOFF.md",
+      "beforeBytes": 161731,
+      "bytes": 163823,
+      "beforeSha256": "F550D64F058F876F8A6515FD2DF598110CCA3E95F21ED6038AEF7FD89F8A59EC",
+      "sha256": "CD85F3D92297AE96FF1043A3D3311350D7F0DF5CBAD88982050583316B9DFC0B"
+    },
+    {
+      "path": "README.md",
+      "beforeBytes": 17556,
+      "bytes": 18079,
+      "beforeSha256": "9BD92AA561F1EB580B9E96E6D4D59D953ED7145C77D45DC7E176253BE22F613C",
+      "sha256": "ECB977EAFB736BCB964E1018C635C5C950EDB924E70016C7EECDAFB6E6B1F98E"
+    },
+    {
+      "path": "assets/history.js",
+      "beforeBytes": 8376,
+      "bytes": 9654,
+      "beforeSha256": "D230592273594470EC15775A6DF0EE671E9D1F1A1F40B685CAE792EACD1EDF59",
+      "sha256": "6D99F4D3FBCB48F3F7B15F0368D0D37EFB78E5779DCE1027DDD78BA5B888F3B3"
+    },
+    {
+      "path": "history.html",
+      "beforeBytes": 4363,
+      "bytes": 4722,
+      "beforeSha256": "F40CB1E9226F49578C2C66975A86CA3D73021E6B07B6E89C28B67F2AA18CCABC",
+      "sha256": "B28046589DC90AFE2C89583CEF8C5CAD83E5CEA1943FE4C9FA1BA928DB26C781"
+    }
+  ],
+  "unexpectedChanges": [],
+  "addedThisEvidence": [
+    ".automation/evidence/2026-12-10-manual-0116/after-desktop-stable.png",
+    ".automation/evidence/2026-12-10-manual-0116/after-desktop.png",
+    ".automation/evidence/2026-12-10-manual-0116/after-mobile-stable.png",
+    ".automation/evidence/2026-12-10-manual-0116/after-mobile.png",
+    ".automation/evidence/2026-12-10-manual-0116/backforward-verification.json",
+    ".automation/evidence/2026-12-10-manual-0116/before.png",
+    ".automation/evidence/2026-12-10-manual-0116/browser-verification.json",
+    ".automation/evidence/2026-12-10-manual-0116/delivery.md",
+    ".automation/evidence/2026-12-10-manual-0116/fixture-csv-boundaries.csv",
+    ".automation/evidence/2026-12-10-manual-0116/history-back-desc.csv",
+    ".automation/evidence/2026-12-10-manual-0116/history-forward-asc.csv",
+    ".automation/evidence/2026-12-10-manual-0116/official-history.png",
+    ".automation/evidence/2026-12-10-manual-0116/official-initial.png",
+    ".automation/evidence/2026-12-10-manual-0116/official-interaction.json",
+    ".automation/evidence/2026-12-10-manual-0116/protection-review.json",
+    ".automation/evidence/2026-12-10-manual-0116/race-verification.json",
+    ".automation/evidence/2026-12-10-manual-0116/real-general-desc-page1.csv",
+    ".automation/evidence/2026-12-10-manual-0116/real-name-single-page.csv",
+    ".automation/evidence/2026-12-10-manual-0116/real-previous-date.csv",
+    ".automation/evidence/2026-12-10-manual-0116/real-ranked-asc-page1.csv",
+    ".automation/evidence/2026-12-10-manual-0116/real-ranked-asc-page2.csv",
+    ".automation/evidence/2026-12-10-manual-0116/research.json",
+    ".automation/evidence/2026-12-10-manual-0116/resources-before-close.json",
+    ".automation/evidence/2026-12-10-manual-0116/resources-close.json",
+    ".automation/evidence/2026-12-10-manual-0116/resources.json",
+    ".automation/evidence/2026-12-10-manual-0116/scenario.md",
+    ".automation/evidence/2026-12-10-manual-0116/supplement-asc.csv",
+    ".automation/evidence/2026-12-10-manual-0116/supplement-desc.csv",
+    ".automation/evidence/2026-12-10-manual-0116/test-attempt.json",
+    ".automation/evidence/2026-12-10-manual-0116/unsubmitted-draft.csv"
+  ],
+  "otherAddedPaths": [
+    ".mnemon/documents/active/tuf-csv-0029d77f.md"
+  ],
+  "handoffPrefix": {
+    "bytes": 161731,
+    "sha256": "F550D64F058F876F8A6515FD2DF598110CCA3E95F21ED6038AEF7FD89F8A59EC",
+    "preserved": true
+  },
+  "branch": "main",
+  "head": "b37dfa403649a37b0e2b0023b41a4fe76860fe79",
+  "liveMain": "b37dfa403649a37b0e2b0023b41a4fe76860fe79\trefs/heads/main",
+  "staged": "",
+  "productDiff": "README.md         |  5 +++--\n assets/history.js | 42 +++++++++++++++++++++++++++++++++++++-----\n history.html      | 10 +++++++++-\n 3 files changed, 49 insertions(+), 8 deletions(-)"
+}

@@ -1,0 +1,47 @@
+{
+  "time": "2026-12-09T17:35:51.118Z",
+  "source": "Public API HTTP200 response held at response stage until newer real empty result settles; no synthetic payload. Bounds failure is controlled.",
+  "checks": {
+    "initialBoundsPendingDisabled": true,
+    "boundsFailureDisabled": true,
+    "boundsRetryReenables": true,
+    "oldPublic200WhileLoadingDisabled": true,
+    "old200CompletedAfterNewEmpty": true,
+    "lateResponseDoesNotRestoreDOMOrCSV": true
+  },
+  "initial": {
+    "disabled": true,
+    "rows": 0,
+    "busy": "true"
+  },
+  "failed": {
+    "disabled": true,
+    "rows": 0,
+    "status": "可用日期读取失败（Failed to fetch）。"
+  },
+  "inflight": {
+    "disabled": true,
+    "rows": 0,
+    "busy": "true"
+  },
+  "before": {
+    "url": "http://127.0.0.1:61849/history.html?date=2026-12-08&query=no-match-late-response-0116",
+    "disabled": true,
+    "rows": 0,
+    "status": "该日期及查询条件下没有匹配玩家。",
+    "csvIsNull": true
+  },
+  "after": {
+    "url": "http://127.0.0.1:61849/history.html?date=2026-12-08&query=no-match-late-response-0116",
+    "disabled": true,
+    "rows": 0,
+    "status": "该日期及查询条件下没有匹配玩家。",
+    "csvIsNull": true
+  },
+  "oldResponse": {
+    "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=rankedScore&order=asc&offset=0&limit=20&query=Jipper",
+    "httpStatus": 200,
+    "networkId": "9912.149",
+    "loadingFinished": true
+  }
+}

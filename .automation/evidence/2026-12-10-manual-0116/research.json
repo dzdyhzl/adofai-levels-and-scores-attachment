@@ -1,0 +1,2014 @@
+{
+  "time": "2026-12-09T17:20:16.942Z",
+  "official": {
+    "url": "https://tuforums.com/",
+    "text": "Levels\nRankings\nCreators\nTools\nHelp\nSubmit\nNew to the Forums?\nGet started here!\nDon't show again\nBrowse Levels\n \nBrowse Packs\n \nBrowse Passes\n \nLeaderboard\n \nHealth\nWeekly Levels\n\nFailed to load weeklies\n\nOverview\n0\nTotal Levels\n0\nTotal Passes\n0\nTotal Players\n0\nPasses (30 Days)\nDifficulty Statistics\nPasses\nLevels\nJoin our Discord!\n\nMore fun stuff coming soon...\n\nSupport me on Ko-fi!\nTUF\n\nThe Universal Forums is a community-driven organization focused on collecting and rating difficulties on custom levels of the game ADOFAI.\n\nQuick Links\nLevels\nMods\nResources\nRules\nDeveloper Portal\nTerms of Service\nPrivacy Policy\nCommunity\nDiscord\nGitHub\n\n© 2026 TUF. Not affiliated with 7th Beat Games.\n\nMade with ❤️ by V0W4N",
+    "links": [
+      {
+        "text": "",
+        "url": "https://tuforums.com/"
+      },
+      {
+        "text": "Submit",
+        "url": "https://tuforums.com/submission"
+      },
+      {
+        "text": "Submit",
+        "url": "https://tuforums.com/submission"
+      },
+      {
+        "text": "New to the Forums?\nGet started here!",
+        "url": "https://tuforums.com/resources"
+      },
+      {
+        "text": "",
+        "url": "https://tuforums.com/tuf-stellar"
+      },
+      {
+        "text": "Browse Levels\n ",
+        "url": "https://tuforums.com/levels"
+      },
+      {
+        "text": "Browse Packs\n ",
+        "url": "https://tuforums.com/packs"
+      },
+      {
+        "text": "Browse Passes\n ",
+        "url": "https://tuforums.com/passes"
+      },
+      {
+        "text": "Leaderboard\n ",
+        "url": "https://tuforums.com/leaderboard"
+      },
+      {
+        "text": "Health",
+        "url": "https://tuforums.com/health"
+      },
+      {
+        "text": "Levels",
+        "url": "https://tuforums.com/levels"
+      },
+      {
+        "text": "Mods",
+        "url": "https://tuforums.com/mods"
+      },
+      {
+        "text": "Resources",
+        "url": "https://tuforums.com/resources"
+      },
+      {
+        "text": "Rules",
+        "url": "https://tuforums.com/rules"
+      },
+      {
+        "text": "Developer Portal",
+        "url": "https://tuforums.com/developers"
+      },
+      {
+        "text": "Terms of Service",
+        "url": "https://tuforums.com/terms-of-service"
+      },
+      {
+        "text": "Privacy Policy",
+        "url": "https://tuforums.com/privacy-policy"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.gg/adofai"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/T21C"
+      }
+    ]
+  },
+  "before": {
+    "url": "http://127.0.0.1:61849/history.html?date=2026-12-08",
+    "status": "匹配 3874 位玩家 · 第 1 / 194 页 · 按历史名次升序",
+    "rows": [
+      [
+        "1",
+        "Jipper",
+        "25"
+      ],
+      [
+        "2",
+        "BypassedChicken",
+        "421"
+      ],
+      [
+        "3",
+        "jate",
+        "325"
+      ],
+      [
+        "3",
+        "느슨냥",
+        "497"
+      ],
+      [
+        "4",
+        "Kekman301",
+        "69"
+      ],
+      [
+        "6",
+        "Ghostify",
+        "85"
+      ],
+      [
+        "6",
+        "Apricity",
+        "196"
+      ],
+      [
+        "7",
+        "ms",
+        "3123"
+      ],
+      [
+        "8",
+        "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어",
+        "469"
+      ],
+      [
+        "9",
+        "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라.",
+        "53"
+      ],
+      [
+        "10",
+        "C-jun",
+        "42"
+      ],
+      [
+        "11",
+        "Tricky",
+        "314"
+      ],
+      [
+        "12",
+        "Ggyachi",
+        "1395"
+      ],
+      [
+        "13",
+        "Kael_Veyra",
+        "3136"
+      ],
+      [
+        "14",
+        "주영구이",
+        "207"
+      ],
+      [
+        "15",
+        "연ggyung",
+        "36"
+      ],
+      [
+        "16",
+        "유수찬",
+        "1"
+      ],
+      [
+        "17",
+        "VIPmakura",
+        "4716"
+      ],
+      [
+        "18",
+        "KR_kar98",
+        "798"
+      ],
+      [
+        "19",
+        "샐러드",
+        "778"
+      ]
+    ],
+    "buttons": [
+      "查询历史",
+      "最早日期",
+      "前一天",
+      "后一天",
+      "最新日期",
+      "重试读取日期",
+      "«",
+      "1",
+      "2",
+      "194",
+      "»",
+      "跳转"
+    ],
+    "bounds": {
+      "min": "2019-11-01",
+      "max": "2026-12-08"
+    }
+  },
+  "publicData": [
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "status": 200,
+      "data": {
+        "minDate": "2019-11-01",
+        "maxDate": "2026-12-08",
+        "scoringVersion": "2026-01-es-parity-v1"
+      }
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=rankedScore&order=asc&offset=0&limit=20",
+      "status": 200,
+      "data": {
+        "count": 3874,
+        "results": [
+          {
+            "id": 25,
+            "name": "Jipper",
+            "country": "KR",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://cdn.discordapp.com/avatars/803785016709873684/c511571e50d3ea0366cb00f8a35f2414.png",
+            "bio": null,
+            "tufStellarIconVariant": "1",
+            "aliases": [],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2026-07-21T16:04:21.000Z",
+            "user": {
+              "id": "983f3036-197d-4b18-87de-b932077ff1d4",
+              "username": "jipper1214",
+              "nickname": "Jipper",
+              "avatarUrl": "https://cdn.discordapp.com/avatars/803785016709873684/c511571e50d3ea0366cb00f8a35f2414.png",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 1,
+              "isEmailVerified": true,
+              "creator": {
+                "id": 180,
+                "name": "Jipper",
+                "verificationStatus": "pending"
+              }
+            },
+            "discord": {
+              "providerId": "803785016709873684",
+              "username": "jipper1214"
+            },
+            "rankedScore": 475719.3138346354,
+            "generalScore": 2804108.030792594,
+            "totalScoreV2": 2523663.607117057,
+            "ppScore": 870094.7675247192,
+            "wfScore": 323995,
+            "wfPPScore": 78875,
+            "score12K": 411045.55829948164,
+            "averageXacc": 0.9970746050302329,
+            "universalPassCount": 159,
+            "worldsFirstCount": 82,
+            "worldsFirstPPCount": 46,
+            "totalPasses": 253,
+            "topDiffId": 56,
+            "top12kDiffId": 56,
+            "topDiffSortOrder": 68,
+            "top12kDiffSortOrder": 68,
+            "topDiff": {
+              "id": 56,
+              "name": "U16",
+              "type": "PGU",
+              "sortOrder": 68,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/19fb57f9-9eaf-4c39-8707-1d07c74e2438/original",
+              "emoji": "<:U16:1213795693471473685>",
+              "color": "#191025",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/37185bb5-fff9-41e3-b0ad-dddda38947c9/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "top12kDiff": {
+              "id": 56,
+              "name": "U16",
+              "type": "PGU",
+              "sortOrder": 68,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/19fb57f9-9eaf-4c39-8707-1d07c74e2438/original",
+              "emoji": "<:U16:1213795693471473685>",
+              "color": "#191025",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/37185bb5-fff9-41e3-b0ad-dddda38947c9/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "statsUpdatedAt": "2026-12-09T16:02:54.558Z",
+            "rank": 1,
+            "rankedScoreRank": 1,
+            "historicalRankedScoreRank": 1,
+            "historicalGeneralScoreRank": 2
+          },
+          {
+            "id": 421,
+            "name": "BypassedChicken",
+            "country": "AU",
+            "isBanned": true,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://yt3.ggpht.com/ps5uhIuTA4JXZGPMaTa5YExmx_khRPxLiKK35_okR4_8XuSah-BYnsZYW-TnrPaOyphUoQZpzg=s88-c-k-c0x00ffffff-no-rj",
+            "bio": null,
+            "tufStellarIconVariant": "2",
+            "aliases": [],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2026-11-15T10:34:56.000Z",
+            "user": {
+              "id": "a4c83050-8187-435b-8275-5131342b1e2e",
+              "username": "bypassedchicken",
+              "nickname": "BypassedChicken",
+              "avatarUrl": null,
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": "2026-08-26T01:57:49.000Z",
+              "permissionFlags": 1152921504606847000,
+              "permissionVersion": 6,
+              "isEmailVerified": true,
+              "creator": {
+                "id": 1342,
+                "name": "BypassedChicken",
+                "verificationStatus": "allowed"
+              }
+            },
+            "discord": {
+              "providerId": "1198975468146278400",
+              "username": "bypassedchicken"
+            },
+            "rankedScore": 241304.7631539949,
+            "generalScore": 925413.7939949036,
+            "totalScoreV2": 675691.8637580872,
+            "ppScore": 123429.005859375,
+            "wfScore": 79895,
+            "wfPPScore": 13230,
+            "score12K": 95209.50021206106,
+            "averageXacc": 0.9978707991171266,
+            "universalPassCount": 63,
+            "worldsFirstCount": 30,
+            "worldsFirstPPCount": 6,
+            "totalPasses": 106,
+            "topDiffId": 55,
+            "top12kDiffId": 53,
+            "topDiffSortOrder": 67,
+            "top12kDiffSortOrder": 62,
+            "topDiff": {
+              "id": 55,
+              "name": "U15",
+              "type": "PGU",
+              "sortOrder": 67,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/81e9a487-e7dd-40df-aa9e-2c5a84ddf6e8/original",
+              "emoji": "<:U15:1213795689553993808>",
+              "color": "#20142E",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/7ccc8478-4be8-41df-a365-90c526d7e565/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "top12kDiff": {
+              "id": 53,
+              "name": "U13",
+              "type": "PGU",
+              "sortOrder": 62,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/80d9844b-b6cf-4c6d-8dce-a944de4ba7a9/original",
+              "emoji": "<:U13:1213795682499174470>",
+              "color": "#2D1D41",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/5995b602-7b74-4c70-877e-a1ea212e94dc/original",
+              "legacyEmoji": "<:213:1452141690398965871>"
+            },
+            "statsUpdatedAt": "2026-12-09T13:45:50.684Z",
+            "rank": 2,
+            "rankedScoreRank": 2,
+            "historicalRankedScoreRank": 2,
+            "historicalGeneralScoreRank": 6
+          },
+          {
+            "id": 325,
+            "name": "jate",
+            "country": "CN",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://cdn.discordapp.com/avatars/1159488774410088470/12f0d0d9ba44c150d55e3bf0b4b85734.png",
+            "bio": null,
+            "tufStellarIconVariant": "1",
+            "aliases": [],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2025-03-21T02:27:21.000Z",
+            "user": {
+              "id": "524ec879-9cf9-44d3-8def-152e52cd3246",
+              "username": "jate_valery",
+              "nickname": "jate",
+              "avatarUrl": "https://cdn.discordapp.com/avatars/1159488774410088470/12f0d0d9ba44c150d55e3bf0b4b85734.png",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 2,
+              "isEmailVerified": true,
+              "creator": null
+            },
+            "discord": {
+              "providerId": "1159488774410088470",
+              "username": "jate_valery"
+            },
+            "rankedScore": 279118.85297675437,
+            "generalScore": 1489566.3186075687,
+            "totalScoreV2": 1257827.7165796757,
+            "ppScore": 474023.5432469845,
+            "wfScore": 76423,
+            "wfPPScore": 58390,
+            "score12K": 161143.5751365737,
+            "averageXacc": 0.998014991120989,
+            "universalPassCount": 107,
+            "worldsFirstCount": 31,
+            "worldsFirstPPCount": 46,
+            "totalPasses": 212,
+            "topDiffId": 54,
+            "top12kDiffId": 53,
+            "topDiffSortOrder": 64,
+            "top12kDiffSortOrder": 62,
+            "topDiff": {
+              "id": 54,
+              "name": "U14",
+              "type": "PGU",
+              "sortOrder": 64,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/17f21c1d-530e-428d-9fa7-9674ac741ade/original",
+              "emoji": "<:U14:1213795685854613525>",
+              "color": "#261838",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/df791e1d-fc8b-4537-aec6-b708dba21d00/original",
+              "legacyEmoji": "<:213:1452141690398965871>"
+            },
+            "top12kDiff": {
+              "id": 53,
+              "name": "U13",
+              "type": "PGU",
+              "sortOrder": 62,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/80d9844b-b6cf-4c6d-8dce-a944de4ba7a9/original",
+              "emoji": "<:U13:1213795682499174470>",
+              "color": "#2D1D41",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/5995b602-7b74-4c70-877e-a1ea212e94dc/original",
+              "legacyEmoji": "<:213:1452141690398965871>"
+            },
+            "statsUpdatedAt": "2026-12-09T15:00:29.733Z",
+            "rank": 3,
+            "rankedScoreRank": 3,
+            "historicalRankedScoreRank": 3,
+            "historicalGeneralScoreRank": 3
+          },
+          {
+            "id": 497,
+            "name": "느슨냥",
+            "country": "KR",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://api.tuforums.com/cdn/images/PROFILE/7291993e-7c7c-4a9f-bb97-3fd96a94b7f3/original",
+            "bio": "이봐이봐이봐 난 레니언트미야우야!",
+            "tufStellarIconVariant": "1",
+            "aliases": [],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2026-05-03T09:22:12.000Z",
+            "user": {
+              "id": "c2fa8c6c-4429-4170-ad77-d25b2c2e47a5",
+              "username": "lenientmeow",
+              "nickname": "느슨냥",
+              "avatarUrl": "https://api.tuforums.com/cdn/images/PROFILE/7291993e-7c7c-4a9f-bb97-3fd96a94b7f3/original",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 2,
+              "isEmailVerified": true,
+              "creator": null
+            },
+            "discord": {
+              "providerId": "1134769464253095996",
+              "username": "lenientmeow"
+            },
+            "rankedScore": 322091.874239351,
+            "generalScore": 1397402.6856689453,
+            "totalScoreV2": 1233033.2607421875,
+            "ppScore": 102997.59460449219,
+            "wfScore": 119030,
+            "wfPPScore": 10165,
+            "score12K": 146242.89716795797,
+            "averageXacc": 0.9954321873206196,
+            "universalPassCount": 113,
+            "worldsFirstCount": 44,
+            "worldsFirstPPCount": 5,
+            "totalPasses": 127,
+            "topDiffId": 55,
+            "top12kDiffId": 53,
+            "topDiffSortOrder": 67,
+            "top12kDiffSortOrder": 62,
+            "topDiff": {
+              "id": 55,
+              "name": "U15",
+              "type": "PGU",
+              "sortOrder": 67,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/81e9a487-e7dd-40df-aa9e-2c5a84ddf6e8/original",
+              "emoji": "<:U15:1213795689553993808>",
+              "color": "#20142E",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/7ccc8478-4be8-41df-a365-90c526d7e565/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "top12kDiff": {
+              "id": 53,
+              "name": "U13",
+              "type": "PGU",
+              "sortOrder": 62,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/80d9844b-b6cf-4c6d-8dce-a944de4ba7a9/original",
+              "emoji": "<:U13:1213795682499174470>",
+              "color": "#2D1D41",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/5995b602-7b74-4c70-877e-a1ea212e94dc/original",
+              "legacyEmoji": "<:213:1452141690398965871>"
+            },
+            "statsUpdatedAt": "2026-12-09T15:43:54.963Z",
+            "rank": 3,
+            "rankedScoreRank": 3,
+            "historicalRankedScoreRank": 3,
+            "historicalGeneralScoreRank": 4
+          },
+          {
+            "id": 69,
+            "name": "Kekman301",
+            "country": "DE",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://api.tuforums.com/cdn/images/PROFILE/1b213162-9e4a-4106-a335-ba71b18442fc/original",
+            "bio": null,
+            "tufStellarIconVariant": "1",
+            "aliases": [],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2025-03-21T02:27:19.000Z",
+            "user": {
+              "id": "a6f7850e-a978-481e-a450-9ad5e6b330d0",
+              "username": "kekman301",
+              "nickname": "Kekman301",
+              "avatarUrl": "https://api.tuforums.com/cdn/images/PROFILE/1b213162-9e4a-4106-a335-ba71b18442fc/original",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 4,
+              "isEmailVerified": true,
+              "creator": null
+            },
+            "discord": {
+              "providerId": "619855815909572628",
+              "username": "kekman301"
+            },
+            "rankedScore": 325156.41600076744,
+            "generalScore": 1317071.9646072388,
+            "totalScoreV2": 1092674.882484436,
+            "ppScore": 290680.86293029785,
+            "wfScore": 30235,
+            "wfPPScore": 44765,
+            "score12K": 157944.77483052373,
+            "averageXacc": 0.9989165015362346,
+            "universalPassCount": 95,
+            "worldsFirstCount": 13,
+            "worldsFirstPPCount": 10,
+            "totalPasses": 144,
+            "topDiffId": 56,
+            "top12kDiffId": 56,
+            "topDiffSortOrder": 68,
+            "top12kDiffSortOrder": 68,
+            "topDiff": {
+              "id": 56,
+              "name": "U16",
+              "type": "PGU",
+              "sortOrder": 68,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/19fb57f9-9eaf-4c39-8707-1d07c74e2438/original",
+              "emoji": "<:U16:1213795693471473685>",
+              "color": "#191025",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/37185bb5-fff9-41e3-b0ad-dddda38947c9/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "top12kDiff": {
+              "id": 56,
+              "name": "U16",
+              "type": "PGU",
+              "sortOrder": 68,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/19fb57f9-9eaf-4c39-8707-1d07c74e2438/original",
+              "emoji": "<:U16:1213795693471473685>",
+              "color": "#191025",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/37185bb5-fff9-41e3-b0ad-dddda38947c9/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "statsUpdatedAt": "2026-12-09T13:45:50.680Z",
+            "rank": 4,
+            "rankedScoreRank": 4,
+            "historicalRankedScoreRank": 4,
+            "historicalGeneralScoreRank": 5
+          },
+          {
+            "id": 85,
+            "name": "Ghostify",
+            "country": "KR",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://api.tuforums.com/cdn/images/profile/53217465-e86a-429b-ad73-f273654f5fe0/original",
+            "bio": "[image]",
+            "tufStellarIconVariant": "2",
+            "aliases": [
+              {
+                "id": 1229,
+                "name": "Ghostify"
+              },
+              {
+                "id": 1255,
+                "name": "반 사"
+              }
+            ],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2026-09-19T16:07:03.000Z",
+            "user": {
+              "id": "7e24a146-1cc8-4eca-962d-d53f65468f52",
+              "username": "ghostify9648",
+              "nickname": "Ghostify",
+              "avatarUrl": "https://api.tuforums.com/cdn/images/profile/53217465-e86a-429b-ad73-f273654f5fe0/original",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": "2027-06-13T14:08:16.000Z",
+              "permissionFlags": 1,
+              "permissionVersion": 6,
+              "isEmailVerified": true,
+              "creator": {
+                "id": 2742,
+                "name": "Ghostify",
+                "verificationStatus": "allowed"
+              }
+            },
+            "discord": {
+              "providerId": "424489637097111554",
+              "username": "ghostify9648"
+            },
+            "rankedScore": 279596.2493975169,
+            "generalScore": 3240369.8690514844,
+            "totalScoreV2": 871461.024385957,
+            "ppScore": 216882.6278076172,
+            "wfScore": 94950,
+            "wfPPScore": 6000,
+            "score12K": 77305.46512367905,
+            "averageXacc": 0.9967510425229925,
+            "universalPassCount": 80,
+            "worldsFirstCount": 28,
+            "worldsFirstPPCount": 2,
+            "totalPasses": 118,
+            "topDiffId": 55,
+            "top12kDiffId": 51,
+            "topDiffSortOrder": 67,
+            "top12kDiffSortOrder": 58,
+            "topDiff": {
+              "id": 55,
+              "name": "U15",
+              "type": "PGU",
+              "sortOrder": 67,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/81e9a487-e7dd-40df-aa9e-2c5a84ddf6e8/original",
+              "emoji": "<:U15:1213795689553993808>",
+              "color": "#20142E",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/7ccc8478-4be8-41df-a365-90c526d7e565/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "top12kDiff": {
+              "id": 51,
+              "name": "U11",
+              "type": "PGU",
+              "sortOrder": 58,
+              "baseScore": 3000,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/c1af0b88-aa69-486a-b1ac-3c2be80a8fc6/original",
+              "emoji": "<:U11:1213795675914113064>",
+              "color": "#3A2554",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/4c129bca-7a52-4085-9f4a-adfdf733c05c/original",
+              "legacyEmoji": "<:lv212p:1068169424227537006>"
+            },
+            "statsUpdatedAt": "2026-12-09T13:45:50.680Z",
+            "rank": 6,
+            "rankedScoreRank": 6,
+            "historicalRankedScoreRank": 6,
+            "historicalGeneralScoreRank": 1
+          },
+          {
+            "id": 196,
+            "name": "Apricity",
+            "country": "KR",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://api.tuforums.com/cdn/images/profile/b9a461cc-4e42-4ace-8914-9475db344ba1/original",
+            "bio": "나 왜 탑텐이지..\n\nDiscord : a6742._. / (Apricity) \nyoutube : @6742Pp / (PP67)",
+            "tufStellarIconVariant": "1",
+            "aliases": [
+              {
+                "id": 179,
+                "name": "안녕오즈야너를처음본순간부터좋아했어방학전에고백하고싶었는데바보같이그땐용기가없더라지금은이수많은사람들앞에서오로지너만"
+              },
+              {
+                "id": 517,
+                "name": "오즈띡띡"
+              },
+              {
+                "id": 518,
+                "name": "PP67"
+              },
+              {
+                "id": 907,
+                "name": "Apricity"
+              },
+              {
+                "id": 1228,
+                "name": "달래장"
+              },
+              {
+                "id": 1787,
+                "name": "내위에있는사람전부다대머리"
+              },
+              {
+                "id": 1855,
+                "name": "내아래있는사람전부다대머리"
+              },
+              {
+                "id": 1904,
+                "name": "우끼우끼우끽ㄱ긱ㄱㄱ꾸이끽ㄹ긱우끼끼우끼우끾깅우ㄱ끼우끽웅ㅇ기끼우끼웈기으끼으끼우끼ㅇ끽우ㅜ끼우끼우끾ㄱ기끼우끼"
+              },
+              {
+                "id": 1905,
+                "name": "형그가?"
+              }
+            ],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2026-11-19T21:31:03.000Z",
+            "user": {
+              "id": "7a9b5fe8-f756-4657-99f5-94cde91570b1",
+              "username": "a6742_",
+              "nickname": "Apricity",
+              "avatarUrl": "https://api.tuforums.com/cdn/images/profile/b9a461cc-4e42-4ace-8914-9475db344ba1/original",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 2,
+              "isEmailVerified": true,
+              "creator": null
+            },
+            "discord": {
+              "providerId": "975429120009834567",
+              "username": "a6742_"
+            },
+            "rankedScore": 266368.2016674402,
+            "generalScore": 786713.6329345703,
+            "totalScoreV2": 773140.1673583984,
+            "ppScore": 207101.4892578125,
+            "wfScore": 28450,
+            "wfPPScore": 6525,
+            "score12K": 266368.2016674402,
+            "averageXacc": 0.9970480997677915,
+            "universalPassCount": 65,
+            "worldsFirstCount": 8,
+            "worldsFirstPPCount": 7,
+            "totalPasses": 72,
+            "topDiffId": 55,
+            "top12kDiffId": 55,
+            "topDiffSortOrder": 67,
+            "top12kDiffSortOrder": 67,
+            "topDiff": {
+              "id": 55,
+              "name": "U15",
+              "type": "PGU",
+              "sortOrder": 67,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/81e9a487-e7dd-40df-aa9e-2c5a84ddf6e8/original",
+              "emoji": "<:U15:1213795689553993808>",
+              "color": "#20142E",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/7ccc8478-4be8-41df-a365-90c526d7e565/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "top12kDiff": {
+              "id": 55,
+              "name": "U15",
+              "type": "PGU",
+              "sortOrder": 67,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/81e9a487-e7dd-40df-aa9e-2c5a84ddf6e8/original",
+              "emoji": "<:U15:1213795689553993808>",
+              "color": "#20142E",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/7ccc8478-4be8-41df-a365-90c526d7e565/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "statsUpdatedAt": "2026-12-09T14:46:52.621Z",
+            "rank": 6,
+            "rankedScoreRank": 6,
+            "historicalRankedScoreRank": 6,
+            "historicalGeneralScoreRank": 9
+          },
+          {
+            "id": 3123,
+            "name": "ms",
+            "country": "KR",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://api.tuforums.com/cdn/images/PROFILE/f88b83ad-0888-45a6-bf48-1da2dc92080c/original",
+            "bio": null,
+            "tufStellarIconVariant": "1",
+            "aliases": [],
+            "createdAt": "2025-06-06T07:06:05.000Z",
+            "updatedAt": "2025-08-27T15:00:33.000Z",
+            "user": {
+              "id": "1a18d82d-8c29-4575-8af3-a4cbbe236eb8",
+              "username": "ms9727",
+              "nickname": "ms",
+              "avatarUrl": "https://api.tuforums.com/cdn/images/PROFILE/f88b83ad-0888-45a6-bf48-1da2dc92080c/original",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 2,
+              "isEmailVerified": true,
+              "creator": null
+            },
+            "discord": {
+              "providerId": "747931990610935851",
+              "username": "ms9727"
+            },
+            "rankedScore": 235203.33464815182,
+            "generalScore": 479263.00079345703,
+            "totalScoreV2": 451091.5960083008,
+            "ppScore": 41954.14367675781,
+            "wfScore": 11380,
+            "wfPPScore": 1000,
+            "score12K": 162627.27660851943,
+            "averageXacc": 0.9961510602336402,
+            "universalPassCount": 30,
+            "worldsFirstCount": 7,
+            "worldsFirstPPCount": 2,
+            "totalPasses": 34,
+            "topDiffId": 55,
+            "top12kDiffId": 55,
+            "topDiffSortOrder": 67,
+            "top12kDiffSortOrder": 67,
+            "topDiff": {
+              "id": 55,
+              "name": "U15",
+              "type": "PGU",
+              "sortOrder": 67,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/81e9a487-e7dd-40df-aa9e-2c5a84ddf6e8/original",
+              "emoji": "<:U15:1213795689553993808>",
+              "color": "#20142E",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/7ccc8478-4be8-41df-a365-90c526d7e565/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "top12kDiff": {
+              "id": 55,
+              "name": "U15",
+              "type": "PGU",
+              "sortOrder": 67,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/81e9a487-e7dd-40df-aa9e-2c5a84ddf6e8/original",
+              "emoji": "<:U15:1213795689553993808>",
+              "color": "#20142E",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/7ccc8478-4be8-41df-a365-90c526d7e565/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "statsUpdatedAt": "2026-12-09T13:45:50.701Z",
+            "rank": 7,
+            "rankedScoreRank": 7,
+            "historicalRankedScoreRank": 7,
+            "historicalGeneralScoreRank": 20
+          },
+          {
+            "id": 469,
+            "name": "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어",
+            "country": "KP",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://api.tuforums.com/cdn/images/profile/529ed2df-03f0-444e-b277-8d8ca4b6fb89/original",
+            "bio": "내가 사는 집 일홈을 四友齋(사우재)라 ᄒᆞ엿ᄂᆞ니, 이는 내가 벗ᄒᆞ는 이 셋이오 거긔에 또 이 몸이 끼여 넷이 되기 ᄯᆡ문이로다. 그러나 그 세 벗은 오ᄂᆞᆯ날 살아 잇는 선비가 아니오, 이제는 이 世上(세상)에 업는 녯 선비들이로다. 나는 본ᄃᆡ 世上(세상) 일에 關心(관심)이 업는 데다가 性質(성질)ᄭᆞ지 제멋대로여서 세상 사람들과도 잘 어울리지 못ᄒᆞᄂᆞ니라. 이에 사람들이 무리를 지어 꾸짖고 떼를 지어 排斥(배척)ᄒᆞ니, 집에는 차자오는 이가 업고 밖에 나가도 차자갈 만ᄒᆞᆫ 곳이 업ᄂᆞ니라. 이에 스스로 탄식ᄒᆞ여 이르기를, 『벗은 五倫(오륜) 가운데 하나를 차지ᄒᆞ거늘, 나만 홀로 벗이 업으니 어찌 심히 붓그러온 일이 아니리오.』라 ᄒᆞ엿ᄂᆞ니라. 벼슬길에서 물러나 이를 생각ᄒᆞ여 보니, 온 世上(세상) 사람들이 나를 더럽다 ᄒᆞ여 사귀려 들지 아니ᄒᆞ거늘, 내가 어듸에서 벗을 차즐 수 잇으리오. 이에 할 수 업시 녯 사람 가운데 사귈 만ᄒᆞᆫ 이를 골라 벗으로 삼으리라 마음먹엇ᄂᆞ니라. 내가 가장 사랑ᄒᆞ는 이는 晉(진)나라 處士(처사) 陶淵明(도연명)이로다. 그는 한가롭고 고요ᄒᆞ며 작은 일에 대범ᄒᆞ여 늘 마음이 편안ᄒᆞ엿으니, 世上(세상) 일 따위는 마음에 두지도 아니ᄒᆞ엿ᄂᆞ니라. 이에 가난을 편히 여기고 天命(천명)을 즐기다가 세상을 떠낫ᄂᆞ니라. 그의 맑은 風貌(풍모)와 빼여난 節槪(절개)는 아득히 높아 감히 미칠 길이 업으니, 나는 다만 깊이 흠모ᄒᆞᆯ ᄲᅮᆫ이오 그 境地(경지)에 이르지는 못ᄒᆞᄂᆞ니라. 그 다음은 唐(당)나라 翰林(한림) 李太白(이태백)이로다. 그는 뛰여나고 호탕ᄒᆞ여 온 世上(세상)을 좁다 여기고, 임금의 寵愛(총애)를 받는 귀인들을 개미 보듯 ᄒᆞ며 스스로 自然(자연) 속에서 방랑ᄒᆞ엿ᄂᆞ니라. 나 또한 그를 부러워ᄒᆞ여 그를 좃고자 애쓰는 中(중)이로다. 또 그 다음은 宋(송)나라 學士(학사) 蘇東坡(소동파)이로다. 그는 허심탄회ᄒᆞ여 남과 境界(경계)를 두지 아니ᄒᆞ니, 어진 이나 어리석은 이, 귀ᄒᆞᆫ 이나 천ᄒᆞᆫ 이를 가리지 아니ᄒᆞ고 모두 더불어 즐기ᄂᆞ니라. 이는 柳下惠(유하혜)가 제 德(덕)을 감추고 世俗(세속)을 좃던 風貌(풍모)와 서로 닮은 데가 잇ᄂᆞ니라. 나 또한 이를 본받고자 ᄒᆞ나 아직은 그리 되지 못ᄒᆞ엿ᄂᆞ니라. 이 세 분 君子(군자)는 文章(문장)이 千古(천고)에 떨쳐 빛나거니와, 내가 보기에는 文章(문장)이 그들에게는 다만 趣味(취미) 정도에 지나지 아니ᄒᆞᄂᆞ니라. 그러므로 내가 취ᄒᆞ는 바는 그들의 人品(인품)에 잇고, 그들의 文章(문장)에 잇지 아니ᄒᆞᄂᆞ니라. 만일 이 세 분 君子(군자)를 벗으로 삼는다 ᄒᆞᆯ진대, 굳이 속인들과 옷소매를 맞대고 어깨를 나란히 ᄒᆞ며 소곤소곤 귓속말을 나눌 까닭이 업ᄂᆞ니라. 또한 그런 일을 벗의 道理(도리)라 여기지도 아니ᄒᆞᄂᆞ니라. 나는 李楨(이정)에게 命(명)ᄒᆞ여 세 君子(군자)의 肖像(초상)을 그리게 ᄒᆞ고, 내가 贊(찬)을 지어 韓石峯(한석봉)에게 楷書(해서)로 쓰게 ᄒᆞ엿ᄂᆞ니라. 이에 내가 머무는 곳마다 반드시 그 초상을 座席(좌석) 귀퉁이에 걸어 두니, 세 君子(군자)가 엄연히 서로 마주 보며 품평ᄒᆞ고 마치 함께 웃고 이야기ᄒᆞ는 듯ᄒᆞ며, 더욱이 그 인기척 소리ᄭᆞ지 들리는 듯ᄒᆞ여 쓸쓸히 지내는 나의 생활이 괴로운 줄을 거의 알지 못ᄒᆞᄂᆞ니라. 이리ᄒᆞ여 나 또한 비로소 五倫(오륜)을 갖추엇으니, 사람들과 사귀는 일을 더욱 탐탐하게 여기지 아니ᄒᆞ게 되엇ᄂᆞ니라. 『아아, 나는 본ᄃᆡ 글을 잘하지 못ᄒᆞ는 사람이라 세 君子(군자)의 뛰여난 文章(문장)에도 미치지 못ᄒᆞᄂᆞ니라. 게다가 性質(성질)ᄭᆞ지 거칠고 망령되니, 그런 인물이 되기를 바라는 일은 감히 생각지도 못ᄒᆞᆯ 바이라. 다만 그분들을 恭敬(공경)ᄒᆞ고 사랑ᄒᆞ여 벗으로 삼고자 ᄒᆞ는 정성만은 鬼神(귀신)을 감동시키고도 남음이 잇다 ᄒᆞ리로다.』 그러ᄒᆞᆫ ᄯᆡ문인지 벼슬에 나아가고 물러나는 일 또한 모르는 사이에 그분들과 서로 일치ᄒᆞ는 바가 잇ᄂᆞ니라. 陶淵明(도연명)은 彭澤(팽택)의 수령이 되어 八十",
+            "tufStellarIconVariant": "1",
+            "aliases": [
+              {
+                "id": 2217,
+                "name": "스노어"
+              }
+            ],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2026-11-19T14:35:31.000Z",
+            "user": {
+              "id": "aa272142-1dc9-477b-9235-8d357e41d1bc",
+              "username": "snwo9413",
+              "nickname": "리듬게임 \"불과 얼음의 춤(A Dance of Fire and Ice)\" 전세계 랭킹 1위 플레이어 스노어",
+              "avatarUrl": "https://api.tuforums.com/cdn/images/profile/529ed2df-03f0-444e-b277-8d8ca4b6fb89/original",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 2,
+              "isEmailVerified": true,
+              "creator": null
+            },
+            "discord": {
+              "providerId": "1099649411518312589",
+              "username": "snwo9413"
+            },
+            "rankedScore": 224742.57473223022,
+            "generalScore": 696337.9631763287,
+            "totalScoreV2": 642328.5866242051,
+            "ppScore": 38418.197666704655,
+            "wfScore": 1786.8000000417233,
+            "wfPPScore": 381.0000000298023,
+            "score12K": 87670.57781901328,
+            "averageXacc": 0.9959898730139859,
+            "universalPassCount": 63,
+            "worldsFirstCount": 7,
+            "worldsFirstPPCount": 4,
+            "totalPasses": 124,
+            "topDiffId": 56,
+            "top12kDiffId": 52,
+            "topDiffSortOrder": 68,
+            "top12kDiffSortOrder": 60,
+            "topDiff": {
+              "id": 56,
+              "name": "U16",
+              "type": "PGU",
+              "sortOrder": 68,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/19fb57f9-9eaf-4c39-8707-1d07c74e2438/original",
+              "emoji": "<:U16:1213795693471473685>",
+              "color": "#191025",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/37185bb5-fff9-41e3-b0ad-dddda38947c9/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "top12kDiff": {
+              "id": 52,
+              "name": "U12",
+              "type": "PGU",
+              "sortOrder": 60,
+              "baseScore": 4000,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/dee05ba9-8871-4c5a-9cc5-369c43e89051/original",
+              "emoji": "<:U12:1213795678527033405>",
+              "color": "#33214A",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/c6f851cc-374b-45a6-8bd1-cb4f8e5a8f4c/original",
+              "legacyEmoji": "<:lv212p:1068169424227537006>"
+            },
+            "statsUpdatedAt": "2026-12-09T16:06:45.303Z",
+            "rank": 8,
+            "rankedScoreRank": 8,
+            "historicalRankedScoreRank": 8,
+            "historicalGeneralScoreRank": 11
+          },
+          {
+            "id": 53,
+            "name": "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라.",
+            "country": "KP",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://api.tuforums.com/cdn/images/PROFILE/ea89187e-7fc8-418c-b5fb-aea66e1b6d4e/original",
+            "bio": null,
+            "tufStellarIconVariant": "1",
+            "aliases": [
+              {
+                "id": 350,
+                "name": "Sutthe"
+              },
+              {
+                "id": 1217,
+                "name": "사ᄅᆞᄆᆡ 아ᄒᆡ여! 너희ᄃᆞᆯ이 不調和(부조화)로ᄡᅥ 이 몸 『混沌(혼돈)』ᄋᆞᆯ ᄭᅢ왓ᄂᆞ니 어찌 報答("
+              },
+              {
+                "id": 1220,
+                "name": "옹명서"
+              },
+              {
+                "id": 1258,
+                "name": "애국가의작사가는소나무를예찬하지않는다.그랬더라면가사에철갑을두른듯한멋진소나무를4절내내칭찬할수있었을것이기때문이다."
+              }
+            ],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2026-09-20T02:28:53.000Z",
+            "user": {
+              "id": "9b4cabfb-a199-4248-8fef-feff6f3df612",
+              "username": "godofwarp",
+              "nickname": "愛國歌(애국가)作詞家(작사가)松木(송목)을稱頌(칭송)ᄒᆞ지아니ᄒᆞ노라.그러ᄒᆞ면四節(사절)내내기릴수이시리라.",
+              "avatarUrl": "https://api.tuforums.com/cdn/images/PROFILE/ea89187e-7fc8-418c-b5fb-aea66e1b6d4e/original",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 2305843009213694000,
+              "permissionVersion": 2,
+              "isEmailVerified": true,
+              "creator": {
+                "id": 1387,
+                "name": "Sutthe",
+                "verificationStatus": "pending"
+              }
+            },
+            "discord": {
+              "providerId": "613987506144411658",
+              "username": "godofwarp"
+            },
+            "rankedScore": 206309.79346062796,
+            "generalScore": 853585.300596714,
+            "totalScoreV2": 542688.7819199562,
+            "ppScore": 87577.59814310074,
+            "wfScore": 34985,
+            "wfPPScore": 23040,
+            "score12K": 206309.79346062796,
+            "averageXacc": 0.9966901793611032,
+            "universalPassCount": 48,
+            "worldsFirstCount": 14,
+            "worldsFirstPPCount": 8,
+            "totalPasses": 91,
+            "topDiffId": 55,
+            "top12kDiffId": 55,
+            "topDiffSortOrder": 67,
+            "top12kDiffSortOrder": 67,
+            "topDiff": {
+              "id": 55,
+              "name": "U15",
+              "type": "PGU",
+              "sortOrder": 67,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/81e9a487-e7dd-40df-aa9e-2c5a84ddf6e8/original",
+              "emoji": "<:U15:1213795689553993808>",
+              "color": "#20142E",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/7ccc8478-4be8-41df-a365-90c526d7e565/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "top12kDiff": {
+              "id": 55,
+              "name": "U15",
+              "type": "PGU",
+              "sortOrder": 67,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/81e9a487-e7dd-40df-aa9e-2c5a84ddf6e8/original",
+              "emoji": "<:U15:1213795689553993808>",
+              "color": "#20142E",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/7ccc8478-4be8-41df-a365-90c526d7e565/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "statsUpdatedAt": "2026-12-09T14:43:40.396Z",
+            "rank": 9,
+            "rankedScoreRank": 9,
+            "historicalRankedScoreRank": 9,
+            "historicalGeneralScoreRank": 6
+          },
+          {
+            "id": 42,
+            "name": "C-jun",
+            "country": "CN",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://yt3.ggpht.com/ytc/AIdro_kZLgsiw3lD2chVBHShBsZLa6TW9ajtuxoCp7EP6VfcCi6Fc2TYh4nTzTEWJ4SmYrfSOg=s88-c-k-c0x00ffffff-no-rj",
+            "bio": null,
+            "tufStellarIconVariant": "1",
+            "aliases": [],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2026-04-05T05:36:24.000Z",
+            "user": {
+              "id": "8e050d31-7d60-464c-82f3-81989ec0bc53",
+              "username": "ckun",
+              "nickname": null,
+              "avatarUrl": null,
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 0,
+              "permissionVersion": 1,
+              "isEmailVerified": false,
+              "creator": null
+            },
+            "discord": null,
+            "rankedScore": 202925.85681229658,
+            "generalScore": 560479.3973388672,
+            "totalScoreV2": 530486.9822235107,
+            "ppScore": 26897.359985351562,
+            "wfScore": 21100,
+            "wfPPScore": 380,
+            "score12K": 94905.906645901,
+            "averageXacc": 0.9972876412086432,
+            "universalPassCount": 60,
+            "worldsFirstCount": 7,
+            "worldsFirstPPCount": 1,
+            "totalPasses": 76,
+            "topDiffId": 55,
+            "top12kDiffId": 52,
+            "topDiffSortOrder": 67,
+            "top12kDiffSortOrder": 60,
+            "topDiff": {
+              "id": 55,
+              "name": "U15",
+              "type": "PGU",
+              "sortOrder": 67,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/81e9a487-e7dd-40df-aa9e-2c5a84ddf6e8/original",
+              "emoji": "<:U15:1213795689553993808>",
+              "color": "#20142E",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/7ccc8478-4be8-41df-a365-90c526d7e565/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "top12kDiff": {
+              "id": 52,
+              "name": "U12",
+              "type": "PGU",
+              "sortOrder": 60,
+              "baseScore": 4000,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/dee05ba9-8871-4c5a-9cc5-369c43e89051/original",
+              "emoji": "<:U12:1213795678527033405>",
+              "color": "#33214A",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/c6f851cc-374b-45a6-8bd1-cb4f8e5a8f4c/original",
+              "legacyEmoji": "<:lv212p:1068169424227537006>"
+            },
+            "statsUpdatedAt": "2026-12-09T13:45:50.679Z",
+            "rank": 10,
+            "rankedScoreRank": 10,
+            "historicalRankedScoreRank": 10,
+            "historicalGeneralScoreRank": 14
+          },
+          {
+            "id": 314,
+            "name": "Tricky",
+            "country": "RU",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://api.tuforums.com/cdn/images/PROFILE/c86adf8e-71c1-420b-8d4f-b7acbd89cb61/original",
+            "bio": null,
+            "tufStellarIconVariant": "1",
+            "aliases": [],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2026-01-18T09:00:16.000Z",
+            "user": {
+              "id": "1254bd59-3bf3-40cf-a4db-69c18b583874",
+              "username": "tricky727",
+              "nickname": "Tricky",
+              "avatarUrl": "https://api.tuforums.com/cdn/images/PROFILE/c86adf8e-71c1-420b-8d4f-b7acbd89cb61/original",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 3,
+              "isEmailVerified": true,
+              "creator": null
+            },
+            "discord": {
+              "providerId": "664156261536890900",
+              "username": "tricky727"
+            },
+            "rankedScore": 202028.6101060181,
+            "generalScore": 774443.0800323486,
+            "totalScoreV2": 635520.7527923584,
+            "ppScore": 51588.37203979492,
+            "wfScore": 69020,
+            "wfPPScore": 2150,
+            "score12K": 58322.66797544715,
+            "averageXacc": 0.9969429549644376,
+            "universalPassCount": 71,
+            "worldsFirstCount": 27,
+            "worldsFirstPPCount": 3,
+            "totalPasses": 102,
+            "topDiffId": 55,
+            "top12kDiffId": 51,
+            "topDiffSortOrder": 67,
+            "top12kDiffSortOrder": 58,
+            "topDiff": {
+              "id": 55,
+              "name": "U15",
+              "type": "PGU",
+              "sortOrder": 67,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/81e9a487-e7dd-40df-aa9e-2c5a84ddf6e8/original",
+              "emoji": "<:U15:1213795689553993808>",
+              "color": "#20142E",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/7ccc8478-4be8-41df-a365-90c526d7e565/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "top12kDiff": {
+              "id": 51,
+              "name": "U11",
+              "type": "PGU",
+              "sortOrder": 58,
+              "baseScore": 3000,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/c1af0b88-aa69-486a-b1ac-3c2be80a8fc6/original",
+              "emoji": "<:U11:1213795675914113064>",
+              "color": "#3A2554",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/4c129bca-7a52-4085-9f4a-adfdf733c05c/original",
+              "legacyEmoji": "<:lv212p:1068169424227537006>"
+            },
+            "statsUpdatedAt": "2026-12-09T13:45:50.683Z",
+            "rank": 11,
+            "rankedScoreRank": 11,
+            "historicalRankedScoreRank": 11,
+            "historicalGeneralScoreRank": 8
+          },
+          {
+            "id": 1395,
+            "name": "Ggyachi",
+            "country": "KR",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://cdn.discordapp.com/avatars/731723619515760642/a4723a4c7c21476bfde7d419e7dea082.png",
+            "bio": "I'D Win.",
+            "tufStellarIconVariant": "1",
+            "aliases": [],
+            "createdAt": "2025-02-20T19:43:43.000Z",
+            "updatedAt": "2026-06-03T13:18:18.000Z",
+            "user": {
+              "id": "2f11e202-060e-43c3-a818-d963293c639b",
+              "username": "llworldstarll",
+              "nickname": "Ggyachi",
+              "avatarUrl": "https://cdn.discordapp.com/avatars/731723619515760642/a4723a4c7c21476bfde7d419e7dea082.png",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 2,
+              "isEmailVerified": true,
+              "creator": null
+            },
+            "discord": {
+              "providerId": "731723619515760642",
+              "username": "llworldstarll"
+            },
+            "rankedScore": 183781.1958502974,
+            "generalScore": 343801.3215942383,
+            "totalScoreV2": 269452.8104248047,
+            "ppScore": 11927.391357421875,
+            "wfScore": 14500,
+            "wfPPScore": 250,
+            "score12K": 131652.44687720772,
+            "averageXacc": 0.9957807847414097,
+            "universalPassCount": 21,
+            "worldsFirstCount": 2,
+            "worldsFirstPPCount": 1,
+            "totalPasses": 25,
+            "topDiffId": 56,
+            "top12kDiffId": 56,
+            "topDiffSortOrder": 68,
+            "top12kDiffSortOrder": 68,
+            "topDiff": {
+              "id": 56,
+              "name": "U16",
+              "type": "PGU",
+              "sortOrder": 68,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/19fb57f9-9eaf-4c39-8707-1d07c74e2438/original",
+              "emoji": "<:U16:1213795693471473685>",
+              "color": "#191025",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/37185bb5-fff9-41e3-b0ad-dddda38947c9/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "top12kDiff": {
+              "id": 56,
+              "name": "U16",
+              "type": "PGU",
+              "sortOrder": 68,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/19fb57f9-9eaf-4c39-8707-1d07c74e2438/original",
+              "emoji": "<:U16:1213795693471473685>",
+              "color": "#191025",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/37185bb5-fff9-41e3-b0ad-dddda38947c9/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "statsUpdatedAt": "2026-12-09T13:45:50.694Z",
+            "rank": 12,
+            "rankedScoreRank": 12,
+            "historicalRankedScoreRank": 12,
+            "historicalGeneralScoreRank": 36
+          },
+          {
+            "id": 3136,
+            "name": "Kael_Veyra",
+            "country": "CN",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://api.tuforums.com/cdn/images/PROFILE/af117048-48a4-4109-b0fe-c0a677b04451/original",
+            "bio": "笑哭",
+            "tufStellarIconVariant": "1",
+            "aliases": [],
+            "createdAt": "2025-06-06T14:48:56.000Z",
+            "updatedAt": "2026-07-20T12:09:00.000Z",
+            "user": {
+              "id": "ecb80e27-33ba-4246-8a0d-48fd42d709d7",
+              "username": "Kael_Veyra",
+              "nickname": "Kael_Veyra",
+              "avatarUrl": "https://api.tuforums.com/cdn/images/PROFILE/af117048-48a4-4109-b0fe-c0a677b04451/original",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 1,
+              "isEmailVerified": true,
+              "creator": null
+            },
+            "discord": null,
+            "rankedScore": 181823.00328177656,
+            "generalScore": 539249.9239807129,
+            "totalScoreV2": 468684.6005554199,
+            "ppScore": 131956.35977172852,
+            "wfScore": 1500,
+            "wfPPScore": 10400,
+            "score12K": 9371.72090020752,
+            "averageXacc": 0.999021771381887,
+            "universalPassCount": 45,
+            "worldsFirstCount": 1,
+            "worldsFirstPPCount": 6,
+            "totalPasses": 71,
+            "topDiffId": 54,
+            "top12kDiffId": 47,
+            "topDiffSortOrder": 64,
+            "top12kDiffSortOrder": 51,
+            "topDiff": {
+              "id": 54,
+              "name": "U14",
+              "type": "PGU",
+              "sortOrder": 64,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/17f21c1d-530e-428d-9fa7-9674ac741ade/original",
+              "emoji": "<:U14:1213795685854613525>",
+              "color": "#261838",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/df791e1d-fc8b-4537-aec6-b708dba21d00/original",
+              "legacyEmoji": "<:213:1452141690398965871>"
+            },
+            "top12kDiff": {
+              "id": 47,
+              "name": "U7",
+              "type": "PGU",
+              "sortOrder": 51,
+              "baseScore": 1500,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/63f471dd-cd49-4ca3-91fb-51a55c158c5a/original",
+              "emoji": "<:U7:1213795661376651294>",
+              "color": "#543679",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/e635ebe4-e5e7-4eff-85b7-fcb465549b38/original",
+              "legacyEmoji": "<:211p:1452141637324111984>"
+            },
+            "statsUpdatedAt": "2026-12-09T13:45:50.701Z",
+            "rank": 13,
+            "rankedScoreRank": 13,
+            "historicalRankedScoreRank": 13,
+            "historicalGeneralScoreRank": 15
+          },
+          {
+            "id": 207,
+            "name": "주영구이",
+            "country": "SR",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://api.tuforums.com/cdn/images/profile/134802ed-149b-4029-a298-3a10e3544b89/original",
+            "bio": "Youtube @주영구이",
+            "tufStellarIconVariant": "1",
+            "aliases": [],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2026-06-16T14:44:47.000Z",
+            "user": {
+              "id": "a21a5dfa-7f09-490a-ae26-b388c8321326",
+              "username": "jysans",
+              "nickname": "주영구이",
+              "avatarUrl": "https://api.tuforums.com/cdn/images/profile/134802ed-149b-4029-a298-3a10e3544b89/original",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 4,
+              "isEmailVerified": true,
+              "creator": null
+            },
+            "discord": {
+              "providerId": "726008605504962631",
+              "username": "jysans"
+            },
+            "rankedScore": 176234.65807899064,
+            "generalScore": 568986.4233551025,
+            "totalScoreV2": 492778.3285064697,
+            "ppScore": 0,
+            "wfScore": 35350,
+            "wfPPScore": 0,
+            "score12K": 24465.228668433083,
+            "averageXacc": 0.9944476374532547,
+            "universalPassCount": 70,
+            "worldsFirstCount": 15,
+            "worldsFirstPPCount": 0,
+            "totalPasses": 91,
+            "topDiffId": 55,
+            "top12kDiffId": 50,
+            "topDiffSortOrder": 67,
+            "top12kDiffSortOrder": 56,
+            "topDiff": {
+              "id": 55,
+              "name": "U15",
+              "type": "PGU",
+              "sortOrder": 67,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/81e9a487-e7dd-40df-aa9e-2c5a84ddf6e8/original",
+              "emoji": "<:U15:1213795689553993808>",
+              "color": "#20142E",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/7ccc8478-4be8-41df-a365-90c526d7e565/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "top12kDiff": {
+              "id": 50,
+              "name": "U10",
+              "type": "PGU",
+              "sortOrder": 56,
+              "baseScore": 2500,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/e008f890-75c9-499b-8a98-ab08377cb1c8/original",
+              "emoji": "<:U10:1213795670792740874>",
+              "color": "#40295D",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/ace17725-9f88-4a5f-9f2d-79b085fce58c/original",
+              "legacyEmoji": "<:212:1452141656110399621>"
+            },
+            "statsUpdatedAt": "2026-12-09T13:45:50.682Z",
+            "rank": 14,
+            "rankedScoreRank": 14,
+            "historicalRankedScoreRank": 14,
+            "historicalGeneralScoreRank": 14
+          },
+          {
+            "id": 36,
+            "name": "연ggyung",
+            "country": "KR",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://yt3.ggpht.com/fKfi97uOeGyl-Rraoc-g5hC-G5cyMMmGhibci5vjkJwGtK6GhhiyFyDZ9tGxmaTWYWMyNUn0cQ=s88-c-k-c0x00ffffff-no-rj",
+            "bio": null,
+            "tufStellarIconVariant": "1",
+            "aliases": [],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2025-03-21T02:27:19.000Z",
+            "user": {
+              "id": "c5c82d00-7598-4aa1-ab4e-8717b50e7adc",
+              "username": "ggyung123",
+              "nickname": "연뀽띠",
+              "avatarUrl": null,
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 2,
+              "isEmailVerified": true,
+              "creator": null
+            },
+            "discord": {
+              "providerId": "749865814814883950",
+              "username": "ggyung123"
+            },
+            "rankedScore": 173530.8266530129,
+            "generalScore": 689507.7108764648,
+            "totalScoreV2": 650209.333190918,
+            "ppScore": 125617.08654785156,
+            "wfScore": 19575,
+            "wfPPScore": 4180,
+            "score12K": 93955.03599548816,
+            "averageXacc": 0.9986720403301025,
+            "universalPassCount": 66,
+            "worldsFirstCount": 12,
+            "worldsFirstPPCount": 9,
+            "totalPasses": 92,
+            "topDiffId": 53,
+            "top12kDiffId": 51,
+            "topDiffSortOrder": 62,
+            "top12kDiffSortOrder": 58,
+            "topDiff": {
+              "id": 53,
+              "name": "U13",
+              "type": "PGU",
+              "sortOrder": 62,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/80d9844b-b6cf-4c6d-8dce-a944de4ba7a9/original",
+              "emoji": "<:U13:1213795682499174470>",
+              "color": "#2D1D41",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/5995b602-7b74-4c70-877e-a1ea212e94dc/original",
+              "legacyEmoji": "<:213:1452141690398965871>"
+            },
+            "top12kDiff": {
+              "id": 51,
+              "name": "U11",
+              "type": "PGU",
+              "sortOrder": 58,
+              "baseScore": 3000,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/c1af0b88-aa69-486a-b1ac-3c2be80a8fc6/original",
+              "emoji": "<:U11:1213795675914113064>",
+              "color": "#3A2554",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/4c129bca-7a52-4085-9f4a-adfdf733c05c/original",
+              "legacyEmoji": "<:lv212p:1068169424227537006>"
+            },
+            "statsUpdatedAt": "2026-12-09T13:45:50.679Z",
+            "rank": 15,
+            "rankedScoreRank": 15,
+            "historicalRankedScoreRank": 15,
+            "historicalGeneralScoreRank": 11
+          },
+          {
+            "id": 1,
+            "name": "유수찬",
+            "country": "KR",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://yt3.ggpht.com/ytc/AIdro_lzsqmooIZ2ajzGTrpgrtwSiB-3HdTAvdwrq1HCqjRr5vs=s88-c-k-c0x00ffffff-no-rj",
+            "bio": "ADOFAI: 2019.11.01 ~",
+            "tufStellarIconVariant": "1",
+            "aliases": [],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2026-05-05T14:05:11.000Z",
+            "user": {
+              "id": "77baf89c-7ca7-4b90-a082-d1cce813dff8",
+              "username": "yusuchan",
+              "nickname": null,
+              "avatarUrl": null,
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 3,
+              "isEmailVerified": true,
+              "creator": null
+            },
+            "discord": {
+              "providerId": "793984170594271293",
+              "username": "yusuchan"
+            },
+            "rankedScore": 161126.51523755016,
+            "generalScore": 358725.00028806925,
+            "totalScoreV2": 348200.5769787431,
+            "ppScore": 50738.744384765625,
+            "wfScore": 8951.400000035763,
+            "wfPPScore": 3250,
+            "score12K": 148884.81175345863,
+            "averageXacc": 0.9964598934770764,
+            "universalPassCount": 43,
+            "worldsFirstCount": 27,
+            "worldsFirstPPCount": 1,
+            "totalPasses": 109,
+            "topDiffId": 54,
+            "top12kDiffId": 54,
+            "topDiffSortOrder": 64,
+            "top12kDiffSortOrder": 64,
+            "topDiff": {
+              "id": 54,
+              "name": "U14",
+              "type": "PGU",
+              "sortOrder": 64,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/17f21c1d-530e-428d-9fa7-9674ac741ade/original",
+              "emoji": "<:U14:1213795685854613525>",
+              "color": "#261838",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/df791e1d-fc8b-4537-aec6-b708dba21d00/original",
+              "legacyEmoji": "<:213:1452141690398965871>"
+            },
+            "top12kDiff": {
+              "id": 54,
+              "name": "U14",
+              "type": "PGU",
+              "sortOrder": 64,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/17f21c1d-530e-428d-9fa7-9674ac741ade/original",
+              "emoji": "<:U14:1213795685854613525>",
+              "color": "#261838",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/df791e1d-fc8b-4537-aec6-b708dba21d00/original",
+              "legacyEmoji": "<:213:1452141690398965871>"
+            },
+            "statsUpdatedAt": "2026-12-09T15:44:47.173Z",
+            "rank": 16,
+            "rankedScoreRank": 16,
+            "historicalRankedScoreRank": 16,
+            "historicalGeneralScoreRank": 31
+          },
+          {
+            "id": 4716,
+            "name": "VIPmakura",
+            "country": "JP",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://api.tuforums.com/cdn/images/PROFILE/c31ee1f3-58fb-471a-bf57-f4d4fd57311a/original",
+            "bio": null,
+            "tufStellarIconVariant": "1",
+            "aliases": [],
+            "createdAt": "2025-09-04T00:03:29.000Z",
+            "updatedAt": "2025-09-04T00:56:42.000Z",
+            "user": {
+              "id": "e0a9a9b4-fbe3-4d50-9fbf-d9a64fe449e0",
+              "username": "VIPmakura",
+              "nickname": "VIPmakura",
+              "avatarUrl": "https://api.tuforums.com/cdn/images/PROFILE/c31ee1f3-58fb-471a-bf57-f4d4fd57311a/original",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 2,
+              "isEmailVerified": false,
+              "creator": null
+            },
+            "discord": {
+              "providerId": "955402733576413204",
+              "username": "VIPmakura"
+            },
+            "rankedScore": 160219.76869123187,
+            "generalScore": 353191.2553405762,
+            "totalScoreV2": 290776.0867614746,
+            "ppScore": 106.1351318359375,
+            "wfScore": 4630,
+            "wfPPScore": 0,
+            "score12K": 114941.9480633181,
+            "averageXacc": 0.9932392690086569,
+            "universalPassCount": 31,
+            "worldsFirstCount": 5,
+            "worldsFirstPPCount": 0,
+            "totalPasses": 40,
+            "topDiffId": 55,
+            "top12kDiffId": 55,
+            "topDiffSortOrder": 67,
+            "top12kDiffSortOrder": 67,
+            "topDiff": {
+              "id": 55,
+              "name": "U15",
+              "type": "PGU",
+              "sortOrder": 67,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/81e9a487-e7dd-40df-aa9e-2c5a84ddf6e8/original",
+              "emoji": "<:U15:1213795689553993808>",
+              "color": "#20142E",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/7ccc8478-4be8-41df-a365-90c526d7e565/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "top12kDiff": {
+              "id": 55,
+              "name": "U15",
+              "type": "PGU",
+              "sortOrder": 67,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/81e9a487-e7dd-40df-aa9e-2c5a84ddf6e8/original",
+              "emoji": "<:U15:1213795689553993808>",
+              "color": "#20142E",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/7ccc8478-4be8-41df-a365-90c526d7e565/original",
+              "legacyEmoji": "<:213p:1452155921454076005>"
+            },
+            "statsUpdatedAt": "2026-12-09T13:45:50.707Z",
+            "rank": 17,
+            "rankedScoreRank": 17,
+            "historicalRankedScoreRank": 17,
+            "historicalGeneralScoreRank": 34
+          },
+          {
+            "id": 798,
+            "name": "KR_kar98",
+            "country": "IN",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://api.tuforums.com/cdn/images/profile/d16d68f9-60e3-4352-a4e2-146676869823/original",
+            "bio": null,
+            "tufStellarIconVariant": "1",
+            "aliases": [],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2026-04-02T07:38:40.000Z",
+            "user": {
+              "id": "67fc2176-7745-4393-b7df-5abcfe9a8af5",
+              "username": "kr_kar98",
+              "nickname": "KR_kar98",
+              "avatarUrl": "https://api.tuforums.com/cdn/images/profile/d16d68f9-60e3-4352-a4e2-146676869823/original",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 2305843009213694000,
+              "permissionVersion": 3,
+              "isEmailVerified": true,
+              "creator": {
+                "id": 1319,
+                "name": "KR_kar98",
+                "verificationStatus": "allowed"
+              }
+            },
+            "discord": {
+              "providerId": "1169250580045254656",
+              "username": "kr_kar98"
+            },
+            "rankedScore": 155749.58640267196,
+            "generalScore": 444309.3059082031,
+            "totalScoreV2": 427389.8839111328,
+            "ppScore": 264667.14318847656,
+            "wfScore": 13875,
+            "wfPPScore": 15290,
+            "score12K": 80588.29237486821,
+            "averageXacc": 0.9990199312048995,
+            "universalPassCount": 42,
+            "worldsFirstCount": 8,
+            "worldsFirstPPCount": 21,
+            "totalPasses": 63,
+            "topDiffId": 52,
+            "top12kDiffId": 51,
+            "topDiffSortOrder": 60,
+            "top12kDiffSortOrder": 58,
+            "topDiff": {
+              "id": 52,
+              "name": "U12",
+              "type": "PGU",
+              "sortOrder": 60,
+              "baseScore": 4000,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/dee05ba9-8871-4c5a-9cc5-369c43e89051/original",
+              "emoji": "<:U12:1213795678527033405>",
+              "color": "#33214A",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/c6f851cc-374b-45a6-8bd1-cb4f8e5a8f4c/original",
+              "legacyEmoji": "<:lv212p:1068169424227537006>"
+            },
+            "top12kDiff": {
+              "id": 51,
+              "name": "U11",
+              "type": "PGU",
+              "sortOrder": 58,
+              "baseScore": 3000,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/c1af0b88-aa69-486a-b1ac-3c2be80a8fc6/original",
+              "emoji": "<:U11:1213795675914113064>",
+              "color": "#3A2554",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/4c129bca-7a52-4085-9f4a-adfdf733c05c/original",
+              "legacyEmoji": "<:lv212p:1068169424227537006>"
+            },
+            "statsUpdatedAt": "2026-12-09T15:02:08.377Z",
+            "rank": 18,
+            "rankedScoreRank": 18,
+            "historicalRankedScoreRank": 18,
+            "historicalGeneralScoreRank": 24
+          },
+          {
+            "id": 778,
+            "name": "샐러드",
+            "country": "KR",
+            "isBanned": false,
+            "isSubmissionsPaused": false,
+            "isRatingBanned": false,
+            "pfp": "https://api.tuforums.com/cdn/images/PROFILE/0d82b05c-f4a7-43f2-b32d-da3404adfd3b/original",
+            "bio": null,
+            "tufStellarIconVariant": "1",
+            "aliases": [
+              {
+                "id": 627,
+                "name": "Reod"
+              },
+              {
+                "id": 984,
+                "name": "@Reod"
+              }
+            ],
+            "createdAt": "2025-01-11T00:00:36.000Z",
+            "updatedAt": "2026-10-11T05:38:23.000Z",
+            "user": {
+              "id": "717ca17d-b0de-42a5-994c-e8726c8323e6",
+              "username": "reod1157",
+              "nickname": "샐러드",
+              "avatarUrl": "https://api.tuforums.com/cdn/images/PROFILE/0d82b05c-f4a7-43f2-b32d-da3404adfd3b/original",
+              "avatarIsGif": false,
+              "tufStellarSubscriptionExpiresAt": null,
+              "permissionFlags": 1,
+              "permissionVersion": 2,
+              "isEmailVerified": true,
+              "creator": null
+            },
+            "discord": {
+              "providerId": "1313851925795438643",
+              "username": "reod1157"
+            },
+            "rankedScore": 148498.2698850726,
+            "generalScore": 451691.7253341675,
+            "totalScoreV2": 344881.4397468567,
+            "ppScore": 121042.07801437378,
+            "wfScore": 0,
+            "wfPPScore": 20050,
+            "score12K": 49095.91202811389,
+            "averageXacc": 0.9983159859211549,
+            "universalPassCount": 30,
+            "worldsFirstCount": 0,
+            "worldsFirstPPCount": 7,
+            "totalPasses": 66,
+            "topDiffId": 53,
+            "top12kDiffId": 50,
+            "topDiffSortOrder": 62,
+            "top12kDiffSortOrder": 56,
+            "topDiff": {
+              "id": 53,
+              "name": "U13",
+              "type": "PGU",
+              "sortOrder": 62,
+              "baseScore": 0,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/80d9844b-b6cf-4c6d-8dce-a944de4ba7a9/original",
+              "emoji": "<:U13:1213795682499174470>",
+              "color": "#2D1D41",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/5995b602-7b74-4c70-877e-a1ea212e94dc/original",
+              "legacyEmoji": "<:213:1452141690398965871>"
+            },
+            "top12kDiff": {
+              "id": 50,
+              "name": "U10",
+              "type": "PGU",
+              "sortOrder": 56,
+              "baseScore": 2500,
+              "icon": "https://api.tuforums.com/cdn/images/difficulty_icon/e008f890-75c9-499b-8a98-ab08377cb1c8/original",
+              "emoji": "<:U10:1213795670792740874>",
+              "color": "#40295D",
+              "legacyIcon": "https://api.tuforums.com/cdn/images/difficulty_icon/ace17725-9f88-4a5f-9f2d-79b085fce58c/original",
+              "legacyEmoji": "<:212:1452141656110399621>"
+            },
+            "statsUpdatedAt": "2026-12-09T13:45:50.689Z",
+            "rank": 19,
+            "rankedScoreRank": 19,
+            "historicalRankedScoreRank": 19,
+            "historicalGeneralScoreRank": 22
+          }
+        ],
+        "offset": 0,
+        "limit": 20,
+        "minDate": "2019-11-01",
+        "maxDate": "2026-12-08",
+        "date": "2026-12-08",
+        "metric": "rankedScore",
+        "order": "asc",
+        "scoringVersion": "2026-01-es-parity-v1"
+      }
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://tuforums.com/",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/cdn-cgi/speculation",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/index.CveS_-1h.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/reactRouter.C3-4pp_C.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/i18n.BEBZSeWk.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/recharts.CUcMYuoZ.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/index.Ce1TcLOD.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/background-blurred.C36esOnC.jpg",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v2/auth/session",
+      "method": "GET",
+      "allowed": false
+    },
+    {
+      "url": "https://tuforums.com/assets/HomePage.WUU02x_-.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/Footer.CyVlllY-.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/ExternalLink.wpEDFFly.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/LeaderboardIcon.BZCAVNeC.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/PackIcon.DV981tCr.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/ChartIcon.B0VdlRCb.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/TUFStellarIcon.BgYGYrMg.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/douyinCover.BT96juu2.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/Tooltip.CpruoTtY.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/StartGuideCta.CA7WTrFQ.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/ScrollButton.BQRYLZwO.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/HomePage.CojLXB2v.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v2/auth/session",
+      "method": "OPTIONS",
+      "allowed": false
+    },
+    {
+      "url": "https://api.tuforums.com/v2/utils/languages",
+      "method": "OPTIONS",
+      "allowed": false
+    },
+    {
+      "url": "https://api.tuforums.com/v2/utils/languages",
+      "method": "OPTIONS",
+      "allowed": false
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/difficulties/hash",
+      "method": "OPTIONS",
+      "allowed": false
+    },
+    {
+      "url": "https://sentry.tuforums.com/api/2/envelope/?sentry_version=7&sentry_key=f9d6db3053767ed6b27e0a30246cc263&sentry_client=sentry.javascript.react%2F10.76.2",
+      "method": "POST",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/ADOFAI_TUF_START_ICON.Dkh5qApg.png",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://tuforums.com/assets/tufstellar2.eUIgT665.png",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v2/admin/curations/schedules",
+      "method": "OPTIONS",
+      "allowed": false
+    },
+    {
+      "url": "https://api.tuforums.com/v2/database/statistics",
+      "method": "OPTIONS",
+      "allowed": false
+    },
+    {
+      "url": "https://sentry.tuforums.com/api/2/envelope/?sentry_version=7&sentry_key=f9d6db3053767ed6b27e0a30246cc263&sentry_client=sentry.javascript.react%2F10.76.2",
+      "method": "POST",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=rankedScore&order=asc&offset=0&limit=20",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v2/auth/session",
+      "method": "OPTIONS",
+      "allowed": false
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history/bounds",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "https://api.tuforums.com/v3/players/leaderboard-history?date=2026-12-08&metric=rankedScore&order=asc&offset=0&limit=20",
+      "method": "GET",
+      "allowed": true
+    }
+  ],
+  "pages": {
+    "official": "E8A87F14385CB306663B6D83C39CFD95",
+    "local": "F719610DBFB97D618EAA54B1587BCCC3"
+  }
+}

@@ -1,0 +1,83 @@
+﻿{
+    "capturedAt":  "2026-12-09T17:36:26.6901306Z",
+    "processes":  [
+                      {
+                          "ProcessId":  3752,
+                          "ParentProcessId":  30100,
+                          "createdUtc":  "2026-12-09T17:19:51.9040990Z",
+                          "CommandLine":  "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=zh-CN --service-sandbox-type=none --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-manual-20261210-0116-bf90dfbd-c741-43bd-9024-d45dcb9a26c4\\fresh-anonymous-profile\" --no-pre-read-main-dll --field-trial-handle=1920,i,11053388753036045130,1880430068394789655,262144 --disable-features=PaintHolding,SigninPromo --variations-seed-version --pseudonymization-salt-handle=1924,i,2563763073806722301,314503088551236995,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2072 /prefetch:11"
+                      },
+                      {
+                          "ProcessId":  9912,
+                          "ParentProcessId":  30100,
+                          "createdUtc":  "2026-12-09T17:20:14.7131910Z",
+                          "CommandLine":  "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-manual-20261210-0116-bf90dfbd-c741-43bd-9024-d45dcb9a26c4\\fresh-anonymous-profile\" --no-pre-read-main-dll --remote-debugging-port=0 --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=21 --launch-time-ticks=1942980448 --field-trial-handle=1920,i,11053388753036045130,1880430068394789655,262144 --disable-features=PaintHolding,SigninPromo --variations-seed-version --pseudonymization-salt-handle=1924,i,2563763073806722301,314503088551236995,4 --trace-process-track-uuid=3190709005989750323 --mojo-platform-channel-handle=6596 /prefetch:1"
+                      },
+                      {
+                          "ProcessId":  10744,
+                          "ParentProcessId":  30100,
+                          "createdUtc":  "2026-12-09T17:20:36.1022210Z",
+                          "CommandLine":  "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-manual-20261210-0116-bf90dfbd-c741-43bd-9024-d45dcb9a26c4\\fresh-anonymous-profile\" --no-pre-read-main-dll --remote-debugging-port=0 --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=25 --launch-time-ticks=1964369941 --field-trial-handle=1920,i,11053388753036045130,1880430068394789655,262144 --disable-features=PaintHolding,SigninPromo --variations-seed-version --pseudonymization-salt-handle=1924,i,2563763073806722301,314503088551236995,4 --trace-process-track-uuid=3190709009737917719 --mojo-platform-channel-handle=5368 /prefetch:1"
+                      },
+                      {
+                          "ProcessId":  12852,
+                          "ParentProcessId":  30100,
+                          "createdUtc":  "2026-12-09T17:19:51.7612740Z",
+                          "CommandLine":  "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=crashpad-handler --user-data-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-manual-20261210-0116-bf90dfbd-c741-43bd-9024-d45dcb9a26c4\\fresh-anonymous-profile /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=244,65568 --database=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-manual-20261210-0116-bf90dfbd-c741-43bd-9024-d45dcb9a26c4\\fresh-anonymous-profile\\Crashpad --metrics-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-manual-20261210-0116-bf90dfbd-c741-43bd-9024-d45dcb9a26c4\\fresh-anonymous-profile --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=plat=Win64 --annotation=prod=Chrome --annotation=ver=158.0.8127.108 --initial-client-data=0x138,0x13c,0x140,0x114,0x144,0x7ffe127ce540,0x7ffe127ce550,0x7ffe127ce560"
+                      },
+                      {
+                          "ProcessId":  18548,
+                          "ParentProcessId":  11864,
+                          "createdUtc":  "2026-12-09T17:19:51.6500780Z",
+                          "CommandLine":  "\"C:\\Program Files\\nodejs\\node.exe\" C:/Users/18595/AppData/Local/Temp/tuf-manual-20261210-0116-runtime.cjs"
+                      },
+                      {
+                          "ProcessId":  23972,
+                          "ParentProcessId":  30100,
+                          "createdUtc":  "2026-12-09T17:19:51.9159680Z",
+                          "CommandLine":  "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=zh-CN --service-sandbox-type=service --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-manual-20261210-0116-bf90dfbd-c741-43bd-9024-d45dcb9a26c4\\fresh-anonymous-profile\" --no-pre-read-main-dll --field-trial-handle=1920,i,11053388753036045130,1880430068394789655,262144 --disable-features=PaintHolding,SigninPromo --variations-seed-version --pseudonymization-salt-handle=1924,i,2563763073806722301,314503088551236995,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2400 /prefetch:13"
+                      },
+                      {
+                          "ProcessId":  28356,
+                          "ParentProcessId":  30100,
+                          "createdUtc":  "2026-12-09T17:19:51.9492830Z",
+                          "CommandLine":  "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --top-chrome-webui --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-manual-20261210-0116-bf90dfbd-c741-43bd-9024-d45dcb9a26c4\\fresh-anonymous-profile\" --no-pre-read-main-dll --remote-debugging-port=0 --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --launch-time-ticks=1920216904 --field-trial-handle=1920,i,11053388753036045130,1880430068394789655,262144 --disable-features=PaintHolding,SigninPromo --variations-seed-version --pseudonymization-salt-handle=1924,i,2563763073806722301,314503088551236995,4 --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=3796 /prefetch:1"
+                      },
+                      {
+                          "ProcessId":  30100,
+                          "ParentProcessId":  18548,
+                          "createdUtc":  "2026-12-09T17:19:51.6890720Z",
+                          "CommandLine":  "\"C:/Program Files/Google/Chrome/Application/chrome.exe\" --headless=new --disable-gpu --no-first-run --no-default-browser-check --disable-sync --disable-background-networking --disable-component-update --disable-features=SigninPromo --remote-debugging-address=127.0.0.1 --remote-debugging-port=0 --user-data-dir=C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-manual-20261210-0116-bf90dfbd-c741-43bd-9024-d45dcb9a26c4\\fresh-anonymous-profile about:blank"
+                      },
+                      {
+                          "ProcessId":  32624,
+                          "ParentProcessId":  30100,
+                          "createdUtc":  "2026-12-09T17:19:51.9660760Z",
+                          "CommandLine":  "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-manual-20261210-0116-bf90dfbd-c741-43bd-9024-d45dcb9a26c4\\fresh-anonymous-profile\" --no-pre-read-main-dll --remote-debugging-port=0 --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=6 --launch-time-ticks=1920233999 --field-trial-handle=1920,i,11053388753036045130,1880430068394789655,262144 --disable-features=PaintHolding,SigninPromo --variations-seed-version --pseudonymization-salt-handle=1924,i,2563763073806722301,314503088551236995,4 --trace-process-track-uuid=3190708991934122588 --mojo-platform-channel-handle=4224 /prefetch:1"
+                      },
+                      {
+                          "ProcessId":  35080,
+                          "ParentProcessId":  30100,
+                          "createdUtc":  "2026-12-09T17:19:57.3470940Z",
+                          "CommandLine":  "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-manual-20261210-0116-bf90dfbd-c741-43bd-9024-d45dcb9a26c4\\fresh-anonymous-profile\" --no-pre-read-main-dll --remote-debugging-port=0 --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=19 --launch-time-ticks=1925614825 --field-trial-handle=1920,i,11053388753036045130,1880430068394789655,262144 --disable-features=PaintHolding,SigninPromo --variations-seed-version --pseudonymization-salt-handle=1924,i,2563763073806722301,314503088551236995,4 --trace-process-track-uuid=3190709004115666625 --mojo-platform-channel-handle=6680 /prefetch:1"
+                      },
+                      {
+                          "ProcessId":  36364,
+                          "ParentProcessId":  30100,
+                          "createdUtc":  "2026-12-09T17:19:51.9010170Z",
+                          "CommandLine":  "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=gpu-process --gpu-recent-crash-count=0 --headless=new --noerrdialogs --user-data-dir=\"C:\\Users\\18595\\AppData\\Local\\Temp\\tuf-manual-20261210-0116-bf90dfbd-c741-43bd-9024-d45dcb9a26c4\\fresh-anonymous-profile\" --no-pre-read-main-dll --gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --use-gl=angle --use-angle=d3d11-warp-webgl --field-trial-handle=1920,i,11053388753036045130,1880430068394789655,262144 --disable-features=PaintHolding,SigninPromo --variations-seed-version --pseudonymization-salt-handle=1924,i,2563763073806722301,314503088551236995,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=1904 /prefetch:2"
+                      }
+                  ],
+    "listeners":  [
+                      {
+                          "LocalAddress":  "127.0.0.1",
+                          "LocalPort":  61850,
+                          "OwningProcess":  30100
+                      },
+                      {
+                          "LocalAddress":  "127.0.0.1",
+                          "LocalPort":  61849,
+                          "OwningProcess":  18548
+                      }
+                  ]
+}
