@@ -1,0 +1,12 @@
+{
+  "longName": {
+    "width": 375,
+    "viewport": 375
+  },
+  "earliestDefault": {
+    "from": "2019-11-01",
+    "to": "2019-11-01",
+    "min": "2019-11-01"
+  },
+  "passed": true
+}

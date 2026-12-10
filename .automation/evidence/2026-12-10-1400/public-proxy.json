@@ -1,0 +1,19 @@
+{
+  "url": "https://adofai-levels-and-scores-attachment.pages.dev/v3/players/421/rank-history?from=2026-01-01&to=2026-01-01",
+  "status": 200,
+  "data": {
+    "playerId": 421,
+    "scoringVersion": "2026-01-es-parity-v1",
+    "from": "2026-01-01",
+    "to": "2026-01-01",
+    "sampleStepDays": 1,
+    "maxPoints": 2000,
+    "series": [
+      {
+        "date": "2026-01-01",
+        "rankedScoreRank": 6,
+        "generalScoreRank": 5
+      }
+    ]
+  }
+}

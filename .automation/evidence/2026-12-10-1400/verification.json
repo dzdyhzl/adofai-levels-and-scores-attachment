@@ -1,0 +1,280 @@
+{
+  "startedAt": "2026-12-10T06:26:53.411Z",
+  "real": [
+    {
+      "test": "anonymous ID421 two dates and both delta directions",
+      "ui": {
+        "title": "BypassedChicken（ID：421）· 两日名次对比",
+        "status": "2026-01-01 → 2026-12-06 · 结束日期相对起始日期的名次变化",
+        "rows": [
+          [
+            "排位分名次",
+            "6",
+            "2",
+            "上升 4 名"
+          ],
+          [
+            "总分名次",
+            "5",
+            "6",
+            "下降 1 名"
+          ]
+        ],
+        "hidden": false,
+        "busy": "false"
+      },
+      "api": [
+        {
+          "url": "https://api.tuforums.com/v3/players/421/rank-history?from=2026-01-01&to=2026-01-01&scoringVersion=2026-01-es-parity-v1",
+          "body": {
+            "playerId": 421,
+            "scoringVersion": "2026-01-es-parity-v1",
+            "from": "2026-01-01",
+            "to": "2026-01-01",
+            "sampleStepDays": 1,
+            "maxPoints": 2000,
+            "series": [
+              {
+                "date": "2026-01-01",
+                "rankedScoreRank": 6,
+                "generalScoreRank": 5
+              }
+            ]
+          }
+        },
+        {
+          "url": "https://api.tuforums.com/v3/players/421/rank-history?from=2026-12-06&to=2026-12-06&scoringVersion=2026-01-es-parity-v1",
+          "body": {
+            "playerId": 421,
+            "scoringVersion": "2026-01-es-parity-v1",
+            "from": "2026-12-06",
+            "to": "2026-12-06",
+            "sampleStepDays": 1,
+            "maxPoints": 2000,
+            "series": [
+              {
+                "date": "2026-12-06",
+                "rankedScoreRank": 2,
+                "generalScoreRank": 6
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "test": "same date makes exactly one public GET",
+      "requestUrls": [
+        "https://api.tuforums.com/v3/players/421/rank-history?from=2026-12-06&to=2026-12-06&scoringVersion=2026-01-es-parity-v1"
+      ],
+      "ui": {
+        "title": "BypassedChicken（ID：421）· 两日名次对比",
+        "status": "2026-12-06 → 2026-12-06 · 结束日期相对起始日期的名次变化",
+        "rows": [
+          [
+            "排位分名次",
+            "2",
+            "2",
+            "持平"
+          ],
+          [
+            "总分名次",
+            "6",
+            "6",
+            "持平"
+          ]
+        ],
+        "hidden": false,
+        "busy": "false"
+      }
+    },
+    {
+      "test": "missing early snapshot does not become rank zero/new entrant",
+      "ui": {
+        "title": "BypassedChicken（ID：421）· 两日名次对比",
+        "status": "2019-11-01 → 2026-12-06 · 结束日期相对起始日期的名次变化",
+        "rows": [
+          [
+            "排位分名次",
+            "无快照",
+            "2",
+            "无法比较"
+          ],
+          [
+            "总分名次",
+            "无快照",
+            "6",
+            "无法比较"
+          ]
+        ],
+        "hidden": false,
+        "busy": "false"
+      }
+    },
+    {
+      "test": "official tied rank 3 is preserved (IDs325 and497)",
+      "ui": {
+        "title": "느슨냥（ID：497）· 两日名次对比",
+        "status": "2026-12-06 → 2026-12-06 · 结束日期相对起始日期的名次变化",
+        "rows": [
+          [
+            "排位分名次",
+            "3",
+            "3",
+            "持平"
+          ],
+          [
+            "总分名次",
+            "4",
+            "4",
+            "持平"
+          ]
+        ],
+        "hidden": false,
+        "busy": "false"
+      },
+      "mainRanks": [
+        {
+          "id": 325,
+          "rank": "3"
+        },
+        {
+          "id": 497,
+          "rank": "3"
+        }
+      ]
+    }
+  ],
+  "controlled": [
+    {
+      "test": "empty, reverse, below/above bounds block requests",
+      "calls": 0
+    },
+    {
+      "test": "missing one metric leaves other metric comparable",
+      "ui": {
+        "title": "BypassedChicken（ID：421）· 两日名次对比",
+        "status": "2026-01-01 → 2026-12-06 · 结束日期相对起始日期的名次变化",
+        "rows": [
+          [
+            "排位分名次",
+            "名次缺失",
+            "2",
+            "无法比较"
+          ],
+          [
+            "总分名次",
+            "11",
+            "10",
+            "上升 1 名"
+          ]
+        ],
+        "hidden": false,
+        "busy": "false"
+      }
+    },
+    {
+      "test": "HTTP429 failure clears result and explicit retry recovers",
+      "ui": {
+        "title": "BypassedChicken（ID：421）· 两日名次对比",
+        "status": "2026-01-01 → 2026-12-06 · 结束日期相对起始日期的名次变化",
+        "rows": [
+          [
+            "排位分名次",
+            "7",
+            "7",
+            "持平"
+          ],
+          [
+            "总分名次",
+            "7",
+            "7",
+            "持平"
+          ]
+        ],
+        "hidden": false,
+        "busy": "false"
+      }
+    },
+    {
+      "test": "later date submission suppresses older responses",
+      "ui": {
+        "title": "BypassedChicken（ID：421）· 两日名次对比",
+        "status": "2026-01-03 → 2026-01-04 · 结束日期相对起始日期的名次变化",
+        "rows": [
+          [
+            "排位分名次",
+            "10",
+            "5",
+            "上升 5 名"
+          ],
+          [
+            "总分名次",
+            "10",
+            "5",
+            "上升 5 名"
+          ]
+        ],
+        "hidden": false,
+        "busy": "false"
+      }
+    },
+    {
+      "test": "changing player suppresses older player responses",
+      "ui": {
+        "title": "BypassedChicken（ID：421）· 两日名次对比",
+        "status": "2026-11-29 → 2026-12-06 · 结束日期相对起始日期的名次变化",
+        "rows": [
+          [
+            "排位分名次",
+            "8",
+            "8",
+            "持平"
+          ],
+          [
+            "总分名次",
+            "8",
+            "8",
+            "持平"
+          ]
+        ],
+        "hidden": false,
+        "busy": "false"
+      }
+    },
+    {
+      "test": "main query invalidates pending comparison",
+      "ui": {
+        "title": "BypassedChicken（ID：421）· 两日名次对比",
+        "status": "2026-11-29 → 2026-12-06 · 正在查询两日名次…",
+        "rows": [],
+        "hidden": true,
+        "busy": "false"
+      }
+    }
+  ],
+  "ui": [
+    {
+      "test": "375px viewport",
+      "viewport": 375,
+      "width": 375,
+      "compareWidth": 299,
+      "compareScroll": 299,
+      "mainWidth": 299,
+      "mainScroll": 299
+    }
+  ],
+  "regression": [
+    {
+      "test": "existing current-page CSV keeps20data rows/BOM and no extra GET",
+      "header": "﻿\"快照日期\",\"名次指标\",\"名次顺序\",\"姓名查询\",\"页码\",\"历史名次\",\"玩家（当前公开名称）\",\"玩家 ID\""
+    },
+    {
+      "test": "existing page jump works and clears comparison",
+      "url": "http://127.0.0.1:62821/history.html?date=2026-12-06&page=2"
+    }
+  ],
+  "consoleErrors": [],
+  "passed": true,
+  "finishedAt": "2026-12-10T06:26:59.141Z"
+}

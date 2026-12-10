@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "body": {
+    "minDate": "2019-11-01",
+    "maxDate": "2026-12-08",
+    "scoringVersion": "2026-01-es-parity-v1"
+  }
+}

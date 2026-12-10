@@ -77,6 +77,23 @@
         <p id="historyJumpHint" class="rangeHint"></p>
       </div>
     </section>
+    <section class="panel" id="comparePanel" aria-busy="false" hidden>
+      <h2 id="compareTitle" class="panelTitle">两日名次对比</h2>
+      <form id="compareForm" class="toolbar" novalidate>
+        <label>起始日期<input id="compareFrom" type="date" required aria-describedby="boundsHint compareHint"></label>
+        <label>结束日期<input id="compareTo" type="date" required aria-describedby="boundsHint compareHint"></label>
+        <button type="submit">更新对比</button>
+      </form>
+      <p id="compareHint" class="rangeHint">两日均为 UTC 日终快照，结束日期不得早于起始日期。上升表示名次数字变小；保留官方并列名次。无快照或名次缺失时不计算变化。名称是当前公开名称。</p>
+      <p class="rangeHint">默认比较所选日期与其前7天；可在可用范围内修改。对比不包含在主榜固定链接或当前页 CSV 中。</p>
+      <p id="compareStatus" role="status" aria-live="polite"></p>
+      <div id="compareTable" class="tableWrap" hidden>
+        <table>
+          <thead><tr><th>指标</th><th>起始名次</th><th>结束名次</th><th>结束相对起始</th></tr></thead>
+          <tbody id="compareBody"></tbody>
+        </table>
+      </div>
+    </section>
   </main>
   <script src="assets/common.js"></script>
   <script src="assets/history.js"></script>

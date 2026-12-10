@@ -26,8 +26,22 @@ const historyMetrics = {
 let historyRequest = 0;
 let submittedHistory = null;
 let historyCsv = null;
+const comparePanel = document.getElementById("comparePanel");
+const compareForm = document.getElementById("compareForm");
+const compareFrom = document.getElementById("compareFrom");
+const compareTo = document.getElementById("compareTo");
+const compareStatus = document.getElementById("compareStatus");
+const compareTable = document.getElementById("compareTable");
+const compareBody = document.getElementById("compareBody");
+let comparePlayer = null;
+let compareRequest = 0;
+let historyScoringVersion;
 
 function clearHistoryResults() {
+  ++compareRequest;
+  comparePlayer = null;
+  comparePanel.hidden = true;
+  comparePanel.setAttribute("aria-busy", "false");
   historyCsv = null;
   historyDownload.disabled = true;
   historyBody.replaceChildren();
@@ -85,6 +99,12 @@ async function loadHistoryPage(page, historyMethod = "pushState") {
         cell.textContent = String(value);
         row.append(cell);
       }
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = "对比名次";
+      button.setAttribute("aria-label", "对比 " + (player.name ?? player.id) + " 的两日名次");
+      button.addEventListener("click", () => selectComparePlayer(player));
+      row.cells[1].append(document.createElement("br"), button);
       historyBody.append(row);
     }
     historyStatus.textContent = data.count
@@ -108,6 +128,76 @@ async function loadHistoryPage(page, historyMethod = "pushState") {
     if (request === historyRequest) historyResults.setAttribute("aria-busy", "false");
   }
 }
+
+function selectComparePlayer(player) {
+  comparePlayer = player;
+  document.getElementById("compareTitle").textContent = (player.name ?? "—") + "（ID：" + player.id + "）· 两日名次对比";
+  compareTo.value = submittedHistory.date;
+  const start = new Date(compareTo.value + "T00:00:00Z");
+  start.setUTCDate(start.getUTCDate() - 7);
+  const from = start.toISOString().slice(0, 10);
+  compareFrom.value = from < historyDate.min ? historyDate.min : from;
+  comparePanel.hidden = false;
+  loadRankComparison();
+  comparePanel.scrollIntoView({ block: "start" });
+  compareFrom.focus({ preventScroll: true });
+}
+
+async function loadRankComparison() {
+  const request = ++compareRequest;
+  const player = comparePlayer;
+  const from = compareFrom.value;
+  const to = compareTo.value;
+  compareBody.replaceChildren();
+  compareTable.hidden = true;
+  compareStatus.classList.remove("error");
+  comparePanel.setAttribute("aria-busy", "false");
+  if (!compareForm.checkValidity() || from > to) {
+    compareStatus.classList.add("error");
+    compareStatus.textContent = "请选择可用范围内的有效日期，结束日期不得早于起始日期。";
+    compareForm.reportValidity();
+    return;
+  }
+  comparePanel.setAttribute("aria-busy", "true");
+  compareStatus.textContent = from + " → " + to + " · 正在查询两日名次…";
+  try {
+    const dates = [...new Set([from, to])];
+    const snapshots = await Promise.all(dates.map(async date => {
+      const params = new URLSearchParams({ from: date, to: date, scoringVersion: historyScoringVersion });
+      const data = await fetchJson(API_BASE + "/v3/players/" + encodeURIComponent(player.id) + "/rank-history?" + params);
+      return data.series.find(point => point.date === date);
+    }));
+    if (request !== compareRequest) return;
+    const points = [from, to].map(date => snapshots[dates.indexOf(date)]);
+    for (const [label, field] of [["排位分名次", "rankedScoreRank"], ["总分名次", "generalScoreRank"]]) {
+      const ranks = points.map(point => point?.[field]);
+      const valid = ranks.map(rank => Number.isSafeInteger(rank) && rank > 0);
+      const delta = ranks[0] - ranks[1];
+      const change = !valid.every(Boolean) ? "无法比较" : delta === 0 ? "持平" : (delta > 0 ? "上升 " : "下降 ") + Math.abs(delta) + " 名";
+      const values = [label, ...ranks.map((rank, i) => valid[i] ? rank : points[i] ? "名次缺失" : "无快照"), change];
+      const row = document.createElement("tr");
+      for (const value of values) {
+        const cell = document.createElement("td");
+        cell.textContent = String(value);
+        row.append(cell);
+      }
+      compareBody.append(row);
+    }
+    compareStatus.textContent = from + " → " + to + " · 结束日期相对起始日期的名次变化";
+    compareTable.hidden = false;
+  } catch (error) {
+    if (request !== compareRequest) return;
+    compareStatus.classList.add("error");
+    compareStatus.textContent = "两日对比失败（" + error.message + "），请点击更新对比重试。";
+  } finally {
+    if (request === compareRequest) comparePanel.setAttribute("aria-busy", "false");
+  }
+}
+
+compareForm.addEventListener("submit", event => {
+  event.preventDefault();
+  loadRankComparison();
+});
 
 function historyCsvCell(value) {
   const text = String(value);
@@ -197,8 +287,11 @@ async function loadHistoryBounds() {
   historyStatus.textContent = "正在读取可用日期…";
   try {
     const bounds = await fetchJson(API_BASE + "/v3/players/leaderboard-history/bounds");
-    historyDate.min = bounds.minDate;
-    historyDate.max = bounds.maxDate;
+    historyScoringVersion = bounds.scoringVersion;
+    for (const input of [historyDate, compareFrom, compareTo]) {
+      input.min = bounds.minDate;
+      input.max = bounds.maxDate;
+    }
     document.getElementById("boundsHint").textContent = "可用日期：" + bounds.minDate + " 至 " + bounds.maxDate + "；接口日期快照，不表示采集时刻。";
     historySubmit.disabled = false;
     restoreHistoryView();

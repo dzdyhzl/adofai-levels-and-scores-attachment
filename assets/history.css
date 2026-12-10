@@ -23,3 +23,8 @@
 .historyPage #pager[hidden] {
   display: none;
 }
+
+.historyPage #compareTitle { overflow-wrap: anywhere; }
+.historyPage #compareStatus.error { color: var(--danger); }
+.historyPage #comparePanel { scroll-margin-top: 68px; }
+.historyPage #historyBody button { margin-top: 6px; }
