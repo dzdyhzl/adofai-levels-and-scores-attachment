@@ -33,15 +33,21 @@ const compareTo = document.getElementById("compareTo");
 const compareStatus = document.getElementById("compareStatus");
 const compareTable = document.getElementById("compareTable");
 const compareBody = document.getElementById("compareBody");
+const compareLink = document.getElementById("compareLink");
+const compareKeys = ["compare", "from", "to", "version"];
+let compareVersion;
 let comparePlayer = null;
 let compareRequest = 0;
 let historyScoringVersion;
 
-function clearHistoryResults() {
-  ++compareRequest;
-  comparePlayer = null;
-  comparePanel.hidden = true;
-  comparePanel.setAttribute("aria-busy", "false");
+function clearHistoryResults(preserveComparison = false) {
+  if (!preserveComparison) {
+    ++compareRequest;
+    comparePlayer = null;
+    comparePanel.hidden = true;
+    compareLink.hidden = true;
+    comparePanel.setAttribute("aria-busy", "false");
+  }
   historyCsv = null;
   historyDownload.disabled = true;
   historyBody.replaceChildren();
@@ -58,17 +64,20 @@ function syncHistoryUrl(page, method) {
   if (submittedHistory.name) url.searchParams.set("query", submittedHistory.name);
   if (submittedHistory.order === "desc") url.searchParams.set("order", "desc");
   if (page > 1) url.searchParams.set("page", String(page));
-  if (url.href !== location.href) history[method](null, "", url);
-  historyLink.href = url.href;
+  const mainUrl = new URL(url);
+  for (const key of compareKeys) mainUrl.searchParams.delete(key);
+  const viewUrl = method === "replaceState" ? url : mainUrl;
+  if (viewUrl.href !== location.href) history[method](null, "", viewUrl);
+  historyLink.href = mainUrl.href;
   historyLink.hidden = false;
 }
 
-async function loadHistoryPage(page, historyMethod = "pushState") {
+async function loadHistoryPage(page, historyMethod = "pushState", preserveComparison = false) {
   syncHistoryUrl(page, historyMethod);
   const query = submittedHistory;
   const request = ++historyRequest;
   const metric = historyMetrics[query.metric];
-  clearHistoryResults();
+  clearHistoryResults(preserveComparison);
   historyResults.setAttribute("aria-busy", "true");
   historyTitle.textContent = query.date + " · " + metric.label + (query.name ? " · 查询：" + query.name : "");
   historyStatus.textContent = "正在查询历史名次…";
@@ -84,7 +93,7 @@ async function loadHistoryPage(page, historyMethod = "pushState") {
     const data = await fetchJson(API_BASE + "/v3/players/leaderboard-history?" + params);
     if (request !== historyRequest) return;
     const pages = Math.max(1, Math.ceil(data.count / HISTORY_PAGE_SIZE));
-    if (page > pages) return loadHistoryPage(pages, "replaceState");
+    if (page > pages) return loadHistoryPage(pages, "replaceState", true);
     historyJumpInput.max = String(pages);
     historyJumpInput.value = String(page);
     historyJumpHint.textContent = "共 " + pages + " 页；输入范围内的整数页码，沿用已提交条件。";
@@ -131,6 +140,7 @@ async function loadHistoryPage(page, historyMethod = "pushState") {
 
 function selectComparePlayer(player) {
   comparePlayer = player;
+  compareVersion = historyScoringVersion;
   document.getElementById("compareTitle").textContent = (player.name ?? "—") + "（ID：" + player.id + "）· 两日名次对比";
   compareTo.value = submittedHistory.date;
   const start = new Date(compareTo.value + "T00:00:00Z");
@@ -143,27 +153,57 @@ function selectComparePlayer(player) {
   compareFrom.focus({ preventScroll: true });
 }
 
-async function loadRankComparison() {
+function restoreRankComparison(params) {
+  if (!compareKeys.some(key => params.has(key))) return;
+  const id = params.get("compare") || "";
+  comparePlayer = /^[1-9]\d*$/.test(id) && Number.isSafeInteger(Number(id)) ? { id: Number(id) } : null;
+  compareVersion = params.get("version");
+  compareFrom.value = params.get("from") || "";
+  compareTo.value = params.get("to") || "";
+  document.getElementById("compareTitle").textContent = (comparePlayer ? "玩家 ID：" + comparePlayer.id : "无效玩家 ID") + " · 两日名次对比";
+  comparePanel.hidden = false;
+  loadRankComparison("replaceState");
+}
+
+function syncCompareUrl(method) {
+  const url = new URL(location.href);
+  const params = new URLSearchParams({ compare: String(comparePlayer.id), from: compareFrom.value, to: compareTo.value, version: compareVersion });
+  for (const [key, value] of params) url.searchParams.set(key, value);
+  if (url.href !== location.href) history[method](null, "", url);
+  const link = new URL(location.pathname, location.origin);
+  link.search = params.toString();
+  compareLink.href = link.href;
+}
+
+async function loadRankComparison(historyMethod = "pushState") {
   const request = ++compareRequest;
   const player = comparePlayer;
   const from = compareFrom.value;
   const to = compareTo.value;
   compareBody.replaceChildren();
   compareTable.hidden = true;
+  compareLink.hidden = true;
   compareStatus.classList.remove("error");
   comparePanel.setAttribute("aria-busy", "false");
+  if (!player || !compareVersion || compareVersion !== historyScoringVersion) {
+    compareStatus.classList.add("error");
+    compareStatus.textContent = !player ? "固定对比链接的玩家 ID 无效，须为正安全整数。请从榜单重新选择玩家。"
+      : "固定对比链接缺少计分版本或与当前可用版本不符（当前：" + historyScoringVersion + "）。不会自动切换版本；请从榜单重新选择玩家。";
+    return;
+  }
   if (!compareForm.checkValidity() || from > to) {
     compareStatus.classList.add("error");
     compareStatus.textContent = "请选择可用范围内的有效日期，结束日期不得早于起始日期。";
     compareForm.reportValidity();
     return;
   }
+  syncCompareUrl(historyMethod);
   comparePanel.setAttribute("aria-busy", "true");
   compareStatus.textContent = from + " → " + to + " · 正在查询两日名次…";
   try {
     const dates = [...new Set([from, to])];
     const snapshots = await Promise.all(dates.map(async date => {
-      const params = new URLSearchParams({ from: date, to: date, scoringVersion: historyScoringVersion });
+      const params = new URLSearchParams({ from: date, to: date, scoringVersion: compareVersion });
       const data = await fetchJson(API_BASE + "/v3/players/" + encodeURIComponent(player.id) + "/rank-history?" + params);
       return data.series.find(point => point.date === date);
     }));
@@ -185,6 +225,7 @@ async function loadRankComparison() {
     }
     compareStatus.textContent = from + " → " + to + " · 结束日期相对起始日期的名次变化";
     compareTable.hidden = false;
+    compareLink.hidden = false;
   } catch (error) {
     if (request !== compareRequest) return;
     compareStatus.classList.add("error");
@@ -263,6 +304,7 @@ function restoreHistoryView() {
   const page = /^[1-9]\d*$/.test(pageText) && Number.isSafeInteger(Number(pageText) * HISTORY_PAGE_SIZE)
     ? Number(pageText) : 1;
   submitHistory(page, "replaceState");
+  restoreRankComparison(params);
 }
 
 historyJumpForm.addEventListener("submit", (event) => {
