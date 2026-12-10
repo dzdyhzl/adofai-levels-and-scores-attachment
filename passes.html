@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>通关动态 · TUF</title>
+  <link rel="stylesheet" href="assets/common.css">
+  <style>
+    .toolbar { display:flex; flex-wrap:wrap; gap:12px; align-items:end; }
+    .toolbar label { display:grid; gap:6px; font-size:14px; }
+    .hint { color:var(--muted); font-size:13px; line-height:1.7; }
+    #status.error { color:var(--danger); }
+    #passesTable { margin-top:16px; }
+    #passesBody td { white-space:normal; overflow-wrap:anywhere; }
+    #passesBody small { display:block; margin-top:5px; color:var(--muted); }
+    #pager[hidden], [hidden] { display:none; }
+    #pager { align-items:center; gap:12px; }
+    @media(max-width:600px) { .toolbar label, .toolbar input, .toolbar select { width:100%; } .topNavInner { padding:0 8px; gap:0; } .topNavLink { padding:0 9px; } }
+  </style>
+</head>
+<body>
+  <nav class="topNav"><div class="topNavInner">
+    <a class="topNavLink" href="index.html">谱面搜索</a>
+    <a class="topNavLink" href="ranking.html">玩家排名</a>
+    <a class="topNavLink" href="history.html">历史名次</a>
+    <a class="topNavLink active" href="passes.html" aria-current="page">通关动态</a>
+  </div></nav>
+  <header><div class="brand"><div class="brandMark">TUF</div><div><h1>通关动态</h1><p class="subtitle">按视频发布日期浏览全站公开通关记录</p></div></div></header>
+  <main>
+    <section class="panel">
+      <h2 class="panelTitle">选择日期与搜索条件</h2>
+      <form id="passesForm" class="toolbar">
+        <label>视频发布日期<input id="passesDate" type="date" aria-describedby="dateHint"></label>
+        <label>日期时区<select id="passesZone"><option value="Asia/Shanghai">Asia/Shanghai（UTC+8）</option><option value="UTC">UTC（UTC+0）</option></select></label>
+        <label>玩家 / 曲名 / 曲师<input id="passesQuery" type="search" placeholder="留空查看全部" autocomplete="off"></label>
+        <button type="submit">查询通关</button>
+        <button id="passesLatest" type="button">查看最新记录</button>
+      </form>
+      <p id="dateHint" class="hint">日期取自视频发布日期，不代表实际游玩日或收录日。留空按最新发布排序；选定日期只显示该时区当天的记录。</p>
+      <p class="hint">每页30条；翻页沿用已提交条件。公开集合会更新，前后页可能随上游变化，重新查询可刷新。较早日期的定位需要数次请求，请稍候。</p>
+      <p class="hint"><a id="passesLink" target="_blank" rel="noopener">打开固定查询链接</a> · 保存已提交条件，刷新和前后退可恢复；链接不会冻结上游数据。</p>
+    </section>
+    <section id="passesResults" class="panel" aria-busy="true">
+      <h2 id="passesTitle" class="panelTitle">公开通关记录</h2>
+      <p id="status" role="status" aria-live="polite">加载中…</p>
+      <button id="passesRetry" type="button" hidden>重新查询</button>
+      <div id="passesTable" class="tableWrap" hidden><table>
+        <thead><tr><th>视频发布日期</th><th>玩家</th><th>谱面</th><th>准度 / 分数</th><th>记录与视频</th></tr></thead>
+        <tbody id="passesBody"></tbody>
+      </table></div>
+      <div id="pager" hidden><button id="passesPrev" type="button">上一页</button><span id="passesPage"></span><button id="passesNext" type="button">下一页</button></div>
+    </section>
+  </main>
+  <script src="assets/common.js"></script>
+  <script src="assets/passes.js"></script>
+</body>
+</html>
