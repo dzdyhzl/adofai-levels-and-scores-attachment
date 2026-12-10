@@ -34,6 +34,8 @@ const compareStatus = document.getElementById("compareStatus");
 const compareTable = document.getElementById("compareTable");
 const compareBody = document.getElementById("compareBody");
 const compareLink = document.getElementById("compareLink");
+const compareDownload = document.getElementById("compareDownload");
+let compareCsv = null;
 const compareKeys = ["compare", "from", "to", "version"];
 let compareVersion;
 let comparePlayer = null;
@@ -46,6 +48,8 @@ function clearHistoryResults(preserveComparison = false) {
     comparePlayer = null;
     comparePanel.hidden = true;
     compareLink.hidden = true;
+    compareCsv = null;
+    compareDownload.disabled = true;
     comparePanel.setAttribute("aria-busy", "false");
   }
   historyCsv = null;
@@ -178,8 +182,11 @@ function syncCompareUrl(method) {
 async function loadRankComparison(historyMethod = "pushState") {
   const request = ++compareRequest;
   const player = comparePlayer;
+  const version = compareVersion;
   const from = compareFrom.value;
   const to = compareTo.value;
+  compareCsv = null;
+  compareDownload.disabled = true;
   compareBody.replaceChildren();
   compareTable.hidden = true;
   compareLink.hidden = true;
@@ -203,18 +210,20 @@ async function loadRankComparison(historyMethod = "pushState") {
   try {
     const dates = [...new Set([from, to])];
     const snapshots = await Promise.all(dates.map(async date => {
-      const params = new URLSearchParams({ from: date, to: date, scoringVersion: compareVersion });
+      const params = new URLSearchParams({ from: date, to: date, scoringVersion: version });
       const data = await fetchJson(API_BASE + "/v3/players/" + encodeURIComponent(player.id) + "/rank-history?" + params);
       return data.series.find(point => point.date === date);
     }));
     if (request !== compareRequest) return;
     const points = [from, to].map(date => snapshots[dates.indexOf(date)]);
+    const csvRows = [["玩家 ID", "起始日期", "结束日期", "计分版本", "名次指标", "起始名次", "结束名次", "结束相对起始"]];
     for (const [label, field] of [["排位分名次", "rankedScoreRank"], ["总分名次", "generalScoreRank"]]) {
       const ranks = points.map(point => point?.[field]);
       const valid = ranks.map(rank => Number.isSafeInteger(rank) && rank > 0);
       const delta = ranks[0] - ranks[1];
       const change = !valid.every(Boolean) ? "无法比较" : delta === 0 ? "持平" : (delta > 0 ? "上升 " : "下降 ") + Math.abs(delta) + " 名";
       const values = [label, ...ranks.map((rank, i) => valid[i] ? rank : points[i] ? "名次缺失" : "无快照"), change];
+      csvRows.push([player.id, from, to, version, ...values]);
       const row = document.createElement("tr");
       for (const value of values) {
         const cell = document.createElement("td");
@@ -226,6 +235,11 @@ async function loadRankComparison(historyMethod = "pushState") {
     compareStatus.textContent = from + " → " + to + " · 结束日期相对起始日期的名次变化";
     compareTable.hidden = false;
     compareLink.hidden = false;
+    compareCsv = {
+      text: "\uFEFF" + csvRows.map(row => row.map(historyCsvCell).join(",")).join("\r\n") + "\r\n",
+      filename: "tuf-history-compare-" + player.id + "-" + from + "-to-" + to + ".csv"
+    };
+    compareDownload.disabled = false;
   } catch (error) {
     if (request !== compareRequest) return;
     compareStatus.classList.add("error");
@@ -246,13 +260,16 @@ function historyCsvCell(value) {
   return '"' + prefix + text.replaceAll('"', '""') + '"';
 }
 
-historyDownload.addEventListener("click", () => {
+function downloadHistoryCsv(csv) {
   const link = document.createElement("a");
-  link.href = URL.createObjectURL(new Blob([historyCsv.text], { type: "text/csv;charset=utf-8" }));
-  link.download = historyCsv.filename;
+  link.href = URL.createObjectURL(new Blob([csv.text], { type: "text/csv;charset=utf-8" }));
+  link.download = csv.filename;
   link.click();
   setTimeout(() => URL.revokeObjectURL(link.href), 1000);
-});
+}
+
+historyDownload.addEventListener("click", () => downloadHistoryCsv(historyCsv));
+compareDownload.addEventListener("click", () => downloadHistoryCsv(compareCsv));
 
 function updateHistoryDateButtons() {
   const date = submittedHistory?.date;

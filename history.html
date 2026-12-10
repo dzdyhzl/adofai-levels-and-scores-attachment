@@ -88,6 +88,8 @@
       <p id="compareHint" class="rangeHint">两日均为 UTC 日终快照，结束日期不得早于起始日期。上升表示名次数字变小；保留官方并列名次。无快照或名次缺失时不计算变化。名称是当前公开名称。</p>
       <p class="rangeHint">默认比较所选日期与其前7天；可在可用范围内修改。固定对比链接保存玩家 ID、两日和计分版本；打开或刷新即可恢复，名称不写入链接。主榜固定链接及当前页 CSV 仍只包含单日榜。</p>
       <p><a id="compareLink" hidden target="_blank" rel="noopener">打开固定对比链接</a></p>
+      <p><button id="compareDownload" type="button" disabled aria-describedby="compareDownloadHint">下载两日对比 CSV</button></p>
+      <p id="compareDownloadHint" class="rangeHint">保存已显示的两项名次、变化、玩家 ID、两日及计分版本；不含分数或名称。未提交的日期修改不影响下载；缺失沿用表格提示。文件为 UTF-8 CSV，可能被识别为公式的文本前置单引号。</p>
       <p id="compareStatus" role="status" aria-live="polite"></p>
       <div id="compareTable" class="tableWrap" hidden>
         <table>
