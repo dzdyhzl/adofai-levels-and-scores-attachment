@@ -79,7 +79,7 @@
       </div>
     </section>
     <section class="panel" id="comparePanel" aria-busy="false" hidden>
-      <h2 id="compareTitle" class="panelTitle">两日名次对比</h2>
+      <h2 id="compareTitle" class="panelTitle">两日对比 / 区间趋势</h2>
       <form id="compareForm" class="toolbar" novalidate>
         <label>起始日期<input id="compareFrom" type="date" required aria-describedby="boundsHint compareHint"></label>
         <label>结束日期<input id="compareTo" type="date" required aria-describedby="boundsHint compareHint"></label>
@@ -96,6 +96,24 @@
           <thead><tr><th>指标</th><th>起始名次</th><th>结束名次</th><th>结束相对起始</th></tr></thead>
           <tbody id="compareBody"></tbody>
         </table>
+      </div>
+      <h3>区间趋势</h3>
+      <p id="trendHint" class="rangeHint">使用上方起止日期，含首尾最多366天；点击后一次查询逐日 UTC 快照。图中名次数字越小越靠上，缺快照或名次缺失处断线，不补零或推断新增 / 退出。趋势不写入两日对比的固定链接或 CSV。</p>
+      <div class="toolbar">
+        <button id="trendButton" type="button" aria-describedby="trendHint">查看区间趋势</button>
+        <button id="trendDownload" type="button" disabled aria-describedby="trendDownloadHint">下载区间趋势 CSV</button>
+      </div>
+      <p id="trendDownloadHint" class="rangeHint">保存当前已显示区间的每个 UTC 日期、两项名次、玩家 ID、起止日期与计分版本；不额外查询。日期草稿及图表指标切换不改变导出内容，无快照与名次缺失保留原提示。文件为 UTF-8 CSV，可能被识别为公式的文本前置单引号。</p>
+      <div id="trendResults" aria-busy="false">
+        <p id="trendStatus" role="status" aria-live="polite"></p>
+        <div id="trendData" hidden>
+          <label>图表名次<select id="trendMetric"><option value="rankedScore">排位分名次</option><option value="generalScore">总分名次</option></select></label>
+          <p id="trendSummary" class="rangeHint"></p>
+          <svg id="trendChart" viewBox="0 0 800 250" role="img" aria-labelledby="trendChartTitle"></svg>
+          <div class="trendTableWrap" tabindex="0" role="region" aria-label="逐日名次，可滚动查看">
+            <table><thead><tr><th>UTC 日期</th><th>排位分名次</th><th>总分名次</th></tr></thead><tbody id="trendBody"></tbody></table>
+          </div>
+        </div>
       </div>
     </section>
   </main>

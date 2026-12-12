@@ -28,3 +28,13 @@
 .historyPage #compareStatus.error { color: var(--danger); }
 .historyPage #comparePanel { scroll-margin-top: 68px; }
 .historyPage #historyBody button { margin-top: 6px; }
+.historyPage #trendStatus.error { color: var(--danger); }
+.historyPage #trendChart { display: block; width: 100%; height: auto; margin: 16px 0; color: var(--accent); }
+.historyPage #trendChart[hidden] { display: none; }
+.historyPage #trendChart text { fill: var(--muted); font-size: 15px; }
+.historyPage .trendGrid { stroke: var(--border); }
+.historyPage .trendLine { fill: none; stroke: currentColor; stroke-width: 2; }
+.historyPage .trendPoint { fill: currentColor; }
+.historyPage .trendTableWrap { max-height: 420px; overflow: auto; margin-top: 12px; }
+.historyPage .trendTableWrap th { position: sticky; top: 0; background: var(--panel); }
+.historyPage #trendResults label { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }

@@ -20,8 +20,8 @@ const historyJumpHint = document.getElementById("historyJumpHint");
 const historyStatus = document.getElementById("status");
 const HISTORY_PAGE_SIZE = 20;
 const historyMetrics = {
-  rankedScore: { label: "排位分名次", field: "historicalRankedScoreRank" },
-  generalScore: { label: "总分名次", field: "historicalGeneralScoreRank" }
+  rankedScore: { label: "排位分名次", field: "historicalRankedScoreRank", rankField: "rankedScoreRank" },
+  generalScore: { label: "总分名次", field: "historicalGeneralScoreRank", rankField: "generalScoreRank" }
 };
 let historyRequest = 0;
 let submittedHistory = null;
@@ -41,9 +41,21 @@ let compareVersion;
 let comparePlayer = null;
 let compareRequest = 0;
 let historyScoringVersion;
+const trendButton = document.getElementById("trendButton");
+const trendDownload = document.getElementById("trendDownload");
+const trendResults = document.getElementById("trendResults");
+const trendStatus = document.getElementById("trendStatus");
+const trendData = document.getElementById("trendData");
+const trendMetric = document.getElementById("trendMetric");
+const trendSummary = document.getElementById("trendSummary");
+const trendChart = document.getElementById("trendChart");
+const trendBody = document.getElementById("trendBody");
+let trendRequest = 0;
+let trendSnapshot = null;
 
 function clearHistoryResults(preserveComparison = false) {
   if (!preserveComparison) {
+    clearRankTrend();
     ++compareRequest;
     comparePlayer = null;
     comparePanel.hidden = true;
@@ -114,8 +126,8 @@ async function loadHistoryPage(page, historyMethod = "pushState", preserveCompar
       }
       const button = document.createElement("button");
       button.type = "button";
-      button.textContent = "对比名次";
-      button.setAttribute("aria-label", "对比 " + (player.name ?? player.id) + " 的两日名次");
+      button.textContent = "对比 / 趋势";
+      button.setAttribute("aria-label", "查看 " + (player.name ?? player.id) + " 的两日对比与区间趋势");
       button.addEventListener("click", () => selectComparePlayer(player));
       row.cells[1].append(document.createElement("br"), button);
       historyBody.append(row);
@@ -124,10 +136,7 @@ async function loadHistoryPage(page, historyMethod = "pushState", preserveCompar
       ? "匹配 " + data.count + " 位玩家 · 第 " + page + " / " + pages + " 页 · 按历史名次" + (query.order === "desc" ? "降序" : "升序")
       : "该日期及查询条件下没有匹配玩家。";
     if (data.results.length) {
-      historyCsv = {
-        text: "\uFEFF" + csvRows.map(row => row.map(historyCsvCell).join(",")).join("\r\n") + "\r\n",
-        filename: "tuf-history-" + query.date + "-" + query.metric + "-" + query.order + "-page-" + page + ".csv"
-      };
+      historyCsv = createHistoryCsv(csvRows, "tuf-history-" + query.date + "-" + query.metric + "-" + query.order + "-page-" + page + ".csv");
       historyDownload.disabled = false;
     }
     historyTable.hidden = data.results.length === 0;
@@ -145,7 +154,7 @@ async function loadHistoryPage(page, historyMethod = "pushState", preserveCompar
 function selectComparePlayer(player) {
   comparePlayer = player;
   compareVersion = historyScoringVersion;
-  document.getElementById("compareTitle").textContent = (player.name ?? "—") + "（ID：" + player.id + "）· 两日名次对比";
+  document.getElementById("compareTitle").textContent = (player.name ?? "—") + "（ID：" + player.id + "）· 两日对比 / 区间趋势";
   compareTo.value = submittedHistory.date;
   const start = new Date(compareTo.value + "T00:00:00Z");
   start.setUTCDate(start.getUTCDate() - 7);
@@ -164,7 +173,7 @@ function restoreRankComparison(params) {
   compareVersion = params.get("version");
   compareFrom.value = params.get("from") || "";
   compareTo.value = params.get("to") || "";
-  document.getElementById("compareTitle").textContent = (comparePlayer ? "玩家 ID：" + comparePlayer.id : "无效玩家 ID") + " · 两日名次对比";
+  document.getElementById("compareTitle").textContent = (comparePlayer ? "玩家 ID：" + comparePlayer.id : "无效玩家 ID") + " · 两日对比 / 区间趋势";
   comparePanel.hidden = false;
   loadRankComparison("replaceState");
 }
@@ -180,6 +189,7 @@ function syncCompareUrl(method) {
 }
 
 async function loadRankComparison(historyMethod = "pushState") {
+  clearRankTrend();
   const request = ++compareRequest;
   const player = comparePlayer;
   const version = compareVersion;
@@ -192,15 +202,10 @@ async function loadRankComparison(historyMethod = "pushState") {
   compareLink.hidden = true;
   compareStatus.classList.remove("error");
   comparePanel.setAttribute("aria-busy", "false");
-  if (!player || !compareVersion || compareVersion !== historyScoringVersion) {
+  const inputError = rankRangeError();
+  if (inputError) {
     compareStatus.classList.add("error");
-    compareStatus.textContent = !player ? "固定对比链接的玩家 ID 无效，须为正安全整数。请从榜单重新选择玩家。"
-      : "固定对比链接缺少计分版本或与当前可用版本不符（当前：" + historyScoringVersion + "）。不会自动切换版本；请从榜单重新选择玩家。";
-    return;
-  }
-  if (!compareForm.checkValidity() || from > to) {
-    compareStatus.classList.add("error");
-    compareStatus.textContent = "请选择可用范围内的有效日期，结束日期不得早于起始日期。";
+    compareStatus.textContent = inputError;
     compareForm.reportValidity();
     return;
   }
@@ -217,12 +222,12 @@ async function loadRankComparison(historyMethod = "pushState") {
     if (request !== compareRequest) return;
     const points = [from, to].map(date => snapshots[dates.indexOf(date)]);
     const csvRows = [["玩家 ID", "起始日期", "结束日期", "计分版本", "名次指标", "起始名次", "结束名次", "结束相对起始"]];
-    for (const [label, field] of [["排位分名次", "rankedScoreRank"], ["总分名次", "generalScoreRank"]]) {
+    for (const { label, rankField: field } of Object.values(historyMetrics)) {
       const ranks = points.map(point => point?.[field]);
-      const valid = ranks.map(rank => Number.isSafeInteger(rank) && rank > 0);
+      const valid = ranks.map(isHistoryRank);
       const delta = ranks[0] - ranks[1];
       const change = !valid.every(Boolean) ? "无法比较" : delta === 0 ? "持平" : (delta > 0 ? "上升 " : "下降 ") + Math.abs(delta) + " 名";
-      const values = [label, ...ranks.map((rank, i) => valid[i] ? rank : points[i] ? "名次缺失" : "无快照"), change];
+      const values = [label, ...points.map(point => historyRankText(point, field)), change];
       csvRows.push([player.id, from, to, version, ...values]);
       const row = document.createElement("tr");
       for (const value of values) {
@@ -235,10 +240,7 @@ async function loadRankComparison(historyMethod = "pushState") {
     compareStatus.textContent = from + " → " + to + " · 结束日期相对起始日期的名次变化";
     compareTable.hidden = false;
     compareLink.hidden = false;
-    compareCsv = {
-      text: "\uFEFF" + csvRows.map(row => row.map(historyCsvCell).join(",")).join("\r\n") + "\r\n",
-      filename: "tuf-history-compare-" + player.id + "-" + from + "-to-" + to + ".csv"
-    };
+    compareCsv = createHistoryCsv(csvRows, "tuf-history-compare-" + player.id + "-" + from + "-to-" + to + ".csv");
     compareDownload.disabled = false;
   } catch (error) {
     if (request !== compareRequest) return;
@@ -254,10 +256,147 @@ compareForm.addEventListener("submit", event => {
   loadRankComparison();
 });
 
+function isHistoryRank(rank) {
+  return Number.isSafeInteger(rank) && rank > 0;
+}
+
+function historyRankText(point, field) {
+  return isHistoryRank(point?.[field]) ? point[field] : point ? "名次缺失" : "无快照";
+}
+
+function rankRangeError() {
+  if (!comparePlayer) return "固定对比链接的玩家 ID 无效，须为正安全整数。请从榜单重新选择玩家。";
+  if (!compareVersion || compareVersion !== historyScoringVersion) return "固定对比链接缺少计分版本或与当前可用版本不符（当前：" + historyScoringVersion + "）。不会自动切换版本；请从榜单重新选择玩家。";
+  if (!compareForm.checkValidity() || compareFrom.value > compareTo.value) return "请选择可用范围内的有效日期，结束日期不得早于起始日期。";
+  return "";
+}
+
+function clearRankTrend() {
+  ++trendRequest;
+  trendSnapshot = null;
+  trendDownload.disabled = true;
+  trendData.hidden = true;
+  trendBody.replaceChildren();
+  trendChart.replaceChildren();
+  trendStatus.textContent = "";
+  trendStatus.classList.remove("error");
+  trendResults.setAttribute("aria-busy", "false");
+}
+
+async function loadRankTrend() {
+  clearRankTrend();
+  const request = trendRequest;
+  const player = comparePlayer;
+  const version = compareVersion;
+  const from = compareFrom.value;
+  const to = compareTo.value;
+  const dayMs = 86400000;
+  const days = (Date.parse(to) - Date.parse(from)) / dayMs + 1;
+  const inputError = rankRangeError() || (days > 366 ? "区间含首尾最多366天，请缩短日期范围后重试。" : "");
+  if (inputError) {
+    trendStatus.classList.add("error");
+    trendStatus.textContent = inputError;
+    compareForm.reportValidity();
+    return;
+  }
+  trendResults.setAttribute("aria-busy", "true");
+  trendStatus.textContent = "玩家 ID：" + player.id + " · " + from + " → " + to + " · 正在查询逐日名次…";
+  try {
+    const params = new URLSearchParams({ from, to, scoringVersion: version });
+    const data = await fetchJson(API_BASE + "/v3/players/" + encodeURIComponent(player.id) + "/rank-history?" + params);
+    if (request !== trendRequest) return;
+    if (data.scoringVersion !== version || data.from !== from || data.to !== to) throw new Error("返回的日期或计分版本与查询不符");
+    if (data.sampleStepDays !== 1 || data.maxPoints < days) throw new Error("接口未提供该区间的完整逐日采样，请缩短范围后重试");
+    const points = new Map(data.series.map(point => [point.date, point]));
+    const rows = Array.from({ length: days }, (_, i) => {
+      const date = new Date(Date.parse(from) + i * dayMs).toISOString().slice(0, 10);
+      return { date, point: points.get(date) };
+    });
+    for (const { date, point } of rows) {
+      const row = document.createElement("tr");
+      for (const value of [date, ...Object.values(historyMetrics).map(metric => historyRankText(point, metric.rankField))]) {
+        const cell = document.createElement("td");
+        cell.textContent = String(value);
+        row.append(cell);
+      }
+      trendBody.append(row);
+    }
+    trendSnapshot = { playerId: player.id, version, from, to, rows };
+    const count = rows.filter(row => row.point).length;
+    trendStatus.textContent = "玩家 ID：" + player.id + " · " + from + " → " + to + " · UTC 逐日 · " + count + "/" + days + " 日有快照 · 计分版本：" + version + (count ? "" : " · 区间内无快照");
+    trendData.hidden = false;
+    renderRankTrend();
+    trendDownload.disabled = false;
+  } catch (error) {
+    if (request !== trendRequest) return;
+    trendStatus.classList.add("error");
+    trendStatus.textContent = "区间趋势失败（" + error.message + "），请点击查看区间趋势重试。";
+  } finally {
+    if (request === trendRequest) trendResults.setAttribute("aria-busy", "false");
+  }
+}
+
+function renderRankTrend() {
+  if (!trendSnapshot) return;
+  const { from, to, rows } = trendSnapshot;
+  const { label, rankField } = historyMetrics[trendMetric.value];
+  const ranks = rows.map(row => row.point?.[rankField]).filter(isHistoryRank);
+  trendChart.replaceChildren();
+  trendChart.toggleAttribute("hidden", !ranks.length);
+  trendSummary.textContent = label + "：" + ranks.length + "/" + rows.length + " 日有有效名次" + (ranks.length ? "；已观测最佳 " + Math.min(...ranks) + "，最末 " + Math.max(...ranks) + "。缺失不参与统计，断线处不插值。" : "。该指标没有有效名次，详见逐日表。");
+  if (!ranks.length) return;
+  const svg = (tag, attrs, text) => {
+    const element = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const [key, value] of Object.entries(attrs)) element.setAttribute(key, String(value));
+    if (text !== undefined) element.textContent = text;
+    return element;
+  };
+  const best = Math.min(...ranks), worst = Math.max(...ranks);
+  const x = i => rows.length === 1 ? 400 : 56 + i / (rows.length - 1) * 716;
+  const y = rank => best === worst ? 114 : 24 + (rank - best) / (worst - best) * 180;
+  trendChart.append(svg("title", { id: "trendChartTitle" }, from + " 至 " + to + " " + label + "，数字小的名次在上；完整日期与缺失见逐日表。"));
+  for (const rank of new Set([best, worst])) {
+    trendChart.append(svg("line", { x1: 56, x2: 772, y1: y(rank), y2: y(rank), class: "trendGrid" }), svg("text", { x: 48, y: y(rank) + 5, "text-anchor": "end" }, rank));
+  }
+  trendChart.append(svg("text", { x: 56, y: 240 }, from));
+  if (from !== to) trendChart.append(svg("text", { x: 772, y: 240, "text-anchor": "end" }, to));
+  let path = "", connected = false;
+  rows.forEach(({ point }, i) => {
+    const rank = point?.[rankField];
+    if (!isHistoryRank(rank)) { connected = false; return; }
+    path += (connected ? " L " : " M ") + x(i) + " " + y(rank);
+    connected = true;
+  });
+  trendChart.append(svg("path", { d: path, class: "trendLine" }));
+  rows.forEach(({ date, point }, i) => {
+    const rank = point?.[rankField];
+    if (!isHistoryRank(rank)) return;
+    const circle = svg("circle", { cx: x(i), cy: y(rank), r: 3.5, class: "trendPoint" });
+    circle.append(svg("title", {}, date + " · " + label + " " + rank));
+    trendChart.append(circle);
+  });
+}
+
+trendButton.addEventListener("click", loadRankTrend);
+trendMetric.addEventListener("change", renderRankTrend);
+trendDownload.addEventListener("click", () => {
+  if (!trendSnapshot) return;
+  const { playerId, version, from, to, rows } = trendSnapshot;
+  const csvRows = [["玩家 ID", "起始日期", "结束日期", "计分版本", "UTC 日期", ...Object.values(historyMetrics).map(metric => metric.label)]];
+  for (const { date, point } of rows) {
+    csvRows.push([playerId, from, to, version, date, ...Object.values(historyMetrics).map(metric => historyRankText(point, metric.rankField))]);
+  }
+  downloadHistoryCsv(createHistoryCsv(csvRows, "tuf-history-trend-" + playerId + "-" + from + "-to-" + to + ".csv"));
+});
+
 function historyCsvCell(value) {
   const text = String(value);
   const prefix = /^\s*[=+\-@]|^[\t\r\n]/.test(text) ? "'" : "";
   return '"' + prefix + text.replaceAll('"', '""') + '"';
+}
+
+function createHistoryCsv(rows, filename) {
+  return { text: "\uFEFF" + rows.map(row => row.map(historyCsvCell).join(",")).join("\r\n") + "\r\n", filename };
 }
 
 function downloadHistoryCsv(csv) {
