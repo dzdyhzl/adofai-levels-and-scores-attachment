@@ -46,6 +46,30 @@
       </div>
     </section>
 
+    <section class="panel" id="comparePanel" hidden>
+      <h2 class="panelTitle">比较另一张谱面</h2>
+      <form id="compareForm" class="passToolbar" novalidate>
+        <label>对比谱面 ID
+          <input id="compareId" type="text" inputmode="numeric" maxlength="16" placeholder="如 3118" autocomplete="off" aria-describedby="compareHint compareStatus">
+        </label>
+        <button type="submit">比较谱面</button>
+        <button id="clearCompare" class="secondary" type="button" disabled>清除比较</button>
+        <button id="shareCompare" class="secondary" type="button" disabled>复制比较链接</button>
+      </form>
+      <p id="compareHint" class="filterHint">输入另一张谱面的数字 ID，并排查看公开信息。差值为「对比谱面 − 当前谱面」，不代表难度或质量优劣；BPM 为初始值。</p>
+      <p id="compareStatus" class="actionStatus" role="status" aria-live="polite">尚未选择对比谱面。</p>
+      <label id="manualCompareShare" hidden>手动复制比较链接
+        <input id="compareShareUrl" type="text" readonly>
+      </label>
+      <div id="compareResult" class="tableWrap" hidden>
+        <table id="compareTable">
+          <caption>谱面公开信息比较</caption>
+          <thead><tr><th scope="col">指标</th><th scope="col" id="compareCurrent">当前谱面</th><th scope="col" id="compareOther">对比谱面</th></tr></thead>
+          <tbody id="compareBody"></tbody>
+        </table>
+      </div>
+    </section>
+
     <section class="panel" id="statsPanel" hidden>
       <h2 class="panelTitle">关键记录</h2>
       <div class="statGrid" id="statGrid"></div>
@@ -160,6 +184,7 @@
   </main>
 
   <script src="assets/common.js"></script>
+  <script src="assets/level-compare.js"></script>
   <script>
     const PAGE_SIZE = 20;
 
@@ -258,38 +283,9 @@
     }
 
     function renderInfo(difficulty) {
-      const credits = Array.isArray(level.levelCredits) ? level.levelCredits : [];
-      const charters = credits
-        .filter((credit) => String(credit.role).toLowerCase() === "charter")
-        .map((credit) => toText(credit.creator) || toText(credit.creatorId))
-        .filter(Boolean);
-      const vfxers = credits
-        .filter((credit) => String(credit.role).toLowerCase() === "vfxer")
-        .map((credit) => toText(credit.creator) || toText(credit.creatorId))
-        .filter(Boolean);
-
       const name = [toText(level.song), toText(level.suffix)].filter(Boolean).join(" ");
-      const durationMs = Number(level.levelLengthInMs);
-
-      const rows = [
-        ["谱面 ID", toText(level.id)],
-        ["谱面名", name || null],
-        ["曲师", toText(level.artist) ?? toText(level.artists)],
-        ["谱师", charters.length ? charters.join(", ") : toText(level.creator)]
-      ];
-      if (vfxers.length) {
-        rows.push(["VFX", vfxers.join(", ")]);
-      }
-      rows.push(
-        ["评级", toText(difficulty?.name)],
-        ["谱面底分", toText(difficulty?.baseScore ?? level.baseScore)],
-        ["歌曲时长", Number.isFinite(durationMs) && durationMs > 0 ? formatDuration(durationMs / 1000) : null],
-        ["总轨道数", toText(level.tilecount ?? level.tileCount)],
-        ["初始 BPM", toText(level.bpm)]
-      );
-
       infoList.innerHTML = "";
-      for (const [label, value] of rows) {
+      for (const [label, value] of levelInfoRows(level, difficulty)) {
         const dt = document.createElement("dt");
         dt.textContent = label;
         const dd = document.createElement("dd");
@@ -616,6 +612,8 @@
 
         const difficulty = await resolveDifficulty(base, level);
         renderInfo(difficulty);
+        infoPanel.hidden = false;
+        const comparisonReady = setupLevelComparison(level, difficulty);
 
         statusEl.textContent = "加载通关记录…";
         const passList = await fetchJson(`${base}/v2/database/passes/level/${level.id}`);
@@ -630,10 +628,17 @@
 
         statusEl.classList.remove("loading");
         statusPanel.hidden = true;
-        infoPanel.hidden = false;
         statsPanel.hidden = false;
         passesPanel.hidden = false;
-        if (location.hash === "#passesPanel") passesPanel.scrollIntoView({ block: "start" });
+        if (location.hash === "#comparePanel") await comparisonReady;
+        const sectionId = location.hash.slice(1);
+        if (["passesPanel", "comparePanel"].includes(sectionId)) {
+          const scrollToSection = () => requestAnimationFrame(() => {
+            if (location.hash === `#${sectionId}`) document.getElementById(sectionId).scrollIntoView({ block: "start" });
+          });
+          if (document.readyState === "complete") scrollToSection();
+          else addEventListener("load", scrollToSection, { once: true });
+        }
       } catch (error) {
         statusEl.textContent = `加载失败：${error.message}。线上部署请确认 functions/ 代理已生效，本地请通过 HTTP 服务器打开。`;
         statusEl.classList.add("error");

@@ -30,6 +30,30 @@ function formatDuration(seconds) {
   return `${minutes}:${String(rest).padStart(2, "0")}`;
 }
 
+function levelInfoRows(level, difficulty) {
+  const credits = Array.isArray(level.levelCredits) ? level.levelCredits : [];
+  const creators = (role) => credits
+    .filter((credit) => String(credit.role).toLowerCase() === role)
+    .map((credit) => toText(credit.creator) || toText(credit.creatorId))
+    .filter(Boolean).join(", ");
+  const rows = [
+    ["谱面 ID", toText(level.id)],
+    ["谱面名", [toText(level.song), toText(level.suffix)].filter(Boolean).join(" ") || null],
+    ["曲师", toText(level.artist) ?? toText(level.artists)],
+    ["谱师", creators("charter") || toText(level.creator)]
+  ];
+  const vfxers = creators("vfxer");
+  if (vfxers) rows.push(["VFX", vfxers]);
+  rows.push(
+    ["评级", toText(difficulty?.name)],
+    ["谱面底分", toText(difficulty?.baseScore ?? level.baseScore)],
+    ["歌曲时长", formatDuration(Number(level.levelLengthInMs) / 1000)],
+    ["总轨道数", toText(level.tilecount ?? level.tileCount)],
+    ["初始 BPM", toText(level.bpm)]
+  );
+  return rows;
+}
+
 function formatDate(value) {
   if (!value) return "未知";
   const date = new Date(value);
