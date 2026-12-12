@@ -78,9 +78,11 @@ function passLink(container, label, href) {
   container.append(link);
 }
 
-function renderPassRows(rows, zone) {
+function renderPassRows(rows, state) {
   passUi.passesBody.replaceChildren();
-  const formatter = new Intl.DateTimeFormat("sv-SE", { timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
+  const returnUrl = new URL(passUrl(state));
+  const returnTo = "passes.html" + returnUrl.search + "#passesResults";
+  const formatter = new Intl.DateTimeFormat("sv-SE", { timeZone: state.zone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
   for (const pass of rows) {
     const row = document.createElement("tr");
     row.dataset.passId = pass.id;
@@ -95,7 +97,7 @@ function renderPassRows(rows, zone) {
     const level = passCell(row, "");
     if (Number.isSafeInteger(pass.levelId) && pass.levelId > 0) {
       const link = document.createElement("a");
-      link.href = "level.html?id=" + encodeURIComponent(pass.levelId);
+      link.href = "level.html?" + new URLSearchParams({ id: pass.levelId, returnTo });
       link.textContent = pass.level?.song || "未知谱面";
       level.append(link);
     } else level.textContent = pass.level?.song || "未知谱面";
@@ -160,7 +162,7 @@ async function loadPasses() {
     const matching = bounds ? data.results.filter(row => passTimestamp(row) >= bounds.start && passTimestamp(row) < bounds.end) : data.results;
     const rows = matching.slice(0, PASS_PAGE_SIZE);
     const hasNext = matching.length > PASS_PAGE_SIZE;
-    renderPassRows(rows, state.zone);
+    renderPassRows(rows, state);
     passUi.passesTable.hidden = rows.length === 0;
     passUi.status.textContent = rows.length ? "本页 " + rows.length + " 条" + (bounds ? "当日记录" : "；当前公开集合 " + formatCount(data.count) + " 条") + "，按视频发布时间由新到旧。" : (state.page > 1 ? "本页没有记录，公开集合可能已更新，请返回上一页或重新查询。" : (bounds ? "所选日期和搜索条件下暂无公开记录。" : "搜索条件下暂无公开记录。"));
     passUi.passesPage.textContent = "第 " + state.page + " 页";
@@ -168,6 +170,7 @@ async function loadPasses() {
     passUi.passesNext.disabled = !hasNext;
     passUi.pager.hidden = !hasNext && state.page <= 1;
     passUi.passesResults.dataset.requests = requests;
+    if (location.hash === "#passesResults") passUi.passesResults.scrollIntoView({ block: "start" });
   } catch (error) {
     if (generation !== passGeneration) return;
     passDateLocation = null;

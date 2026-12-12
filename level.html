@@ -207,10 +207,18 @@
     const jumpBtn = document.getElementById("jumpBtn");
 
     const returnTo = new URLSearchParams(location.search).get("returnTo");
-    if (returnTo?.startsWith("index.html?")) {
+    const returnPage = /^(index|passes)\.html(?:[?#]|$)/.exec(returnTo || "")?.[1];
+    if (returnPage) {
       const target = new URL(returnTo, location.href);
-      if (target.origin === location.origin && target.pathname === new URL("index.html", location.href).pathname) {
-        for (const link of document.querySelectorAll('a[href="index.html"]')) link.href = target.href;
+      if (target.origin === location.origin && target.pathname === new URL(returnPage + ".html", location.href).pathname) {
+        const backLink = document.querySelector(".backLink");
+        backLink.href = target.href;
+        backLink.textContent = returnPage === "passes" ? "← 返回通关动态" : "← 返回搜索";
+        for (const link of document.querySelectorAll(".topNavLink")) {
+          const isReturnPage = link.getAttribute("href") === returnPage + ".html";
+          if (isReturnPage) link.href = target.href;
+          link.classList.toggle("active", isReturnPage);
+        }
       }
     }
 
