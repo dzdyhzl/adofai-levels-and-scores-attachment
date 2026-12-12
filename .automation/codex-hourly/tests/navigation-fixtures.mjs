@@ -27,7 +27,10 @@ function fixtures() {
     if (parsed.pathname === '/v2/database/passes') {
       const query = params.get('query') || '';
       if (query === 'error') return new Response('', { status: 503 });
-      const filtered = query === 'empty' ? [] : rows;
+      const sort = params.get('sort');
+      const filtered = query === 'empty' ? [] : [...rows];
+      if (sort === 'SCORE_DESC') filtered.sort((a, b) => b.scoreV2 - a.scoreV2);
+      else if (sort === 'SCORE_ASC') filtered.sort((a, b) => a.scoreV2 - b.scoreV2);
       const start = Number(params.get('offset') || 0);
       return Response.json({ count: filtered.length, results: filtered.slice(start, start + Number(params.get('limit') || 30)) });
     }

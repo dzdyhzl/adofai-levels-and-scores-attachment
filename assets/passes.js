@@ -1,5 +1,5 @@
 const PASS_PAGE_SIZE = 30;
-const passUi = Object.fromEntries(["passesForm", "passesDate", "passesZone", "passesQuery", "passesLatest", "passesLink", "passesResults", "passesTitle", "status", "passesRetry", "passesTable", "passesBody", "pager", "passesPrev", "passesNext", "passesPage"].map(id => [id, document.getElementById(id)]));
+const passUi = Object.fromEntries(["passesForm", "passesDate", "passesZone", "passesQuery", "passesSort", "passesLatest", "passesLink", "passesResults", "passesTitle", "status", "passesRetry", "passesTable", "passesBody", "pager", "passesPrev", "passesNext", "passesPage"].map(id => [id, document.getElementById(id)]));
 let passState;
 let passGeneration = 0;
 let passDateLocation = null;
@@ -15,10 +15,13 @@ function passDateBounds(date, zone) {
 function readPassState() {
   const params = new URLSearchParams(location.search);
   const page = Number(params.get("page") || 1);
+  const date = params.get("date") || "";
+  const requestedSort = params.get("sort");
   return {
-    date: params.get("date") || "",
+    date,
     zone: params.get("tz") === "UTC" ? "UTC" : "Asia/Shanghai",
     query: (params.get("query") || "").trim(),
+    sort: date ? "RECENT_DESC" : ["SCORE_DESC", "SCORE_ASC"].includes(requestedSort) ? requestedSort : "RECENT_DESC",
     page: Number.isSafeInteger(page) && page > 0 && page <= 1000000 ? page : 1
   };
 }
@@ -29,6 +32,7 @@ function passUrl(state) {
   if (state.date) url.searchParams.set("date", state.date);
   if (state.zone === "UTC") url.searchParams.set("tz", "UTC");
   if (state.query) url.searchParams.set("query", state.query);
+  if (state.sort !== "RECENT_DESC") url.searchParams.set("sort", state.sort);
   if (state.page > 1) url.searchParams.set("page", state.page);
   return url.href;
 }
@@ -126,6 +130,8 @@ async function loadPasses() {
   passUi.passesDate.value = state.date;
   passUi.passesZone.value = state.zone;
   passUi.passesQuery.value = state.query;
+  passUi.passesSort.value = state.sort;
+  passUi.passesSort.disabled = Boolean(state.date);
   passUi.passesLink.href = passUrl(state);
   passUi.passesResults.setAttribute("aria-busy", "true");
   passUi.passesTable.hidden = true;
@@ -133,11 +139,11 @@ async function loadPasses() {
   passUi.passesRetry.hidden = true;
   passUi.status.className = "";
   passUi.status.textContent = "正在查询公开通关记录…";
-  passUi.passesTitle.textContent = (state.date ? state.date : "最新") + " · 视频发布日期 · " + state.zone;
+  passUi.passesTitle.textContent = (state.date ? state.date : "最新") + " · 视频发布日期 · " + state.zone + (state.sort === "SCORE_DESC" ? " · ScoreV2 高分优先" : state.sort === "SCORE_ASC" ? " · ScoreV2 低分优先" : "");
   let requests = 0;
   const request = async (offset, limit) => {
     if (++requests > 34) throw new Error("日期定位超出请求上限，请缩小搜索条件。");
-    const params = new URLSearchParams({ sort: "RECENT_DESC", deletedFilter: "hide", offset, limit, query: state.query });
+    const params = new URLSearchParams({ sort: state.sort, deletedFilter: "hide", offset, limit, query: state.query });
     const data = await fetchJson(API_BASE + "/v2/database/passes?" + params);
     if (generation !== passGeneration) throw new DOMException("Superseded", "AbortError");
     if (!Array.isArray(data.results) || !Number.isSafeInteger(data.count) || data.count < 0) throw new Error("公开接口返回了无效的记录集合。");
@@ -164,7 +170,8 @@ async function loadPasses() {
     const hasNext = matching.length > PASS_PAGE_SIZE;
     renderPassRows(rows, state);
     passUi.passesTable.hidden = rows.length === 0;
-    passUi.status.textContent = rows.length ? "本页 " + rows.length + " 条" + (bounds ? "当日记录" : "；当前公开集合 " + formatCount(data.count) + " 条") + "，按视频发布时间由新到旧。" : (state.page > 1 ? "本页没有记录，公开集合可能已更新，请返回上一页或重新查询。" : (bounds ? "所选日期和搜索条件下暂无公开记录。" : "搜索条件下暂无公开记录。"));
+    const sortDescription = state.sort === "SCORE_DESC" ? "按 ScoreV2 从高到低。" : state.sort === "SCORE_ASC" ? "按 ScoreV2 从低到高。" : "按视频发布时间由新到旧。";
+    passUi.status.textContent = rows.length ? "本页 " + rows.length + " 条" + (bounds ? "当日记录" : "；当前公开集合 " + formatCount(data.count) + " 条") + "，" + sortDescription : (state.page > 1 ? "本页没有记录，公开集合可能已更新，请返回上一页或重新查询。" : (bounds ? "所选日期和搜索条件下暂无公开记录。" : "搜索条件下暂无公开记录。"));
     passUi.passesPage.textContent = "第 " + state.page + " 页";
     passUi.passesPrev.disabled = state.page <= 1;
     passUi.passesNext.disabled = !hasNext;
@@ -185,7 +192,11 @@ async function loadPasses() {
 passUi.passesForm.addEventListener("submit", event => {
   event.preventDefault();
   passDateLocation = null;
-  openPassState({ date: passUi.passesDate.value, zone: passUi.passesZone.value, query: passUi.passesQuery.value.trim(), page: 1 });
+  openPassState({ date: passUi.passesDate.value, zone: passUi.passesZone.value, query: passUi.passesQuery.value.trim(), sort: passUi.passesDate.value ? "RECENT_DESC" : passUi.passesSort.value, page: 1 });
+});
+passUi.passesDate.addEventListener("input", () => {
+  passUi.passesSort.disabled = Boolean(passUi.passesDate.value);
+  if (passUi.passesDate.value) passUi.passesSort.value = "RECENT_DESC";
 });
 passUi.passesLatest.addEventListener("click", () => {
   passDateLocation = null;
