@@ -36,13 +36,14 @@ const compareBody = document.getElementById("compareBody");
 const compareLink = document.getElementById("compareLink");
 const compareDownload = document.getElementById("compareDownload");
 let compareCsv = null;
-const compareKeys = ["compare", "from", "to", "version"];
+const rankViewKeys = ["compare", "trend", "from", "to", "version", "trendMetric"];
 let compareVersion;
 let comparePlayer = null;
 let compareRequest = 0;
 let historyScoringVersion;
 const trendButton = document.getElementById("trendButton");
 const trendDownload = document.getElementById("trendDownload");
+const trendLink = document.getElementById("trendLink");
 const trendResults = document.getElementById("trendResults");
 const trendStatus = document.getElementById("trendStatus");
 const trendData = document.getElementById("trendData");
@@ -56,13 +57,9 @@ let trendSnapshot = null;
 function clearHistoryResults(preserveComparison = false) {
   if (!preserveComparison) {
     clearRankTrend();
-    ++compareRequest;
+    clearRankComparison();
     comparePlayer = null;
     comparePanel.hidden = true;
-    compareLink.hidden = true;
-    compareCsv = null;
-    compareDownload.disabled = true;
-    comparePanel.setAttribute("aria-busy", "false");
   }
   historyCsv = null;
   historyDownload.disabled = true;
@@ -81,7 +78,8 @@ function syncHistoryUrl(page, method) {
   if (submittedHistory.order === "desc") url.searchParams.set("order", "desc");
   if (page > 1) url.searchParams.set("page", String(page));
   const mainUrl = new URL(url);
-  for (const key of compareKeys) mainUrl.searchParams.delete(key);
+  for (const key of rankViewKeys) mainUrl.searchParams.delete(key);
+  mainUrl.hash = "";
   const viewUrl = method === "replaceState" ? url : mainUrl;
   if (viewUrl.href !== location.href) history[method](null, "", viewUrl);
   historyLink.href = mainUrl.href;
@@ -166,42 +164,55 @@ function selectComparePlayer(player) {
   compareFrom.focus({ preventScroll: true });
 }
 
-function restoreRankComparison(params) {
-  if (!compareKeys.some(key => params.has(key))) return;
-  const id = params.get("compare") || "";
-  comparePlayer = /^[1-9]\d*$/.test(id) && Number.isSafeInteger(Number(id)) ? { id: Number(id) } : null;
+function restoreRankView(params) {
+  if (!rankViewKeys.some(key => params.has(key))) return;
+  const isTrend = params.has("trend");
+  const id = params.get(isTrend ? "trend" : "compare") || "";
+  comparePlayer = !(isTrend && params.has("compare")) && /^[1-9]\d*$/.test(id) && Number.isSafeInteger(Number(id)) ? { id: Number(id) } : null;
   compareVersion = params.get("version");
   compareFrom.value = params.get("from") || "";
   compareTo.value = params.get("to") || "";
+  trendMetric.value = params.get("trendMetric") === "generalScore" ? "generalScore" : "rankedScore";
   document.getElementById("compareTitle").textContent = (comparePlayer ? "玩家 ID：" + comparePlayer.id : "无效玩家 ID") + " · 两日对比 / 区间趋势";
   comparePanel.hidden = false;
-  loadRankComparison("replaceState");
+  if (isTrend) loadRankTrend("replaceState");
+  else loadRankComparison("replaceState");
 }
 
-function syncCompareUrl(method) {
+function syncRankUrl(kind, snapshot, method) {
   const url = new URL(location.href);
-  const params = new URLSearchParams({ compare: String(comparePlayer.id), from: compareFrom.value, to: compareTo.value, version: compareVersion });
+  const { playerId, from, to, version } = snapshot;
+  const params = new URLSearchParams({ [kind]: String(playerId), from, to, version });
+  if (kind === "trend" && trendMetric.value === "generalScore") params.set("trendMetric", "generalScore");
+  for (const key of rankViewKeys) url.searchParams.delete(key);
   for (const [key, value] of params) url.searchParams.set(key, value);
   if (url.href !== location.href) history[method](null, "", url);
   const link = new URL(location.pathname, location.origin);
   link.search = params.toString();
-  compareLink.href = link.href;
+  link.hash = "comparePanel";
+  (kind === "trend" ? trendLink : compareLink).href = link.href;
 }
 
-async function loadRankComparison(historyMethod = "pushState") {
-  clearRankTrend();
-  const request = ++compareRequest;
-  const player = comparePlayer;
-  const version = compareVersion;
-  const from = compareFrom.value;
-  const to = compareTo.value;
+function clearRankComparison() {
+  ++compareRequest;
   compareCsv = null;
   compareDownload.disabled = true;
   compareBody.replaceChildren();
   compareTable.hidden = true;
   compareLink.hidden = true;
+  compareStatus.textContent = "";
   compareStatus.classList.remove("error");
   comparePanel.setAttribute("aria-busy", "false");
+}
+
+async function loadRankComparison(historyMethod = "pushState") {
+  clearRankTrend();
+  clearRankComparison();
+  const request = compareRequest;
+  const player = comparePlayer;
+  const version = compareVersion;
+  const from = compareFrom.value;
+  const to = compareTo.value;
   const inputError = rankRangeError();
   if (inputError) {
     compareStatus.classList.add("error");
@@ -209,7 +220,7 @@ async function loadRankComparison(historyMethod = "pushState") {
     compareForm.reportValidity();
     return;
   }
-  syncCompareUrl(historyMethod);
+  syncRankUrl("compare", { playerId: player.id, from, to, version }, historyMethod);
   comparePanel.setAttribute("aria-busy", "true");
   compareStatus.textContent = from + " → " + to + " · 正在查询两日名次…";
   try {
@@ -265,8 +276,8 @@ function historyRankText(point, field) {
 }
 
 function rankRangeError() {
-  if (!comparePlayer) return "固定对比链接的玩家 ID 无效，须为正安全整数。请从榜单重新选择玩家。";
-  if (!compareVersion || compareVersion !== historyScoringVersion) return "固定对比链接缺少计分版本或与当前可用版本不符（当前：" + historyScoringVersion + "）。不会自动切换版本；请从榜单重新选择玩家。";
+  if (!comparePlayer) return "固定名次链接的玩家 ID 无效或同时指定了对比与趋势，须只指定一个正安全整数 ID。请从榜单重新选择玩家。";
+  if (!compareVersion || compareVersion !== historyScoringVersion) return "固定名次链接缺少计分版本或与当前可用版本不符（当前：" + historyScoringVersion + "）。不会自动切换版本；请从榜单重新选择玩家。";
   if (!compareForm.checkValidity() || compareFrom.value > compareTo.value) return "请选择可用范围内的有效日期，结束日期不得早于起始日期。";
   return "";
 }
@@ -275,6 +286,7 @@ function clearRankTrend() {
   ++trendRequest;
   trendSnapshot = null;
   trendDownload.disabled = true;
+  trendLink.hidden = true;
   trendData.hidden = true;
   trendBody.replaceChildren();
   trendChart.replaceChildren();
@@ -283,7 +295,7 @@ function clearRankTrend() {
   trendResults.setAttribute("aria-busy", "false");
 }
 
-async function loadRankTrend() {
+async function loadRankTrend(historyMethod = "pushState") {
   clearRankTrend();
   const request = trendRequest;
   const player = comparePlayer;
@@ -326,6 +338,8 @@ async function loadRankTrend() {
     trendStatus.textContent = "玩家 ID：" + player.id + " · " + from + " → " + to + " · UTC 逐日 · " + count + "/" + days + " 日有快照 · 计分版本：" + version + (count ? "" : " · 区间内无快照");
     trendData.hidden = false;
     renderRankTrend();
+    syncRankUrl("trend", trendSnapshot, historyMethod);
+    trendLink.hidden = false;
     trendDownload.disabled = false;
   } catch (error) {
     if (request !== trendRequest) return;
@@ -377,8 +391,11 @@ function renderRankTrend() {
   });
 }
 
-trendButton.addEventListener("click", loadRankTrend);
-trendMetric.addEventListener("change", renderRankTrend);
+trendButton.addEventListener("click", () => loadRankTrend());
+trendMetric.addEventListener("change", () => {
+  renderRankTrend();
+  if (trendSnapshot) syncRankUrl("trend", trendSnapshot, "pushState");
+});
 trendDownload.addEventListener("click", () => {
   if (!trendSnapshot) return;
   const { playerId, version, from, to, rows } = trendSnapshot;
@@ -447,10 +464,10 @@ function submitHistory(page = 1, historyMethod = "pushState") {
   }
   submittedHistory = { date: historyDate.value, metric: historyMetric.value, name: historyQuery.value.trim(), order: historyOrder.value };
   updateHistoryDateButtons();
-  loadHistoryPage(page, historyMethod);
+  return loadHistoryPage(page, historyMethod);
 }
 
-function restoreHistoryView() {
+async function restoreHistoryView() {
   const params = new URLSearchParams(location.search);
   historyDate.value = params.has("date") ? params.get("date") : historyDate.max;
   historyMetric.value = params.get("metric") === "generalScore" ? "generalScore" : "rankedScore";
@@ -459,8 +476,10 @@ function restoreHistoryView() {
   const pageText = params.get("page") || "";
   const page = /^[1-9]\d*$/.test(pageText) && Number.isSafeInteger(Number(pageText) * HISTORY_PAGE_SIZE)
     ? Number(pageText) : 1;
-  submitHistory(page, "replaceState");
-  restoreRankComparison(params);
+  const pageLoad = submitHistory(page, "replaceState");
+  restoreRankView(params);
+  await pageLoad;
+  if (location.hash === "#comparePanel" && !comparePanel.hidden) comparePanel.scrollIntoView({ block: "start" });
 }
 
 historyJumpForm.addEventListener("submit", (event) => {

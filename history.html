@@ -102,7 +102,9 @@
       <div class="toolbar">
         <button id="trendButton" type="button" aria-describedby="trendHint">查看区间趋势</button>
         <button id="trendDownload" type="button" disabled aria-describedby="trendDownloadHint">下载区间趋势 CSV</button>
+        <a id="trendLink" hidden target="_blank" rel="noopener" aria-describedby="trendLinkHint">打开固定趋势链接</a>
       </div>
+      <p id="trendLinkHint" class="rangeHint">成功查询后可复制趋势链接地址或在新标签打开，恢复玩家 ID、已显示区间、计分版本及图表指标；刷新和前后退同样恢复。日期草稿不进入链接，切换指标不额外查询。链接保存条件，不冻结上游数据。</p>
       <p id="trendDownloadHint" class="rangeHint">保存当前已显示区间的每个 UTC 日期、两项名次、玩家 ID、起止日期与计分版本；不额外查询。日期草稿及图表指标切换不改变导出内容，无快照与名次缺失保留原提示。文件为 UTF-8 CSV，可能被识别为公式的文本前置单引号。</p>
       <div id="trendResults" aria-busy="false">
         <p id="trendStatus" role="status" aria-live="polite"></p>
