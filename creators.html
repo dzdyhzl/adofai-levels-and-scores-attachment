@@ -18,6 +18,10 @@
     .creatorCounts div { min-width:0; }
     .creatorCounts dt { font-size:12px; color:var(--muted); }
     .creatorCounts dd { margin:4px 0 0; font-weight:700; overflow-wrap:anywhere; }
+    .creatorActions { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+    .creatorSearchLink { display:inline-flex; align-items:center; min-height:36px; padding:7px 10px; border:1px solid var(--border); border-radius:8px; background:var(--accent-soft); color:var(--accent-dark); font-size:13px; font-weight:600; text-decoration:none; }
+    .creatorSearchLink:hover { border-color:var(--accent); }
+    .creatorSearchLink:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
     #pager[hidden] { display:none; }
     @media(max-width:600px) { #creatorCards { grid-template-columns:1fr; } .creatorToolbar label, .creatorToolbar button { width:100%; } .topNavInner { padding:0 8px; gap:0; } .topNavLink { padding:0 9px; } }
   </style>

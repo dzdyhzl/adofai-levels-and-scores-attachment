@@ -29,11 +29,18 @@ function creatorCount(value) {
   return scalar && Number.isSafeInteger(Number(value)) && Number(value) >= 0 ? formatCount(value) : "—";
 }
 
+function creatorLevelSearchUrl(field, name) {
+  const url = new URL("index.html", location.href);
+  url.searchParams.set(field, name);
+  return url.href;
+}
+
 function renderCreator(creator) {
   const card = document.createElement("article");
   card.className = "creatorCard";
   const heading = document.createElement("h3");
-  const name = typeof creator.name === "string" && creator.name.trim() ? creator.name : "未知创作者";
+  const searchableName = typeof creator.name === "string" ? creator.name.trim() : "";
+  const name = searchableName || "未知创作者";
   const validId = Number.isSafeInteger(creator.id) && creator.id > 0;
   if (validId) {
     const link = document.createElement("a");
@@ -58,6 +65,20 @@ function renderCreator(creator) {
     counts.append(field);
   }
   card.append(heading, identity, counts);
+  if (searchableName) {
+    const actions = document.createElement("div");
+    actions.className = "creatorActions";
+    actions.setAttribute("aria-label", name + "的谱面搜索快捷方式");
+    for (const [field, label] of [["charterName", "按采音师搜索"], ["vfxerName", "按特效师搜索"]]) {
+      const link = document.createElement("a");
+      link.className = "creatorSearchLink";
+      link.href = creatorLevelSearchUrl(field, searchableName);
+      link.textContent = label;
+      link.setAttribute("aria-label", label + "：" + name);
+      actions.append(link);
+    }
+    card.append(actions);
+  }
   return card;
 }
 
