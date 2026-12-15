@@ -1,5 +1,6 @@
 const PASS_PAGE_SIZE = 30;
-const passUi = Object.fromEntries(["passesForm", "passesDate", "passesZone", "passesQuery", "passesSort", "passesLatest", "passesLink", "passesResults", "passesTitle", "status", "passesRetry", "passesTable", "passesBody", "pager", "passesPrev", "passesNext", "passesPage"].map(id => [id, document.getElementById(id)]));
+const passUi = Object.fromEntries(["passesForm", "passesDate", "passesZone", "passesQuery", "passesSort", "passesView", "passesLatest", "passesLink", "passesResults", "passesTitle", "status", "passesRetry", "passesTable", "passesBody", "passesCards", "pager", "passesPrev", "passesNext", "passesPage"].map(id => [id, document.getElementById(id)]));
+const passNarrowScreen = matchMedia("(max-width: 600px)");
 let passState;
 let passGeneration = 0;
 let passDateLocation = null;
@@ -22,6 +23,7 @@ function readPassState() {
     zone: params.get("tz") === "UTC" ? "UTC" : "Asia/Shanghai",
     query: (params.get("query") || "").trim(),
     sort: date ? "RECENT_DESC" : ["SCORE_DESC", "SCORE_ASC"].includes(requestedSort) ? requestedSort : "RECENT_DESC",
+    view: ["table", "cards"].includes(params.get("view")) ? params.get("view") : "auto",
     page: Number.isSafeInteger(page) && page > 0 && page <= 1000000 ? page : 1
   };
 }
@@ -33,6 +35,7 @@ function passUrl(state) {
   if (state.zone === "UTC") url.searchParams.set("tz", "UTC");
   if (state.query) url.searchParams.set("query", state.query);
   if (state.sort !== "RECENT_DESC") url.searchParams.set("sort", state.sort);
+  if (state.view !== "auto") url.searchParams.set("view", state.view);
   if (state.page > 1) url.searchParams.set("page", state.page);
   return url.href;
 }
@@ -82,10 +85,23 @@ function passLink(container, label, href) {
   container.append(link);
 }
 
-function renderPassRows(rows, state) {
-  passUi.passesBody.replaceChildren();
-  const returnUrl = new URL(passUrl(state));
+function syncPassView() {
+  const cards = passState.view === "cards" || (passState.view === "auto" && passNarrowScreen.matches);
+  const hasRows = passUi.passesBody.childElementCount > 0;
+  passUi.passesView.value = passState.view;
+  passUi.passesTable.hidden = !hasRows || cards;
+  passUi.passesCards.hidden = !hasRows || !cards;
+  passUi.passesLink.href = passUrl(passState);
+  const returnUrl = new URL(passUrl(passState));
   const returnTo = "passes.html" + returnUrl.search + "#passesResults";
+  for (const link of passUi.passesResults.querySelectorAll(".passLevelLink")) {
+    const url = new URL(link.href);
+    url.searchParams.set("returnTo", returnTo);
+    link.href = url.href;
+  }
+}
+
+function renderPassRows(rows, state) {
   const formatter = new Intl.DateTimeFormat("sv-SE", { timeZone: state.zone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
   for (const pass of rows) {
     const row = document.createElement("tr");
@@ -101,14 +117,17 @@ function renderPassRows(rows, state) {
     const level = passCell(row, "");
     if (Number.isSafeInteger(pass.levelId) && pass.levelId > 0) {
       const link = document.createElement("a");
-      link.href = "level.html?" + new URLSearchParams({ id: pass.levelId, returnTo });
+      link.className = "passLevelLink";
+      link.href = "level.html?id=" + pass.levelId;
       link.textContent = pass.level?.song || "未知谱面";
       level.append(link);
     } else level.textContent = pass.level?.song || "未知谱面";
     const artist = document.createElement("small");
     artist.textContent = [pass.level?.artist, pass.level?.difficulty?.name, pass.speed == null ? null : pass.speed + "×"].filter(Boolean).join(" · ");
     level.append(artist);
-    passCell(row, (pass.accuracy == null ? "—" : formatAccuracy(pass.accuracy)) + " / " + (pass.scoreV2 == null ? "—" : formatScore(pass.scoreV2)));
+    const accuracy = pass.accuracy == null ? "—" : formatAccuracy(pass.accuracy);
+    const score = pass.scoreV2 == null ? "—" : formatScore(pass.scoreV2);
+    passCell(row, accuracy + " / " + score);
     const links = passCell(row, "");
     if (Number.isSafeInteger(pass.id) && pass.id > 0) passLink(links, "官方记录 #" + pass.id, "https://tuforums.com/passes/" + pass.id);
     if (pass.videoLink) {
@@ -121,6 +140,30 @@ function renderPassRows(rows, state) {
       } catch { /* An invalid upstream video URL is not a link. */ }
     }
     passUi.passesBody.append(row);
+    const card = document.createElement("article");
+    card.className = "passCard";
+    card.dataset.passId = pass.id;
+    const heading = document.createElement("h3");
+    heading.append(level.firstChild.cloneNode(true));
+    const metadata = artist.cloneNode(true);
+    metadata.className = "passCardArtist";
+    const fields = document.createElement("dl");
+    fields.className = "passCardFields";
+    for (const [label, content] of [["视频发布日期", time], ["玩家", player.firstChild], ["准度", accuracy], ["ScoreV2", score]]) {
+      const field = document.createElement("div");
+      const term = document.createElement("dt");
+      term.textContent = label;
+      const value = document.createElement("dd");
+      if (content instanceof Node) value.append(content.cloneNode(true));
+      else value.textContent = content;
+      field.append(term, value);
+      fields.append(field);
+    }
+    const cardLinks = document.createElement("div");
+    cardLinks.className = "passCardLinks";
+    cardLinks.append(...Array.from(links.querySelectorAll("a"), link => link.cloneNode(true)));
+    card.append(heading, metadata, fields, cardLinks);
+    passUi.passesCards.append(card);
   }
 }
 
@@ -135,6 +178,10 @@ async function loadPasses() {
   passUi.passesLink.href = passUrl(state);
   passUi.passesResults.setAttribute("aria-busy", "true");
   passUi.passesTable.hidden = true;
+  passUi.passesCards.hidden = true;
+  passUi.passesBody.replaceChildren();
+  passUi.passesCards.replaceChildren();
+  passUi.passesView.value = state.view;
   passUi.pager.hidden = true;
   passUi.passesRetry.hidden = true;
   passUi.status.className = "";
@@ -169,7 +216,7 @@ async function loadPasses() {
     const rows = matching.slice(0, PASS_PAGE_SIZE);
     const hasNext = matching.length > PASS_PAGE_SIZE;
     renderPassRows(rows, state);
-    passUi.passesTable.hidden = rows.length === 0;
+    syncPassView();
     const sortDescription = state.sort === "SCORE_DESC" ? "按 ScoreV2 从高到低。" : state.sort === "SCORE_ASC" ? "按 ScoreV2 从低到高。" : "按视频发布时间由新到旧。";
     passUi.status.textContent = rows.length ? "本页 " + rows.length + " 条" + (bounds ? "当日记录" : "；当前公开集合 " + formatCount(data.count) + " 条") + "，" + sortDescription : (state.page > 1 ? "本页没有记录，公开集合可能已更新，请返回上一页或重新查询。" : (bounds ? "所选日期和搜索条件下暂无公开记录。" : "搜索条件下暂无公开记录。"));
     passUi.passesPage.textContent = "第 " + state.page + " 页";
@@ -192,7 +239,7 @@ async function loadPasses() {
 passUi.passesForm.addEventListener("submit", event => {
   event.preventDefault();
   passDateLocation = null;
-  openPassState({ date: passUi.passesDate.value, zone: passUi.passesZone.value, query: passUi.passesQuery.value.trim(), sort: passUi.passesDate.value ? "RECENT_DESC" : passUi.passesSort.value, page: 1 });
+  openPassState({ date: passUi.passesDate.value, zone: passUi.passesZone.value, query: passUi.passesQuery.value.trim(), sort: passUi.passesDate.value ? "RECENT_DESC" : passUi.passesSort.value, view: passState.view, page: 1 });
 });
 passUi.passesDate.addEventListener("input", () => {
   passUi.passesSort.disabled = Boolean(passUi.passesDate.value);
@@ -205,6 +252,19 @@ passUi.passesLatest.addEventListener("click", () => {
 passUi.passesPrev.addEventListener("click", () => openPassState({ ...passState, page: passState.page - 1 }));
 passUi.passesNext.addEventListener("click", () => openPassState({ ...passState, page: passState.page + 1 }));
 passUi.passesRetry.addEventListener("click", () => { passDateLocation = null; loadPasses(); });
-addEventListener("popstate", () => { passState = readPassState(); loadPasses(); });
+passUi.passesView.addEventListener("change", () => {
+  passState = { ...passState, view: passUi.passesView.value };
+  const url = passUrl(passState);
+  if (url !== location.href) history.pushState(null, "", url);
+  syncPassView();
+});
+passNarrowScreen.addEventListener("change", syncPassView);
+addEventListener("popstate", () => {
+  const state = readPassState();
+  const sameQuery = ["date", "zone", "query", "sort", "page"].every(key => state[key] === passState[key]);
+  passState = state;
+  if (sameQuery) syncPassView();
+  else loadPasses();
+});
 passState = readPassState();
 loadPasses();

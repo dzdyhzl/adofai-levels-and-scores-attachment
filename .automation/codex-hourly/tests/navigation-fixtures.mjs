@@ -14,7 +14,7 @@ function fixtures() {
   }
   const panel = document.createElement('aside');
   panel.style = 'margin:64px 16px 16px;padding:12px;border:2px solid #555';
-  panel.innerHTML = '<strong>受控导航测试：全部 API 为合成数据</strong><p>搜索：empty 空集；error 503。比较：5550正常，5551缺失，5552零值/空标签，5553不存在，5554延迟，5555错误，5556空响应，5557无效标签，5558同名与长名。</p><details><summary>请求记录</summary><pre id=fixtureLog></pre></details>';
+  panel.innerHTML = '<strong>受控导航测试：全部 API 为合成数据</strong><p>搜索：empty 空集；error 503；cards 长名/零值/缺失/链接；slow 延迟。比较：5550正常，5551缺失，5552零值/空标签，5553不存在，5554延迟，5555错误，5556空响应，5557无效标签，5558同名与长名。</p><details><summary>请求记录</summary><pre id=fixtureLog></pre></details>';
   document.body.prepend(panel);
   const level = { id: 5549, song: '测试 & +/# 谱面', artist: 'Fixture Artist', difficulty: { id: 1, name: 'P13', color: '#567abc', baseScore: 100 }, tilecount: 692, bpm: 160, levelLengthInMs: 132000 };
   level.tags = [{ id: 1, name: 'Common tag', group: 'VFX' }, { id: 1, name: 'Duplicate ignored', group: 'VFX' }, { id: 2, name: 'Current only', group: 'Play Style' }];
@@ -43,6 +43,13 @@ function fixtures() {
       if (query === 'error') return new Response('', { status: 503 });
       const sort = params.get('sort');
       const filtered = query === 'empty' ? [] : [...rows];
+      if (query === 'cards') {
+        filtered[0] = { ...filtered[0], level: { ...level, song: '<img src=x onerror=alert(1)> 长曲名 & +/#'.repeat(6) }, videoLink: 'https://example.com/video?x=1&y=2' };
+        filtered[1] = { ...filtered[1], accuracy: 0, scoreV2: 0, speed: 0, videoLink: 'javascript:alert(1)' };
+        filtered[2] = { ...filtered[2], levelId: null, level: null, playerId: null, player: null, accuracy: null, scoreV2: null, speed: null, videoLink: 'invalid URL' };
+        filtered[3] = { ...filtered[3], level: { ...level, song: 'A'.repeat(240) }, player: { name: '玩家'.repeat(50) } };
+      }
+      if (query === 'slow') await new Promise(resolve => setTimeout(resolve, 4000));
       if (sort === 'SCORE_DESC') filtered.sort((a, b) => b.scoreV2 - a.scoreV2);
       else if (sort === 'SCORE_ASC') filtered.sort((a, b) => a.scoreV2 - b.scoreV2);
       const start = Number(params.get('offset') || 0);

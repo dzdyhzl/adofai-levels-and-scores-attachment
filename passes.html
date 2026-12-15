@@ -14,9 +14,22 @@
     #passesResults { scroll-margin-top:62px; }
     #passesBody td { white-space:normal; overflow-wrap:anywhere; }
     #passesBody small { display:block; margin-top:5px; color:var(--muted); }
-    #pager[hidden], [hidden] { display:none; }
+    .passViewToolbar { display:flex; justify-content:flex-end; margin-top:14px; }
+    .passViewToolbar label { display:grid; gap:6px; font-size:14px; }
+    #passesCards[hidden], #pager[hidden] { display:none; }
+    .passCards { display:grid; gap:12px; margin-top:16px; }
+    .passCard { display:grid; gap:12px; padding:16px; border:1px solid #eceef4; border-radius:12px; background:#fff; box-shadow:0 1px 2px rgba(16,24,40,.03); }
+    .passCard h3 { margin:0; font-size:16px; line-height:1.45; overflow-wrap:anywhere; }
+    .passCard h3 a { color:var(--accent-dark); }
+    .passCardArtist { color:var(--muted); font-size:13px; line-height:1.55; overflow-wrap:anywhere; }
+    .passCardFields { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px 12px; margin:0; }
+    .passCardFields div { min-width:0; }
+    .passCardFields dt { color:var(--muted); font-size:12px; }
+    .passCardFields dd { margin-top:3px; font-size:14px; font-weight:600; overflow-wrap:anywhere; }
+    .passCardLinks { display:flex; flex-wrap:wrap; gap:8px 14px; }
+    .passCardLinks a { min-height:32px; display:inline-flex; align-items:center; }
     #pager { align-items:center; gap:12px; }
-    @media(max-width:600px) { .toolbar label, .toolbar input, .toolbar select { width:100%; } .topNavInner { padding:0 8px; gap:0; } .topNavLink { padding:0 9px; } }
+    @media(max-width:600px) { .toolbar label, .toolbar input, .toolbar select { width:100%; } .passViewToolbar { justify-content:stretch; } .passViewToolbar label, .passViewToolbar select { width:100%; } .passCardFields { grid-template-columns:repeat(2,minmax(0,1fr)); } .topNavInner { padding:0 8px; gap:0; } .topNavLink { padding:0 9px; } }
   </style>
 </head>
 <body>
@@ -40,6 +53,7 @@
       </form>
       <p id="dateHint" class="hint">日期取自视频发布日期，不代表实际游玩日或收录日。留空可按发布时间或 ScoreV2 排序；选定日期只显示该时区当天记录，并按发布时间定位。</p>
       <p class="hint">每页30条；翻页沿用已提交条件。公开集合会更新，前后页可能随上游变化，重新查询可刷新。较早日期的定位需要数次请求，请稍候。</p>
+      <div class="passViewToolbar"><label for="passesView">结果显示方式<select id="passesView"><option value="auto">自适应（窄屏卡片）</option><option value="table">表格</option><option value="cards">卡片</option></select></label></div>
       <p class="hint"><a id="passesLink" target="_blank" rel="noopener">打开固定查询链接</a> · 保存已提交条件，刷新和前后退可恢复；链接不会冻结上游数据。</p>
     </section>
     <section id="passesResults" class="panel" aria-busy="true">
@@ -50,6 +64,7 @@
         <thead><tr><th>视频发布日期</th><th>玩家</th><th>谱面</th><th>准度 / ScoreV2</th><th>记录与视频</th></tr></thead>
         <tbody id="passesBody"></tbody>
       </table></div>
+      <div id="passesCards" class="passCards" aria-label="公开通关记录卡片" hidden></div>
       <div id="pager" hidden><button id="passesPrev" type="button">上一页</button><span id="passesPage"></span><button id="passesNext" type="button">下一页</button></div>
     </section>
   </main>
