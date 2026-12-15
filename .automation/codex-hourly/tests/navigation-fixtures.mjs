@@ -21,10 +21,16 @@ function fixtures() {
   const currentTagMode = new URLSearchParams(location.search).get('fixtureCurrentTags');
   if (currentTagMode === 'missing') delete level.tags;
   if (currentTagMode === 'empty') level.tags = [];
+  const judgementExamples = [
+    { ePerfect: 0, perfect: 0, perfectMinus: 0, perfectPlus: 0, lPerfect: 0, earlyDouble: 0, earlySingle: 0, lateSingle: 0, lateDouble: 0 },
+    { perfect: 100 }, {}, null, [],
+    { perfect: false, earlyDouble: [], ePerfect: '', lateDouble: {} }
+  ];
   const rows = Array.from({ length: 96 }, (_, i) => ({
     id: 10000 + i, levelId: level.id, level, playerId: i % 5 + 1, player: { name: 'Fixture ' + (i % 5 + 1) },
     vidUploadTime: new Date(Date.parse('2026-12-12T06:00:00Z') - i * 1800000).toISOString(),
-    accuracy: 0.98 + (i % 3) * 0.005, speed: i % 2 ? 1.2 : 1, scoreV2: 100 + i, judgements: { perfect: 100 }
+    accuracy: 0.98 + (i % 3) * 0.005, speed: i % 2 ? 1.2 : 1, scoreV2: 100 + i,
+    judgements: i < judgementExamples.length ? judgementExamples[i] : { perfect: 100 }
   }));
   const requests = [];
   window.fetch = async (url, options) => {
@@ -57,7 +63,12 @@ function fixtures() {
       if (compareId === 5558) other.tags = [{ id: 4, name: 'Common tag', group: 'VFX' }, { id: 5, name: '<img src=x onerror=alert(1)>长标签'.repeat(8), group: 'Long group' }];
       return Response.json(other);
     }
-    if (parsed.pathname === '/v2/database/passes/level/5549') return Response.json(rows.slice(0, 45));
+    if (parsed.pathname === '/v2/database/passes/level/5549') {
+      const passMode = new URLSearchParams(location.search).get('fixturePassMode');
+      if (passMode === 'empty') return Response.json([]);
+      if (passMode === 'error') return new Response('', { status: 503 });
+      return Response.json(rows.slice(0, 45));
+    }
     if (/^\/v2\/database\/passes\/level\/555[0-8]$/.test(parsed.pathname)) return Response.json([]);
     if (parsed.pathname === '/v2/database/difficulties') return Response.json([level.difficulty]);
     if (parsed.pathname === '/v2/database/levels') return Response.json({ total: 1, results: [level] });

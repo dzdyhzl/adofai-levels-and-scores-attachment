@@ -303,6 +303,62 @@ tbody tr.clickableRow {
   cursor: pointer;
 }
 
+.passJudgementCell {
+  display: grid;
+  justify-items: end;
+  gap: 4px;
+}
+
+.passJudgementToggle {
+  padding: 3px 7px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.passJudgementDetailRow td {
+  cursor: default;
+  background: #f7f8fc;
+  white-space: normal;
+}
+
+.passJudgementNote,
+.passJudgementUnavailable {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.passJudgementList {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin: 10px 0 0;
+}
+
+.passJudgementList > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.passJudgementList dt {
+  color: var(--muted);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.passJudgementList dd {
+  margin: 0;
+  flex-shrink: 0;
+  white-space: nowrap;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
 @media (max-width: 820px) {
   .infoLayout {
     grid-template-columns: 1fr;
@@ -314,6 +370,17 @@ tbody tr.clickableRow {
 }
 
 @media (max-width: 560px) {
+  .passJudgementDetails {
+    position: sticky;
+    left: 0;
+    width: calc(100vw - 104px);
+    max-width: 520px;
+  }
+
+  .passJudgementList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .compareTagGroups {
     grid-template-columns: 1fr;
   }

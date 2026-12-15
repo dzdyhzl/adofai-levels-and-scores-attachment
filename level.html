@@ -288,6 +288,53 @@
       );
     }
 
+    const PASS_JUDGEMENT_FIELDS = [
+      ["EPerfect", "ePerfect"], ["Perfect−", "perfectMinus"], ["Perfect", "perfect"],
+      ["Perfect+", "perfectPlus"], ["LPerfect", "lPerfect"], ["Too Early", "earlyDouble"],
+      ["Early", "earlySingle"], ["Late", "lateSingle"], ["Too Late", "lateDouble"]
+    ];
+
+    function passJudgementText(value) {
+      if (!["number", "string"].includes(typeof value) || String(value).trim() === "") return "—";
+      const number = Number(value);
+      return Number.isFinite(number) ? String(number) : "—";
+    }
+
+    function renderPassJudgements(container, pass) {
+      const judgements = pass.judgements;
+      const hasCounts = judgements && typeof judgements === "object" && !Array.isArray(judgements)
+        && PASS_JUDGEMENT_FIELDS.some(([, key]) => passJudgementText(judgements[key]) !== "—");
+      if (!hasCounts) {
+        const unavailable = document.createElement("p");
+        unavailable.className = "passJudgementUnavailable";
+        unavailable.textContent = "这条记录没有可用的判定明细。";
+        container.append(unavailable);
+        return;
+      }
+
+      const note = document.createElement("p");
+      note.className = "passJudgementNote";
+      note.textContent = "以下为各判定项的原始数量，未返回的项目显示 —；表格中的 Perfect 合并了三个 Perfect 子项与 Too Late，不重算准度。";
+      const list = document.createElement("dl");
+      list.className = "passJudgementList";
+      const perfectLabels = { perfect: pass.isXPerfectMode === true ? "XPerfect" : "Perfect" };
+      if (pass.isXPerfectMode !== true && pass.isXPerfectMode !== false) {
+        note.textContent += " 判定模式未提供，Perfect 子项保留接口字段名。";
+        perfectLabels.perfectMinus = "perfectMinus";
+        perfectLabels.perfect = "perfect";
+      }
+      for (const [label, key] of PASS_JUDGEMENT_FIELDS) {
+        const item = document.createElement("div");
+        const name = document.createElement("dt");
+        name.textContent = perfectLabels[key] || label;
+        const count = document.createElement("dd");
+        count.textContent = passJudgementText(judgements[key]);
+        item.append(name, count);
+        list.append(item);
+      }
+      container.append(note, list);
+    }
+
     function renderInfo(difficulty) {
       const name = [toText(level.song), toText(level.suffix)].filter(Boolean).join(" ");
       infoList.innerHTML = "";
@@ -557,6 +604,7 @@
       slice.forEach((pass, rowIndex) => {
         const judgements = pass.judgements ?? {};
         const row = document.createElement("tr");
+        const detailRow = document.createElement("tr");
 
         const cells = [
           playerName(pass),
@@ -574,7 +622,41 @@
 
         cells.forEach((text, index) => {
           const td = document.createElement("td");
-          td.textContent = text;
+          if (index === 4) {
+            const cellContent = document.createElement("div");
+            cellContent.className = "passJudgementCell";
+            const total = document.createElement("span");
+            total.textContent = text;
+            const toggle = document.createElement("button");
+            toggle.type = "button";
+            toggle.className = "secondary passJudgementToggle";
+            toggle.textContent = "判定明细";
+            toggle.setAttribute("aria-expanded", "false");
+            toggle.setAttribute("aria-label", "查看 " + playerName(pass) + " 的判定明细");
+            detailRow.id = "passJudgements-" + rowIndex;
+            detailRow.className = "passJudgementDetailRow";
+            detailRow.hidden = true;
+            toggle.setAttribute("aria-controls", detailRow.id);
+            const detailCell = document.createElement("td");
+            detailCell.colSpan = cells.length;
+            const detailContent = document.createElement("div");
+            detailContent.className = "passJudgementDetails";
+            renderPassJudgements(detailContent, pass);
+            detailCell.append(detailContent);
+            detailRow.append(detailCell);
+            toggle.addEventListener("click", (event) => {
+              event.stopPropagation();
+              detailRow.hidden = !detailRow.hidden;
+              const expanded = !detailRow.hidden;
+              toggle.setAttribute("aria-expanded", String(expanded));
+              toggle.textContent = expanded ? "收起判定" : "判定明细";
+              toggle.setAttribute("aria-label", (expanded ? "收起 " : "查看 ") + playerName(pass) + " 的判定明细");
+            });
+            cellContent.append(total, toggle);
+            td.append(cellContent);
+          } else {
+            td.textContent = text;
+          }
           if (index > 0 && index < cells.length - 1) td.classList.add("num");
           row.append(td);
         });
@@ -587,7 +669,7 @@
           window.open(`https://tuforums.com/passes/${pass.id}`, "_blank", "noopener");
         });
 
-        passBody.append(row);
+        passBody.append(row, detailRow);
       });
 
       lastPages = pages;
