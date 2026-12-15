@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>创作者目录 · TUF</title>
+  <link rel="stylesheet" href="assets/common.css">
+  <style>
+    .creatorToolbar { display:flex; flex-wrap:wrap; align-items:end; gap:12px; }
+    .creatorToolbar label { display:grid; gap:6px; flex:1; min-width:180px; }
+    .creatorHint { color:var(--muted); font-size:13px; line-height:1.7; }
+    #creatorStatus.error { color:var(--danger); }
+    #creatorCards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .creatorCard { min-width:0; padding:18px; border:1px solid var(--border); border-radius:12px; }
+    .creatorCard h3 { margin:0 0 8px; font-size:18px; overflow-wrap:anywhere; }
+    .creatorIdentity { color:var(--muted); font-size:13px; overflow-wrap:anywhere; }
+    .creatorCounts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:16px 0 0; }
+    .creatorCounts div { min-width:0; }
+    .creatorCounts dt { font-size:12px; color:var(--muted); }
+    .creatorCounts dd { margin:4px 0 0; font-weight:700; overflow-wrap:anywhere; }
+    #pager[hidden] { display:none; }
+    @media(max-width:600px) { #creatorCards { grid-template-columns:1fr; } .creatorToolbar label, .creatorToolbar button { width:100%; } .topNavInner { padding:0 8px; gap:0; } .topNavLink { padding:0 9px; } }
+  </style>
+</head>
+<body>
+  <nav class="topNav"><div class="topNavInner">
+    <a class="topNavLink" href="index.html">谱面搜索</a>
+    <a class="topNavLink" href="ranking.html">玩家排名</a>
+    <a class="topNavLink" href="history.html">历史名次</a>
+    <a class="topNavLink" href="passes.html">通关动态</a>
+    <a class="topNavLink active" href="creators.html" aria-current="page">创作者</a>
+  </div></nav>
+  <header><div class="brand"><div class="brandMark">TUF</div><div><h1>创作者目录</h1><p class="subtitle">查找谱师与特效作者，查看公开创作统计</p></div></div></header>
+  <main>
+    <section class="panel">
+      <h2 class="panelTitle">搜索创作者</h2>
+      <form id="creatorForm" class="creatorToolbar">
+        <label for="creatorQuery">姓名 / 别名 / @用户名<input id="creatorQuery" type="search" placeholder="例如 CrackThrough 或 @crackthrough" autocomplete="off" aria-describedby="creatorHint"></label>
+        <button type="submit">查找创作者</button>
+        <button id="creatorAll" type="button">浏览全部</button>
+      </form>
+      <p id="creatorHint" class="creatorHint">普通文字按公开接口匹配姓名、别名与关联用户名；@用户名精确匹配关联账号。留空浏览全部，每页20位，沿用上游返回顺序。</p>
+      <p class="creatorHint">统计为上游当前公开值；通关数和点赞数属于创作者的谱面，不是其个人游玩成绩。缺失统计显示“—”。姓名链接在新标签打开官方公开主页。</p>
+      <p class="creatorHint"><a id="creatorLink" target="_blank" rel="noopener">打开固定查询链接</a> · 保存已提交搜索与页码；不冻结数据。</p>
+    </section>
+    <section id="creatorResults" class="panel" aria-busy="true">
+      <h2 class="panelTitle">公开创作者</h2>
+      <p id="creatorStatus" role="status" aria-live="polite">加载中…</p>
+      <button id="creatorRetry" type="button" hidden>重新查询</button>
+      <div id="creatorCards" aria-label="创作者搜索结果"></div>
+      <div id="pager" hidden><span id="creatorPage"></span><div id="pageNumbers" aria-label="创作者分页"></div></div>
+    </section>
+  </main>
+  <script src="assets/common.js"></script>
+  <script src="assets/creators.js"></script>
+</body>
+</html>

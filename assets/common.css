@@ -70,6 +70,7 @@ body {
 }
 
 .topNavInner {
+  overflow-x: auto;
   margin: 0 auto;
   padding: 0 20px;
   height: 52px;
@@ -79,6 +80,8 @@ body {
 }
 
 .topNavLink {
+  flex-shrink: 0;
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
   height: 34px;

@@ -85,6 +85,12 @@
 - 点击谱面查看详情，再点击「返回通关动态」继续原条件与页码；顶部同名导航也保留该来源。官方记录、玩家主页和视频仍在独立标签打开。
 - 结果显示方式可选自适应、表格或卡片：自适应在桌面显示表格、宽度不超过600px时显示卡片；固定表格和卡片模式分别以 `view=table` / `view=cards` 保存到链接，自适应不写 `view`。刷新、前进 / 后退、分页及谱面详情返回均恢复固定模式。卡片完整呈现曲名、曲师 / 难度 / 速度、视频发布日期、玩家、准度、ScoreV2、官方记录和视频入口；切换方式直接复用当前结果，不重复请求，也不覆盖尚未提交的搜索草稿。
 
+### 创作者目录（creators.html）
+
+- 从顶部“创作者”进入，按姓名、别名或关联用户名搜索；`@用户名` 精确匹配关联账号。留空或点击“浏览全部”查看公开目录，每页20位，沿用上游返回顺序。
+- 每位创作者显示谱面数、其谱面的通关数与点赞数；0正常显示，缺失为“—”。这些统计属于创作的谱面，不代表创作者个人游玩成绩。点击姓名在新标签打开官方公开主页。
+- 提交查询后，搜索与页码写入URL；固定查询链接、刷新、前进/后退可恢复。翻页和失败重试沿用已提交条件并保留搜索草稿；超页夹取末页，空结果与请求错误明确提示。桌面双列、窄屏单列，长名完整换行。
+
 ### 准度计算器（index.html 内置）
 
 谱面搜索页右下角「准度计算」按钮：输入六项判定（earlyDouble / earlySingle / ePerfect / perfect / lPerfect / lateSingle），自动计算 X-Accuracy，结果精确到 0.0001%。
@@ -100,6 +106,7 @@
 ├── index.html               # 谱面搜索页（内置准度计算器）
 ├── level.html               # 谱面详情页
 ├── ranking.html             # 玩家排名页
+├── creators.html            # 公开创作者目录
 ├── assets/
 │   ├── common.css           # 共享样式（设计令牌、导航、面板、按钮、表格、分页、动画）
 │   ├── common.js            # 共享逻辑（API 基址、格式化、谱面信息、难度徽章、页码条、导航滚动）
@@ -155,6 +162,7 @@ TUF API 的 CORS 仅允许 `https://tuforums.com` 与 localhost，其他域名�
 | `GET /v2/database/difficulties` | 难度列表与基础分 `baseScore` |
 | `GET /v2/database/passes/level/{levelId}` | 某谱面全部通关记录 |
 | `GET /v3/players/leaderboard` | 玩家排行榜（sortBy / order / limit / offset） |
+| `GET /v3/creators/search` | 创作者目录（query / limit / offset）；Pages代理仅开放此精确公开查询路径的GET/HEAD |
 
 更多接口见 `knowledge base/API doc.json`。
 

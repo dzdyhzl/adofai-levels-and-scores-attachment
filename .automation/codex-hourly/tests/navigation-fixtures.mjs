@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../../../', import.meta.url));
-const allowed = new Set(['passes.html', 'level.html', 'index.html', 'assets/common.js', 'assets/common.css', 'assets/passes.js', 'assets/level-compare.js', 'assets/level.css', 'assets/index.css']);
+const allowed = new Set(['passes.html', 'level.html', 'index.html', 'creators.html', 'assets/creators.js', 'assets/common.js', 'assets/common.css', 'assets/passes.js', 'assets/level-compare.js', 'assets/level.css', 'assets/index.css']);
 
 function fixtures() {
   if (new URLSearchParams(location.search).has('fixtureClipboardBlocked')) {
@@ -38,6 +38,21 @@ function fixtures() {
     const params = parsed.searchParams;
     requests.push(parsed.pathname + parsed.search + ' credentials=' + options?.credentials);
     document.getElementById('fixtureLog').textContent = requests.join('\n');
+    if (parsed.pathname === '/v3/creators/search') {
+      const query = params.get('query') || '';
+      if (query === 'error') return new Response('', { status: 503 });
+      if (query === 'malformed') return Response.json({ total: 'invalid', results: [] });
+      if (query === 'null') return Response.json(null);
+      if (query === 'badrow') return Response.json({ total: 1, results: [null] });
+      if (query === 'slow') await new Promise(resolve => setTimeout(resolve, 4000));
+      const creators = Array.from({ length: 45 }, (_, i) => ({ id: 1143 + i, name: 'Fixture Creator ' + (i + 1), user: { username: 'fixture' + i }, chartsTotal: i, totalChartClears: i * 10, totalChartLikes: i }));
+      creators[0] = { ...creators[0], name: '<img src=x onerror=alert(1)> 长名'.repeat(10) };
+      creators[1] = { ...creators[1], name: 'A'.repeat(240), user: null, chartsTotal: null, totalChartClears: '', totalChartLikes: false };
+      creators[2] = { ...creators[2], id: null, name: '', user: { username: {} }, chartsTotal: [], totalChartClears: {}, totalChartLikes: -1 };
+      const filtered = query === 'empty' ? [] : query === '@crackthrough' ? [{ id: 1143, name: 'CrackThrough', user: { username: 'crackthrough' }, chartsTotal: 4, totalChartClears: 42, totalChartLikes: 6 }] : creators;
+      const offset = Number(params.get('offset') || 0);
+      return Response.json({ total: filtered.length, results: filtered.slice(offset, offset + Number(params.get('limit') || 20)) });
+    }
     if (parsed.pathname === '/v2/database/passes') {
       const query = params.get('query') || '';
       if (query === 'error') return new Response('', { status: 503 });
