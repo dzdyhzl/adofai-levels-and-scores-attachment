@@ -9,6 +9,9 @@ function setupLevelComparison(currentLevel, currentDifficulty) {
   const shareUrl = document.getElementById("compareShareUrl");
   const result = document.getElementById("compareResult");
   const body = document.getElementById("compareBody");
+  const tagsResult = document.getElementById("compareTags");
+  const tagStatus = document.getElementById("compareTagStatus");
+  const tagGroups = document.getElementById("compareTagGroups");
   const currentRows = new Map(levelInfoRows(currentLevel, currentDifficulty));
   let generation = 0;
   let requestedId = null;
@@ -16,6 +19,66 @@ function setupLevelComparison(currentLevel, currentDifficulty) {
   function numericValue(value) {
     return value == null || String(value).trim() === "" || !Number.isFinite(Number(value))
       ? null : Number(value);
+  }
+
+  function readTags(level) {
+    if (!Array.isArray(level.tags)) return null;
+    const tags = new Map();
+    let invalid = false;
+    for (const tag of level.tags) {
+      const id = String(tag?.id ?? "");
+      const name = typeof tag?.name === "string" ? tag.name.trim() : "";
+      if (!/^[0-9]+$/.test(id) || !Number.isSafeInteger(Number(id)) || Number(id) <= 0 || !name) {
+        invalid = true;
+        continue;
+      }
+      const key = String(Number(id));
+      if (!tags.has(key)) tags.set(key, { name, group: toText(tag.group) || "未分组" });
+    }
+    return { tags, invalid };
+  }
+
+  function renderTags(other) {
+    tagGroups.replaceChildren();
+    const current = readTags(currentLevel);
+    const compared = readTags(other);
+    tagsResult.hidden = false;
+    if (!current || !compared) {
+      const missing = [!current && `当前 #${currentLevel.id}`, !compared && `对比 #${other.id}`].filter(Boolean);
+      tagStatus.textContent = `${missing.join("、")}未返回标签列表，无法判定共同或独有标签；缺失不等同于无标签。`;
+      return;
+    }
+    tagStatus.textContent = "仅比较两侧返回的有效 ID 和名称，重复 ID 只计一次；空列表表示接口未列出标签。";
+    const invalidLevels = [current.invalid && ("当前 #" + currentLevel.id), compared.invalid && ("对比 #" + other.id)].filter(Boolean);
+    if (invalidLevels.length) tagStatus.textContent = invalidLevels.join("、") + "含无效标签项；只显示有效 ID，集合差异可能不完整。";
+    for (const [title, tags] of [
+      ["两者都有", [...current.tags].filter(([id]) => compared.tags.has(id))],
+      [`仅当前 #${currentLevel.id}`, [...current.tags].filter(([id]) => !compared.tags.has(id))],
+      [`仅对比 #${other.id}`, [...compared.tags].filter(([id]) => !current.tags.has(id))]
+    ]) {
+      const section = document.createElement("section");
+      const heading = document.createElement("h4");
+      heading.textContent = `${title}（${tags.length}）`;
+      section.append(heading);
+      if (!tags.length) {
+        const empty = document.createElement("p");
+        empty.textContent = invalidLevels.length ? "无可确认标签" : "无此类标签";
+        section.append(empty);
+      } else {
+        const list = document.createElement("ul");
+        for (const [id, tag] of tags) {
+          const item = document.createElement("li");
+          const link = document.createElement("a");
+          link.href = `index.html?search=1&tagId=${encodeURIComponent(id)}#result`;
+          link.textContent = `${tag.group} · ${tag.name}`;
+          link.setAttribute("aria-label", `查找标签 ${tag.group} · ${tag.name}（#${id}）的谱面`);
+          item.append(link);
+          list.append(item);
+        }
+        section.append(list);
+      }
+      tagGroups.append(section);
+    }
   }
 
   function render(other, difficulty) {
@@ -60,6 +123,7 @@ function setupLevelComparison(currentLevel, currentDifficulty) {
       }
       body.append(row);
     }
+    renderTags(other);
   }
 
   async function compare(raw, writeHistory = false) {
@@ -72,6 +136,7 @@ function setupLevelComparison(currentLevel, currentDifficulty) {
     share.disabled = true;
     manualShare.hidden = true;
     result.hidden = true;
+    tagsResult.hidden = true;
     status.classList.remove("error");
     panel.removeAttribute("aria-busy");
     if (writeHistory) {

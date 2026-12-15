@@ -1,4 +1,5 @@
-// Controlled navigation data; no live API calls. Run with node, then open localhost:8766/passes.html.
+// Synthetic data on normal routes; /real/ serves the app unchanged for live API checks.
+// Run with node, then open localhost:8766/passes.html.
 import http from 'node:http';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -13,9 +14,13 @@ function fixtures() {
   }
   const panel = document.createElement('aside');
   panel.style = 'margin:64px 16px 16px;padding:12px;border:2px solid #555';
-  panel.innerHTML = '<strong>受控导航测试：全部 API 为合成数据</strong><p>搜索：empty 空集；error 503。比较：5550正常，5551缺失，5552零值，5553不存在，5554延迟，5555错误，5556空响应。</p><details><summary>请求记录</summary><pre id=fixtureLog></pre></details>';
+  panel.innerHTML = '<strong>受控导航测试：全部 API 为合成数据</strong><p>搜索：empty 空集；error 503。比较：5550正常，5551缺失，5552零值/空标签，5553不存在，5554延迟，5555错误，5556空响应，5557无效标签，5558同名与长名。</p><details><summary>请求记录</summary><pre id=fixtureLog></pre></details>';
   document.body.prepend(panel);
   const level = { id: 5549, song: '测试 & +/# 谱面', artist: 'Fixture Artist', difficulty: { id: 1, name: 'P13', color: '#567abc', baseScore: 100 }, tilecount: 692, bpm: 160, levelLengthInMs: 132000 };
+  level.tags = [{ id: 1, name: 'Common tag', group: 'VFX' }, { id: 1, name: 'Duplicate ignored', group: 'VFX' }, { id: 2, name: 'Current only', group: 'Play Style' }];
+  const currentTagMode = new URLSearchParams(location.search).get('fixtureCurrentTags');
+  if (currentTagMode === 'missing') delete level.tags;
+  if (currentTagMode === 'empty') level.tags = [];
   const rows = Array.from({ length: 96 }, (_, i) => ({
     id: 10000 + i, levelId: level.id, level, playerId: i % 5 + 1, player: { name: 'Fixture ' + (i % 5 + 1) },
     vidUploadTime: new Date(Date.parse('2026-12-12T06:00:00Z') - i * 1800000).toISOString(),
@@ -38,19 +43,22 @@ function fixtures() {
       return Response.json({ count: filtered.length, results: filtered.slice(start, start + Number(params.get('limit') || 30)) });
     }
     if (parsed.pathname === '/v2/database/levels/byId/5549') return Response.json(level);
-    const compareId = Number(parsed.pathname.match(/^\/v2\/database\/levels\/byId\/(555[0-6])$/)?.[1]);
+    const compareId = Number(parsed.pathname.match(/^\/v2\/database\/levels\/byId\/(555[0-8])$/)?.[1]);
     if (compareId) {
       if (compareId === 5553) return new Response('', { status: 404 });
       if (compareId === 5555) return new Response('', { status: 503 });
       if (compareId === 5556) return Response.json({});
       if (compareId === 5554) await new Promise((resolve) => setTimeout(resolve, 3000));
       const other = { ...level, id: compareId, song: '<img src=x onerror=alert(1)> 长曲名比较测试 & +/#', difficulty: { ...level.difficulty, name: 'P15', baseScore: 120 }, tilecount: 800, bpm: 150, levelLengthInMs: 157250 };
-      if (compareId === 5551) { other.difficulty.baseScore = null; other.bpm = null; other.tilecount = null; other.levelLengthInMs = null; }
-      if (compareId === 5552) { other.difficulty.baseScore = 0; other.bpm = 0; other.tilecount = 0; other.levelLengthInMs = 0; }
+      other.tags = [{ id: 1, name: 'Common tag', group: 'VFX' }, { id: 3, name: 'Compared only', group: 'Gameplay' }];
+      if (compareId === 5551) { other.difficulty.baseScore = null; other.bpm = null; other.tilecount = null; other.levelLengthInMs = null; delete other.tags; }
+      if (compareId === 5552) { other.difficulty.baseScore = 0; other.bpm = 0; other.tilecount = 0; other.levelLengthInMs = 0; other.tags = []; }
+      if (compareId === 5557) other.tags = [null, { id: 0, name: 'Invalid' }, { id: 4, name: ' ' }];
+      if (compareId === 5558) other.tags = [{ id: 4, name: 'Common tag', group: 'VFX' }, { id: 5, name: '<img src=x onerror=alert(1)>长标签'.repeat(8), group: 'Long group' }];
       return Response.json(other);
     }
     if (parsed.pathname === '/v2/database/passes/level/5549') return Response.json(rows.slice(0, 45));
-    if (/^\/v2\/database\/passes\/level\/555[0-6]$/.test(parsed.pathname)) return Response.json([]);
+    if (/^\/v2\/database\/passes\/level\/555[0-8]$/.test(parsed.pathname)) return Response.json([]);
     if (parsed.pathname === '/v2/database/difficulties') return Response.json([level.difficulty]);
     if (parsed.pathname === '/v2/database/levels') return Response.json({ total: 1, results: [level] });
     if (parsed.pathname === '/v2/database/difficulties/tags') return Response.json([]);
@@ -59,11 +67,13 @@ function fixtures() {
 }
 
 const server = http.createServer(async (req, res) => {
-  const filename = new URL(req.url, 'http://localhost').pathname.slice(1);
+  const requestPath = new URL(req.url, 'http://localhost').pathname.slice(1);
+  const live = requestPath.startsWith('real/');
+  const filename = live ? requestPath.slice(5) : requestPath;
   if (!allowed.has(filename)) { res.writeHead(404); res.end(); return; }
   try {
     let content = await fs.readFile(path.join(root, filename), 'utf8');
-    if (filename.endsWith('.html')) content = content.replace('<script src="assets/common.js">', '<script>(' + fixtures.toString() + ')();</script><script src="assets/common.js">');
+    if (!live && filename.endsWith('.html')) content = content.replace('<script src="assets/common.js">', '<script>(' + fixtures.toString() + ')();</script><script src="assets/common.js">');
     const type = filename.endsWith('.html') ? 'text/html' : filename.endsWith('.js') ? 'text/javascript' : 'text/css';
     res.writeHead(200, { 'Content-Type': type + '; charset=utf-8', 'Cache-Control': 'no-store' });
     res.end(content);

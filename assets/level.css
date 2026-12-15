@@ -63,6 +63,39 @@ main {
   color: var(--muted);
 }
 
+.compareTagGroups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.compareTagGroups section {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.compareTagGroups h4 {
+  margin: 0 0 10px;
+}
+
+.compareTagGroups ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.compareTagGroups a {
+  display: block;
+  padding: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.compareTagGroups p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
 #manualCompareShare {
   font-size: 12.5px;
   color: var(--muted);
@@ -281,6 +314,10 @@ tbody tr.clickableRow {
 }
 
 @media (max-width: 560px) {
+  .compareTagGroups {
+    grid-template-columns: 1fr;
+  }
+
   #compareTable th,
   #compareTable td {
     padding: 9px 6px;
