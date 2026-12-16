@@ -19,15 +19,17 @@ export async function onRequest(context) {
   const { request } = context;
   const url = new URL(request.url);
   const creatorSearch = url.pathname === "/v3/creators/search";
+  const publicSchedule = url.pathname === "/v2/admin/curations/schedules";
+  const publicReadOnly = creatorSearch || publicSchedule;
 
-  if (!creatorSearch && !ALLOWED_PATH_PREFIXES.some((prefix) => url.pathname.startsWith(prefix))) {
+  if (!publicReadOnly && !ALLOWED_PATH_PREFIXES.some((prefix) => url.pathname.startsWith(prefix))) {
     return new Response(JSON.stringify({ error: "Path not allowed" }), {
       status: 404,
       headers: { "content-type": "application/json" }
     });
   }
 
-  if (creatorSearch && !["GET", "HEAD", "OPTIONS"].includes(request.method)) {
+  if (publicReadOnly && !["GET", "HEAD", "OPTIONS"].includes(request.method)) {
     return new Response(null, { status: 405, headers: { allow: "GET, HEAD, OPTIONS" } });
   }
 
@@ -36,7 +38,7 @@ export async function onRequest(context) {
       status: 204,
       headers: {
         "access-control-allow-origin": url.origin,
-        "access-control-allow-methods": creatorSearch ? "GET,HEAD,OPTIONS" : "GET,HEAD,POST,PUT,PATCH,DELETE,OPTIONS",
+        "access-control-allow-methods": publicReadOnly ? "GET,HEAD,OPTIONS" : "GET,HEAD,POST,PUT,PATCH,DELETE,OPTIONS",
         "access-control-allow-headers":
           request.headers.get("access-control-request-headers") || "*",
         "access-control-allow-credentials": "true",
@@ -47,7 +49,7 @@ export async function onRequest(context) {
 
   const headers = new Headers();
   for (const name of FORWARD_REQUEST_HEADERS) {
-    if (creatorSearch && ["authorization", "cookie"].includes(name)) continue;
+    if (publicReadOnly && ["authorization", "cookie"].includes(name)) continue;
     const value = request.headers.get(name);
     if (value) headers.set(name, value);
   }
@@ -61,7 +63,13 @@ export async function onRequest(context) {
     init.body = request.body;
   }
 
-  const upstream = await fetch(`${API_ORIGIN}${url.pathname}${url.search}`, init);
+  const upstreamUrl = new URL(`${API_ORIGIN}${url.pathname}${url.search}`);
+  if (publicSchedule) {
+    upstreamUrl.search = "";
+    const weekStart = url.searchParams.get("weekStart");
+    if (weekStart) upstreamUrl.searchParams.set("weekStart", weekStart);
+  }
+  const upstream = await fetch(upstreamUrl, init);
   const responseHeaders = new Headers(upstream.headers);
   for (const name of DROP_RESPONSE_HEADERS) responseHeaders.delete(name);
   responseHeaders.set("access-control-allow-origin", url.origin);

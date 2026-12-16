@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>每周精选 · TUF</title>
+  <link rel="stylesheet" href="assets/common.css">
+  <style>
+    #weeklyResults { scroll-margin-top: 68px; }
+    .weeklyToolbar { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+    .weeklyToolbar #weekLabel { flex:1; min-width:180px; font-weight:700; }
+    .weeklyHint, #shareStatus, #weeklyStatus, #selectedStatus, #selectedSummary { color:var(--muted); font-size:13px; line-height:1.7; }
+    #weeklyStatus.error, #selectedStatus.error { color:var(--danger); }
+    #weeklyManualLink { width:100%; }
+    #weeklyChoices { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; margin-top:16px; }
+    .weeklyChoice { display:grid; align-content:center; gap:4px; min-width:0; min-height:62px; text-align:left; }
+    .weeklyChoice[aria-pressed="true"] { border-color:var(--accent); background:var(--accent-soft); color:var(--accent-dark); }
+    .weeklyChoice span { overflow-wrap:anywhere; }
+    .weeklyChoiceType { color:var(--muted); font-size:12px; font-weight:400; }
+    #weeklySelection { margin-top:20px; padding:18px; border:1px solid var(--border); border-radius:12px; }
+    #weeklySelection h3 { margin:0; overflow-wrap:anywhere; }
+    #selectedInfo { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 18px; margin:16px 0; }
+    #selectedInfo div { min-width:0; }
+    #selectedInfo dt { color:var(--muted); font-size:12px; }
+    #selectedInfo dd { margin:3px 0 0; font-weight:600; overflow-wrap:anywhere; }
+    .weeklyLinks { display:flex; flex-wrap:wrap; gap:10px 18px; }
+    @media(max-width:760px) { #weeklyChoices { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+    @media(max-width:520px) { .weeklyToolbar { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); } .weeklyToolbar #weekLabel { grid-column:1/-1; min-width:0; text-align:center; } #weeklyChoices { grid-template-columns:repeat(2,minmax(0,1fr)); } #selectedInfo { grid-template-columns:1fr; } .topNavInner { padding:0 8px; gap:0; } .topNavLink { padding:0 9px; } }
+  </style>
+</head>
+<body>
+  <nav class="topNav"><div class="topNavInner">
+    <a class="topNavLink" href="index.html">谱面搜索</a>
+    <a class="topNavLink" href="ranking.html">玩家排名</a>
+    <a class="topNavLink" href="history.html">历史名次</a>
+    <a class="topNavLink" href="passes.html">通关动态</a>
+    <a class="topNavLink" href="creators.html">创作者</a>
+    <a class="topNavLink active" href="weekly.html" aria-current="page">每周精选</a>
+  </div></nav>
+  <header><div class="brand"><div class="brandMark">TUF</div><div><h1>每周精选</h1><p class="subtitle">浏览公开精选谱面，分享周次与当前序号</p></div></div></header>
+  <main>
+    <section class="panel" id="weeklyResults" aria-busy="true">
+      <h2 class="panelTitle">Weekly Levels</h2>
+      <div class="weeklyToolbar">
+        <button id="previousWeek" type="button">上一周</button>
+        <span id="weekLabel" aria-live="polite">正在读取当前周…</span>
+        <button id="nextWeek" type="button">下一周</button>
+        <a id="weeklyShare" class="secondary" href="#weeklyResults" target="_blank" rel="noopener">打开当前精选链接</a>
+        <button id="copyWeeklyLink" type="button">复制当前精选链接</button>
+      </div>
+      <p class="weeklyHint">选择精选序号会写入网址；谱面详情返回时会恢复同一周与序号。数据来自官网公开排期，更新后链接会显示该周当前的公开内容。</p>
+      <input id="weeklyManualLink" type="url" readonly hidden aria-label="可手动复制的精选链接">
+      <p id="shareStatus" role="status" aria-live="polite"></p>
+      <p id="weeklyStatus" role="status" aria-live="polite">正在读取官网公开排期…</p>
+      <button id="retryWeekly" type="button" hidden>重新查询</button>
+      <div id="weeklyChoices" aria-label="每周精选序号"></div>
+      <section id="weeklySelection" aria-busy="true" hidden>
+        <p id="selectedSummary"></p>
+        <h3 id="selectedTitle">精选谱面</h3>
+        <p id="selectedDescription"></p>
+        <dl id="selectedInfo"></dl>
+        <div class="weeklyLinks">
+          <a id="weeklyDetail" href="level.html">查看本工具谱面详情</a>
+          <a id="officialLevel" href="#" target="_blank" rel="noopener noreferrer">打开官网谱面</a>
+        </div>
+        <p id="selectedStatus" role="status" aria-live="polite"></p>
+        <button id="retrySelected" type="button" hidden>重新读取谱面</button>
+      </section>
+    </section>
+  </main>
+  <script src="assets/common.js?v=20261216-0606"></script>
+  <script src="assets/weekly.js"></script>
+</body>
+</html>

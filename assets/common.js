@@ -18,6 +18,13 @@ function toText(value) {
   return text.trim() === "" ? null : text;
 }
 
+function levelTitle(level) {
+  const song = toText(level?.song);
+  const suffix = toText(level?.suffix);
+  if (!song) return suffix;
+  return suffix && !song.endsWith(suffix) ? `${song} ${suffix}` : song;
+}
+
 function formatDuration(seconds) {
   const total = Math.floor(Number(seconds));
   if (!Number.isFinite(total) || total <= 0) return null;
@@ -38,7 +45,7 @@ function levelInfoRows(level, difficulty) {
     .filter(Boolean).join(", ");
   const rows = [
     ["谱面 ID", toText(level.id)],
-    ["谱面名", [toText(level.song), toText(level.suffix)].filter(Boolean).join(" ") || null],
+    ["谱面名", levelTitle(level)],
     ["曲师", toText(level.artist) ?? toText(level.artists)],
     ["谱师", creators("charter") || toText(level.creator)]
   ];

@@ -16,6 +16,7 @@
       <a class="topNavLink" href="ranking.html">玩家排名</a>
       <a class="topNavLink" href="passes.html">通关动态</a>
       <a class="topNavLink" href="creators.html">创作者</a>
+      <a class="topNavLink" href="weekly.html">每周精选</a>
     </div>
   </nav>
   <header>
@@ -190,7 +191,7 @@
     </section>
   </main>
 
-  <script src="assets/common.js"></script>
+  <script src="assets/common.js?v=20261216-0606"></script>
   <script src="assets/level-compare.js"></script>
   <script>
     const PAGE_SIZE = 20;
@@ -239,13 +240,13 @@
     const jumpBtn = document.getElementById("jumpBtn");
 
     const returnTo = new URLSearchParams(location.search).get("returnTo");
-    const returnPage = /^(index|passes)\.html(?:[?#]|$)/.exec(returnTo || "")?.[1];
+    const returnPage = /^(index|passes|weekly)\.html(?:[?#]|$)/.exec(returnTo || "")?.[1];
     if (returnPage) {
       const target = new URL(returnTo, location.href);
       if (target.origin === location.origin && target.pathname === new URL(returnPage + ".html", location.href).pathname) {
         const backLink = document.querySelector(".backLink");
         backLink.href = target.href;
-        backLink.textContent = returnPage === "passes" ? "← 返回通关动态" : "← 返回搜索";
+        backLink.textContent = returnPage === "passes" ? "← 返回通关动态" : returnPage === "weekly" ? "← 返回每周精选" : "← 返回搜索";
         for (const link of document.querySelectorAll(".topNavLink")) {
           const isReturnPage = link.getAttribute("href") === returnPage + ".html";
           if (isReturnPage) link.href = target.href;
@@ -337,7 +338,7 @@
     }
 
     function renderInfo(difficulty) {
-      const name = [toText(level.song), toText(level.suffix)].filter(Boolean).join(" ");
+      const name = levelTitle(level);
       infoList.innerHTML = "";
       for (const [label, value] of levelInfoRows(level, difficulty)) {
         const dt = document.createElement("dt");
