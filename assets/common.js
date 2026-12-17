@@ -2,6 +2,24 @@ const LOCAL_HOSTS = ["localhost", "127.0.0.1", "::1", "[::1]"];
 const DIRECT_API_BASE = "https://api.tuforums.com";
 const API_BASE = (LOCAL_HOSTS.includes(location.hostname) ? DIRECT_API_BASE : "").replace(/\/+$/, "");
 
+function csvCell(value) {
+  const text = String(value);
+  const prefix = /^\s*[=+\-@]|^[\t\r\n]/.test(text) ? "'" : "";
+  return '"' + prefix + text.replaceAll('"', '""') + '"';
+}
+
+function createCsv(rows, filename) {
+  return { text: "\uFEFF" + rows.map(row => row.map(csvCell).join(",")).join("\r\n") + "\r\n", filename };
+}
+
+function downloadCsv(csv) {
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([csv.text], { type: "text/csv;charset=utf-8" }));
+  link.download = csv.filename;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+}
+
 let difficultiesPromise = null;
 
 function toText(value) {

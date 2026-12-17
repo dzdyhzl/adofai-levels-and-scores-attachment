@@ -1,9 +1,10 @@
 const PASS_PAGE_SIZE = 30;
-const passUi = Object.fromEntries(["passesForm", "passesDate", "passesZone", "passesQuery", "passesSort", "passesView", "passesLatest", "passesLink", "passesResults", "passesTitle", "status", "passesRetry", "passesTable", "passesBody", "passesCards", "pager", "passesPrev", "passesNext", "passesPage"].map(id => [id, document.getElementById(id)]));
+const passUi = Object.fromEntries(["passesForm", "passesDate", "passesZone", "passesQuery", "passesSort", "passesView", "passesLatest", "passesLink", "passesDownload", "passesExportStatus", "passesResults", "passesTitle", "status", "passesRetry", "passesTable", "passesBody", "passesCards", "pager", "passesPrev", "passesNext", "passesPage"].map(id => [id, document.getElementById(id)]));
 const passNarrowScreen = matchMedia("(max-width: 600px)");
 let passState;
 let passGeneration = 0;
 let passDateLocation = null;
+let passCsv = null;
 
 function passDateBounds(date, zone) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error("请输入有效的视频发布日期。");
@@ -85,6 +86,23 @@ function passLink(container, label, href) {
   container.append(link);
 }
 
+function passVideoUrl(value) {
+  try {
+    const url = new URL(value);
+    return ["https:", "http:"].includes(url.protocol) ? url.href : "";
+  } catch { return ""; }
+}
+
+function createPassCsv(rows, state) {
+  const sort = { RECENT_DESC: "视频发布时间由新到旧", SCORE_DESC: "ScoreV2由高到低", SCORE_ASC: "ScoreV2由低到高" }[state.sort];
+  const csvRows = [["通关ID", "视频发布时间（原始值）", "发布日期筛选", "日期时区", "搜索词", "排序", "页码", "玩家ID", "玩家公开名称", "谱面ID", "曲名", "曲师", "难度", "准度（接口原值）", "ScoreV2（接口原值）", "速度（倍数）", "视频链接", "官方记录链接"]];
+  for (const pass of rows) {
+    const id = Number.isSafeInteger(pass.id) && pass.id > 0 ? pass.id : "";
+    csvRows.push([id, pass.vidUploadTime ?? "", state.date, state.zone, state.query, sort, state.page, pass.playerId ?? "", toText(pass.player?.name) ?? "", pass.levelId ?? "", toText(pass.level?.song) ?? "", toText(pass.level?.artist) ?? "", toText(pass.level?.difficulty?.name) ?? "", pass.accuracy ?? "", pass.scoreV2 ?? "", pass.speed ?? "", passVideoUrl(pass.videoLink), id ? "https://tuforums.com/passes/" + id : ""]);
+  }
+  return createCsv(csvRows, "tuf-passes-" + (state.date || "latest") + "-page-" + state.page + ".csv");
+}
+
 function syncPassView() {
   const cards = passState.view === "cards" || (passState.view === "auto" && passNarrowScreen.matches);
   const hasRows = passUi.passesBody.childElementCount > 0;
@@ -130,14 +148,10 @@ function renderPassRows(rows, state) {
     passCell(row, accuracy + " / " + score);
     const links = passCell(row, "");
     if (Number.isSafeInteger(pass.id) && pass.id > 0) passLink(links, "官方记录 #" + pass.id, "https://tuforums.com/passes/" + pass.id);
-    if (pass.videoLink) {
-      try {
-        const video = new URL(pass.videoLink);
-        if (["https:", "http:"].includes(video.protocol)) {
-          links.append(document.createElement("br"));
-          passLink(links, "观看视频", video.href);
-        }
-      } catch { /* An invalid upstream video URL is not a link. */ }
+    const videoUrl = passVideoUrl(pass.videoLink);
+    if (videoUrl) {
+      links.append(document.createElement("br"));
+      passLink(links, "观看视频", videoUrl);
     }
     passUi.passesBody.append(row);
     const card = document.createElement("article");
@@ -184,6 +198,9 @@ async function loadPasses() {
   passUi.passesView.value = state.view;
   passUi.pager.hidden = true;
   passUi.passesRetry.hidden = true;
+  passCsv = null;
+  passUi.passesDownload.disabled = true;
+  passUi.passesExportStatus.textContent = "";
   passUi.status.className = "";
   passUi.status.textContent = "正在查询公开通关记录…";
   passUi.passesTitle.textContent = (state.date ? state.date : "最新") + " · 视频发布日期 · " + state.zone + (state.sort === "SCORE_DESC" ? " · ScoreV2 高分优先" : state.sort === "SCORE_ASC" ? " · ScoreV2 低分优先" : "");
@@ -216,6 +233,10 @@ async function loadPasses() {
     const rows = matching.slice(0, PASS_PAGE_SIZE);
     const hasNext = matching.length > PASS_PAGE_SIZE;
     renderPassRows(rows, state);
+    if (rows.length) {
+      passCsv = createPassCsv(rows, state);
+      passUi.passesDownload.disabled = false;
+    }
     syncPassView();
     const sortDescription = state.sort === "SCORE_DESC" ? "按 ScoreV2 从高到低。" : state.sort === "SCORE_ASC" ? "按 ScoreV2 从低到高。" : "按视频发布时间由新到旧。";
     passUi.status.textContent = rows.length ? "本页 " + rows.length + " 条" + (bounds ? "当日记录" : "；当前公开集合 " + formatCount(data.count) + " 条") + "，" + sortDescription : (state.page > 1 ? "本页没有记录，公开集合可能已更新，请返回上一页或重新查询。" : (bounds ? "所选日期和搜索条件下暂无公开记录。" : "搜索条件下暂无公开记录。"));
@@ -248,6 +269,11 @@ passUi.passesDate.addEventListener("input", () => {
 passUi.passesLatest.addEventListener("click", () => {
   passDateLocation = null;
   openPassState({ ...passState, date: "", page: 1 });
+});
+passUi.passesDownload.addEventListener("click", () => {
+  if (!passCsv) return;
+  downloadCsv(passCsv);
+  passUi.passesExportStatus.textContent = "已下载本页 " + (passUi.passesBody.childElementCount || passUi.passesCards.childElementCount) + " 条记录。";
 });
 passUi.passesPrev.addEventListener("click", () => openPassState({ ...passState, page: passState.page - 1 }));
 passUi.passesNext.addEventListener("click", () => openPassState({ ...passState, page: passState.page + 1 }));

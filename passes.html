@@ -14,7 +14,7 @@
     #passesResults { scroll-margin-top:62px; }
     #passesBody td { white-space:normal; overflow-wrap:anywhere; }
     #passesBody small { display:block; margin-top:5px; color:var(--muted); }
-    .passViewToolbar { display:flex; justify-content:flex-end; margin-top:14px; }
+    .passViewToolbar { display:flex; flex-wrap:wrap; align-items:end; justify-content:flex-end; gap:12px; margin-top:14px; }
     .passViewToolbar label { display:grid; gap:6px; font-size:14px; }
     #passesCards[hidden], #pager[hidden] { display:none; }
     .passCards { display:grid; gap:12px; margin-top:16px; }
@@ -55,7 +55,7 @@
       </form>
       <p id="dateHint" class="hint">日期取自视频发布日期，不代表实际游玩日或收录日。留空可按发布时间或 ScoreV2 排序；选定日期只显示该时区当天记录，并按发布时间定位。</p>
       <p class="hint">每页30条；翻页沿用已提交条件。公开集合会更新，前后页可能随上游变化，重新查询可刷新。较早日期的定位需要数次请求，请稍候。</p>
-      <div class="passViewToolbar"><label for="passesView">结果显示方式<select id="passesView"><option value="auto">自适应（窄屏卡片）</option><option value="table">表格</option><option value="cards">卡片</option></select></label></div>
+      <div class="passViewToolbar"><label for="passesView">结果显示方式<select id="passesView"><option value="auto">自适应（窄屏卡片）</option><option value="table">表格</option><option value="cards">卡片</option></select></label><button id="passesDownload" type="button" disabled>下载本页 CSV</button><span id="passesExportStatus" role="status" aria-live="polite"></span></div>
       <p class="hint"><a id="passesLink" target="_blank" rel="noopener">打开固定查询链接</a> · 保存已提交条件，刷新和前后退可恢复；链接不会冻结上游数据。</p>
     </section>
     <section id="passesResults" class="panel" aria-busy="true">

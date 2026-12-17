@@ -134,7 +134,7 @@ async function loadHistoryPage(page, historyMethod = "pushState", preserveCompar
       ? "匹配 " + data.count + " 位玩家 · 第 " + page + " / " + pages + " 页 · 按历史名次" + (query.order === "desc" ? "降序" : "升序")
       : "该日期及查询条件下没有匹配玩家。";
     if (data.results.length) {
-      historyCsv = createHistoryCsv(csvRows, "tuf-history-" + query.date + "-" + query.metric + "-" + query.order + "-page-" + page + ".csv");
+      historyCsv = createCsv(csvRows, "tuf-history-" + query.date + "-" + query.metric + "-" + query.order + "-page-" + page + ".csv");
       historyDownload.disabled = false;
     }
     historyTable.hidden = data.results.length === 0;
@@ -251,7 +251,7 @@ async function loadRankComparison(historyMethod = "pushState") {
     compareStatus.textContent = from + " → " + to + " · 结束日期相对起始日期的名次变化";
     compareTable.hidden = false;
     compareLink.hidden = false;
-    compareCsv = createHistoryCsv(csvRows, "tuf-history-compare-" + player.id + "-" + from + "-to-" + to + ".csv");
+    compareCsv = createCsv(csvRows, "tuf-history-compare-" + player.id + "-" + from + "-to-" + to + ".csv");
     compareDownload.disabled = false;
   } catch (error) {
     if (request !== compareRequest) return;
@@ -403,29 +403,11 @@ trendDownload.addEventListener("click", () => {
   for (const { date, point } of rows) {
     csvRows.push([playerId, from, to, version, date, ...Object.values(historyMetrics).map(metric => historyRankText(point, metric.rankField))]);
   }
-  downloadHistoryCsv(createHistoryCsv(csvRows, "tuf-history-trend-" + playerId + "-" + from + "-to-" + to + ".csv"));
+  downloadCsv(createCsv(csvRows, "tuf-history-trend-" + playerId + "-" + from + "-to-" + to + ".csv"));
 });
 
-function historyCsvCell(value) {
-  const text = String(value);
-  const prefix = /^\s*[=+\-@]|^[\t\r\n]/.test(text) ? "'" : "";
-  return '"' + prefix + text.replaceAll('"', '""') + '"';
-}
-
-function createHistoryCsv(rows, filename) {
-  return { text: "\uFEFF" + rows.map(row => row.map(historyCsvCell).join(",")).join("\r\n") + "\r\n", filename };
-}
-
-function downloadHistoryCsv(csv) {
-  const link = document.createElement("a");
-  link.href = URL.createObjectURL(new Blob([csv.text], { type: "text/csv;charset=utf-8" }));
-  link.download = csv.filename;
-  link.click();
-  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
-}
-
-historyDownload.addEventListener("click", () => downloadHistoryCsv(historyCsv));
-compareDownload.addEventListener("click", () => downloadHistoryCsv(compareCsv));
+historyDownload.addEventListener("click", () => downloadCsv(historyCsv));
+compareDownload.addEventListener("click", () => downloadCsv(compareCsv));
 
 function updateHistoryDateButtons() {
   const date = submittedHistory?.date;
