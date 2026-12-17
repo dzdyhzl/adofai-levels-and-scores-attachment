@@ -99,6 +99,12 @@
 - 当前周与序号保存在 `weekStart` / `position` URL 参数；固定链接、刷新和浏览器前进 / 后退都会恢复相同选择。数据随官网公开排期更新，不是冻结的历史快照。
 - 从精选项打开本工具谱面详情，再用“返回每周精选”恢复同一周与序号；另有新标签打开官网谱面入口。空周、无效排期和请求错误会显示状态并提供重试。
 
+### 难度统计（statistics.html）
+
+- 从顶部“难度统计”进入，读取 TUF 公开统计的总谱面、总通关、总玩家、活跃玩家和近30天通关概览。
+- 可切换“谱面数量 / 通关次数”、全部 / PGU / 特殊 / 历史类型及官方顺序或数量排序；真实 0 保留，缺失或无效值显示“—”。每个常规难度行提供“筛选谱面”入口，复用现有 `minDiff` / `maxDiff` 或特殊难度筛选链接。
+- 统计口径、难度组和排序写入 `metric`、`type`、`sort` URL 参数；复制失败时显示可手动复制的固定链接。统计读取失败、空数据和重试都会保留明确状态。
+
 ### 准度计算器（index.html 内置）
 
 谱面搜索页右下角「准度计算」按钮：输入六项判定（earlyDouble / earlySingle / ePerfect / perfect / lPerfect / lateSingle），自动计算 X-Accuracy，结果精确到 0.0001%。
@@ -115,13 +121,16 @@
 ├── level.html               # 谱面详情页
 ├── ranking.html             # 玩家排名页
 ├── creators.html            # 公开创作者目录
+├── statistics.html          # 公开难度统计与谱面筛选入口
 ├── assets/
 │   ├── common.css           # 共享样式（设计令牌、导航、面板、按钮、表格、分页、动画）
 │   ├── common.js            # 共享逻辑（API 基址、格式化、谱面信息、难度徽章、页码条、导航滚动）
 │   ├── index.css            # 谱面搜索页专属样式
 │   ├── level.css            # 谱面详情页专属样式
 │   ├── level-compare.js     # 双谱面基础与标签比较、标签搜索、URL 与分享
-│   └── ranking.css          # 玩家排名页专属样式
+│   ├── ranking.css          # 玩家排名页专属样式
+│   ├── statistics.css       # 难度统计页专属样式
+│   └── statistics.js        # 难度统计、筛选、分享与重试
 ├── functions/
 │   ├── _lib/proxy.js        # Cloudflare Pages Functions 代理逻辑（/v2、/v3 共用，带路径白名单）
 │   ├── v2/[[path]].js       # 转发 /v2/* 到 TUF API
@@ -170,6 +179,7 @@ TUF API 的 CORS 仅允许 `https://tuforums.com` 与 localhost，其他域名�
 | `GET /v2/database/levels/{id}/ratings` | 谱面难度评分明细 |
 | `GET /v2/database/levels/{id}/cdnData` | CDN 文件元数据（下载用） |
 | `GET /v2/database/difficulties` | 难度列表与基础分 `baseScore` |
+| `GET /v2/database/statistics` | 公开总览与难度统计（statistics.html） |
 | `GET /v2/database/passes/level/{levelId}` | 某谱面全部通关记录 |
 | `GET /v3/players/leaderboard` | 玩家排行榜（sortBy / order / limit / offset） |
 | `GET /v3/creators/search` | 创作者目录（query / limit / offset）；Pages代理仅开放此精确公开查询路径的GET/HEAD |

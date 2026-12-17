@@ -1,0 +1,199 @@
+.statsHint {
+  margin: 0 0 18px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.statsOverview {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.statsOverviewCard {
+  min-width: 0;
+  padding: 13px 14px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: linear-gradient(145deg, #f8faff, #fff);
+}
+
+.statsOverviewCard dt {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.statsOverviewCard dd {
+  margin: 5px 0 0;
+  font-size: 20px;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+.statsToolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.statsToolbar label {
+  display: grid;
+  gap: 6px;
+  min-width: 160px;
+  flex: 1 1 180px;
+}
+
+.statsToolbar button {
+  min-height: 40px;
+}
+
+.statsShare {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0 16px;
+}
+
+.statsShare #manualStatsShare {
+  display: grid;
+  flex: 1 1 100%;
+  gap: 6px;
+  max-width: 760px;
+}
+
+.statsShare #manualStatsShare[hidden] {
+  display: none;
+}
+
+.statsTableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+#statsTable {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  background: var(--panel);
+}
+
+#statsTable caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+#statsTable th,
+#statsTable td {
+  padding: 11px 13px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: middle;
+}
+
+#statsTable th {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 650;
+  background: #f8faff;
+}
+
+#statsTable tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.statsDifficulty {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-weight: 700;
+}
+
+.statsDifficultyDot {
+  width: 11px;
+  height: 11px;
+  flex: 0 0 auto;
+  border: 1px solid rgba(31, 36, 48, .18);
+  border-radius: 50%;
+}
+
+.statsDifficultyName {
+  overflow-wrap: anywhere;
+}
+
+.statsValue {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.statsSearchLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.statsSearchLink:hover {
+  border-color: var(--accent);
+}
+
+.statsSearchLink:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+#statsStatus.error {
+  color: var(--danger);
+}
+
+@media (max-width: 720px) {
+  .statsOverview {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .statsOverviewCard:last-child {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .statsToolbar label,
+  .statsToolbar button,
+  .statsShare button {
+    width: 100%;
+  }
+
+  .statsShare {
+    align-items: stretch;
+  }
+
+  .statsOverviewCard dd {
+    font-size: 18px;
+  }
+
+  .topNavInner {
+    padding: 0 8px;
+    gap: 0;
+  }
+
+  .topNavLink {
+    padding: 0 9px;
+  }
+}

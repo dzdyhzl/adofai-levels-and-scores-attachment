@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../../../', import.meta.url));
-const allowed = new Set(['passes.html', 'level.html', 'index.html', 'creators.html', 'assets/creators.js', 'assets/common.js', 'assets/common.css', 'assets/passes.js', 'assets/level-compare.js', 'assets/level.css', 'assets/index.css']);
+const allowed = new Set(['passes.html', 'level.html', 'index.html', 'creators.html', 'assets/creators.js', 'assets/common.js', 'assets/common.css', 'assets/passes.js', 'assets/level-compare.js', 'assets/level.css', 'assets/index.css', 'statistics.html', 'assets/statistics.js', 'assets/statistics.css']);
 
 function fixtures() {
   if (new URLSearchParams(location.search).has('fixtureClipboardBlocked')) {
@@ -70,6 +70,21 @@ function fixtures() {
       const start = Number(params.get('offset') || 0);
       return Response.json({ count: filtered.length, results: filtered.slice(start, start + Number(params.get('limit') || 30)) });
     }
+    if (parsed.pathname === '/v2/database/statistics') {
+      const mode = new URLSearchParams(location.search).get('fixtureStats');
+      if (mode === 'error') return new Response('', { status: 503 });
+      if (mode === 'empty') return Response.json({ overview: {}, difficulties: { all: [] } });
+      return Response.json({
+        overview: { totalLevels: 16, totalPasses: 27, totalPlayers: 8, totalActivePlayers: 3, passesLast30Days: 4 },
+        difficulties: { all: [
+          { id: 1, name: 'P1', type: 'PGU', sortOrder: 1, color: '#0099ff', levelCount: 4, passCount: 12 },
+          { id: 2, name: 'P2', type: 'PGU', sortOrder: 2, color: '#00a2ff', levelCount: 0, passCount: 3 },
+          { id: 41, name: 'U1', type: 'PGU', sortOrder: 42, color: '#7B4FB2', levelCount: 2, passCount: 0 },
+          { id: 61, name: 'GQ0 (G1~G4)', type: 'SPECIAL', sortOrder: 78, color: '#f1a105', levelCount: 5, passCount: 1 },
+          { id: 1003, name: 'Marathon', type: 'LEGACY', sortOrder: 75, color: '#ffffff', levelCount: 0, passCount: 0 }
+        ] }
+      });
+    }
     if (parsed.pathname === '/v2/database/levels/byId/5549') return Response.json(level);
     const compareId = Number(parsed.pathname.match(/^\/v2\/database\/levels\/byId\/(555[0-8])$/)?.[1]);
     if (compareId) {
@@ -112,4 +127,5 @@ const server = http.createServer(async (req, res) => {
     res.end(content);
   } catch (error) { res.writeHead(500); res.end(error.message); }
 });
-server.listen(8766, '127.0.0.1', () => console.log('Synthetic navigation fixtures: http://127.0.0.1:8766/passes.html'));
+const port = Number(process.env.TUF_FIXTURE_PORT) || 8766;
+server.listen(port, '127.0.0.1', () => console.log('Synthetic navigation fixtures: http://127.0.0.1:' + port + '/passes.html'));
